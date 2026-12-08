@@ -124,11 +124,11 @@ sections:
         definition: >-
           Always drawn. Paths stroked with currentColor at stroke width 1 on the 40 grid, so the line gets thinner as the icon
           gets smaller. In Figma this is the layer stroke, bound to icon/general/primary (--ntg-icon-general-primary).
-      # In Figma 2 of the 150 line layers bind other variables: cursor uses color/border/general/solid and create-tv-programe uses color/text/general/heading
+      # In Figma 2 of the 151 line layers bind other variables: cursor uses color/border/general/solid and create-tv-programe uses color/text/general/heading
       - term: Solid layer
         definition: >-
           Drawn under the line layer only when filled is true, filled with --ntg-icon-brand-primary. In Figma this is the layer
-          primary-vector (icon/brand/primary), hidden on all 150 components and turned on per instance with the boolean
+          primary-vector (icon/brand/primary), hidden on all 151 components and turned on per instance with the boolean
           property primary-vector.
       - term: Size
         definition: >-
@@ -174,7 +174,7 @@ traits:
     id: filled
     description: >-
       Draws the solid brand color layer under the line. Default false. Matches the Figma boolean property primary-vector,
-      which is off on all 150 components.
+      which is off on all 151 components.
 
 $extensions:
   com.nationgroup:

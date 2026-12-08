@@ -13,7 +13,7 @@ Each icon keeps the same two layers as the Figma component.
 | `outline` | yes | `currentColor` | `icon/general/primary` |
 | `solid` | only with `filled` | `var(--ntg-icon-brand-primary)` | `icon/brand/primary` |
 
-In Figma the solid layer is switched off on all 150 components and turned on per instance. `filled` is the same switch.
+In Figma the solid layer is switched off on all 151 components and turned on per instance. `filled` is the same switch.
 
 ## Usage
 
@@ -40,7 +40,7 @@ Colour follows the surrounding text colour, so set it on a parent or on the icon
 |---|---|
 | `NationHouseIcon.tsx` | React component (`name` / `size` / `filled` / `title`) |
 | `icons.ts` | registry: `nationHouseIcons`, `nationHouseIconNames`, type `NationHouseIconName` |
-| `svg/*.svg` | 150 standalone files, outline layer only, `stroke="currentColor"` |
+| `svg/*.svg` | 151 standalone files, outline layer only, `stroke="currentColor"` |
 
 ## Keeping it in sync
 
