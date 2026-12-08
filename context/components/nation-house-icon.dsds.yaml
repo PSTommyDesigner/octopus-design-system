@@ -10,14 +10,14 @@ kind: component
 id: nation-house-icon
 name: NationHouseIcon
 description: >-
-  One icon from the Nation House brand set: 150 icons on a 40dp grid, each with a line layer that follows currentColor
+  One icon from the Nation House brand set: 151 icons on a 40dp grid, each with a line layer that follows currentColor
   and a solid brand color layer that is off until filled is set. Figma page 02 Icon, frame Nation House Icons (document),
   components named nation-house/<name>. It exists so the menus and home pages of internal systems show the same brand icons
   as Figma, with the same two layers, from one registry in code.
 
 metadata:
   owner: Nation Design System team
-  updated: {date: 2026-10-27}
+  updated: {date: 2026-12-08}
   tags: [visual, icon]
   status: {status: beta}
   aliases: [Nation House Icons]

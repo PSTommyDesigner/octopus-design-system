@@ -1,6 +1,6 @@
 # Nation House Icons
 
-150 brand icons on a 40dp grid. Source of truth: Figma **02 Icon** page, frame `Nation House Icons (document)` (node `8932:60`).
+151 brand icons on a 40dp grid. Source of truth: Figma **02 Icon** page, frame `Nation House Icons (document)` (node `8932:60`).
 
 Different from [`Icon`](../Icon/README.md) (Nation UI Icons), which is a single filled path on a 24dp grid. The two sets are not interchangeable, and should not be mixed in the same row of UI.
 
