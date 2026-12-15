@@ -105,7 +105,7 @@ tokens/output/css + js             ← เอาไปใช้จริง
 ### เอกสารประจำหน้า (มีแล้ว 28 จาก 31 หน้า)
 | ชั้น | หน้า |
 |---|---|
-| Atoms (Identity) | [01 Color](01-color.md), [02 Icons](02-icons.md), [03 Typography](03-typography.md), [04 Grid](04-grid.md), [05 Effect](05-effect.md), [06 Shape](06-shape.md), [07 Space](07-space.md), [08 Logo](08-logo.md), [09 Third-party Logos](09-third-party-logos.md) |
+| Atoms (Identity) | [01 Color](01-color.md), [02 Icons](02-icons.md), [03 Typography](03-typography.md), [04 Grid](04-grid.md), [05 Effect](05-effect.md), [06 Shape](06-shape.md), [07 Space](07-space.md), [08 Logo](08-logo.md), [09 Third-party Logos](09-third-party-logos.md) (ฝั่งโค้ดเอาออกแล้ว เหลือแต่ใน Figma) |
 | Molecules (Element) | [10 Frame](10-frame.md), [11 Avatar](11-avatar.md), [12 Buttons](12-buttons.md), [13 Input](13-input.md), [14 Toggles](14-toggles.md), [15 Checkbox](15-checkbox.md), [16 Radio](16-radio.md), [17 Sliders](17-sliders.md), [18 Tabs](18-tabs.md), [19 Toasts & Banners](19-toasts-banners.md), [20 Tooltips](20-tooltips.md), [21 Tags](21-tags.md), [22 Badge](22-badge.md), [23 Progress Bars](23-progress-bars.md), [24 Pagination](24-pagination.md), [25 Card](25-card.md), [26 Dividers](26-dividers.md) |
 | Organisms (Component) | [27 Dropdowns](27-dropdowns.md), [28 Table](28-table.md), [29 Chart](29-chart.md) และ 30 Modal ยังไม่มีไฟล์ |
 | ไม่มีไฟล์ | 00 Document ใช้ Page Documentation และ Component Previews ในไฟล์ออกแบบเองแทน (ดูหน้า `00 Document Documentation` ใน Figma) |

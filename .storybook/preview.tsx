@@ -82,7 +82,7 @@ const preview: Preview = {
       storySort: {
         order: [
           'Atoms (Identity)',
-          ['01 Color', '02 Icon', '03 Typography', '04 Grid', '05 Effect', '06 Shape', '07 Space', '08 Logo', '09 Third-party Logos'],
+          ['01 Color', '02 Icon', '03 Typography', '04 Grid', '05 Effect', '06 Shape', '07 Space', '08 Logo'],
           'Molecules (Element)',
           [
             '10 Frame', '11 Avatar', '12 Buttons', '13 Input', '14 Toggles', '15 Checkbox', '16 Radio', '17 Sliders', '18 Tabs',
