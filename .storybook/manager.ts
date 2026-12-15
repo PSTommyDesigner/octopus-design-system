@@ -37,12 +37,15 @@ const hasNoComponentExample = (storyId = '', importPath = '') =>
 //    หลุดออกมาเป็นตัวหนังสือบนหน้าจอ (เจอ 2026-12-15) จึงวางไฟล์ไว้ใน public/ ซึ่ง staticDirs
 //    เสิร์ฟเป็นไฟล์จริง แล้วอ้างด้วย path ธรรมดา
 // ชื่อเป็นสองบรรทัด Octopus ตัวใหญ่ แล้ว Design System ตัวเล็กอยู่ใต้ (ผู้ใช้สั่ง 2026-12-15)
-// บรรทัดล่างใช้ opacity ไม่ใช่รหัสสี จะได้ปรับตามสีตัวอักษรของธีมเอง ไม่ต้องเขียนค่าสีดิบ
+// สีของทั้งสองบรรทัดดึงจากธีมของ Storybook ตรง ๆ ไม่เขียนรหัสสีดิบลงไป
+// สร้างธีมฐานขึ้นมาก่อนเพื่ออ่านค่าสี แล้วค่อยสร้างธีมจริงที่มี brandTitle อยู่ข้างใน
+// ถ้าวันหนึ่งเปลี่ยน base เป็น dark สีสองบรรทัดนี้จะตามไปเอง
+const baseTheme = create({ base: 'light' })
 const brandMark = '<img src="./octopus-logo-1-1.svg" alt="" width="28" height="28" style="display:block;flex:none" />'
 const brandName =
   '<span style="display:flex;flex-direction:column;line-height:1.15;font-family:Prompt,system-ui,sans-serif;white-space:nowrap">' +
-  '<span style="font-weight:600;font-size:16px">Octopus</span>' +
-  '<span style="font-weight:500;font-size:10px;letter-spacing:0.04em;opacity:0.65">Design System</span>' +
+  `<span style="font-weight:600;font-size:16px;color:${baseTheme.textColor}">Octopus</span>` +
+  `<span style="font-weight:500;font-size:10px;letter-spacing:0.04em;color:${baseTheme.textMutedColor}">Design System</span>` +
   '</span>'
 
 const theme = create({
