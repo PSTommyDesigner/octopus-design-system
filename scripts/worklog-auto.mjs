@@ -19,7 +19,13 @@ import { ROOT, worklogPath, todayISO } from './worklog-path.mjs'
 
 const CLAUDE = process.env.CLAUDE_BIN || join(homedir(), '.local/bin/claude')
 const PROJECTS = join(homedir(), '.claude/projects')
-const PROJECT_PREFIX = '-Users-pitsanuwat-som-nation-design-system'
+// Claude Code ตั้งชื่อโฟลเดอร์บันทึกเซสชันจาก path จริงของโปรเจกต์ โดยแทนขีดทับและขีดล่างด้วยขีดกลาง
+// พอเปลี่ยนชื่อโฟลเดอร์โปรเจกต์ บันทึกเก่าจะยังอยู่ใต้ชื่อเดิม ของใหม่ขึ้นใต้ชื่อใหม่
+// จึงรับทั้งสองชื่อ ไม่งั้นจะอ่านประวัติฝั่งใดฝั่งหนึ่งไม่เห็น (เปลี่ยนชื่อระบบเป็น Octopus 2026-12-15)
+const PROJECT_PREFIXES = [
+  '-Users-pitsanuwat-som-nation-design-system',
+  '-Users-pitsanuwat-som-octopus-design-system',
+]
 const HEADINGS = ['## งานค้าง', '## งานที่ทำวันนี้', '## ผลลัพธ์', '## ติดปัญหา']
 const MAX_CHARS = 60000
 
@@ -37,7 +43,7 @@ export function sessionActivity(date) {
   const out = []
   if (!existsSync(PROJECTS)) return out
   for (const dir of readdirSync(PROJECTS)) {
-    if (!dir.startsWith(PROJECT_PREFIX)) continue
+    if (!PROJECT_PREFIXES.some((prefix) => dir.startsWith(prefix))) continue
     for (const f of readdirSync(join(PROJECTS, dir))) {
       if (!f.endsWith('.jsonl')) continue
       const lines = readFileSync(join(PROJECTS, dir, f), 'utf8').split('\n')
