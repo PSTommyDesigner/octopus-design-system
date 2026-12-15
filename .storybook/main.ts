@@ -16,7 +16,8 @@ const config: StorybookConfig = {
   ],
   addons: ['@storybook/addon-docs'],
   // favicon.svg ในโฟลเดอร์นี้ทับ favicon ของ Storybook เพราะชื่อและที่อยู่ไฟล์ตรงกัน
-  // เป็นโลโก้ nation-group-1:1 จาก Figma โหนด 4650:14144 (ผู้ใช้เลือก 2026-11-25)
+  // เป็นมาร์ก Octopus ขนาด 48 คูณ 48 ตามชนิด favicon ของหน้า 08 Logo (ผู้ใช้ส่งไฟล์ให้ 2026-12-15)
+  // ของเดิมเป็นโลโก้บริษัท nation-group-1:1 จาก Figma โหนด 4650:14144 (ผู้ใช้เลือก 2026-11-25)
   staticDirs: ['./public'],
   framework: {
     name: '@storybook/react-vite',
