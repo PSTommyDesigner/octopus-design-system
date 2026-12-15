@@ -26,13 +26,19 @@ const hasNoComponentExample = (storyId = '', importPath = '') =>
 // โลโก้มุมซ้ายบนเป็นมาร์ก Octopus ทรงจัตุรัส 40 คูณ 40 (ผู้ใช้ส่งไฟล์ให้ 2026-12-15 ตอนเปลี่ยนชื่อระบบ)
 // ของเดิมคือโลโก้บริษัท nation-group-fixed-height จาก Figma โหนด 4650:14104 ซึ่งไม่ใช่โลโก้ของระบบเอง
 // ธีมยังเป็นสีสว่างของ Storybook เปลี่ยนแค่โลโก้ ชื่อ และลิงก์ คลิกโลโก้แล้วกลับหน้าแรก
-// NEEDS CLARIFICATION: ยังไม่มีชนิดเต็มความสูงที่มีชื่อระบบอยู่ข้างมาร์ก Storybook จึงโชว์มาร์กอย่างเดียว
-//   เพราะ brandImage ทับ brandTitle เสมอ ชื่อเต็มคือ Octopus Design System by Nation Group Thailand
+//
+// ⚠️ ห้ามตั้ง brandImage ที่นี่ ถ้าตั้งมันจะทับ brandTitle แล้วชื่อระบบจะหายไป เหลือแต่รูป
+//    (โค้ดของ Storybook คือ image: brandImage || (brandTitle ? null : undefined))
+//    จึงใส่ทั้งมาร์กและชื่อไว้ใน brandTitle ซึ่งรับ HTML ได้ ชื่อเป็นข้อความจริง คัดลอกและอ่านด้วย
+//    โปรแกรมอ่านหน้าจอได้ ไม่ใช่ตัวอักษรที่แปลงเป็นเส้นในรูป ฟอนต์ Prompt โหลดที่ manager-head.html
+//    ถ้าวันหนึ่งมีโลโก้ชนิดเต็มความสูงจากหน้า 08 Logo ค่อยเปลี่ยนมาใช้ brandImage ไฟล์เดียวแทนได้
+const brandMark = `<img src="${octopusLogo}" alt="" width="26" height="26" style="display:block;flex:none" />`
+const brandName = '<span style="font-family:Prompt,system-ui,sans-serif;font-weight:600;font-size:15px;line-height:1.2;white-space:nowrap">Octopus Design System</span>'
+
 const theme = create({
   base: 'light',
-  brandTitle: 'Octopus Design System',
+  brandTitle: `<span style="display:inline-flex;align-items:center;gap:8px">${brandMark}${brandName}</span>`,
   brandUrl: './',
-  brandImage: octopusLogo,
   brandTarget: '_self',
 })
 
