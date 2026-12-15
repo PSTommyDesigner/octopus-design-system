@@ -1,7 +1,6 @@
 import { STORY_RENDERED } from 'storybook/internal/core-events'
 import { addons, type API } from 'storybook/manager-api'
 import { create } from 'storybook/theming/create'
-import octopusLogo from './assets/octopus-logo-1-1.svg'
 
 // หน้าที่แผงด้านขวาไม่ได้คุม component ไม่ต้องมีแผง (ผู้ใช้สั่ง 2026-11-02)
 // หน้า Atoms เป็นเอกสาร ยกเว้นหน้า 02 Icon ที่เป็น component จริง ส่วนหน้า prototype เป็นหน้าจอเต็ม
@@ -32,12 +31,17 @@ const hasNoComponentExample = (storyId = '', importPath = '') =>
 //    จึงใส่ทั้งมาร์กและชื่อไว้ใน brandTitle ซึ่งรับ HTML ได้ ชื่อเป็นข้อความจริง คัดลอกและอ่านด้วย
 //    โปรแกรมอ่านหน้าจอได้ ไม่ใช่ตัวอักษรที่แปลงเป็นเส้นในรูป ฟอนต์ Prompt โหลดที่ manager-head.html
 //    ถ้าวันหนึ่งมีโลโก้ชนิดเต็มความสูงจากหน้า 08 Logo ค่อยเปลี่ยนมาใช้ brandImage ไฟล์เดียวแทนได้
-const brandMark = `<img src="${octopusLogo}" alt="" width="26" height="26" style="display:block;flex:none" />`
+//
+// ⚠️ ห้าม import ไฟล์โลโก้เข้ามาใส่ใน src ตรง ๆ Vite ฝังไฟล์ที่เล็กกว่า 4 KB เป็น data URI
+//    โดยไม่เข้ารหัสเครื่องหมายคำพูด ค่าของ src จะจบกลางทางที่ " ตัวแรกใน SVG แล้วส่วนที่เหลือ
+//    หลุดออกมาเป็นตัวหนังสือบนหน้าจอ (เจอ 2026-12-15) จึงวางไฟล์ไว้ใน public/ ซึ่ง staticDirs
+//    เสิร์ฟเป็นไฟล์จริง แล้วอ้างด้วย path ธรรมดา
+const brandMark = '<img src="./octopus-logo-1-1.svg" alt="" width="26" height="26" style="display:block;flex:none" />'
 const brandName = '<span style="font-family:Prompt,system-ui,sans-serif;font-weight:600;font-size:15px;line-height:1.2;white-space:nowrap">Octopus Design System</span>'
 
 const theme = create({
   base: 'light',
-  brandTitle: `<span style="display:inline-flex;align-items:center;gap:8px">${brandMark}${brandName}</span>`,
+  brandTitle: '<span style="display:inline-flex;align-items:center;gap:8px">' + brandMark + brandName + '</span>',
   brandUrl: './',
   brandTarget: '_self',
 })
