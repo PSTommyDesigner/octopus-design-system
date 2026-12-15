@@ -36,8 +36,14 @@ const hasNoComponentExample = (storyId = '', importPath = '') =>
 //    โดยไม่เข้ารหัสเครื่องหมายคำพูด ค่าของ src จะจบกลางทางที่ " ตัวแรกใน SVG แล้วส่วนที่เหลือ
 //    หลุดออกมาเป็นตัวหนังสือบนหน้าจอ (เจอ 2026-12-15) จึงวางไฟล์ไว้ใน public/ ซึ่ง staticDirs
 //    เสิร์ฟเป็นไฟล์จริง แล้วอ้างด้วย path ธรรมดา
-const brandMark = '<img src="./octopus-logo-1-1.svg" alt="" width="26" height="26" style="display:block;flex:none" />'
-const brandName = '<span style="font-family:Prompt,system-ui,sans-serif;font-weight:600;font-size:15px;line-height:1.2;white-space:nowrap">Octopus Design System</span>'
+// ชื่อเป็นสองบรรทัด Octopus ตัวใหญ่ แล้ว Design System ตัวเล็กอยู่ใต้ (ผู้ใช้สั่ง 2026-12-15)
+// บรรทัดล่างใช้ opacity ไม่ใช่รหัสสี จะได้ปรับตามสีตัวอักษรของธีมเอง ไม่ต้องเขียนค่าสีดิบ
+const brandMark = '<img src="./octopus-logo-1-1.svg" alt="" width="28" height="28" style="display:block;flex:none" />'
+const brandName =
+  '<span style="display:flex;flex-direction:column;line-height:1.15;font-family:Prompt,system-ui,sans-serif;white-space:nowrap">' +
+  '<span style="font-weight:600;font-size:16px">Octopus</span>' +
+  '<span style="font-weight:500;font-size:10px;letter-spacing:0.04em;opacity:0.65">Design System</span>' +
+  '</span>'
 
 const theme = create({
   base: 'light',
