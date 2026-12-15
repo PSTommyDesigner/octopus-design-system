@@ -56,11 +56,11 @@
 /* ═══ ส่วนที่สร้างจากไฟล์ออกแบบ ═══ */
 
 /* ── โครง (ระยะ ขนาด มุมโค้ง เงา) ต่อ ชุด × ขนาด อ่านจากชั้นของตระกูลอ้างอิง ── */
-.root.horizontal { --dv-thickness: var(--ntg-divider-thickness); }
-.root.vertical { --dv-thickness: var(--ntg-divider-thickness); }
+.root.horizontal { --dv-thickness: var(--otpds-divider-thickness); }
+.root.vertical { --dv-thickness: var(--otpds-divider-thickness); }
 
 /* ── สี ต่อ ชุด × ตระกูล × แกน × สถานะ อ่านจาก fill/stroke ของทุกชั้น ── */
 .root.horizontal.solid,
-.root.vertical.solid { --dv-color: var(--ntg-color-border-general-primary); --dv-stroke: 1px; }
+.root.vertical.solid { --dv-color: var(--otpds-color-border-general-primary); --dv-stroke: 1px; }
 .root.horizontal.dash,
-.root.vertical.dash { --dv-color: var(--ntg-color-border-general-primary); --dv-stroke: 1px; --dv-dash-on: 8px; --dv-dash-off: 8px; }
+.root.vertical.dash { --dv-color: var(--otpds-color-border-general-primary); --dv-stroke: 1px; --dv-dash-on: 8px; --dv-dash-off: 8px; }

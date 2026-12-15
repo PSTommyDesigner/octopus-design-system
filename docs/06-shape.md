@@ -39,8 +39,8 @@ sources_of_truth:
 5. กล่องที่ซ้อนกันให้คำนวณตามสูตรในข้อ 5 ก่อน
 
 ### สำหรับ Developer
-1. เรียกตัวแปรจาก CSS เช่น `border-radius: var(--ntg-card-radius-top-left);`
-2. ปุ่มใช้ตัวที่แยกตามขนาด เช่น `var(--ntg-button-radius-top-left-md)`
+1. เรียกตัวแปรจาก CSS เช่น `border-radius: var(--otpds-card-radius-top-left);`
+2. ปุ่มใช้ตัวที่แยกตามขนาด เช่น `var(--otpds-button-radius-top-left-md)`
 3. **ห้ามคัดลอกตัวเลข** ตัวเลขในเอกสารมีไว้ตรวจว่าสองฝั่งตรงกันเท่านั้น
 4. ต้องการเปลี่ยนค่า ให้แก้ที่ `tokens/scale/` แล้วรัน `npm run tokens:build` ไม่ใช่แก้ที่ Figma
 5. ห้ามใช้ `corner-shape: squircle` เพราะเบราว์เซอร์ยังรองรับไม่ทั่วถึง

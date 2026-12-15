@@ -41,7 +41,7 @@ sources_of_truth:
 
 ### สำหรับ Developer
 1. อ่าน `components/Toast/README.md` และ `components/Banner/README.md` ก่อน
-2. ค่าทุกค่าอ้าง CSS variable `--ntg-toast-*` และ `--ntg-banner-*` ห้ามพิมพ์ตัวเลขเอง
+2. ค่าทุกค่าอ้าง CSS variable `--otpds-toast-*` และ `--otpds-banner-*` ห้ามพิมพ์ตัวเลขเอง
 3. ประกาศข้อความใหม่ผ่าน **live region ที่แยกจากกล่องที่มองเห็น** ห้ามใส่ `aria-live` ลงบนกล่องเอง เพราะโปรแกรมอ่านหน้าจอจะอ่านซ้ำสองรอบ
 4. ห้ามย้ายโฟกัสไปที่ `toast` ตอนมันโผล่ เป็นมาตรฐาน W3C
 5. หยุดนับเวลาหายเองเมื่อเมาส์ชี้ เมื่อโฟกัสอยู่ข้างใน และเมื่อผู้ใช้เปิด `prefers-reduced-motion`

@@ -38,7 +38,7 @@ owner: "ux-researcher"
 | ประเด็น | สถานะ |
 |---|---|
 | สเกลระยะห่างกลาง | **ไม่มี** ทั้งฝั่ง Figma variable และฝั่ง CSS |
-| token ระยะห่างที่มีจริงในโค้ด | **40 ตัว** ทั้งหมดขึ้นต้น `--ntg-space-button-*` (height padding l/r/t/b padding-icon-only gap icon) generate จาก [`tokens/scale/button.mjs`](../../tokens/scale/button.mjs) |
+| token ระยะห่างที่มีจริงในโค้ด | **40 ตัว** ทั้งหมดขึ้นต้น `--otpds-space-button-*` (height padding l/r/t/b padding-icon-only gap icon) generate จาก [`tokens/scale/button.mjs`](../../tokens/scale/button.mjs) |
 | ค่าที่สูตรผลิตออกมา | padding l/r `8, 10, 12, 14, 16` gap `2, 4, 6, 8, 10` height `24, 32, 40, 48, 56` icon-only `4, 7, 10, 13, 16` |
 | หน้า 07 Space ใน Figma | เขียนตัวเลข **26 ขั้น** ไว้เป็นภาพประกอบ **ไม่ผูก token** `0, 2, 4, 6, 8, 10, 12, 16, 20, 24, 28, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144` |
 | taxonomy ที่ประกาศไว้ | [`token-naming-taxonomy.md`](../rules/token-naming-taxonomy.md) §3.3 ระบุ `size.space.<scale>` แบบ compound tier-step (`sm-md` = 16px) แต่ **ชื่อชุดนี้ไม่มีอยู่ในไฟล์ build แล้ว** เป็นซากของระบบเดิม |
@@ -829,7 +829,7 @@ NYT ไม่ได้เผยแพร่ design system เป็น repo ห�
 
 ### 17.2 การตั้งชื่อ
 
-**เสนอ `ntg.size.space.<เลข>` โดยเลข = ค่า px หาร 4 (แบบ Guardian)**
+**เสนอ `otpds.size.space.<เลข>` โดยเลข = ค่า px หาร 4 (แบบ Guardian)**
 
 ตัวอย่าง
 

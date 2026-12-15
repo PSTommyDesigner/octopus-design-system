@@ -23,7 +23,7 @@
 .label {
   display: inline-flex;
   align-items: center;
-  gap: var(--ntg-input-label-gap);
+  gap: var(--otpds-input-label-gap);
   color: var(--tgf-label-fg, inherit);
   font-family: var(--tgf-label-font-family);
   font-size: var(--tgf-label-font-size);

@@ -24,7 +24,7 @@
 a.root { cursor: pointer; }
 .root:focus-visible {
   outline: none;
-  box-shadow: var(--ntg-focused-ring-brand);
+  box-shadow: var(--otpds-focused-ring-brand);
 }
 .media {
   position: relative;
@@ -36,11 +36,11 @@ a.root { cursor: pointer; }
 }
 .image { display: block; width: 100%; height: 100%; object-fit: cover; }
 .tag { position: absolute; top: 0; inset-inline-start: 0; }
-.xs .tag { margin: var(--ntg-size-space-s1-sm); }
-.sm .tag { margin: var(--ntg-size-space-s1-md); }
-.md .tag { margin: var(--ntg-size-space-s1-lg); }
-.lg .tag { margin: var(--ntg-size-space-s1-xl); }
-.xl .tag { margin: var(--ntg-size-space-s2-xs); }
+.xs .tag { margin: var(--otpds-size-space-s1-sm); }
+.sm .tag { margin: var(--otpds-size-space-s1-md); }
+.md .tag { margin: var(--otpds-size-space-s1-lg); }
+.lg .tag { margin: var(--otpds-size-space-s1-xl); }
+.xl .tag { margin: var(--otpds-size-space-s2-xs); }
 .overlay {
   position: absolute;
   top: 50%;
@@ -84,7 +84,7 @@ a.root { cursor: pointer; }
 .meta {
   display: flex;
   align-items: center;
-  gap: var(--ntg-size-space-s1-lg);
+  gap: var(--otpds-size-space-s1-lg);
   color: var(--card-meta-fg, var(--card-lead-fg, inherit));
   font-family: var(--card-list-meta-font-family, var(--card-lead-font-family));
   font-size: var(--card-list-meta-font-size, var(--card-lead-font-size));
@@ -140,7 +140,7 @@ a.root { cursor: pointer; }
   font-weight: var(--card-list-meta-font-weight);
   letter-spacing: var(--card-list-meta-letter-space);
 }
-.list:focus-visible { box-shadow: inset 0 0 0 var(--card-border-w, 0px) var(--card-border, transparent), var(--card-shadow, 0 0 0 0 transparent), var(--ntg-focused-ring-brand); }
+.list:focus-visible { box-shadow: inset 0 0 0 var(--card-border-w, 0px) var(--card-border, transparent), var(--card-shadow, 0 0 0 0 transparent), var(--otpds-focused-ring-brand); }
 
 .responsive { width: 100%; }
 .responsive.vertical .media { width: 100%; height: auto; aspect-ratio: 16 / 9; }

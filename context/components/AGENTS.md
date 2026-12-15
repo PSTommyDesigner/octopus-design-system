@@ -17,7 +17,7 @@ To change a component's own code, read `../../components/AGENTS.md` instead.
   - no framing means how to use it
   - `for: agent` marks rules written for AI, as IF / THEN
 - A comment line starting with `# NEEDS CLARIFICATION:` is an open question. IF your task depends on it THEN ask, don't guess
-- `sections` with `kind: definitions` and `context: anatomy`: the parts, and which `--ntg-` tokens each part uses
+- `sections` with `kind: definitions` and `context: anatomy`: the parts, and which `--otpds-` tokens each part uses
 - `traits`: variants are props the caller sets, states happen at runtime. In an enum, the first value is the default
 - `combos`: traits that must not be used together
 - `uses`: what it's built from. `alternatives`: what to use instead

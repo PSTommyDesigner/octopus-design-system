@@ -76,7 +76,7 @@ sections:
         checkedBy: manual
       - level: must-not
         statement: >-
-          Place the chart on a background other than --ntg-color-background-general-primary. The slice gaps and the
+          Place the chart on a background other than --otpds-color-background-general-primary. The slice gaps and the
           hole are drawn in that color.
         checkedBy: manual
       - level: must-not
@@ -116,7 +116,7 @@ sections:
         checkedBy: manual
       - level: must
         statement: >-
-          A slice focused from the keyboard shows the focus ring --ntg-focused-ring-brand around the donut and dims the
+          A slice focused from the keyboard shows the focus ring --otpds-focused-ring-brand around the donut and dims the
           other slices, so focus is always visible.
         evidence:
           - href: https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html
@@ -124,7 +124,7 @@ sections:
         checkedBy: manual
       - level: must
         statement: >-
-          Keep the slice gap --ntg-chart-slice-gap. Neighboring category colors differ by less than 3 to 1, and the gap
+          Keep the slice gap --otpds-chart-slice-gap. Neighboring category colors differ by less than 3 to 1, and the gap
           in the background color separates them.
         evidence:
           - href: https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html
@@ -160,23 +160,23 @@ sections:
       - term: Root
         definition: >-
           A figure, as wide as its content, named by a visually hidden figcaption with summary. Inside, the donut, the
-          legend and the table toggle in a column with a gap of --ntg-size-space-s2-sm (16). With the legend below the
+          legend and the table toggle in a column with a gap of --otpds-size-space-s2-sm (16). With the legend below the
           donut the donut is centered and each legend row stretches to the figure's width, category name at the start
           and value at the end (user decision 2026-12-02 from ATS on mobile; the Figma component still aligns both to
           the start). showLegendValue puts the value with its unit before the percent (user decision 2026-12-02, not in
           Figma yet). Beside it is the hidden data table.
       - term: Donut
         definition: >-
-          A square --ntg-chart-pie-diameter-<size> wide (96, 128, 160, 192, 224). Slices are SVG paths computed in code
+          A square --otpds-chart-pie-diameter-<size> wide (96, 128, 160, 192, 224). Slices are SVG paths computed in code
           in a relative viewBox, starting at 12 o'clock and going clockwise, with square ends. Each slice has a center
-          stroke in --ntg-color-background-general-primary, --ntg-chart-slice-gap (2) wide, as in Figma, so neighbors
+          stroke in --otpds-color-background-general-primary, --otpds-chart-slice-gap (2) wide, as in Figma, so neighbors
           are 2 apart and the ring looks 1 thinner on each edge. A disc in the background color covers the middle; it is
-          --ntg-chart-pie-diameter-<size> minus twice --ntg-chart-pie-thickness-<size> (16 to 24) plus the gap wide.
+          --otpds-chart-pie-diameter-<size> minus twice --otpds-chart-pie-thickness-<size> (16 to 24) plus the gap wide.
           Figma axis size, prop size, default md.
       - term: Slice colors
         definition: >-
-          Slice n uses --ntg-chart-color-category-n from 1 to 8 and wraps after 8. The other slice uses
-          --ntg-chart-color-category-other and is always last. A datum may set color to 1 to 8 or other.
+          Slice n uses --otpds-chart-color-category-n from 1 to 8 and wraps after 8. The other slice uses
+          --otpds-chart-color-category-other and is always last. A datum may set color to 1 to 8 or other.
       - term: Slices and the other slice
         definition: >-
           Without categories, slices are sorted from largest to smallest. Up to maxSlices plus 1 categories all show;
@@ -186,28 +186,28 @@ sections:
       - term: Total
         definition: >-
           In the hole, the total (the sum of data, or the total prop) in the typography preset title-<size> matching the
-          donut size, color --ntg-color-text-general-heading, and under it totalLabel in meta/caption, color
-          --ntg-chart-color-axis-text. Figma properties total and total-label.
+          donut size, color --otpds-color-text-general-heading, and under it totalLabel in meta/caption, color
+          --otpds-chart-color-axis-text. Figma properties total and total-label.
       - term: Legend placement end
         definition: >-
           With legendPlacement end (Figma axis legend-placement=end), the donut sits left and the legend right with a
-          gap of --ntg-size-space-s2-sm (16), centered on the cross axis. The diameter always equals the real height of
+          gap of --otpds-size-space-s2-sm (16), centered on the cross axis. The diameter always equals the real height of
           the legend (user decision 2026-11-13, the donut grows with the list) and is never under
-          --ntg-chart-pie-diameter-xs (96); a shorter legend is centered beside the donut. On the server the height is
+          --otpds-chart-pie-diameter-xs (96); a shorter legend is centered beside the donut. On the server the height is
           estimated in CSS from the row count, the meta/caption line height and the row gap, and after mount a
           ResizeObserver passes the measured height. The ring thickness keeps the ratio of the chosen size, thickness
           over diameter, computed in CSS with tan(atan2()) from the size tokens; browsers without CSS trig use the size
-          thickness token. The slice gap stays --ntg-chart-slice-gap and the total keeps the title preset of size. With
+          thickness token. The slice gap stays --otpds-chart-slice-gap and the total keeps the title preset of size. With
           showLegend false the donut uses its size diameter.
       - term: Legend
         definition: >-
-          Below the donut (or right of it with legendPlacement end), one row per slice with a gap of --ntg-size-space-s1-lg (8) between rows. A row is a dot
-          --ntg-size-space-s2-xs (12) in the slice color, the category name in --ntg-chart-color-axis-text and the share
-          in --ntg-color-text-general-heading, gap --ntg-size-space-s1-lg (8), text preset meta/caption. Hovering a row
+          Below the donut (or right of it with legendPlacement end), one row per slice with a gap of --otpds-size-space-s1-lg (8) between rows. A row is a dot
+          --otpds-size-space-s2-xs (12) in the slice color, the category name in --otpds-chart-color-axis-text and the share
+          in --otpds-color-text-general-heading, gap --otpds-size-space-s1-lg (8), text preset meta/caption. Hovering a row
           highlights its slice. Figma component _pie-chart-legend-item, property show-legend.
       - term: Highlight and tooltip
         definition: >-
-          Hovering or focusing a slice keeps its color full and draws --ntg-chart-color-dim over every other slice. The
+          Hovering or focusing a slice keeps its color full and draws --otpds-chart-color-dim over every other slice. The
           chart has one Tooltip size sm at the outer edge of the slice's middle angle, pointing away from the donut (top,
           right, bottom or left). Title is the category; description is the full number with unit and the share, and for
           the other slice the list of categories it holds. It opens and closes at once with no delay. There is no click

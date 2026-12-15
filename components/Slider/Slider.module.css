@@ -32,7 +32,7 @@
   block-size: var(--sl-row);
   overflow: visible;
 }
-.touchTarget .row { block-size: var(--ntg-slider-row-height-touch-md); }
+.touchTarget .row { block-size: var(--otpds-slider-row-height-touch-md); }
 .track {
   position: relative;
   inline-size: 100%;
@@ -69,14 +69,14 @@
 
 .tooltip {
   position: absolute;
-  inset-block-end: calc(100% + var(--ntg-tooltip-offset-md));
+  inset-block-end: calc(100% + var(--otpds-tooltip-offset-md));
   inset-inline-start: 50%;
   translate: -50% 0;
-  padding: var(--ntg-tooltip-padding-xs) var(--ntg-tooltip-padding-sm);
-  border-radius: var(--ntg-tooltip-radius-md);
-  background: var(--ntg-color-background-general-primary);
-  color: var(--ntg-color-text-general-section-heading);
-  box-shadow: var(--ntg-shadows-center-xs);
+  padding: var(--otpds-tooltip-padding-xs) var(--otpds-tooltip-padding-sm);
+  border-radius: var(--otpds-tooltip-radius-md);
+  background: var(--otpds-color-background-general-primary);
+  color: var(--otpds-color-text-general-section-heading);
+  box-shadow: var(--otpds-shadows-center-xs);
   white-space: nowrap;
   pointer-events: none;
   font-family: var(--sl-label-font-family);
@@ -102,29 +102,29 @@
 
 /* ═══ ส่วนที่สร้างจากไฟล์ออกแบบ ═══ */
 /* ── ตัวอักษรต่อขนาด จาก text style ของชั้นข้อความในไฟล์ออกแบบ ── */
-.xs { --sl-label-font-family: var(--ntg-typography-font-family-label-xs); --sl-label-font-size: var(--ntg-typography-font-size-label-xs); --sl-label-line-height: var(--ntg-typography-line-height-label-xs); --sl-label-font-weight: var(--ntg-typography-font-weight-label-xs); --sl-label-letter-space: var(--ntg-typography-letter-space-label-xs); }
-.sm { --sl-label-font-family: var(--ntg-typography-font-family-label-xs); --sl-label-font-size: var(--ntg-typography-font-size-label-xs); --sl-label-line-height: var(--ntg-typography-line-height-label-xs); --sl-label-font-weight: var(--ntg-typography-font-weight-label-xs); --sl-label-letter-space: var(--ntg-typography-letter-space-label-xs); }
-.md { --sl-label-font-family: var(--ntg-typography-font-family-label-xs); --sl-label-font-size: var(--ntg-typography-font-size-label-xs); --sl-label-line-height: var(--ntg-typography-line-height-label-xs); --sl-label-font-weight: var(--ntg-typography-font-weight-label-xs); --sl-label-letter-space: var(--ntg-typography-letter-space-label-xs); }
-.lg { --sl-label-font-family: var(--ntg-typography-font-family-label-xs); --sl-label-font-size: var(--ntg-typography-font-size-label-xs); --sl-label-line-height: var(--ntg-typography-line-height-label-xs); --sl-label-font-weight: var(--ntg-typography-font-weight-label-xs); --sl-label-letter-space: var(--ntg-typography-letter-space-label-xs); }
-.xl { --sl-label-font-family: var(--ntg-typography-font-family-label-xs); --sl-label-font-size: var(--ntg-typography-font-size-label-xs); --sl-label-line-height: var(--ntg-typography-line-height-label-xs); --sl-label-font-weight: var(--ntg-typography-font-weight-label-xs); --sl-label-letter-space: var(--ntg-typography-letter-space-label-xs); }
+.xs { --sl-label-font-family: var(--otpds-typography-font-family-label-xs); --sl-label-font-size: var(--otpds-typography-font-size-label-xs); --sl-label-line-height: var(--otpds-typography-line-height-label-xs); --sl-label-font-weight: var(--otpds-typography-font-weight-label-xs); --sl-label-letter-space: var(--otpds-typography-letter-space-label-xs); }
+.sm { --sl-label-font-family: var(--otpds-typography-font-family-label-xs); --sl-label-font-size: var(--otpds-typography-font-size-label-xs); --sl-label-line-height: var(--otpds-typography-line-height-label-xs); --sl-label-font-weight: var(--otpds-typography-font-weight-label-xs); --sl-label-letter-space: var(--otpds-typography-letter-space-label-xs); }
+.md { --sl-label-font-family: var(--otpds-typography-font-family-label-xs); --sl-label-font-size: var(--otpds-typography-font-size-label-xs); --sl-label-line-height: var(--otpds-typography-line-height-label-xs); --sl-label-font-weight: var(--otpds-typography-font-weight-label-xs); --sl-label-letter-space: var(--otpds-typography-letter-space-label-xs); }
+.lg { --sl-label-font-family: var(--otpds-typography-font-family-label-xs); --sl-label-font-size: var(--otpds-typography-font-size-label-xs); --sl-label-line-height: var(--otpds-typography-line-height-label-xs); --sl-label-font-weight: var(--otpds-typography-font-weight-label-xs); --sl-label-letter-space: var(--otpds-typography-letter-space-label-xs); }
+.xl { --sl-label-font-family: var(--otpds-typography-font-family-label-xs); --sl-label-font-size: var(--otpds-typography-font-size-label-xs); --sl-label-line-height: var(--otpds-typography-line-height-label-xs); --sl-label-font-weight: var(--otpds-typography-font-weight-label-xs); --sl-label-letter-space: var(--otpds-typography-letter-space-label-xs); }
 
 /* ── โครง (ระยะ ขนาด มุมโค้ง เงา) ต่อ ชุด × ขนาด อ่านจากชั้นของตระกูลอ้างอิง ── */
-.root.xs { --sl-gap: var(--ntg-size-space-s1-sm); --sl-row: var(--ntg-slider-row-height-xs); --sl-track: var(--ntg-slider-track-xs); --sl-r: var(--ntg-slider-radius-full); --sl-handle: var(--ntg-slider-handle-xs); }
-.root.sm { --sl-gap: var(--ntg-size-space-s1-sm); --sl-row: var(--ntg-slider-row-height-sm); --sl-track: var(--ntg-slider-track-sm); --sl-r: var(--ntg-slider-radius-full); --sl-handle: var(--ntg-slider-handle-sm); }
-.root.md { --sl-gap: var(--ntg-size-space-s1-sm); --sl-row: var(--ntg-slider-row-height-md); --sl-track: var(--ntg-slider-track-md); --sl-r: var(--ntg-slider-radius-full); --sl-handle: var(--ntg-slider-handle-md); }
-.root.lg { --sl-gap: var(--ntg-size-space-s1-sm); --sl-row: var(--ntg-slider-row-height-lg); --sl-track: var(--ntg-slider-track-lg); --sl-r: var(--ntg-slider-radius-full); --sl-handle: var(--ntg-slider-handle-lg); }
-.root.xl { --sl-gap: var(--ntg-size-space-s1-sm); --sl-row: var(--ntg-slider-row-height-xl); --sl-track: var(--ntg-slider-track-xl); --sl-r: var(--ntg-slider-radius-full); --sl-handle: var(--ntg-slider-handle-xl); }
-.xs .handle { --sl-handle: var(--ntg-slider-handle-xs); }
-.sm .handle { --sl-handle: var(--ntg-slider-handle-sm); }
-.md .handle { --sl-handle: var(--ntg-slider-handle-md); }
-.lg .handle { --sl-handle: var(--ntg-slider-handle-lg); }
-.xl .handle { --sl-handle: var(--ntg-slider-handle-xl); }
+.root.xs { --sl-gap: var(--otpds-size-space-s1-sm); --sl-row: var(--otpds-slider-row-height-xs); --sl-track: var(--otpds-slider-track-xs); --sl-r: var(--otpds-slider-radius-full); --sl-handle: var(--otpds-slider-handle-xs); }
+.root.sm { --sl-gap: var(--otpds-size-space-s1-sm); --sl-row: var(--otpds-slider-row-height-sm); --sl-track: var(--otpds-slider-track-sm); --sl-r: var(--otpds-slider-radius-full); --sl-handle: var(--otpds-slider-handle-sm); }
+.root.md { --sl-gap: var(--otpds-size-space-s1-sm); --sl-row: var(--otpds-slider-row-height-md); --sl-track: var(--otpds-slider-track-md); --sl-r: var(--otpds-slider-radius-full); --sl-handle: var(--otpds-slider-handle-md); }
+.root.lg { --sl-gap: var(--otpds-size-space-s1-sm); --sl-row: var(--otpds-slider-row-height-lg); --sl-track: var(--otpds-slider-track-lg); --sl-r: var(--otpds-slider-radius-full); --sl-handle: var(--otpds-slider-handle-lg); }
+.root.xl { --sl-gap: var(--otpds-size-space-s1-sm); --sl-row: var(--otpds-slider-row-height-xl); --sl-track: var(--otpds-slider-track-xl); --sl-r: var(--otpds-slider-radius-full); --sl-handle: var(--otpds-slider-handle-xl); }
+.xs .handle { --sl-handle: var(--otpds-slider-handle-xs); }
+.sm .handle { --sl-handle: var(--otpds-slider-handle-sm); }
+.md .handle { --sl-handle: var(--otpds-slider-handle-md); }
+.lg .handle { --sl-handle: var(--otpds-slider-handle-lg); }
+.xl .handle { --sl-handle: var(--otpds-slider-handle-xl); }
 
 /* ── สี ต่อ ชุด × ตระกูล × แกน × สถานะ อ่านจาก fill/stroke ของทุกชั้น ── */
-.root:not([data-disabled]) { --sl-track-bg: var(--ntg-color-background-general-quaternary); --sl-fill: var(--ntg-color-foreground-brand-primary); --sl-label-fg: var(--ntg-color-text-general-supporting-text); }
-.root[data-disabled] { --sl-track-bg: var(--ntg-color-background-general-disabled-subtle); --sl-fill: var(--ntg-color-background-general-disabled); --sl-label-fg: var(--ntg-color-text-general-supporting-text); }
-.handle { --sl-handle-bg: var(--ntg-color-background-general-primary); --sl-handle-border: var(--ntg-color-background-brand-solid); --sl-handle-border-w: 1px; --sl-handle-ring: 0 0 0 0 transparent; }
-.handle:hover { --sl-handle-bg: var(--ntg-color-background-general-primary); --sl-handle-border: var(--ntg-color-background-brand-solid-hover); --sl-handle-border-w: 1px; --sl-handle-ring: 0 0 0 0 transparent; }
-.handle:active { --sl-handle-bg: var(--ntg-color-background-general-primary); --sl-handle-border: var(--ntg-color-background-brand-solid-pressed); --sl-handle-border-w: 1px; --sl-handle-ring: 0 0 0 0 transparent; }
-.handle:focus-visible { --sl-handle-bg: var(--ntg-color-background-general-primary); --sl-handle-border: var(--ntg-color-background-brand-solid); --sl-handle-border-w: 1px; --sl-handle-ring: var(--ntg-focused-ring-brand); }
-.root[data-disabled] .handle { --sl-handle-bg: var(--ntg-color-background-general-primary); --sl-handle-border: var(--ntg-color-background-general-disabled); --sl-handle-border-w: 1px; --sl-handle-ring: 0 0 0 0 transparent; }
+.root:not([data-disabled]) { --sl-track-bg: var(--otpds-color-background-general-quaternary); --sl-fill: var(--otpds-color-foreground-brand-primary); --sl-label-fg: var(--otpds-color-text-general-supporting-text); }
+.root[data-disabled] { --sl-track-bg: var(--otpds-color-background-general-disabled-subtle); --sl-fill: var(--otpds-color-background-general-disabled); --sl-label-fg: var(--otpds-color-text-general-supporting-text); }
+.handle { --sl-handle-bg: var(--otpds-color-background-general-primary); --sl-handle-border: var(--otpds-color-background-brand-solid); --sl-handle-border-w: 1px; --sl-handle-ring: 0 0 0 0 transparent; }
+.handle:hover { --sl-handle-bg: var(--otpds-color-background-general-primary); --sl-handle-border: var(--otpds-color-background-brand-solid-hover); --sl-handle-border-w: 1px; --sl-handle-ring: 0 0 0 0 transparent; }
+.handle:active { --sl-handle-bg: var(--otpds-color-background-general-primary); --sl-handle-border: var(--otpds-color-background-brand-solid-pressed); --sl-handle-border-w: 1px; --sl-handle-ring: 0 0 0 0 transparent; }
+.handle:focus-visible { --sl-handle-bg: var(--otpds-color-background-general-primary); --sl-handle-border: var(--otpds-color-background-brand-solid); --sl-handle-border-w: 1px; --sl-handle-ring: var(--otpds-focused-ring-brand); }
+.root[data-disabled] .handle { --sl-handle-bg: var(--otpds-color-background-general-primary); --sl-handle-border: var(--otpds-color-background-general-disabled); --sl-handle-border-w: 1px; --sl-handle-ring: 0 0 0 0 transparent; }

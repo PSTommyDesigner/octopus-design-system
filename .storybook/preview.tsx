@@ -21,13 +21,13 @@ import './icon-gallery.css'
  *
  * ⚠️ ค่าสีเป็นเลข hex ดิบ ไม่ใช่การฝ่าฝืนกฎห้ามสีดิบของโปรเจกต์
  *    เพราะ API ของ Storybook (ThemeVars จาก storybook/theming) กินแค่ค่าคงที่
- *    ใช้ var(--ntg-*) ไม่ได้จริง ๆ จึงต้องคัดลอกค่า resolved มาแปะตรงนี้
+ *    ใช้ var(--otpds-*) ไม่ได้จริง ๆ จึงต้องคัดลอกค่า resolved มาแปะตรงนี้
  *    ที่มาของแต่ละค่ากำกับไว้ข้างหลังทุกบรรทัด ถ้า token ต้นทางเปลี่ยน ต้องมาแก้ไฟล์นี้ตามด้วยมือ
  *    รันคำสั่งนี้เพื่อเช็คว่าค่ายังตรงกับไฟล์ token อยู่ไหม
  *      node -e "const fs=require('fs');const css=fs.readFileSync('tokens/output/css/variables.css','utf8');
- *      const map={};for(const m of css.matchAll(/--(ntg-[a-z0-9-]+):\s*([^;]+);/g))if(!(m[1] in map))map[m[1]]=m[2].trim();
- *      const r=(n,d=0)=>{if(d>15)return'?';const v=map[n];if(!v)return'?';const vm=v.match(/^var\(--(ntg-[a-z0-9-]+)\)$/);return vm?r(vm[1],d+1):v};
- *      for(const n of ['ntg-color-background-brand-solid','ntg-color-background-brand-solid-hover','ntg-color-background-general-primary','ntg-color-background-general-secondary','ntg-color-border-general-primary','ntg-color-text-general-heading','ntg-color-text-general-text','ntg-color-text-general-disabled','ntg-button-radius-top-left-md'])console.log(n,'=',r(n))"
+ *      const map={};for(const m of css.matchAll(/--(otpds-[a-z0-9-]+):\s*([^;]+);/g))if(!(m[1] in map))map[m[1]]=m[2].trim();
+ *      const r=(n,d=0)=>{if(d>15)return'?';const v=map[n];if(!v)return'?';const vm=v.match(/^var\(--(otpds-[a-z0-9-]+)\)$/);return vm?r(vm[1],d+1):v};
+ *      for(const n of ['otpds-color-background-brand-solid','otpds-color-background-brand-solid-hover','otpds-color-background-general-primary','otpds-color-background-general-secondary','otpds-color-border-general-primary','otpds-color-text-general-heading','otpds-color-text-general-text','otpds-color-text-general-disabled','otpds-button-radius-top-left-md'])console.log(n,'=',r(n))"
  */
 const docsTheme = create({
   base: 'light',

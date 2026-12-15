@@ -28,7 +28,7 @@ sources_of_truth:
 | prototype ของแต่ละโปรเจค ทีละหน้า | `prototype/<โปรเจค>/` เป็น Storybook story ที่ใช้ component จริง | โค้ด |
 | เว็บพรีวิว component library | `npm run storybook` (dev) หรือ `.storybook/` + `*.stories.tsx` ในแต่ละโฟลเดอร์ component | โค้ด |
 
-ตัวแปร CSS ใช้คำนำหน้า `--ntg-` ทั้งระบบ แบรนด์ในเครือใช้ตัวย่อ 3 ตัวอักษร ดู [brand-codes.md](brand-codes.md)
+ตัวแปร CSS ใช้คำนำหน้า `--otpds-` ทั้งระบบ แบรนด์ในเครือใช้ตัวย่อ 3 ตัวอักษร ดู [brand-codes.md](brand-codes.md)
 
 ## 2. ค่าไหลอย่างไร
 

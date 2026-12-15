@@ -63,7 +63,7 @@ export interface CardProps extends Omit<React.HTMLAttributes<HTMLElement>, 'titl
   variant?: CardVariant;
   /**
    * ขนาดของการ์ดข่าว ไม่มีผลกับ `variant="list"` เพราะชุดนั้นมีขนาดเดียวในไฟล์ออกแบบ
-   * ความกว้างและความสูงของรูปมาจาก `--ntg-card-image-{width|height}-*` ตามสูตรที่ tokens/scale/card.mjs
+   * ความกว้างและความสูงของรูปมาจาก `--otpds-card-image-{width|height}-*` ตามสูตรที่ tokens/scale/card.mjs
    */
   size?: CardSize;
   /**

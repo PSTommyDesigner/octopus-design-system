@@ -21,7 +21,7 @@ entries:
     description: >-
       The shared design system of Nation Group (Thailand), used by the group's news websites and internal systems
       (HRM, Nation News Center, Nation House, AMS). Code is React and TypeScript with CSS Modules, tokens build to CSS
-      variables with the prefix --ntg-, and the design source is the Figma file QgmoT5Uuvv3elB96F4nsTq.
+      variables with the prefix --otpds-, and the design source is the Figma file QgmoT5Uuvv3elB96F4nsTq.
       It exists so every team builds screens that look and behave the same, without making the same decisions again.
     metadata:
       owner: Nation Design System team
@@ -36,7 +36,7 @@ entries:
           - id: tokens-only
             level: must
             statement: >-
-              Color, spacing, radius, size, shadow, motion and layer order use --ntg- tokens only. No hex, rgb,
+              Color, spacing, radius, size, shadow, motion and layer order use --otpds- tokens only. No hex, rgb,
               typed px or typed shadow values. The token list is context/tokens/token-list.md.
             checkedBy: manual
           - id: component-collection
@@ -48,7 +48,7 @@ entries:
           - id: preset-typography
             level: must
             statement: >-
-              Text uses a typography preset, a .ntg-typography-* class in code or a text style in Figma. Font family, size,
+              Text uses a typography preset, a .otpds-typography-* class in code or a text style in Figma. Font family, size,
               weight, line height and letter spacing are never set one by one.
             checkedBy: manual
           - id: reuse-first
@@ -57,7 +57,7 @@ entries:
             checkedBy: manual
           - id: no-primitives
             level: must-not
-            statement: Use primitive tokens, such as --ntg-color-brand-500, --ntg-color-gray-light-300 or --ntg-color-alpha-brand-20.
+            statement: Use primitive tokens, such as --otpds-color-brand-500, --otpds-color-gray-light-300 or --otpds-color-alpha-brand-20.
             checkedBy: manual
           - id: no-deprecated
             level: must-not
@@ -68,7 +68,7 @@ entries:
     $extensions:
       com.nationgroup:
         figmaFileKey: QgmoT5Uuvv3elB96F4nsTq
-        cssPrefix: "--ntg-"
+        cssPrefix: "--otpds-"
         forbiddenValues:
           - pattern: "#[0-9A-Fa-f]{3,8}\\b"
             message: Use a color token instead of a hex value
@@ -76,13 +76,13 @@ entries:
             message: Use a color token instead of an rgb value
           - pattern: "\\b[1-9][0-9]*px\\b"
             message: Use a space, size or radius token instead of a px value
-          - pattern: "--ntg-color-(brand|ams|gray-light|gray-dark|blue|green|cyan|purple|pink|rose|red|orange|yellow|gold|fuchsia|bamboo|brown|ntgds1|ntgds2)-[0-9]+\\b"
+          - pattern: "--otpds-color-(brand|ams|gray-light|gray-dark|blue|green|cyan|purple|pink|rose|red|orange|yellow|gold|fuchsia|bamboo|brown|ntgds1|ntgds2)-[0-9]+\\b"
             message: Primitive color. Use a component or semantic color token
-          - pattern: "--ntg-color-(alpha-(brand|ams|red|green|yellow|blue|gray)|base|effect-(overlay|focus-ring))-"
+          - pattern: "--otpds-color-(alpha-(brand|ams|red|green|yellow|blue|gray)|base|effect-(overlay|focus-ring))-"
             message: Primitive color. Use a component or semantic color token
           - pattern: "--nation-"
-            message: Old prefix, replaced by --ntg- on 2026-07-16
-          - pattern: "ntg-typography-(heading|text)-"
+            message: Old prefix, replaced by --otpds- on 2026-07-16
+          - pattern: "otpds-typography-(heading|text)-"
             message: Old typography preset name that is no longer built. Use a current preset from context/tokens/tokens.dsds.yaml
 
   # Deprecated components, kept so AI knows what to use instead.

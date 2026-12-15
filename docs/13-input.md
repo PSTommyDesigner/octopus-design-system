@@ -39,7 +39,7 @@ sources_of_truth:
 5. ต้องการไอคอนหรือปุ่มในช่อง ให้เปิดช่องเสียบ ไม่ใช่สร้างชุดใหม่
 
 ### สำหรับ Developer
-1. **ความสูงใช้ `--ntg-space-input-height-*` ซึ่งเป็นค่าเดียวกับ `--ntg-space-button-height-*`** ที่ขนาดชื่อเดียวกัน
+1. **ความสูงใช้ `--otpds-space-input-height-*` ซึ่งเป็นค่าเดียวกับ `--otpds-space-button-height-*`** ที่ขนาดชื่อเดียวกัน
 2. **ป้ายกำกับต้องผูกกับช่องจริง** ด้วย `label for` หรือ `aria-labelledby` ไม่ใช่แค่วางไว้ใกล้กัน
 3. **ข้อความช่วยและข้อความผิดพลาดต้องผูกด้วย `aria-describedby`**
 4. **ห้ามบอกความผิดพลาดด้วยสีอย่างเดียว** เป็นข้อที่ WCAG ระบุว่าไม่ผ่าน (เทคนิค F81) ต้องมีข้อความกำกับเสมอ
@@ -134,20 +134,20 @@ sources_of_truth:
 
 | ตัวแปร Figma | CSS | ค่า |
 |---|---|---|
-| `input/height/sm .. lg` | `--ntg-space-input-height-*` | 32, 40, 48 |
-| `input/padding/left และ right/sm .. lg` | `--ntg-space-input-padding-*` | 10, 12, 14 |
-| `input/gap/sm .. lg` | `--ntg-space-input-gap-*` | 4, 6, 8 |
-| `input/icon/sm .. lg` | `--ntg-space-input-icon-*` | 18, 20, 22 |
-| `input/border` | `--ntg-space-input-border` | 1 |
-| `input/stack-gap` | `--ntg-space-input-stack-gap` | 4 |
-| `input/label-gap` | `--ntg-input-label-gap` | 2 (ช่องไฟระหว่างป้ายชื่อกับดอกจัน เพิ่ม 2026-10-26 เดิมเป็นค่าดิบ) |
-| `input/textarea/padding/top และ bottom/sm .. lg` | `--ntg-space-input-textarea-padding-*` | 6, 8, 10 |
-| `input/radius/<มุม>/sm .. lg` | `--ntg-input-radius-*` | 7, 8, 9 |
-| `input/padding/top และ bottom/sm .. lg` | `--ntg-space-input-padding-*` | 0 ทุกขนาด |
-| `input/tag/padding/top และ bottom/sm .. lg` | `--ntg-space-input-tag-padding-top-*` และ `-bottom-*` | 5, 7, 9 |
-| `input/tag/padding/left และ right/sm .. lg` | `--ntg-space-input-tag-padding-left-*` และ `-right-*` | 5, 7, 9 |
-| `input/tag/gap/sm .. lg` | `--ntg-space-input-tag-gap-*` | 5, 7, 9 |
-| `input/tag/tag-gap/sm .. lg` | `--ntg-space-input-tag-tag-gap-*` | 4, 8, 8 |
+| `input/height/sm .. lg` | `--otpds-space-input-height-*` | 32, 40, 48 |
+| `input/padding/left และ right/sm .. lg` | `--otpds-space-input-padding-*` | 10, 12, 14 |
+| `input/gap/sm .. lg` | `--otpds-space-input-gap-*` | 4, 6, 8 |
+| `input/icon/sm .. lg` | `--otpds-space-input-icon-*` | 18, 20, 22 |
+| `input/border` | `--otpds-space-input-border` | 1 |
+| `input/stack-gap` | `--otpds-space-input-stack-gap` | 4 |
+| `input/label-gap` | `--otpds-input-label-gap` | 2 (ช่องไฟระหว่างป้ายชื่อกับดอกจัน เพิ่ม 2026-10-26 เดิมเป็นค่าดิบ) |
+| `input/textarea/padding/top และ bottom/sm .. lg` | `--otpds-space-input-textarea-padding-*` | 6, 8, 10 |
+| `input/radius/<มุม>/sm .. lg` | `--otpds-input-radius-*` | 7, 8, 9 |
+| `input/padding/top และ bottom/sm .. lg` | `--otpds-space-input-padding-*` | 0 ทุกขนาด |
+| `input/tag/padding/top และ bottom/sm .. lg` | `--otpds-space-input-tag-padding-top-*` และ `-bottom-*` | 5, 7, 9 |
+| `input/tag/padding/left และ right/sm .. lg` | `--otpds-space-input-tag-padding-left-*` และ `-right-*` | 5, 7, 9 |
+| `input/tag/gap/sm .. lg` | `--otpds-space-input-tag-gap-*` | 5, 7, 9 |
+| `input/tag/tag-gap/sm .. lg` | `--otpds-space-input-tag-tag-gap-*` | 4, 8, 8 |
 
 **ช่องแท็กใช้ตัวแปรคนละชุดกับช่องกรอกข้อความ** (user ยืนยัน 2026-09-22) ห้ามเอาระยะขอบหรือช่องไฟของ `text-field` มาใช้แทน แม้ค่าจะบังเอิญเท่ากัน ชื่อฝั่งโค้ดของช่องแท็กใช้คำเต็ม `top` `bottom` `left` `right` ตรงกับ Figma ต่างจากช่องกรอกข้อความที่ยังใช้ `t` `b` `l` `r`
 

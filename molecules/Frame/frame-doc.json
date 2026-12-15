@@ -17,26 +17,26 @@
         {
           "type": "p",
           "text": "หน้า 10 Frame เก็บชุด mockup-media ภาพแทนรูปภาพและวีดีโอ ใช้วางแทนภาพจริงในการ์ด Modal และหน้าจอตัวอย่าง ระหว่างที่ยังไม่มีภาพ บอกผู้ดูได้ว่าตรงนั้นคือรูปหรือวีดีโอ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10264:173",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "มีแกน kind (image, video) size (xs ถึง xl) และ ratio (16:9 4:3 1:1 9:16) รวม 40 แบบ กล่องยืดเต็มกรอบที่วาง ขนาดในไฟล์เป็นขนาดตั้งต้นให้ดูเท่านั้น มี component ในโค้ดชื่อ MockupMedia",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10264:173",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "แทนกรอบสัดส่วน 8 ตัวเดิม (image-16:9 ถึง video-9:16) ที่เป็นไฟล์ภาพลายหมากรุกและไฟล์วิดีโอ ซึ่งลบไปเมื่อ 2026-11-12 หลังสลับทุกจุดที่ใช้เป็นชุดนี้แล้ว",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10264:173",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "components",
@@ -95,26 +95,26 @@
         {
           "type": "p",
           "text": "กล่องมีสามชั้น คือพื้นสี color/background/general/secondary ไอคอน image หรือ videocam สี icon/general/disable-subtle และข้อความ รูปภาพ หรือ วีดีโอ ใช้ text style body/sm สี color/text/general/disabled",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10264:177",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ไอคอนกับข้อความจัดไว้กลางกล่องด้วย auto layout ไม่มีระยะขอบ ไม่มีช่องไฟ และไม่มีมุมโค้ง มุมโค้งเป็นของกรอบที่วาง เช่นการ์ด",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10264:177",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ข้อความแสดงเฉพาะขนาด lg กับ xl ขนาดเล็กกว่านั้นมีแต่ไอคอน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10264:177",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "components",
@@ -145,7 +145,7 @@
         {
           "type": "p",
           "text": "แกน kind แยกรูปภาพกับวีดีโอ แกน size คุมขนาดไอคอน 16 ถึง 40 และการแสดงข้อความ แกน ratio คือสัดส่วนของกล่อง 16:9 4:3 1:1 9:16 ตัวอย่างข้างล่างคือสัดส่วนทั้งสี่ของทั้งสองชนิด ครบ 40 แบบอยู่ที่ Mockup Media Component Previews",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md"
         },
         {
@@ -275,7 +275,7 @@
         {
           "type": "p",
           "text": "สัดส่วนไม่ได้เลือกตามความสวย แต่เลือกตามหน้าที่ของภาพในหน้านั้น 16:9 ใช้กับภาพหลักที่กินความกว้างเต็ม เช่นภาพเปิดข่าว 4:3 ใช้กับภาพประกอบในเนื้อหา 1:1 ใช้กับภาพเล็กในรายการหรือกริดที่ต้องการให้ทุกช่องสูงเท่ากัน และ 9:16 ใช้กับคลิปแนวตั้งสำหรับมือถือ ตัวอย่างข้างล่างเรียงจากภาพหลักไปภาพประกอบ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md"
         },
         {
@@ -349,7 +349,7 @@
         {
           "type": "p",
           "text": "แกน size คุมขนาดไอคอน xs 16 sm 20 md 24 lg 32 xl 40 และข้อความแสดงเฉพาะ lg กับ xl เลือกขนาดตามด้านสั้นของกล่อง กล่องสูงไม่ถึงราว 120 ใช้ md ลงไป ส่วนความกว้างและความสูงของกล่องยืดตามกรอบที่วาง ไม่มีสูตร",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md"
         },
         {
@@ -423,7 +423,7 @@
         {
           "type": "p",
           "text": "section นี้ไม่มีภาพประกอบ เพราะ mockup-media เป็นของตกแต่ง ไม่ใช่ตัวควบคุม ไม่มี hover โฟกัส หรือปิดใช้งาน ถ้าวางอยู่ในของที่กดได้ เช่นการ์ดข่าว ให้ของที่ครอบเป็นตัวแสดงสถานะ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md"
         },
         {
@@ -435,34 +435,34 @@
         {
           "type": "p",
           "text": "เลือกสัดส่วนตามชนิดของงาน ดูตารางเทียบในเอกสาร Ratio Guide",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10264:181",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ยืดกล่องตามกรอบที่วาง ถ้ากรอบไม่มีความสูงให้เลือก ratio หรือใส่สัดส่วนเอง ห้ามยืดด้านเดียวจนผิดสัดส่วน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10264:181",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ห้ามใช้หลายสัดส่วนปนกันในกริดเดียวกัน เพราะความสูงไม่เท่ากันจะทำให้แถวเบี้ยว",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10264:181",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "เลือก size ให้พอดีกล่อง ห้ามใช้ขนาดใหญ่ในกล่องเล็ก เพราะไอคอนกับข้อความจะแน่นจนล้น",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10264:181",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "card",
@@ -517,7 +517,7 @@
         {
           "type": "p",
           "text": "mockup-media เป็นของตกแต่ง ในโค้ดซ่อนจากโปรแกรมอ่านหน้าจอด้วย aria-hidden ห้ามใช้แทนข้อความแทนภาพ\nเมื่อมีภาพจริงแล้ว ภาพที่ให้ข้อมูลต้องมีข้อความแทนภาพที่บอกว่าภาพนั้นคืออะไร ไม่ใช่ชื่อไฟล์\nห้ามใส่ข้อความสำคัญลงไปในตัวภาพ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md"
         },
         {
@@ -529,7 +529,7 @@
         {
           "type": "p",
           "text": "หน้านี้มีตัวแปร mockup-media/icon-size xs ถึง xl ค่า 16 ถึง 40 ยืมจากสเกลไอคอนของระบบ สีใช้ตัวแปรกลาง color/background/general/secondary icon/general/disable-subtle และ color/text/general/disabled รายละเอียดอยู่ที่เอกสาร Frame Token และ Frame Space",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md"
         },
         {
@@ -541,7 +541,7 @@
         {
           "type": "p",
           "text": "16:9 ใช้กับภาพเปิดข่าวและคลิปแนวนอน ขนาดตั้งต้น 96x54 ถึง 448x252\n4:3 ใช้กับภาพประกอบในเนื้อหา ขนาดตั้งต้น 96x72 ถึง 448x336\n1:1 ใช้กับภาพในกริดที่ต้องการความสูงเท่ากัน ขนาดตั้งต้น 96x96 ถึง 448x448\n9:16 ใช้กับคลิปแนวตั้งสำหรับมือถือ ขนาดตั้งต้น 54x96 ถึง 252x448",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md"
         },
         {
@@ -553,26 +553,26 @@
         {
           "type": "p",
           "text": "25 Card การ์ดข่าวใช้ mockup-media เป็นช่องภาพ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10264:186",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "Prototype One CMS ใช้ MockupMedia ในการ์ดอันดับข่าวและ Modal ข่าว",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10264:186",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "เอกสารประกอบฝั่งโค้ดอยู่ที่ docs/10-frame.md",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10264:186",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         }
       ]
     },
@@ -591,16 +591,16 @@
         {
           "type": "p",
           "text": "สัดส่วน 16:9 4:3 1:1 9:16 อยู่ในแกน ratio ของ mockup-media จึงไม่มีตัวแปร เพราะเป็นสัดส่วน ไม่ใช่ขนาด กรอบสัดส่วน 8 ตัวเดิมลบไปแล้วเมื่อ 2026-11-12",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11988:141",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ขนาดไอคอนมาจากสูตรในไฟล์ tokens/scale/mockup-media.mjs ซึ่งยืมสเกลไอคอนของระบบ size/icon sm ถึง 2xl ไม่ได้ตั้งเลขเอง สีพื้น สีไอคอน และสีข้อความไม่อยู่ในตารางนี้ เพราะใช้ตัวแปรกลาง color/background/general/secondary icon/general/disable-subtle และ color/text/general/disabled ซึ่งเป็นของหน้า 01 Color",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11988:141",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -635,31 +635,31 @@
           "rows": [
             [
               "mockup-media/icon-size/xs",
-              "--ntg-mockup-media-icon-size-xs",
+              "--otpds-mockup-media-icon-size-xs",
               "16px",
               "ขนาดไอคอนของ mockup-media ขนาด xs มีแต่ไอคอน"
             ],
             [
               "mockup-media/icon-size/sm",
-              "--ntg-mockup-media-icon-size-sm",
+              "--otpds-mockup-media-icon-size-sm",
               "20px",
               "ขนาดไอคอนของ mockup-media ขนาด sm มีแต่ไอคอน ใช้กับช่องภาพของการ์ดรายการ"
             ],
             [
               "mockup-media/icon-size/md",
-              "--ntg-mockup-media-icon-size-md",
+              "--otpds-mockup-media-icon-size-md",
               "24px",
               "ขนาดไอคอนของ mockup-media ขนาด md มีแต่ไอคอน"
             ],
             [
               "mockup-media/icon-size/lg",
-              "--ntg-mockup-media-icon-size-lg",
+              "--otpds-mockup-media-icon-size-lg",
               "32px",
               "ขนาดไอคอนของ mockup-media ขนาด lg ไอคอนกับข้อความ body-sm"
             ],
             [
               "mockup-media/icon-size/xl",
-              "--ntg-mockup-media-icon-size-xl",
+              "--otpds-mockup-media-icon-size-xl",
               "40px",
               "ขนาดไอคอนของ mockup-media ขนาด xl ไอคอนกับข้อความ body-sm ใช้กับภาพ 16:9 ขนาดใหญ่"
             ]
@@ -723,7 +723,7 @@
         {
           "type": "p",
           "text": "ภาพที่ใส่เข้ากรอบจะถูกครอบให้เต็มกรอบและตัดส่วนเกินทิ้ง ไม่ใช่ย่อให้เห็นทั้งภาพ ดังนั้นก่อนเลือกสัดส่วนให้ดูก่อนว่าสิ่งสำคัญในภาพอยู่ตรงไหน ถ้าอยู่ริมภาพให้เลือกสัดส่วนที่ใกล้กับภาพต้นฉบับที่สุด",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md"
         }
       ]
@@ -1206,16 +1206,16 @@
         {
           "type": "p",
           "text": "มิติเดียวที่มีสูตรคือขนาดไอคอน อยู่ในไฟล์ tokens/scale/mockup-media.mjs แต่ละขนาดชี้ไปที่ขั้นของสเกลไอคอน size/icon ของระบบ ไม่มี base กับ step ของตัวเอง",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11989:235",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ความกว้างและความสูงของกล่องไม่มีสูตร เพราะกล่องยืดเต็มกรอบที่วาง ขนาดในไฟล์ (96x54 ถึง 448x252) เป็นขนาดตั้งต้นให้ดูเท่านั้น ความสูงของข้อความคุมด้วย text style body/sm",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11989:235",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -1283,37 +1283,37 @@
           "rows": [
             [
               "size/space/none",
-              "--ntg-size-space-none",
+              "--otpds-size-space-none",
               "0px",
               "ระยะขอบสี่ด้านและช่องไฟระหว่างไอคอนกับข้อความ ทุกขนาด"
             ],
             [
               "mockup-media/icon-size/xs",
-              "--ntg-mockup-media-icon-size-xs",
+              "--otpds-mockup-media-icon-size-xs",
               "16px",
               "ความกว้างและความสูงของไอคอน ขนาด xs"
             ],
             [
               "mockup-media/icon-size/sm",
-              "--ntg-mockup-media-icon-size-sm",
+              "--otpds-mockup-media-icon-size-sm",
               "20px",
               "ความกว้างและความสูงของไอคอน ขนาด sm"
             ],
             [
               "mockup-media/icon-size/md",
-              "--ntg-mockup-media-icon-size-md",
+              "--otpds-mockup-media-icon-size-md",
               "24px",
               "ความกว้างและความสูงของไอคอน ขนาด md"
             ],
             [
               "mockup-media/icon-size/lg",
-              "--ntg-mockup-media-icon-size-lg",
+              "--otpds-mockup-media-icon-size-lg",
               "32px",
               "ความกว้างและความสูงของไอคอน ขนาด lg"
             ],
             [
               "mockup-media/icon-size/xl",
-              "--ntg-mockup-media-icon-size-xl",
+              "--otpds-mockup-media-icon-size-xl",
               "40px",
               "ความกว้างและความสูงของไอคอน ขนาด xl"
             ]

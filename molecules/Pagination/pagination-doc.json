@@ -290,16 +290,16 @@
         {
           "type": "p",
           "text": "หน้า 24 มีตัวแปร 30 ตัว ทุกตัวอยู่ใน collection ชื่อ component แยกเป็นหกกลุ่ม กลุ่มละห้าขั้น",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11291:912",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ตารางด้านล่างแสดงเฉพาะขนาด md ของแต่ละกลุ่ม เพราะขนาดอื่นมาจากสูตร base บวก step คูณลำดับขั้น ค่าครบทุกขนาดดูได้ในเอกสาร Pagination Space",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11291:912",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -334,37 +334,37 @@
           "rows": [
             [
               "pagination/height/md",
-              "--ntg-pagination-height-md",
+              "--otpds-pagination-height-md",
               "40px",
               "ความสูงปุ่ม ใช้ทั้งปุ่มเลขและปุ่มก่อนหน้าถัดไป ยืมความสูงกลางของระบบ"
             ],
             [
               "pagination/min-width/md",
-              "--ntg-pagination-min-width-md",
+              "--otpds-pagination-min-width-md",
               "40px",
               "ความกว้างขั้นต่ำของปุ่มเลข เท่าความสูงเสมอ ปุ่มกว้างขึ้นเองเมื่อเลขยาวขึ้น"
             ],
             [
               "pagination/padding-x/md",
-              "--ntg-pagination-padding-x-md",
+              "--otpds-pagination-padding-x-md",
               "8px",
               "ระยะขอบซ้ายขวาของปุ่มเลข ไม่มีระยะขอบแนวตั้งโดยตั้งใจ"
             ],
             [
               "pagination/gap/md",
-              "--ntg-pagination-gap-md",
+              "--otpds-pagination-gap-md",
               "4px",
               "ช่องไฟระหว่างปุ่มเลขที่ติดกัน ตรงกับ Primer และขั้นเล็กของ Ant"
             ],
             [
               "pagination/group-gap/md",
-              "--ntg-pagination-group-gap-md",
+              "--otpds-pagination-group-gap-md",
               "20px",
               "ช่องไฟระหว่างปุ่มก่อนหน้า กลุ่มเลข และปุ่มถัดไป"
             ],
             [
               "pagination/radius/md",
-              "--ntg-pagination-radius-md",
+              "--otpds-pagination-radius-md",
               "8px",
               "มุมโค้งปุ่มเลข ยืมสูตรมุมโค้งปุ่มของระบบ"
             ]

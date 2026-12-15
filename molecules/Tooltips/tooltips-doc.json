@@ -287,16 +287,16 @@
         {
           "type": "p",
           "text": "หน้า 20 มีตัวแปร 45 ตัว ทุกตัวอยู่ใน collection ชื่อ component ซึ่งเป็นชั้นเดียวที่อนุญาตให้ผูกใช้งานจริง มาจากสูตรในไฟล์ tokens scale tooltip ทั้งหมด ไม่มีค่าไหนพิมพ์มือ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11217:188",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ตารางด้านล่างแสดงเฉพาะขนาด md ของแต่ละกลุ่ม เพราะขนาดอื่นมาจากสูตร base บวก step ดูค่าทุกขนาดได้ในเอกสาร Space ของหน้านี้",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11217:188",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -331,55 +331,55 @@
           "rows": [
             [
               "tooltip/padding/md",
-              "--ntg-tooltip-padding-md",
+              "--otpds-tooltip-padding-md",
               "12px",
               "ระยะขอบทั้งสี่ด้าน เท่ากันไม่ว่าจะมีข้อความรองหรือไม่"
             ],
             [
               "tooltip/stack/md",
-              "--ntg-tooltip-stack-md",
+              "--otpds-tooltip-stack-md",
               "4px",
               "ระยะระหว่างหัวข้อกับข้อความรอง"
             ],
             [
               "tooltip/arrow/md",
-              "--ntg-tooltip-arrow-md",
+              "--otpds-tooltip-arrow-md",
               "12px",
               "ความกว้างฐานลูกศร"
             ],
             [
               "tooltip/arrow-height/md",
-              "--ntg-tooltip-arrow-height-md",
+              "--otpds-tooltip-arrow-height-md",
               "6px",
               "ความสูงลูกศร เป็นค่าอนุพันธ์จากฐานหารสอง"
             ],
             [
               "tooltip/offset/md",
-              "--ntg-tooltip-offset-md",
+              "--otpds-tooltip-offset-md",
               "6px",
               "ระยะจากตัวกระตุ้นถึงขอบกล่อง ไม่รวมลูกศร"
             ],
             [
               "tooltip/max-width/md",
-              "--ntg-tooltip-max-width-md",
+              "--otpds-tooltip-max-width-md",
               "280px",
               "ความกว้างสูงสุดบนเดสก์ท็อป"
             ],
             [
               "tooltip/max-width-mobile/md",
-              "--ntg-tooltip-max-width-mobile-md",
+              "--otpds-tooltip-max-width-mobile-md",
               "240px",
               "ความกว้างสูงสุดบนมือถือ"
             ],
             [
               "tooltip/text-max-width/md",
-              "--ntg-tooltip-text-max-width-md",
+              "--otpds-tooltip-text-max-width-md",
               "256px",
               "ความกว้างสูงสุดของตัวข้อความ ต้องตั้งที่ตัวข้อความด้วย ไม่ใช่แค่ที่กล่อง"
             ],
             [
               "tooltip/radius/md",
-              "--ntg-tooltip-radius-md",
+              "--otpds-tooltip-radius-md",
               "8px",
               "มุมโค้งของกล่อง"
             ]
@@ -1239,9 +1239,9 @@
         {
           "type": "p",
           "text": "คำใบ้ไม่มีสูตรความสูงและไม่มีตัวแปรความกว้างจริง เพราะความสูงมาจากเนื้อหา และความกว้างหดตามเนื้อหาแล้วชนเพดานที่ความกว้างสูงสุด 12 ใน 15 เจ้าในตลาดใช้วิธีนี้ และไม่มีเจ้าไหนตั้งความกว้างตายตัว",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11217:413",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",

@@ -19,17 +19,17 @@
 .viewport {
   position: fixed;
   /* ยึดล่างขวาบนเดสก์ท็อป ระยะขอบใช้ระยะขอบของขนาดกลาง ซึ่งเป็นขนาดเริ่มต้นของระบบ */
-  inset-block-end: var(--ntg-toast-padding-md);
-  inset-inline-end: var(--ntg-toast-padding-md);
+  inset-block-end: var(--otpds-toast-padding-md);
+  inset-inline-end: var(--otpds-toast-padding-md);
   /*
-   * ชั้นการวางซ้อน อ้าง token --ntg-layer-notification (400) ซึ่งเป็นชั้นสูงสุดของระบบ
+   * ชั้นการวางซ้อน อ้าง token --otpds-layer-notification (400) ซึ่งเป็นชั้นสูงสุดของระบบ
    * เพราะข้อความแจ้งต้องอยู่เหนือทั้งแผงลอยและชั้นฉากทับ
    *
    * ⚠️ --ts-layer ตั้งใจไม่ประกาศค่าไว้ จะได้ตกไปใช้ token เป็นค่าตั้งต้น
    *    ถ้าแอปปลายทางมีชั้นที่สูงกว่านี้ ให้ตั้ง --ts-layer จากข้างนอก
    *    แทนการแก้ไฟล์นี้ ถ้ามาประกาศค่าไว้ที่นี่ ตัวตั้งต้นจะถูกบังจนทับจากข้างนอกไม่ได้ผล
    */
-  z-index: var(--ts-layer, var(--ntg-layer-notification));
+  z-index: var(--ts-layer, var(--otpds-layer-notification));
   /*
    * กล่องนี้เป็น popover="manual" เพื่อให้อยู่เหนือ Modal ใน top layer (ดู ToastStack ใน Toast.tsx)
    * ล้างค่าตั้งต้นของเบราว์เซอร์ที่ใส่ให้ [popover] ไม่งั้นกล่องจะลอยกลางจอ มีกรอบ และมีพื้นขาว
@@ -53,9 +53,9 @@
   flex-direction: column;
   /* ใบใหม่เข้าด้านล่าง จึงเรียงจากเก่าไปใหม่ตามลำดับ DOM ปกติ */
   align-items: flex-end;
-  gap: var(--ntg-size-space-s1-lg);
-  margin: var(--ntg-size-space-none);
-  padding: var(--ntg-size-space-none);
+  gap: var(--otpds-size-space-s1-lg);
+  margin: var(--otpds-size-space-none);
+  padding: var(--otpds-size-space-none);
   list-style: none;
 }
 
@@ -65,12 +65,12 @@
  * ก่อนหน้านี้ไม่มีกฎนี้ ใบ 360 จึงล้นจอ 320 ถึง 375 ทางซ้าย (พบในแอป ATS 2026-12-03)
  *
  * ⚠️ 768 เขียนเป็นเลขเพราะ @media อ่าน custom property ไม่ได้ตามข้อกำหนดของ CSS
- *    ค่านี้ตรงกับ --ntg-grid-breakpoint-tablet-v ถ้าแก้ token ต้องมาแก้บรรทัดนี้ด้วย
+ *    ค่านี้ตรงกับ --otpds-grid-breakpoint-tablet-v ถ้าแก้ token ต้องมาแก้บรรทัดนี้ด้วย
  */
 @media (max-width: 767px) {
   /* ต้องตั้งความกว้างเอง เพราะเบราว์เซอร์ใส่ width: fit-content ให้ [popover] กองจึงไม่ยืดตามขอบสองข้าง
      เขียนเป็น calc จากความกว้างจอ (100% ของกล่อง fixed คือจอ) ลบระยะขอบสองข้าง ชัดกว่าการล้างค่าของเบราว์เซอร์ด้วย auto */
-  .viewport { inset-inline-start: var(--ntg-toast-padding-md); inline-size: calc(100% - 2 * var(--ntg-toast-padding-md)); }
+  .viewport { inset-inline-start: var(--otpds-toast-padding-md); inline-size: calc(100% - 2 * var(--otpds-toast-padding-md)); }
   .list { align-items: stretch; }
   .list .root { inline-size: auto; }
 }
@@ -95,7 +95,7 @@
   inline-size: 1px;
   block-size: 1px;
   margin: -1px;
-  padding: var(--ntg-size-space-none);
+  padding: var(--otpds-size-space-none);
   border: 0;
   overflow: hidden;
   clip-path: inset(50%);
@@ -108,10 +108,10 @@
   /* ── ขนาด md เป็นค่าเริ่มต้น ─────────────────────────────── */
 
   /* เวลาและเส้นโค้งการเคลื่อนไหว อ้าง token ของระบบ ดูคำอธิบายที่หัวไฟล์ */
-  --ts-enter-duration: var(--ntg-motion-duration-default);
-  --ts-leave-duration: var(--ntg-motion-duration-fast);
-  --ts-enter-ease: var(--ntg-motion-easing-enter);
-  --ts-leave-ease: var(--ntg-motion-easing-exit);
+  --ts-enter-duration: var(--otpds-motion-duration-default);
+  --ts-leave-duration: var(--otpds-motion-duration-fast);
+  --ts-enter-ease: var(--otpds-motion-easing-enter);
+  --ts-leave-ease: var(--otpds-motion-easing-exit);
 
   /* ค่าคงที่ของเกณฑ์ WCAG 2.5.5 ไม่ใช่ค่าของระบบออกแบบ */
   --ts-touch-target: 44px;
@@ -176,7 +176,7 @@
 }
 
 .title {
-  margin: var(--ntg-size-space-none);
+  margin: var(--otpds-size-space-none);
   color: var(--ts-fg);
   font-family: var(--ts-title-family);
   font-size: var(--ts-title-size);
@@ -188,7 +188,7 @@
 }
 
 .description {
-  margin: var(--ntg-size-space-none);
+  margin: var(--otpds-size-space-none);
   color: var(--ts-desc-fg);
   font-family: var(--ts-desc-family);
   font-size: var(--ts-desc-size);
@@ -219,7 +219,7 @@
   inline-size: var(--ts-icon);
   /* สูงเท่าบรรทัดหัวข้อ ปุ่มจึงตรงแนวกับไอคอนฝั่งซ้าย */
   block-size: var(--ts-title-line);
-  padding: var(--ntg-size-space-none);
+  padding: var(--otpds-size-space-none);
   border: none;
   /*
    * กลุ่ม toast ไม่มี token มุมโค้งเต็มของตัวเอง จึงหยิบของป้ายกลมมาใช้
@@ -251,7 +251,7 @@
 
 .close:focus-visible {
   outline: none;
-  box-shadow: var(--ntg-focused-ring-default);
+  box-shadow: var(--otpds-focused-ring-default);
 }
 
 /* ═══ ชนิด 5 ค่า ทรงเดียวคือพื้นสีอ่อน ═══════════════════════════ */

@@ -7,21 +7,21 @@
  *   แล้วให้ตัวสร้างเขียนไฟล์นี้แทน
  *
  * ที่มาของค่า ไฟล์ออกแบบหน้า 29 Chart (bar-chart 11797:2, _bar-chart-bar 11796:5)
- *   ระยะห่าง     --ntg-size-space-*  (16 ระหว่างคำอธิบายสีกับกราฟ, 8 ระหว่างแถวและคอลัมน์,
+ *   ระยะห่าง     --otpds-size-space-*  (16 ระหว่างคำอธิบายสีกับกราฟ, 8 ระหว่างแถวและคอลัมน์,
  *                48 คอลัมน์แกน y, 10 ขอบบนล่างของกริด, 12 ขอบซ้ายขวาของแถวแท่งและความกว้างแท่ง,
  *                4 ระหว่างแท่งในกลุ่มและเส้นสั้นของคำอธิบายสีแบบเส้น, 28 ความกว้างช่องของหนึ่งหมวด,
  *                40 ความกว้างแถบ hover)
- *   สี          --ntg-chart-color-*  เท่านั้น
- *   มุมโค้งแท่ง   --ntg-chart-radius-top-left / top-right (มุมล่างเหลี่ยม)
- *   เส้นและจุด    --ntg-chart-line-width (2) กับ --ntg-chart-point-size (8)
- *   วงแหวนโฟกัส   effect style --ntg-focused-ring-brand ที่แถบ hover ของช่องที่โฟกัส
+ *   สี          --otpds-chart-color-*  เท่านั้น
+ *   มุมโค้งแท่ง   --otpds-chart-radius-top-left / top-right (มุมล่างเหลี่ยม)
+ *   เส้นและจุด    --otpds-chart-line-width (2) กับ --otpds-chart-point-size (8)
+ *   วงแหวนโฟกัส   effect style --otpds-focused-ring-brand ที่แถบ hover ของช่องที่โฟกัส
  *
  * ชั้นในพื้นที่กราฟ (ล่างขึ้นบน) กริด, ช่องรับตัวชี้และโฟกัสกับแถบ hover, แท่ง, เส้น, จุด
  *   ทุกชั้นเหนือช่องตั้ง pointer-events: none ตัวชี้จึงทะลุลงไปถึงช่องเต็มความสูง
- *   คำใบ้อยู่ในชั้นของช่องแต่ z-index ของ Tooltip (--ntg-layer-floating) สูงกว่าชั้นอื่น จึงอยู่บนสุด
+ *   คำใบ้อยู่ในชั้นของช่องแต่ z-index ของ Tooltip (--otpds-layer-floating) สูงกว่าชั้นอื่น จึงอยู่บนสุด
  *   .plot ตั้ง isolation ไว้ z-index 1 ถึง 3 ของชั้นข้างในจึงไม่รั่วออกไปชนของในหน้า
- *   ตัวอักษร     preset meta/caption ครบ 5 ค่า (--ntg-typography-*-caption) ห้ามประกอบเอง
- *                เขียนผ่านตัวแปรของ preset แทนคลาส .ntg-typography-meta-caption เหมือน component อื่นในโฟลเดอร์นี้
+ *   ตัวอักษร     preset meta/caption ครบ 5 ค่า (--otpds-typography-*-caption) ห้ามประกอบเอง
+ *                เขียนผ่านตัวแปรของ preset แทนคลาส .otpds-typography-meta-caption เหมือน component อื่นในโฟลเดอร์นี้
  *                เพราะไลบรารีไม่บังคับให้โปรเจกต์โหลด typography.css ค่าทั้งสองทางเท่ากัน
  *
  * ค่าที่ไม่ใช่ token โดยตั้งใจ
@@ -35,13 +35,13 @@
 
 .root {
   --bc-stroke: 1px;
-  --bc-axis-w: var(--ntg-size-space-s3-md);
-  --bc-gap: var(--ntg-size-space-s1-lg);
-  --bc-bar-w: var(--ntg-size-space-s2-xs);
-  --bc-bar-gap: var(--ntg-size-space-s1-sm);
-  --bc-inset-y: var(--ntg-size-space-s1-xl);
-  --bc-inset-x: var(--ntg-size-space-s2-xs);
-  --bc-group-w: var(--ntg-size-space-s2-xl);
+  --bc-axis-w: var(--otpds-size-space-s3-md);
+  --bc-gap: var(--otpds-size-space-s1-lg);
+  --bc-bar-w: var(--otpds-size-space-s2-xs);
+  --bc-bar-gap: var(--otpds-size-space-s1-sm);
+  --bc-inset-y: var(--otpds-size-space-s1-xl);
+  --bc-inset-x: var(--otpds-size-space-s2-xs);
+  --bc-group-w: var(--otpds-size-space-s2-xl);
   /* ความกว้างกลุ่มจริง หดตาม --bc-group-max เมื่อช่องแคบ */
   --bc-gw: min(var(--bc-group-w), var(--bc-group-max, var(--bc-group-w)));
 
@@ -54,7 +54,7 @@
 .graphic {
   display: flex;
   flex-direction: column;
-  gap: var(--ntg-size-space-s2-sm);
+  gap: var(--otpds-size-space-s2-sm);
   min-width: 0;
 }
 
@@ -62,12 +62,12 @@
 .legend,
 .yAxis,
 .xAxis {
-  font-family: var(--ntg-typography-font-family-caption);
-  font-size: var(--ntg-typography-font-size-caption);
-  font-weight: var(--ntg-typography-font-weight-caption);
-  line-height: var(--ntg-typography-line-height-caption);
-  letter-spacing: var(--ntg-typography-letter-space-caption);
-  color: var(--ntg-chart-color-axis-text);
+  font-family: var(--otpds-typography-font-family-caption);
+  font-size: var(--otpds-typography-font-size-caption);
+  font-weight: var(--otpds-typography-font-weight-caption);
+  line-height: var(--otpds-typography-line-height-caption);
+  letter-spacing: var(--otpds-typography-letter-space-caption);
+  color: var(--otpds-chart-color-axis-text);
 }
 
 /* ── คำอธิบายสี: ซ้ายคือชุดของแกนซ้าย ขวาคือชุดของแกนขวา ── */
@@ -75,7 +75,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: var(--ntg-size-space-s2-sm);
+  gap: var(--otpds-size-space-s2-sm);
 }
 /* กลุ่มแรก (แกนซ้าย) ยืดกินที่ว่าง กลุ่มแกนขวาจึงชิดขวาเหนือแกนขวา ปุ่มสลับตารางอยู่ท้ายแถวเสมอ แม้ไม่มีคำอธิบายสี */
 .legendGroup:first-child { flex: 1 1 auto; }
@@ -84,12 +84,12 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--ntg-size-space-s2-sm);
+  gap: var(--otpds-size-space-s2-sm);
 }
 .legendItem {
   display: inline-flex;
   align-items: center;
-  gap: var(--ntg-size-space-s1-lg);
+  gap: var(--otpds-size-space-s1-lg);
 }
 /* คำอธิบายสีของชุดเส้น เส้นสั้น จุด เส้นสั้น (4 + 8 + 4) */
 .lineSwatch {
@@ -98,24 +98,24 @@
   align-items: center;
 }
 .lineSwatchStroke {
-  width: var(--ntg-size-space-s1-sm);
-  height: var(--ntg-chart-line-width);
-  background-color: var(--ntg-chart-color-line);
+  width: var(--otpds-size-space-s1-sm);
+  height: var(--otpds-chart-line-width);
+  background-color: var(--otpds-chart-color-line);
 }
 .lineSwatchPoint,
 .point {
   box-sizing: border-box;
-  width: var(--ntg-chart-point-size);
-  height: var(--ntg-chart-point-size);
+  width: var(--otpds-chart-point-size);
+  height: var(--otpds-chart-point-size);
   border-radius: 50%;
-  background-color: var(--ntg-chart-color-point-fill);
-  border: var(--ntg-chart-line-width) solid var(--ntg-chart-color-line);
+  background-color: var(--otpds-chart-color-point-fill);
+  border: var(--otpds-chart-line-width) solid var(--otpds-chart-color-line);
 }
 .dot {
   flex: none;
   box-sizing: border-box;
-  width: var(--ntg-size-space-s2-xs);
-  height: var(--ntg-size-space-s2-xs);
+  width: var(--otpds-size-space-s2-xs);
+  height: var(--otpds-size-space-s2-xs);
   border-radius: 50%;
 }
 
@@ -147,7 +147,7 @@
   display: flex;
   flex-direction: column;
   /* พื้นที่กราฟกับป้ายแกน x ห่าง 16 ตามไฟล์ออกแบบ (ช่องของกรอบ bar-chart) ไม่ใช่ --bc-gap 8 ที่คั่นแกน y กับพื้นที่กราฟ (แก้ 2026-11-10) */
-  gap: var(--ntg-size-space-s2-sm);
+  gap: var(--otpds-size-space-s2-sm);
 }
 
 .plot {
@@ -171,7 +171,7 @@
 .gridLine {
   display: block;
   height: var(--bc-stroke);
-  background-color: var(--ntg-chart-color-grid);
+  background-color: var(--otpds-chart-color-grid);
 }
 
 /* แถวแท่ง ฐานแท่งชิดเส้นกริดล่างสุด แท่งเต็มสเกลสูงเท่าพื้นที่ลบขอบบนล่าง */
@@ -212,8 +212,8 @@
 }
 .line polyline {
   fill: none;
-  stroke: var(--ntg-chart-color-line);
-  stroke-width: var(--ntg-chart-line-width);
+  stroke: var(--otpds-chart-color-line);
+  stroke-width: var(--otpds-chart-line-width);
   stroke-linejoin: round;
   stroke-linecap: round;
 }
@@ -276,9 +276,9 @@
   position: absolute;
   inset-block: 0;
   left: 50%;
-  width: var(--ntg-size-space-s3-sm);
+  width: var(--otpds-size-space-s3-sm);
   transform: translateX(-50%);
-  background-color: var(--ntg-chart-color-hover);
+  background-color: var(--otpds-chart-color-hover);
   visibility: hidden;
   pointer-events: none;
 }
@@ -287,7 +287,7 @@
 }
 .slot:focus-visible::before {
   visibility: visible;
-  box-shadow: var(--ntg-focused-ring-brand);
+  box-shadow: var(--otpds-focused-ring-brand);
 }
 
 /* ฐานเท่ากันทุกแท่ง (ไม่ใช่ 0) แท่งที่มีขอบจึงไม่กว้างกว่าแท่งทึบ และหดเท่ากันเมื่อกลุ่มแคบลง */
@@ -295,15 +295,15 @@
   flex: 0 1 var(--bc-bar-w);
   min-width: 0;
   box-sizing: border-box;
-  border-top-left-radius: var(--ntg-chart-radius-top-left);
-  border-top-right-radius: var(--ntg-chart-radius-top-right);
+  border-top-left-radius: var(--otpds-chart-radius-top-left);
+  border-top-right-radius: var(--otpds-chart-radius-top-right);
 }
 .bar.empty { visibility: hidden; }
 
-.series1 { background-color: var(--ntg-chart-color-series-1); }
+.series1 { background-color: var(--otpds-chart-color-series-1); }
 .series2 {
-  background-color: var(--ntg-chart-color-series-2);
-  border: var(--bc-stroke) solid var(--ntg-chart-color-series-2-border);
+  background-color: var(--otpds-chart-color-series-2);
+  border: var(--bc-stroke) solid var(--otpds-chart-color-series-2-border);
 }
 
 /* ป้ายแกน x กว้างเท่ากลุ่มแท่ง จุดกึ่งกลางจึงตรงกับกลุ่ม */

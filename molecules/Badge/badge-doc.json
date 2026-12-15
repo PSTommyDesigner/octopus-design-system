@@ -17,7 +17,7 @@
         {
           "type": "p",
           "text": "ใช้ป้ายเมื่ออยากบอกว่าของชิ้นหนึ่งอยู่ในสถานะอะไร เช่น ข่าวด่วน ข่าวสด จำนวนที่ยังไม่ได้อ่าน หรือหมวดที่ระบบจัดให้ ป้ายต้องเกาะกับของอื่นเสมอ ห้ามวางลอย และหนึ่งของควรมีป้ายเดียว ถ้าต้องติดหลายอันแปลว่าที่จริงต้องการแท็ก",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -91,7 +91,7 @@
         {
           "type": "p",
           "text": "กล่องป้ายคือกรอบนอกสุด คุมความสูง มุมโค้ง สีพื้น และสีขอบ กรอบข้อความอยู่ข้างใน คุมระยะขอบซ้ายขวาของตัวหนังสือ ส่วนกรอบไอคอนคุมขนาดไอคอนให้เป็นสี่เหลี่ยมจัตุรัส ความสูงของกล่องไม่ได้ตั้งเอง แต่เป็นผลจากความสูงบรรทัดของ text style บวกระยะขอบบนล่าง",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -152,7 +152,7 @@
         {
           "type": "p",
           "text": "ชุด semi-rounded-badge คือทรงมุมมนมีข้อความ ชุด pill-badge คือทรงแคปซูลมีข้อความ ชุด semi-rounded-icon-badge คือทรงมุมมนมีแต่ไอคอน ชุด circular-icon-badge คือทรงกลมมีแต่ไอคอน และชุด link-badge คือข้อความล้วนไม่มีพื้นไม่มีขอบ ชื่อทั้งห้าขนานกับปุ่มและแท็กโดยตั้งใจ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -240,7 +240,7 @@
         {
           "type": "p",
           "text": "primary คือพื้นทึบ ใช้ตอนอยากให้เห็นชัดที่สุด secondary คือพื้นอ่อน ใช้เป็นค่าปกติของงานทั่วไป และ tertiary คือมีขอบไม่มีพื้นเข้ม ใช้ตอนพื้นหลังมีสีอยู่แล้ว ส่วนข้อความล้วนที่เดิมเป็นระดับ quaternary ถูกแยกออกไปเป็นชุด link-badge ของตัวเองเมื่อ 2026-09-22 เหมือนที่แท็กแยก link-tag",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -317,7 +317,7 @@
         {
           "type": "p",
           "text": "เลือกขนาดจากของที่ป้ายไปเกาะ ไม่ใช่จากความสำคัญ ป้ายบนหัวข้อข่าวใช้ขนาดเล็ก ป้ายในตารางใช้ขนาดกลาง ส่วนขนาดใหญ่ใช้กับหน้าจอที่ดูจากระยะไกล ความสูงเท่ากับแท็กทุกขนาด จึงวางคู่กันในแถวเดียวได้โดยไม่เหลื่อม",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -410,7 +410,7 @@
         {
           "type": "p",
           "text": "ส่วนนี้ไม่มีเนื้อหาเพราะป้ายไม่มีสถานะ ตรวจแล้วทั้ง 55 ชุดไม่มีแกน state เลยสักชุด ซึ่งตรงกับนิยามสากลที่ว่าป้ายเป็นของนิ่ง ถ้าที่ไหนต้องการของที่ชี้แล้วเปลี่ยนสีหรือกดได้ ให้ใช้แท็กที่หน้า 21 แทน อย่าเพิ่มสถานะให้ป้าย",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -440,7 +440,7 @@
         {
           "type": "p",
           "text": "สีข้อความกับสีพื้นต้องต่างกันอย่างน้อย 4.5 ต่อ 1\nห้ามใช้สีเป็นตัวบอกความหมายอย่างเดียว ต้องมีคำกำกับด้วย เพราะคนตาบอดสีจะแยกไม่ออก\nป้ายที่มีแต่ไอคอนต้องมีคำอธิบายให้โปรแกรมอ่านหน้าจอ\nป้ายไม่รับโฟกัสจากแป้นพิมพ์ เพราะกดไม่ได้",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -452,7 +452,7 @@
         {
           "type": "p",
           "text": "ค่าทุกตัวอยู่ใน collection component และขึ้นต้นด้วยชื่อทรง คือ semi-rounded-badge หรือ pill-badge หรือ circular-badge หรือ link-badge ส่วนป้ายไอคอนล้วนทรงมุมมนซ้อนอยู่ใต้ semi-rounded-badge/icon-badge รายละเอียดทั้งหมดอยู่ที่เอกสาร Badge Token และ Badge Space",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -464,7 +464,7 @@
         {
           "type": "p",
           "text": "ความสูงมาจากสูตร ฐาน 18 ก้าว 4 ขนาดไอคอนมาจากสูตร ฐาน 10 ก้าว 2 มุมโค้งทรงมุมมนมาจากสูตร ฐาน 3 ก้าว 0.5 ซึ่งเป็นสูตรเดียวกับแท็ก ส่วนระยะขอบบนล่างและระยะขอบของป้ายไอคอนล้วนเป็นผลลัพธ์ ไม่ใช่ค่าตั้ง คำนวณจากความสูงลบด้วยความสูงบรรทัดหรือขนาดไอคอนแล้วหารสอง ไฟล์สูตรอยู่ที่ tokens/scale/badge.mjs และมีด่านตรวจที่จะไม่ยอมให้สร้างไฟล์ถ้าบวกกลับไม่ตรง",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -476,7 +476,7 @@
         {
           "type": "p",
           "text": "หน้า 21 Tags คือของที่สลับกันใช้ผิดบ่อยที่สุด ให้อ่านเกณฑ์ตัดสินในเอกสาร Badge Guide ก่อนเลือก\nหน้า 12 Buttons ใช้แกน hierarchy ชุดเดียวกัน\nหน้า 01 Color เป็นที่มาของสีทุกตระกูล\nบันทึกวิจัยอยู่ที่ docs/research/badge-component.md",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         }
       ]
@@ -496,16 +496,16 @@
         {
           "type": "p",
           "text": "ป้ายใช้ตัวแปร 180 ตัวใน collection component แยกตามทรงแล้วเหมือนแท็ก ชื่อขึ้นต้นด้วย semi-rounded-badge หรือ pill-badge หรือ circular-badge หรือ link-badge ส่วนป้ายไอคอนล้วนทรงมุมมนซ้อนอยู่ใต้ semi-rounded-badge/icon-badge ค่าทั้งหมดมาจากไฟล์สูตร tokens/scale/badge.mjs และคุมทั้ง 55 ชุด 715 แบบพร้อมกัน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10668:898",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ตัวแปรสีไม่ได้อยู่ในเอกสารนี้ เพราะป้ายหยิบสีจากตระกูลสีกลางที่หน้า 01 Color โดยตรง ไม่มีตัวแปรสีเฉพาะของป้าย",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10668:898",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -540,85 +540,85 @@
           "rows": [
             [
               "{ทรง}-badge/size/{ขนาด}",
-              "--ntg-space-badge-{ทรง}-size-{ขนาด}",
+              "--otpds-space-badge-{ทรง}-size-{ขนาด}",
               "18, 22, 26, 30, 34",
               "ความสูงของกล่องป้าย บันไดเดียวกับแท็ก ฐาน 18 ก้าว 4"
             ],
             [
               "{ทรง}-badge/padding/top และ bottom",
-              "--ntg-space-badge-{ทรง}-padding-top-{ขนาด}",
+              "--otpds-space-badge-{ทรง}-padding-top-{ขนาด}",
               "1, 3, 2, 3, 4",
               "ระยะขอบบนล่างของกล่อง เป็นผลลัพธ์จาก (ความสูง ลบความสูงบรรทัด) หารสอง ไม่ใช่สูตร"
             ],
             [
               "semi-rounded-badge/padding/left และ right",
-              "--ntg-space-badge-semi-rounded-padding-left-{ขนาด}",
+              "--otpds-space-badge-semi-rounded-padding-left-{ขนาด}",
               "4, 5, 6, 7, 8",
               "ระยะขอบซ้ายขวาของกล่องทรงมุมมน"
             ],
             [
               "pill-badge/padding/left และ right",
-              "--ntg-space-badge-pill-padding-left-{ขนาด}",
+              "--otpds-space-badge-pill-padding-left-{ขนาด}",
               "6, 7, 8, 9, 10",
               "ทรงแคปซูลต้องกันมุมโค้งมากกว่า จึงใช้บันไดของตัวเอง"
             ],
             [
               "{ทรง}-badge/padding/no",
-              "--ntg-space-badge-{ทรง}-padding-no",
+              "--otpds-space-badge-{ทรง}-padding-no",
               "0",
               "ระยะขอบแบบชนขอบ"
             ],
             [
               "{ทรง}-badge/title-padding/left และ right",
-              "--ntg-space-badge-{ทรง}-title-padding-left-{ขนาด}",
+              "--otpds-space-badge-{ทรง}-title-padding-left-{ขนาด}",
               "1, 2, 3, 4, 5",
               "ระยะขอบซ้ายขวาของกรอบข้อความชั้นใน"
             ],
             [
               "{ทรง}-badge/gap/{ขนาด}",
-              "--ntg-space-badge-{ทรง}-gap-{ขนาด}",
+              "--otpds-space-badge-{ทรง}-gap-{ขนาด}",
               "2",
               "ช่องไฟระหว่างข้อความกับไอคอน"
             ],
             [
               "{ทรง}-badge/icon/{ขนาด}",
-              "--ntg-space-badge-{ทรง}-icon-{ขนาด}",
+              "--otpds-space-badge-{ทรง}-icon-{ขนาด}",
               "10, 12, 14, 16, 18",
               "ขนาดกรอบไอคอน ทั้งไอคอนนำหน้าและไอคอนท้าย"
             ],
             [
               "semi-rounded-badge/icon-badge/padding/{ขนาด}",
-              "--ntg-space-badge-semi-rounded-icon-badge-padding-{ขนาด}",
+              "--otpds-space-badge-semi-rounded-icon-badge-padding-{ขนาด}",
               "4, 5, 6, 7, 8",
               "ระยะขอบทั้งสี่ด้านของป้ายไอคอนล้วนทรงมุมมน เป็นผลลัพธ์จาก (ความสูง ลบไอคอน) หารสอง"
             ],
             [
               "circular-badge/padding/{ขนาด}",
-              "--ntg-space-badge-circular-padding-{ขนาด}",
+              "--otpds-space-badge-circular-padding-{ขนาด}",
               "4, 5, 6, 7, 8",
               "ระยะขอบทั้งสี่ด้านของป้ายไอคอนล้วนทรงกลม ค่าเดียวกับทรงมุมมน"
             ],
             [
               "link-badge/size/{ขนาด}",
-              "--ntg-space-badge-link-size-{ขนาด}",
+              "--otpds-space-badge-link-size-{ขนาด}",
               "16, 16, 22, 24, 26",
               "ความสูงป้ายแบบลิงก์ เท่ากับความสูงบรรทัดของ preset ตรง ๆ เพราะระยะขอบเป็นศูนย์"
             ],
             [
               "link-badge/padding/no",
-              "--ntg-space-badge-link-padding-no",
+              "--otpds-space-badge-link-padding-no",
               "0",
               "ระยะขอบของป้ายแบบลิงก์ เป็นศูนย์ทุกด้านเพราะไม่มีพื้นและไม่มีขอบ"
             ],
             [
               "semi-rounded-badge/radius/{ขนาด}/{มุม}",
-              "--ntg-badge-radius-semi-rounded-{ขนาด}-{มุม}",
+              "--otpds-badge-radius-semi-rounded-{ขนาด}-{มุม}",
               "3, 3.5, 4, 4.5, 5",
               "มุมโค้งทรงมุมมน จากสูตร ฐาน 3 ก้าว 0.5 สูตรเดียวกับแท็ก"
             ],
             [
               "pill-badge/radius/full และ circular-badge/radius/full",
-              "--ntg-badge-radius-pill-full และ -circular-full",
+              "--otpds-badge-radius-pill-full และ -circular-full",
               "9999",
               "มุมโค้งของชุด pill-badge และ circular-icon-badge"
             ]

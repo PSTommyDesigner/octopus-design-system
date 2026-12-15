@@ -175,7 +175,7 @@
         {
           "type": "p",
           "text": "กล่องแท็ก คือกรอบนอกสุด คุมความสูง มุมโค้ง และสีพื้น\nกรอบข้อความ คุมระยะขอบซ้ายขวาของข้อความ\nข้อความ ใช้ text style ที่กำหนดไว้ต่อขนาด ห้ามผสมเอง\nไอคอนกากบาท มีเฉพาะชนิดที่ลบได้ ขนาดผูกกับตัวแปร tag/icon\nส่วนนำหน้า เปลี่ยนไปตามชนิด เช่น ตัวเลข รูป ช่องติ๊ก หรือจุดสถานะ",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         },
         {
           "type": "h",
@@ -884,7 +884,7 @@
         {
           "type": "p",
           "text": "สีข้อความกับพื้นแท็กต้องตัดกันอย่างน้อย 4.5 ต่อ 1\nแท็กที่กดได้ต้องมีพื้นที่กดอย่างน้อย 44 พิกเซล ให้เพิ่มระยะห่างรอบตัวแท็กแทนการขยายตัวแท็กเอง\nแท็กที่ลบได้ต้องโฟกัสด้วยคีย์บอร์ดไปถึงปุ่มกากบาทได้\nสถานะปิดใช้งานห้ามใช้สีอย่างเดียวบอกความหมาย ต้องมีข้อความหรือสัญลักษณ์ประกอบ",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         },
         {
           "type": "h",
@@ -894,7 +894,7 @@
         {
           "type": "p",
           "text": "ตัวแปรทั้งหมดอยู่ใน collection component และขึ้นต้นด้วยชื่อทรง คือ semi-rounded-tag หรือ pill-tag หรือ link-tag\nชื่อเต็มคือ ทรง แล้วชนิด แล้วมิติ แล้วขนาด เช่น pill-tag/number-tag/padding/left/md\nมิติที่มีคือ padding ระยะขอบกล่อง title-padding ระยะขอบกรอบข้อความ gap ช่องไฟ icon ไอคอนกากบาท และขนาดของนำหน้าของแต่ละชนิด\nมุมโค้งอยู่ที่ semi-rounded-tag/radius ต่อด้วยขนาดและชื่อมุม ได้ 3, 3.5, 4, 4.5, 5 จากสูตร base 3 step 0.5 ส่วนทรงแคปซูลใช้ pill-tag/radius/full\nรวม 537 ตัว ตรงกับฝั่งโค้ดทุกตัว ตารางเต็มพร้อมชื่อฝั่งโค้ดและค่าจริงอยู่ที่เอกสาร Tags Token",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         },
         {
           "type": "h",
@@ -904,7 +904,7 @@
         {
           "type": "p",
           "text": "ความสูงใช้สูตรฐาน 18 เพิ่มขั้นละ 4 ได้ 18, 22, 26, 30, 34\nไอคอนกากบาทของชุดฐานใช้สูตรฐาน 10 เพิ่มขั้นละ 2 ได้ 10, 12, 14, 16, 18 ส่วนชนิดที่มีของนำหน้าใช้ฐาน 12 ได้ 12, 14, 16, 18, 20\nระยะขอบบนล่างไม่ใช่สูตร เป็นผลลัพธ์จาก (ความสูง ลบความสูงบรรทัดของ text style) หารสอง ได้ 1, 3, 2, 3, 4 จึงต้องยึดตาราง\nค่าทุกช่องทุกขนาดดูที่เอกสาร Tags Space",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         },
         {
           "type": "h",
@@ -914,7 +914,7 @@
         {
           "type": "p",
           "text": "13 Input ช่องกรอกแบบเลือกได้หลายค่า ใช้แท็กแสดงรายการที่เลือกไว้\n22 Badge ป้ายตัวเลขแจ้งเตือน ต่างจากแท็กตรงที่ไม่มีข้อความยาวและไม่มีปุ่มลบ\n12 Buttons ใช้ปุ่มเมื่อสิ่งนั้นเป็นการกระทำ ไม่ใช่ป้ายกำกับ\n01 Color ระบบสีกลางที่ 10 ตระกูลของแท็กดึงมาใช้",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         }
       ]
     },
@@ -933,16 +933,16 @@
         {
           "type": "p",
           "text": "แท็กใช้ตัวแปร 677 ตัว ทุกตัวอยู่ใน collection component และขึ้นต้นด้วยชื่อทรง คือ semi-rounded-tag หรือ pill-tag หรือ link-tag หรือ circular-tag ชื่อเต็มคือ ทรง แล้วชนิด แล้วมิติ แล้วขนาด ผูกกับ component จริงครบทั้ง 4,095 แบบแล้ว ไม่มีค่าดิบเหลือ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10443:153",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ฝั่งโค้ด build ออกมา 687 ตัว ที่เกินมา 10 ตัวคือความสูงของทรงมุมมนกับทรงแคปซูล ซึ่งไม่มีคู่ในฝั่ง Figma เพราะแท็กใน Figma ใช้ความสูงแบบ hug ความสูงจึงงอกจากระยะขอบบวกความสูงบรรทัดของ text style ฝั่งโค้ดจึงต้องมีตัวเลขสำเร็จไว้ให้เรียกใช้ ชื่อและค่าที่เหลือตรงกันทุกตัว ตรวจด้วย npm run tokens:verify",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10443:153",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -977,109 +977,109 @@
           "rows": [
             [
               "{ทรง}-tag/padding/top\nและ bottom ทุกทรง",
-              "--ntg-{ทรง}-tag-padding-top-{ขนาด}",
+              "--otpds-{ทรง}-tag-padding-top-{ขนาด}",
               "1, 3, 2, 3, 4",
               "ระยะขอบบนล่างของกล่องแท็ก เป็นค่าที่คำนวณจาก (ความสูง ลบความสูงบรรทัดของ preset) หารสอง ไม่ใช่ค่าที่พิมพ์เอง"
             ],
             [
               "semi-rounded-tag/padding/left\nและ right",
-              "--ntg-semi-rounded-tag-padding-left-{ขนาด}",
+              "--otpds-semi-rounded-tag-padding-left-{ขนาด}",
               "4, 5, 6, 7, 8",
               "ระยะขอบซ้ายขวาของกล่องทรงมุมมน"
             ],
             [
               "pill-tag/padding/left\nและ right",
-              "--ntg-pill-tag-padding-left-{ขนาด}",
+              "--otpds-pill-tag-padding-left-{ขนาด}",
               "6, 7, 8, 9, 10",
               "ทรงแคปซูลต้องกันมุมโค้งมากกว่า จึงใช้บันไดของตัวเอง"
             ],
             [
               "{ทรง}-tag/{ชนิด}/padding/left\nและ right เฉพาะ number และ image",
-              "--ntg-{ทรง}-tag-{ชนิด}-padding-left-{ขนาด}",
+              "--otpds-{ทรง}-tag-{ชนิด}-padding-left-{ขนาด}",
               "ซ้าย 5, 6, 7, 8, 9 ขวา มุมมน 6, 8, 10, 12, 14 แคปซูล 7, 9, 11, 13, 15",
               "ระยะขอบของชั้น content ที่ห่อข้อความกับไอคอนปิด ซ้ายคือช่องว่างถัดจากช่องตัวเลขหรือช่องรูปที่ชนขอบซ้าย ขวาคือขอบกล่องด้านไอคอนปิด ทรงแคปซูลกว้างกว่า 1px เพราะมนกว่า"
             ],
             [
               "{ทรง}-tag/{ชนิด}/padding/no\nค่าเดียวทุกขนาด",
-              "--ntg-{ทรง}-tag-{ชนิด}-padding-no",
+              "--otpds-{ทรง}-tag-{ชนิด}-padding-no",
               "0",
               "กล่องนอกของชนิด number กับ image ใช้ค่านี้ทั้งสี่ด้าน เพราะช่องตัวเลขหรือช่องรูปชนขอบซ้ายเต็มความสูง ระยะขอบจริงอยู่ที่ชั้น content และกรอบข้อความ"
             ],
             [
               "{ทรง}-tag/title-padding/left\nและ right ทุกทรงทุกชนิด",
-              "--ntg-{ทรง}-tag-title-padding-left-{ขนาด}",
+              "--otpds-{ทรง}-tag-title-padding-left-{ขนาด}",
               "1, 2, 3, 4, 5",
               "ระยะขอบซ้ายขวาของกรอบข้อความ ซึ่งอยู่ข้างในกล่องอีกชั้น ชนิด number กับ image มี top และ bottom ด้วย (1, 3, 2, 3, 4) เพราะกรอบข้อความคุมความสูงแทนกล่องนอก"
             ],
             [
               "{ทรง}-tag/{ชนิด}/content-gap\nnumber image checkbox",
-              "--ntg-{ทรง}-tag-{ชนิด}-content-gap-{ขนาด}",
+              "--otpds-{ทรง}-tag-{ชนิด}-content-gap-{ขนาด}",
               "2",
               "ช่องไฟในชั้น content ระหว่างข้อความกับไอคอนปิด ชั้นนี้มีเฉพาะชนิดที่มีของนำหน้า ส่วน gap ของกล่องนอกคั่นระหว่างของนำหน้ากับชั้น content"
             ],
             [
               "{ทรง}-tag/gap\nทุกชนิด",
-              "--ntg-{ทรง}-tag-gap-{ขนาด}",
+              "--otpds-{ทรง}-tag-gap-{ขนาด}",
               "2",
               "ช่องไฟของกล่องนอก ระหว่างข้อความกับไอคอน หรือระหว่างของนำหน้ากับชั้น content ชนิด number กับ image เป็น 0 เพราะของนำหน้าชนขอบ"
             ],
             [
               "{ทรง}-tag/icon\nชุดฐานและแท็กแบบลิงก์",
-              "--ntg-{ทรง}-tag-icon-{ขนาด}",
+              "--otpds-{ทรง}-tag-icon-{ขนาด}",
               "10, 12, 14, 16, 18",
               "ขนาดไอคอนกากบาทของชุดฐาน"
             ],
             [
               "{ทรง}-tag/{ชนิด}/icon\nทุกชนิดที่มีของนำหน้า",
-              "--ntg-{ทรง}-tag-{ชนิด}-icon-{ขนาด}",
+              "--otpds-{ทรง}-tag-{ชนิด}-icon-{ขนาด}",
               "12, 14, 16, 18, 20",
               "ไอคอนกากบาทของชนิดที่มีของนำหน้า ใหญ่กว่าชุดฐาน 2px ยกเว้นทรงแคปซูลชนิด number image checkbox ที่ผูกกับ pill-tag/icon ของชุดฐานแทนตามต้นแบบ"
             ],
             [
               "{ทรง}-tag/checkbox-tag/checkbox\nxs ถึง xl",
-              "--ntg-{ทรง}-tag-checkbox-tag-checkbox-{ขนาด}",
+              "--otpds-{ทรง}-tag-checkbox-tag-checkbox-{ขนาด}",
               "10, 12, 14, 16, 18",
               "ขนาดช่องติ๊กในแท็ก"
             ],
             [
               "{ทรง}-tag/checkbox-tag/radius\nxs ถึง xl",
-              "--ntg-{ทรง}-tag-checkbox-tag-radius-{ขนาด}",
+              "--otpds-{ทรง}-tag-checkbox-tag-radius-{ขนาด}",
               "2, 2, 3, 3, 3",
               "มุมโค้ง 4 มุมของช่องติ๊กในแท็ก เป็นตัวแปรของแท็กเองเพราะช่องติ๊กในแท็ก (10 ถึง 18) เล็กกว่า component ช่องติ๊กจริง (12 ถึง 28) ค่าตาม Brand checkbox-tag คือยืม variant xs ที่ xs และ sm แล้ว sm ตั้งแต่ md ขึ้นไป ตัดสิน 2026-10-26"
             ],
             [
               "{ทรง}-tag/indicator-tag/dot\nxs ถึง xl",
-              "--ntg-{ทรง}-tag-indicator-tag-dot-{ขนาด}",
+              "--otpds-{ทรง}-tag-indicator-tag-dot-{ขนาด}",
               "6, 6, 8, 10, 12",
               "จุดสถานะ โตช้ากว่าขนาดแท็กที่สองขนาดเล็ก เพื่อไม่ให้จุดกินพื้นที่ข้อความ"
             ],
             [
               "{ทรง}-tag/{ชนิด}/{number หรือ image}\nxs ถึง xl",
-              "--ntg-{ทรง}-tag-{ชนิด}-{ของนำหน้า}-{ขนาด}",
+              "--otpds-{ทรง}-tag-{ชนิด}-{ของนำหน้า}-{ขนาด}",
               "18, 22, 26, 30, 34",
               "ช่องตัวเลขและช่องรูป เต็มความสูงแท็กพอดี จึงเท่ากับบันไดความสูง"
             ],
             [
               "semi-rounded-tag/radius/{ขนาด}/{มุม}\n5 ขนาด คูณ 4 มุม",
-              "--ntg-semi-rounded-tag-radius-{ขนาด}-{มุม}",
+              "--otpds-semi-rounded-tag-radius-{ขนาด}-{มุม}",
               "3, 3.5, 4, 4.5, 5",
               "มุมโค้งทรงมุมมน จากสูตร base 3 step 0.5 เป็น component เดียวที่ step เป็นครึ่งพิกเซล ตั้งใจ ไม่ใช่ค่าหลุด"
             ],
             [
               "pill-tag/radius/full\nค่าเดียว",
-              "--ntg-pill-tag-radius-full",
+              "--otpds-pill-tag-radius-full",
               "9999",
               "มุมโค้งทรงแคปซูล ใช้กับชนิดที่ขึ้นต้นด้วย pill"
             ],
             [
               "link-tag/size\nxs ถึง xl",
-              "--ntg-link-tag-size-{ขนาด}",
+              "--otpds-link-tag-size-{ขนาด}",
               "16, 16, 22, 24, 26",
               "ความสูงแท็กแบบลิงก์ เท่ากับความสูงบรรทัดของ preset ตรง ๆ เพราะระยะขอบเป็นศูนย์ทุกด้าน"
             ],
             [
               "ไม่มีในฝั่ง Figma\nมีเฉพาะฝั่งโค้ด",
-              "--ntg-{semi-rounded หรือ pill}-tag-size-{ขนาด}",
+              "--otpds-{semi-rounded หรือ pill}-tag-size-{ขนาด}",
               "18, 22, 26, 30, 34",
               "ความสูงแท็ก ฝั่ง Figma ใช้ความสูงแบบ hug ความสูงจึงงอกจากระยะขอบบวกความสูงบรรทัด ไม่มีตัวแปรให้ผูก"
             ]
@@ -1421,7 +1421,7 @@
         {
           "type": "p",
           "text": "โหมดเทามีครบทุกชนิดในแกน default-gray ยกเว้นตระกูล Neutral ที่ถอดออกทั้งตระกูลเมื่อ 2026-09-22 เพราะตระกูลนั้นเป็นสีเทาอยู่แล้ว เปิดหรือปิดก็ผูกตัวแปรชุดเดียวกันเป๊ะ",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         }
       ]
     },
@@ -90131,16 +90131,16 @@
         {
           "type": "p",
           "text": "สูตรอยู่ที่ไฟล์ tokens/scale/tag.mjs ส่วนมุมโค้งอยู่ที่ tokens/scale/global-scale.config.mjs มิติที่มีสูตรใช้รูปแบบ ค่าเริ่มต้น บวก ลำดับขนาด คูณ ขั้น เหมือนกันหมด",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10443:199",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ระยะขอบบนล่างไม่มีสูตร เพราะเป็นผลลัพธ์จากความสูงเป้าหมายลบความสูงบรรทัดของ text style แล้วหารสอง ซึ่งความสูงบรรทัดของ preset ไม่ได้เรียงเป็นขั้นเท่ากัน ส่วนจุดสถานะก็ไม่มีสูตรเพราะตั้งใจให้โตช้ากว่าขนาดแท็กที่สองขนาดเล็ก",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10443:199",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -90348,67 +90348,67 @@
           "rows": [
             [
               "{ทรง}-tag/padding/top และ bottom/{ขนาด}",
-              "--ntg-{ทรง}-tag-padding-top-{ขนาด}",
+              "--otpds-{ทรง}-tag-padding-top-{ขนาด}",
               "1, 3, 2, 3, 4",
               "ระยะขอบบนล่างของกล่องแท็ก ยกเว้นชนิด number และ image ที่ย้ายไปผูกที่กรอบข้อความ"
             ],
             [
               "{ทรง}-tag/padding/left และ right/{ขนาด}",
-              "--ntg-{ทรง}-tag-padding-left-{ขนาด}",
+              "--otpds-{ทรง}-tag-padding-left-{ขนาด}",
               "มุมมน 4 ถึง 8 แคปซูล 6 ถึง 10",
               "ระยะขอบซ้ายขวาของกล่องแท็ก แยกบันไดตามทรง"
             ],
             [
               "{ทรง}-tag/{ชนิด}/padding/no",
-              "--ntg-{ทรง}-tag-{ชนิด}-padding-no",
+              "--otpds-{ทรง}-tag-{ชนิด}-padding-no",
               "0",
               "กล่องนอกของชนิด number กับ image ทั้งสี่ด้าน เพราะช่องตัวเลขหรือช่องรูปชนขอบซ้ายเต็มความสูง"
             ],
             [
               "{ทรง}-tag/{ชนิด}/padding/left และ right/{ขนาด}",
-              "--ntg-{ทรง}-tag-{ชนิด}-padding-left-{ขนาด}",
+              "--otpds-{ทรง}-tag-{ชนิด}-padding-left-{ขนาด}",
               "ซ้าย 5 ถึง 9 ขวา มุมมน 6 ถึง 14 แคปซูล 7 ถึง 15",
               "ระยะขอบของชั้น content ชนิด number กับ image ซ้ายคือช่องว่างถัดจากของนำหน้า ขวาคือขอบกล่องด้านไอคอนปิด"
             ],
             [
               "{ทรง}-tag/title-padding/left และ right/{ขนาด}",
-              "--ntg-{ทรง}-tag-title-padding-left-{ขนาด}",
+              "--otpds-{ทรง}-tag-title-padding-left-{ขนาด}",
               "1, 2, 3, 4, 5",
               "ระยะขอบของกรอบข้อความ ซึ่งอยู่ข้างในกล่องอีกชั้น"
             ],
             [
               "{ทรง}-tag/gap/{ขนาด}",
-              "--ntg-{ทรง}-tag-gap-{ขนาด}",
+              "--otpds-{ทรง}-tag-gap-{ขนาด}",
               "2",
               "ช่องไฟของกล่องนอก ระหว่างข้อความกับไอคอน หรือระหว่างของนำหน้ากับชั้น content ชนิด number และ image เป็น 0"
             ],
             [
               "{ทรง}-tag/{ชนิด}/content-gap/{ขนาด}",
-              "--ntg-{ทรง}-tag-{ชนิด}-content-gap-{ขนาด}",
+              "--otpds-{ทรง}-tag-{ชนิด}-content-gap-{ขนาด}",
               "2",
               "ช่องไฟในชั้น content ระหว่างข้อความกับไอคอนปิด ชนิด number image checkbox"
             ],
             [
               "{ทรง}-tag/checkbox-tag/radius/{ขนาด}",
-              "--ntg-{ทรง}-tag-checkbox-tag-radius-{ขนาด}",
+              "--otpds-{ทรง}-tag-checkbox-tag-radius-{ขนาด}",
               "2, 2, 3, 3, 3",
               "มุมโค้ง 4 มุมของช่องติ๊กในแท็ก ตาม Brand checkbox-tag (variant xs ที่ xs/sm และ sm ตั้งแต่ md)"
             ],
             [
               "{ทรง}-tag/icon/{ขนาด}",
-              "--ntg-{ทรง}-tag-icon-{ขนาด}",
+              "--otpds-{ทรง}-tag-icon-{ขนาด}",
               "10, 12, 14, 16, 18",
               "ความกว้างและความสูงของไอคอนกากบาท"
             ],
             [
               "semi-rounded-tag/radius/{ขนาด}/{มุม}",
-              "--ntg-semi-rounded-tag-radius-{ขนาด}-{มุม}",
+              "--otpds-semi-rounded-tag-radius-{ขนาด}-{มุม}",
               "3, 3.5, 4, 4.5, 5",
               "มุมโค้งทั้ง 4 มุมของแท็กทรงมุมมน โตตามขนาด"
             ],
             [
               "pill-tag/radius/full",
-              "--ntg-pill-tag-radius-full",
+              "--otpds-pill-tag-radius-full",
               "9999",
               "มุมโค้งทั้ง 4 มุมของแท็กทรงแคปซูล ชนิดที่ขึ้นต้นด้วย pill"
             ]

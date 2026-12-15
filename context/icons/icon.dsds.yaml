@@ -51,13 +51,13 @@ sections:
         checkedBy: manual
       - level: must
         statement: >-
-          Set the color only through currentColor: set color on the icon or its parent with an --ntg-icon-* or
-          --ntg-color-foreground-* token, or let the icon take the text color around it. Never put a fill value on the icon.
+          Set the color only through currentColor: set color on the icon or its parent with an --otpds-icon-* or
+          --otpds-color-foreground-* token, or let the icon take the text color around it. Never put a fill value on the icon.
         checkedBy: manual
       - level: must
         statement: >-
           Set the size with a size token in the size prop: xs 12, sm 16, md 20, lg 24 (the default), xl 32 or 2xl 40,
-          from --ntg-size-icon-*.
+          from --otpds-size-icon-*.
         checkedBy: manual
       - level: may
         statement: >-
@@ -134,11 +134,11 @@ sections:
       - term: Color
         definition: >-
           The path fills with currentColor, so the icon takes the color set on it or on its parent. In Figma every Nation UI icon
-          binds icon/general/quaternary (--ntg-icon-general-quaternary). In code there is no default beyond the inherited text color.
+          binds icon/general/quaternary (--otpds-icon-general-quaternary). In code there is no default beyond the inherited text color.
       # NEEDS CLARIFICATION: which color should an icon get when the design names none? Figma binds all 151 Nation UI icons to icon/general/quaternary, docs/02-icons.md section 4.1 says icon/general/tertiary, and Icon in code takes the inherited text color
       - term: Size
         definition: >-
-          The size prop maps xs, sm, md, lg, xl and 2xl to --ntg-size-icon-xs to --ntg-size-icon-2xl (12, 16, 20, 24, 32, 40),
+          The size prop maps xs, sm, md, lg, xl and 2xl to --otpds-size-icon-xs to --otpds-size-icon-2xl (12, 16, 20, 24, 32, 40),
           the Figma variables size/icon/*. Default lg, 24, the full grid.
       - term: Accessible name
         definition: >-
@@ -180,7 +180,7 @@ traits:
     kind: enum
     id: size
     description: >-
-      Icon size from --ntg-size-icon-*. The first value is the default. A number or CSS length also works, only to fill a slot
+      Icon size from --otpds-size-icon-*. The first value is the default. A number or CSS length also works, only to fill a slot
       that a component sizes for the icon.
     values:
       - id: lg

@@ -8,7 +8,7 @@
  * หลักการ (หัวหน้าสั่ง 2026-10-22 "Token ไม่ได้บอกที่ใช้ ไฟล์ออกแบบบอกอยู่ใช้อะไรตรงไหน")
  *   Tag.module.css = Tag.base.css (วิธีวาด เขียนมือ ไม่มีชื่อ token) + ส่วนที่สร้าง (ค่า ทุกค่ามาจากไฟล์ออกแบบ)
  *   ชั้นในไฟล์ออกแบบ → ช่อง (custom property --tag-*) ตามตาราง LAYERS ด้านล่าง
- *   ชื่อตัวแปร Figma → ชื่อ CSS variable ของ token (--ntg-…) แล้ว "ตรวจว่ามีจริง" ใน tokens/output/css
+ *   ชื่อตัวแปร Figma → ชื่อ CSS variable ของ token (--otpds-…) แล้ว "ตรวจว่ามีจริง" ใน tokens/output/css
  *   เจอชั้นที่ไม่รู้จัก สีดิบ ตัวแปรนอก collection component หรือตัวแปรที่ token ไม่มี = หยุดทันที
  */
 import fs from 'node:fs'
@@ -24,7 +24,7 @@ const cssVars = new Set()
 for (const f of ['variables.css', 'typography.css']) {
   const p = path.join(ROOT, 'tokens/output/css', f)
   if (!fs.existsSync(p)) continue
-  for (const m of fs.readFileSync(p, 'utf8').matchAll(/^\s*(--ntg-[\w-]+)\s*:/gm)) cssVars.add(m[1])
+  for (const m of fs.readFileSync(p, 'utf8').matchAll(/^\s*(--otpds-[\w-]+)\s*:/gm)) cssVars.add(m[1])
 }
 const errors = []
 // ชื่อตัวแปรที่มีจริงใน Figma (ตารางสะสมจากการดึง spec) ใช้ตรวจ extras
@@ -34,19 +34,19 @@ const toVar = (figmaName, where) => {
   if (typeof figmaName !== 'string') { errors.push(`${where}: ค่าแปลก ${JSON.stringify(figmaName)}`); return '0' }
   if (figmaName.includes('::')) { errors.push(`${where}: ผูกตัวแปรนอก collection component (${figmaName})`); return 'invalid' }
   if (figmaName === 'RAW') { errors.push(`${where}: สีดิบ ไม่ได้ผูกตัวแปร`); return 'invalid' }
-  const name = `--ntg-${figmaName.replace(/\//g, '-')}`
+  const name = `--otpds-${figmaName.replace(/\//g, '-')}`
   if (!cssVars.has(name)) errors.push(`${where}: token ไม่มี ${name} (จาก ${figmaName})`)
   return `var(${name})`
 }
 const styleVars = (style, parts, where) => {
-  // text::label/sm → --ntg-typography-font-size-label-sm …
+  // text::label/sm → --otpds-typography-font-size-label-sm …
   const m = /^text::(.+)$/.exec(style || '')
   if (!m) { errors.push(`${where}: text style แปลก ${style}`); return {} }
   const key = m[1].replace(/\//g, '-')
   const out = {}
   for (const [prop, tok] of Object.entries(parts)) {
-    // preset หมวด meta (เช่น meta/credit) ออก token ต่อบทบาทโดยไม่มีคำว่า meta นำหน้า (--ntg-typography-font-size-credit)
-    const candidates = [`--ntg-typography-${tok}-${key}`, `--ntg-typography-${tok}-${key.replace(/^meta-/, '')}`]
+    // preset หมวด meta (เช่น meta/credit) ออก token ต่อบทบาทโดยไม่มีคำว่า meta นำหน้า (--otpds-typography-font-size-credit)
+    const candidates = [`--otpds-typography-${tok}-${key}`, `--otpds-typography-${tok}-${key.replace(/^meta-/, '')}`]
     const name = candidates.find((c) => cssVars.has(c))
     if (!name) errors.push(`${where}: token ไม่มี ${candidates[0]}`)
     out[prop] = `var(${name || candidates[0]})`
@@ -58,7 +58,7 @@ const effectVar = (fx, where) => {
   if (!fx) return '0 0 0 0 transparent'
   const m = /^effect::(.+)$/.exec(fx)
   if (!m) { errors.push(`${where}: effect แปลก ${fx}`); return 'none' }
-  const name = `--ntg-${m[1].replace(/\//g, '-')}`
+  const name = `--otpds-${m[1].replace(/\//g, '-')}`
   if (!cssVars.has(name)) errors.push(`${where}: token ไม่มี ${name}`)
   return `var(${name})`
 }
@@ -1368,7 +1368,7 @@ for (const [setName, set] of Object.entries(spec.sets)) {
         //   รูปแบบชื่อมี 2 แบบ: ของ component (…/default → …/pressed) กับของสี semantic (…/primary → …/primary-pressed)
         const pressed = (name) => {
           if (state !== 'default' || typeof name !== 'string') return null
-          for (const p of [name.replace(/\/default$/, '/pressed'), `${name}-pressed`]) if (p !== name && cssVars.has(`--ntg-${p.replace(/\//g, '-')}`)) return toVar(p, where)
+          for (const p of [name.replace(/\/default$/, '/pressed'), `${name}-pressed`]) if (p !== name && cssVars.has(`--otpds-${p.replace(/\//g, '-')}`)) return toVar(p, where)
           return null
         }
         Object.assign(vars, fn(c, (v) => toVar(v, where), { state, axes, family, pressed, set: setName }))

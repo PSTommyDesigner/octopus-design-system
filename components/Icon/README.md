@@ -8,13 +8,13 @@
 import { Icon } from '@/components/Icon';
 
 <Icon name="search" />                 // default size 'lg' (24px)
-<Icon name="menu" size="sm" />         // token size → --ntg-size-icon-sm
+<Icon name="menu" size="sm" />         // token size → --otpds-size-icon-sm
 <Icon name="favorite-fill" size={20} />// explicit px
 <Icon name="settings" title="Settings" /> // accessible (role=img + label)
 ```
 
 - **Color** inherits via `currentColor` set `color` on the icon or an ancestor, or use foreground tokens.
-- **Size** accepts a token (`xs`/`sm`/`md`/`lg`/`xl`/`2xl` → `--ntg-size-icon-*`) or a number / CSS length.
+- **Size** accepts a token (`xs`/`sm`/`md`/`lg`/`xl`/`2xl` → `--otpds-size-icon-*`) or a number / CSS length.
 - Decorative by default (`aria-hidden`); pass `title` to make it announced.
 
 ## Files

@@ -1,4 +1,4 @@
-/* หน้าเอกสารชั้น Atoms ใน Storybook ผูก token ทุกค่า ตัวอักษรใช้คลาส .ntg-typography-* ใน AtomDoc.tsx
+/* หน้าเอกสารชั้น Atoms ใน Storybook ผูก token ทุกค่า ตัวอักษรใช้คลาส .otpds-typography-* ใน AtomDoc.tsx
    ⚠️ กล่องที่ไม่ใช่ component ยืม token มุมโค้งที่มีอยู่ (ผู้ใช้ตัดสิน 2026-11-03) กล่องทั่วไปใช้ info-card ช่องสีใช้ doc-table จุดสีใช้ pill-tag full
    ⚠️ ขนาดจุดสีกับช่องสีของแรมป์ยืมสเกลระยะ (size-space) เพราะยังไม่มี token ขนาดของเอกสาร ค่าเท่าไฟล์ออกแบบ (20 กับ 96x56) */
 
@@ -6,45 +6,45 @@
   display: flex;
   flex-direction: column;
   /* ระยะระหว่างบล็อกในหัวข้อ 24 ตาม itemSpacing ของ section ในไฟล์ออกแบบ (size/space/s2/lg) */
-  gap: var(--ntg-size-space-s2-lg);
-  padding: var(--ntg-size-space-s4-sm);
-  background: var(--ntg-color-background-general-primary);
-  color: var(--ntg-color-text-general-text);
+  gap: var(--otpds-size-space-s2-lg);
+  padding: var(--otpds-size-space-s4-sm);
+  background: var(--otpds-color-background-general-primary);
+  color: var(--otpds-color-text-general-text);
 }
 
 .header {
   display: flex;
   flex-direction: column;
-  gap: var(--ntg-size-space-s1-lg);
+  gap: var(--otpds-size-space-s1-lg);
 }
 /* แถบใต้หัวเอกสารเต็มความกว้างหน้า สูง 16 ตาม _document-header จึงดึงออกเท่าระยะขอบของ .page
    ระยะขอบหน้า 80 และระยะจากหัวเรื่องถึงแถบ 80 ตาม _document-header (ผู้ใช้สั่ง 2026-11-04) */
 .header::after {
   content: '';
-  height: var(--ntg-size-space-s2-sm);
+  height: var(--otpds-size-space-s2-sm);
   /* gap ของ .header (8) นับก่อนแถบด้วย จึงหักออกให้ระยะจากข้อความถึงแถบเท่า 80 พอดี */
-  margin: calc(var(--ntg-size-space-s4-sm) - var(--ntg-size-space-s1-lg)) calc(var(--ntg-size-space-s4-sm) * -1) 0;
-  background: var(--ntg-color-background-brand-solid);
+  margin: calc(var(--otpds-size-space-s4-sm) - var(--otpds-size-space-s1-lg)) calc(var(--otpds-size-space-s4-sm) * -1) 0;
+  background: var(--otpds-color-background-brand-solid);
 }
 
-.heading { color: var(--ntg-color-text-general-heading); margin: 0; }
-.muted { color: var(--ntg-color-text-general-supporting-text); margin: 0; }
+.heading { color: var(--otpds-color-text-general-heading); margin: 0; }
+.muted { color: var(--otpds-color-text-general-supporting-text); margin: 0; }
 
 .sectionHead {
   display: flex;
   flex-direction: column;
-  gap: var(--ntg-size-space-s1-lg);
-  padding-top: var(--ntg-size-space-s2-lg);
+  gap: var(--otpds-size-space-s1-lg);
+  padding-top: var(--otpds-size-space-s2-lg);
 }
 
 /* หัวข้อใหญ่ในไฟล์ออกแบบเป็น section ระยะบนล่าง 80 (size/space/s4/sm) ระหว่างหัวข้อจึงห่าง 160 และจากแถบใต้หัวเอกสารห่าง 80
    หัก gap ของ .page (24) ที่นับไว้ก่อนแล้ว */
-.sectionStart { padding-top: calc(var(--ntg-size-space-s4-sm) * 2 - var(--ntg-size-space-s2-lg)); }
-.header + .sectionStart { padding-top: calc(var(--ntg-size-space-s4-sm) - var(--ntg-size-space-s2-lg)); }
+.sectionStart { padding-top: calc(var(--otpds-size-space-s4-sm) * 2 - var(--otpds-size-space-s2-lg)); }
+.header + .sectionStart { padding-top: calc(var(--otpds-size-space-s4-sm) - var(--otpds-size-space-s2-lg)); }
 .sectionStart > .sectionHead { padding-top: 0; }
 
 /* ข้อความจากไฟล์ออกแบบมีขึ้นบรรทัดใหม่และเว้นสองช่อง เช่นรายการในการ์ด Do / Don't และป้ายกรอบ "image-16:9  288 x 162" ให้แสดงตามต้นฉบับ */
-.page :global(.ntg-docs-card-text) { white-space: pre-line; }
+.page :global(.otpds-docs-card-text) { white-space: pre-line; }
 
 /* ย่อหน้าจากไฟล์ออกแบบเป็นข้อความชิ้นเดียว ขึ้นบรรทัดใหม่ บรรทัดว่าง และช่องว่างหลายช่องตามต้นฉบับ ไม่มีระยะเพิ่มระหว่างบรรทัด */
 .paragraph { margin: 0; white-space: pre-wrap; }
@@ -56,11 +56,11 @@
   box-sizing: border-box;
   max-width: 100%;
   align-items: center;
-  gap: var(--ntg-size-space-s2-sm);
+  gap: var(--otpds-size-space-s2-sm);
   padding:
-    calc(var(--ntg-size-space-s2-sm) - var(--ntg-table-padding-top)) 0
-    calc(var(--ntg-size-space-s2-sm) - var(--ntg-table-padding-bottom))
-    calc(var(--ntg-size-space-s2-sm) - var(--ntg-table-padding-left));
+    calc(var(--otpds-size-space-s2-sm) - var(--otpds-table-padding-top)) 0
+    calc(var(--otpds-size-space-s2-sm) - var(--otpds-table-padding-bottom))
+    calc(var(--otpds-size-space-s2-sm) - var(--otpds-table-padding-left));
 }
 /* ตารางสีใช้ความกว้างคอลัมน์ตายตัวตามไฟล์ออกแบบ ชื่อยาวไม่ดันคอลัมน์ให้กว้างขึ้น */
 .colorTable :global(table) { table-layout: fixed; }
@@ -71,35 +71,35 @@
   align-items: center;
   justify-content: center;
   box-sizing: border-box;
-  min-width: calc(var(--ntg-size-space-s2-lg) + var(--ntg-size-space-s1-xs));
-  height: calc(var(--ntg-size-space-s2-lg) + var(--ntg-size-space-s1-xs));
-  border-radius: var(--ntg-pill-tag-radius-full);
-  background: var(--ntg-color-background-general-primary);
-  box-shadow: inset 0 0 0 var(--ntg-divider-thickness) var(--ntg-color-border-general-primary);
-  color: var(--ntg-color-text-general-supporting-text);
+  min-width: calc(var(--otpds-size-space-s2-lg) + var(--otpds-size-space-s1-xs));
+  height: calc(var(--otpds-size-space-s2-lg) + var(--otpds-size-space-s1-xs));
+  border-radius: var(--otpds-pill-tag-radius-full);
+  background: var(--otpds-color-background-general-primary);
+  box-shadow: inset 0 0 0 var(--otpds-divider-thickness) var(--otpds-color-border-general-primary);
+  color: var(--otpds-color-text-general-supporting-text);
 }
 .hierName {
-  padding: calc(var(--ntg-size-space-s1-xl) / 2) var(--ntg-size-space-s2-sm);
-  border-radius: var(--ntg-doc-table-radius-top-left) var(--ntg-doc-table-radius-top-right) var(--ntg-doc-table-radius-bottom-right) var(--ntg-doc-table-radius-bottom-left);
-  background: var(--ntg-color-background-general-primary);
-  box-shadow: inset 0 0 0 var(--ntg-divider-thickness) var(--ntg-color-border-general-primary);
-  color: var(--ntg-color-text-general-section-heading);
+  padding: calc(var(--otpds-size-space-s1-xl) / 2) var(--otpds-size-space-s2-sm);
+  border-radius: var(--otpds-doc-table-radius-top-left) var(--otpds-doc-table-radius-top-right) var(--otpds-doc-table-radius-bottom-right) var(--otpds-doc-table-radius-bottom-left);
+  background: var(--otpds-color-background-general-primary);
+  box-shadow: inset 0 0 0 var(--otpds-divider-thickness) var(--otpds-color-border-general-primary);
+  color: var(--otpds-color-text-general-section-heading);
   white-space: nowrap;
   /* ชื่อยาวในไฟล์ออกแบบถูกตัดในกล่อง คอลัมน์จึงกว้าง 400 เท่าเดิม ที่นี่ตัดด้วย ... แทน ชื่อเต็มอยู่ใน title */
   min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
 }
-.hierNameNested { background: var(--ntg-color-background-general-secondary); }
+.hierNameNested { background: var(--otpds-color-background-general-secondary); }
 /* เส้นเชื่อมยาวจากขอบแถวถึงกล่องชื่อ วางอิงเซลตาราง (th ของคอลัมน์ชื่อ) จึงต่อกันได้แม้แถวสูงกว่า 68 เพราะคอลัมน์อื่นขึ้นสองบรรทัด
    ระยะจากขอบซ้ายของเซลคือ 16 บวกค่าที่อ่านจากไฟล์ออกแบบ (margin-left จาก token ระยะ) ความยาวคือครึ่งแถวลบครึ่งกล่องชื่อ (36 / 2 = 18) */
 .page :global(:is(td, th)):has(.hierLine) { position: relative; }
 .hierLine {
   position: absolute;
-  left: var(--ntg-size-space-s2-sm);
-  width: var(--ntg-divider-thickness);
-  height: calc(50% - var(--ntg-size-space-s2-md) + var(--ntg-size-space-s1-xs));
-  background: var(--ntg-color-border-general-primary);
+  left: var(--otpds-size-space-s2-sm);
+  width: var(--otpds-divider-thickness);
+  height: calc(50% - var(--otpds-size-space-s2-md) + var(--otpds-size-space-s1-xs));
+  background: var(--otpds-color-border-general-primary);
 }
 .hierLineTop { top: 0; }
 .hierLineBottom { bottom: 0; }
@@ -108,68 +108,68 @@
 .colorBadge {
   display: inline-flex;
   align-items: center;
-  gap: var(--ntg-size-space-s1-lg);
-  padding: var(--ntg-size-space-s1-sm) var(--ntg-size-space-s1-lg) var(--ntg-size-space-s1-sm) var(--ntg-size-space-s1-md);
-  border-radius: var(--ntg-pill-tag-radius-full);
-  box-shadow: inset 0 0 0 1px var(--ntg-color-background-alpha-black-10);
-  color: var(--ntg-color-text-general-heading);
+  gap: var(--otpds-size-space-s1-lg);
+  padding: var(--otpds-size-space-s1-sm) var(--otpds-size-space-s1-lg) var(--otpds-size-space-s1-sm) var(--otpds-size-space-s1-md);
+  border-radius: var(--otpds-pill-tag-radius-full);
+  box-shadow: inset 0 0 0 1px var(--otpds-color-background-alpha-black-10);
+  color: var(--otpds-color-text-general-heading);
   white-space: nowrap;
 }
 /* ป้ายของช่องโหมดมืดวางบนพื้นมืดของโหมดนั้นเอง ให้เห็นสีจริงเทียบกับพื้นจริง
    ใช้ token ระดับ semantic เพราะ component token คำนวณที่ :root ครั้งเดียว ไม่เปลี่ยนตาม data-theme */
 .colorBadgeDark {
-  background: var(--ntg-color-background-primary-default);
-  color: var(--ntg-color-text-primary-default);
+  background: var(--otpds-color-background-primary-default);
+  color: var(--otpds-color-text-primary-default);
 }
 
 .swatch {
   display: inline-block;
   flex: none;
-  width: var(--ntg-size-space-s2-md);
-  height: var(--ntg-size-space-s2-md);
-  border-radius: var(--ntg-pill-tag-radius-full);
-  box-shadow: inset 0 0 0 1px var(--ntg-color-border-general-primary);
+  width: var(--otpds-size-space-s2-md);
+  height: var(--otpds-size-space-s2-md);
+  border-radius: var(--otpds-pill-tag-radius-full);
+  box-shadow: inset 0 0 0 1px var(--otpds-color-border-general-primary);
 }
 
 .tableHug { width: fit-content; max-width: 100%; }
 
 /* กล่องตัวอย่างสี (chips ในเอกสาร Usage Detail) กว้าง 120 สูง 48 ยืมสเกลระยะ (96 + 24 และ 48) เพราะยังไม่มี token ขนาดของเอกสาร */
-.chips { display: flex; flex-wrap: wrap; gap: var(--ntg-size-space-s2-sm); }
+.chips { display: flex; flex-wrap: wrap; gap: var(--otpds-size-space-s2-sm); }
 .chipItem {
   display: flex;
   flex-direction: column;
-  gap: var(--ntg-size-space-s1-md);
-  width: calc(var(--ntg-size-space-s4-lg) + var(--ntg-size-space-s2-lg));
+  gap: var(--otpds-size-space-s1-md);
+  width: calc(var(--otpds-size-space-s4-lg) + var(--otpds-size-space-s2-lg));
 }
 .chipBox {
   display: block;
-  height: var(--ntg-size-space-s3-md);
-  border-radius: var(--ntg-doc-table-radius-top-left) var(--ntg-doc-table-radius-top-right) var(--ntg-doc-table-radius-bottom-right) var(--ntg-doc-table-radius-bottom-left);
-  box-shadow: inset 0 0 0 var(--ntg-divider-thickness) var(--ntg-color-border-general-secondary);
+  height: var(--otpds-size-space-s3-md);
+  border-radius: var(--otpds-doc-table-radius-top-left) var(--otpds-doc-table-radius-top-right) var(--otpds-doc-table-radius-bottom-right) var(--otpds-doc-table-radius-bottom-left);
+  box-shadow: inset 0 0 0 var(--otpds-divider-thickness) var(--otpds-color-border-general-secondary);
 }
 
 /* ชื่อแถวกับแถวป้ายสีเป็นกลุ่มเดียว ห่าง 12 (size/space/s2/xs) กลุ่มที่ติดกันห่าง 32 (s3/xs) ตามไฟล์ออกแบบ */
 .textStack { display: flex; flex-direction: column; }
-.spaceGroup { display: flex; flex-direction: column; gap: var(--ntg-size-space-s1-lg); }
+.spaceGroup { display: flex; flex-direction: column; gap: var(--otpds-size-space-s1-lg); }
 /* การ์ดข้อมูลแถวละไม่เกิน 3 ใบ กว้างเท่ากัน ห่าง 16 ตามไฟล์ออกแบบ */
-.infoCards { display: grid; grid-template-columns: repeat(var(--cards), minmax(0, 1fr)); gap: var(--ntg-size-space-s2-sm); }
-.swatchGroup { display: flex; flex-direction: column; gap: var(--ntg-size-space-s2-xs); }
-.swatchGroup + .swatchGroup { margin-top: calc(var(--ntg-size-space-s3-xs) - var(--ntg-size-space-s2-lg)); }
-.swatchRow { display: flex; flex-wrap: wrap; gap: var(--ntg-size-space-s2-lg); }
-.swatchCell { padding: var(--ntg-size-space-s2-sm); }
+.infoCards { display: grid; grid-template-columns: repeat(var(--cards), minmax(0, 1fr)); gap: var(--otpds-size-space-s2-sm); }
+.swatchGroup { display: flex; flex-direction: column; gap: var(--otpds-size-space-s2-xs); }
+.swatchGroup + .swatchGroup { margin-top: calc(var(--otpds-size-space-s3-xs) - var(--otpds-size-space-s2-lg)); }
+.swatchRow { display: flex; flex-wrap: wrap; gap: var(--otpds-size-space-s2-lg); }
+.swatchCell { padding: var(--otpds-size-space-s2-sm); }
 
-.ramp { display: flex; flex-direction: column; gap: var(--ntg-size-space-s2-xs); }
+.ramp { display: flex; flex-direction: column; gap: var(--otpds-size-space-s2-xs); }
 .rampSteps {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(var(--ntg-size-space-s4-lg), 1fr));
-  gap: var(--ntg-size-space-s1-lg);
+  grid-template-columns: repeat(auto-fill, minmax(var(--otpds-size-space-s4-lg), 1fr));
+  gap: var(--otpds-size-space-s1-lg);
 }
-.rampStep { display: flex; flex-direction: column; gap: var(--ntg-size-space-s1-sm); color: var(--ntg-color-text-general-heading); }
+.rampStep { display: flex; flex-direction: column; gap: var(--otpds-size-space-s1-sm); color: var(--otpds-color-text-general-heading); }
 .rampColor {
   display: block;
-  height: var(--ntg-size-space-s3-lg);
-  border-radius: var(--ntg-doc-table-radius-top-left) var(--ntg-doc-table-radius-top-right) var(--ntg-doc-table-radius-bottom-right) var(--ntg-doc-table-radius-bottom-left);
-  box-shadow: inset 0 0 0 1px var(--ntg-color-border-general-secondary);
+  height: var(--otpds-size-space-s3-lg);
+  border-radius: var(--otpds-doc-table-radius-top-left) var(--otpds-doc-table-radius-top-right) var(--otpds-doc-table-radius-bottom-right) var(--otpds-doc-table-radius-bottom-left);
+  box-shadow: inset 0 0 0 1px var(--otpds-color-border-general-secondary);
 }
 .probe { display: none; }
 
@@ -178,51 +178,51 @@
 .roleTable {
   display: flex;
   flex-direction: column;
-  border-radius: var(--ntg-doc-table-radius-top-left) var(--ntg-doc-table-radius-top-right) var(--ntg-doc-table-radius-bottom-right) var(--ntg-doc-table-radius-bottom-left);
-  box-shadow: inset 0 0 0 var(--ntg-divider-thickness) var(--ntg-color-border-general-secondary);
+  border-radius: var(--otpds-doc-table-radius-top-left) var(--otpds-doc-table-radius-top-right) var(--otpds-doc-table-radius-bottom-right) var(--otpds-doc-table-radius-bottom-left);
+  box-shadow: inset 0 0 0 var(--otpds-divider-thickness) var(--otpds-color-border-general-secondary);
   overflow: hidden;
 }
 .specimen {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) calc(var(--ntg-size-space-s4-lg) * 3 + var(--ntg-size-space-s4-xs));
-  gap: var(--ntg-size-space-s3-xs);
+  grid-template-columns: minmax(0, 1fr) calc(var(--otpds-size-space-s4-lg) * 3 + var(--otpds-size-space-s4-xs));
+  gap: var(--otpds-size-space-s3-xs);
   align-items: center;
-  padding: var(--ntg-size-space-s2-sm) var(--ntg-size-space-s2-lg);
-  box-shadow: inset 0 calc(var(--ntg-divider-thickness) * -1) 0 var(--ntg-color-border-general-secondary);
+  padding: var(--otpds-size-space-s2-sm) var(--otpds-size-space-s2-lg);
+  box-shadow: inset 0 calc(var(--otpds-divider-thickness) * -1) 0 var(--otpds-color-border-general-secondary);
 }
 .specimen p { margin: 0; }
-.specimenInfo { display: flex; flex-direction: column; gap: var(--ntg-size-space-s1-xs); }
-.labelText { color: var(--ntg-color-text-general-label); }
-.captionText { color: var(--ntg-color-text-general-caption); }
+.specimenInfo { display: flex; flex-direction: column; gap: var(--otpds-size-space-s1-xs); }
+.labelText { color: var(--otpds-color-text-general-label); }
+.captionText { color: var(--otpds-color-text-general-caption); }
 
 /* ชุดขนาดพื้นฐาน (Type Scale) ป้ายกว้าง 150 อยู่ซ้าย ตัวอย่างอยู่ขวาในแถวเดียวกัน ห่าง 24 ระหว่างแถวห่าง 8 ไม่มีเส้นคั่น
    ความกว้างป้ายยืมสเกลระยะ (96 + 48 + 6) */
-.ladder { display: flex; flex-direction: column; gap: var(--ntg-size-space-s1-lg); }
+.ladder { display: flex; flex-direction: column; gap: var(--otpds-size-space-s1-lg); }
 .scale {
   display: grid;
-  grid-template-columns: calc(var(--ntg-size-space-s4-lg) + var(--ntg-size-space-s3-md) + var(--ntg-size-space-s1-md)) minmax(0, 1fr);
-  gap: var(--ntg-size-space-s2-lg);
+  grid-template-columns: calc(var(--otpds-size-space-s4-lg) + var(--otpds-size-space-s3-md) + var(--otpds-size-space-s1-md)) minmax(0, 1fr);
+  gap: var(--otpds-size-space-s2-lg);
   align-items: center;
 }
 .scale p { margin: 0; }
 
 /* ตระกูลฟอนต์ การ์ดคู่ซ้ายขวาห่าง 16 พื้นรอง กรอบ มุมโค้ง info-card ระยะใน 24 ระหว่างบรรทัด 12 */
-.families { display: flex; gap: var(--ntg-size-space-s2-sm); }
+.families { display: flex; gap: var(--otpds-size-space-s2-sm); }
 .family {
   display: flex;
   flex: 1 1 0;
   flex-direction: column;
-  gap: var(--ntg-size-space-s2-xs);
-  padding: var(--ntg-size-space-s2-lg);
-  border-radius: var(--ntg-info-card-radius-top-left) var(--ntg-info-card-radius-top-right) var(--ntg-info-card-radius-bottom-right) var(--ntg-info-card-radius-bottom-left);
-  background: var(--ntg-color-background-general-secondary);
-  box-shadow: inset 0 0 0 var(--ntg-divider-thickness) var(--ntg-color-border-general-secondary);
+  gap: var(--otpds-size-space-s2-xs);
+  padding: var(--otpds-size-space-s2-lg);
+  border-radius: var(--otpds-info-card-radius-top-left) var(--otpds-info-card-radius-top-right) var(--otpds-info-card-radius-bottom-right) var(--otpds-info-card-radius-bottom-left);
+  background: var(--otpds-color-background-general-secondary);
+  box-shadow: inset 0 0 0 var(--otpds-divider-thickness) var(--otpds-color-border-general-secondary);
 }
 .family p { margin: 0; }
-.weights { display: flex; gap: var(--ntg-size-space-s2-lg); padding-top: var(--ntg-size-space-s1-lg); }
-.weight { display: flex; flex-direction: column; gap: var(--ntg-size-space-s1-xs); }
+.weights { display: flex; gap: var(--otpds-size-space-s2-lg); padding-top: var(--otpds-size-space-s1-lg); }
+.weight { display: flex; flex-direction: column; gap: var(--otpds-size-space-s1-xs); }
 
-/* ภาพ grid ความกว้างแคนวาสมาจาก style ใน AtomDoc.tsx คอลัมน์ ร่อง ขอบ มาจาก token --ntg-grid-* ผ่านตัวแปร --grid-*
+/* ภาพ grid ความกว้างแคนวาสมาจาก style ใน AtomDoc.tsx คอลัมน์ ร่อง ขอบ มาจาก token --otpds-grid-* ผ่านตัวแปร --grid-*
    แบบ CENTER (v2022 และ Nation Digital) คอลัมน์กว้างตายตัวจัดกลาง แบบ STRETCH (v2026) ขอบตายตัว คอลัมน์ยืดเต็ม
    กรอบตามชิ้นงานในไฟล์ออกแบบ พื้น background/general/primary เส้น border/general/primary เงา center-md
    มุมโค้งในไฟล์ออกแบบ 16 ไม่ได้ผูกตัวแปร ใช้ info-card ตามข้อตกลงกล่องที่ไม่ใช่ component (2026-11-03) */
@@ -240,13 +240,13 @@
   justify-content: center;
   column-gap: var(--grid-gutter);
   transform-origin: top left;
-  border-radius: var(--ntg-info-card-radius-top-left) var(--ntg-info-card-radius-top-right) var(--ntg-info-card-radius-bottom-right) var(--ntg-info-card-radius-bottom-left);
-  background: var(--ntg-color-background-general-primary);
-  box-shadow: inset 0 0 0 var(--ntg-divider-thickness) var(--ntg-color-border-general-primary), var(--ntg-shadows-center-md);
+  border-radius: var(--otpds-info-card-radius-top-left) var(--otpds-info-card-radius-top-right) var(--otpds-info-card-radius-bottom-right) var(--otpds-info-card-radius-bottom-left);
+  background: var(--otpds-color-background-general-primary);
+  box-shadow: inset 0 0 0 var(--otpds-divider-thickness) var(--otpds-color-border-general-primary), var(--otpds-shadows-center-md);
   overflow: hidden;
 }
 .gridStretch { padding-inline: var(--grid-margin); justify-content: stretch; }
-.gridCol { background: var(--ntg-color-background-alpha-black-10); }
+.gridCol { background: var(--otpds-color-background-alpha-black-10); }
 
 /* เส้นวัด (Sizing ในไฟล์ออกแบบ) วางกลางแนวตั้ง แถวห่าง 56 จอเล็กห่าง 32 สีเส้นและตัวเลขเป็นสี error
    ในไฟล์ออกแบบเป็นสีแดงดิบกับฟอนต์ Roboto Mono ไม่ได้ผูกตัวแปร (ผู้ใช้ให้ใช้สี error แทน 2026-11-05 งานผูกตัวแปรค้างที่หน้า 04) */
@@ -256,21 +256,21 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: var(--ntg-size-space-s3-lg);
+  gap: var(--otpds-size-space-s3-lg);
 }
-.gridNarrow .measures { gap: var(--ntg-size-space-s3-xs); }
-.measureRow { position: relative; height: var(--ntg-size-space-s3-sm); }
-.measure { position: absolute; top: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: var(--ntg-size-space-s1-lg); }
-.measureValue { color: var(--ntg-color-text-system-error); white-space: nowrap; }
+.gridNarrow .measures { gap: var(--otpds-size-space-s3-xs); }
+.measureRow { position: relative; height: var(--otpds-size-space-s3-sm); }
+.measure { position: absolute; top: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: var(--otpds-size-space-s1-lg); }
+.measureValue { color: var(--otpds-color-text-system-error); white-space: nowrap; }
 .measureLine {
   position: relative;
   align-self: stretch;
-  height: var(--ntg-size-space-s2-sm);
+  height: var(--otpds-size-space-s2-sm);
   /* เส้นนอนกลางกับขีดตั้งสองปลาย */
   background:
-    linear-gradient(var(--ntg-color-border-system-error-solid), var(--ntg-color-border-system-error-solid)) center / 100% var(--ntg-divider-thickness) no-repeat,
-    linear-gradient(var(--ntg-color-border-system-error-solid), var(--ntg-color-border-system-error-solid)) left / var(--ntg-divider-thickness) 100% no-repeat,
-    linear-gradient(var(--ntg-color-border-system-error-solid), var(--ntg-color-border-system-error-solid)) right / var(--ntg-divider-thickness) 100% no-repeat;
+    linear-gradient(var(--otpds-color-border-system-error-solid), var(--otpds-color-border-system-error-solid)) center / 100% var(--otpds-divider-thickness) no-repeat,
+    linear-gradient(var(--otpds-color-border-system-error-solid), var(--otpds-color-border-system-error-solid)) left / var(--otpds-divider-thickness) 100% no-repeat,
+    linear-gradient(var(--otpds-color-border-system-error-solid), var(--otpds-color-border-system-error-solid)) right / var(--otpds-divider-thickness) 100% no-repeat;
 }
 
 /* ภาพเอฟเฟค (05 Effect) กล่องขนาดเท่าไฟล์ออกแบบ 200x120 ยืมสเกลระยะ เพราะยังไม่มี token ขนาดของเอกสาร
@@ -278,77 +278,77 @@
    ภาพเบลอวางบนลายทางสีแบรนด์ เพื่อให้เห็นว่าพื้นหลังถูกเบลอ บนพื้นเรียบจะมองไม่เห็นผล
    ลายทางกว้างเท่ากล่องอื่น กล่องเบลอเว้นขอบไว้ ให้เห็นลายคมรอบกล่องเทียบกับลายที่ถูกเบลอ */
 /* ชิ้นตัวอย่างห่างกัน 48 แถวที่ตัดบรรทัดห่าง 40 ตามไฟล์ออกแบบ */
-.effectRow { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--ntg-size-space-s3-sm) var(--ntg-size-space-s3-md); }
+.effectRow { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--otpds-size-space-s3-sm) var(--otpds-size-space-s3-md); }
 /* ชุด variant ในไฟล์ออกแบบอยู่ในแผงพื้นรอง ระยะใน 24 กล่องห่าง 24 มุมโค้งในไฟล์ออกแบบ 16 ไม่ได้ผูกตัวแปร ใช้ info-card ตามข้อตกลงกล่องที่ไม่ใช่ component */
 .effectPanel {
   align-self: flex-start;
-  gap: var(--ntg-size-space-s2-lg);
-  padding: var(--ntg-size-space-s2-lg);
-  border-radius: var(--ntg-info-card-radius-top-left) var(--ntg-info-card-radius-top-right) var(--ntg-info-card-radius-bottom-right) var(--ntg-info-card-radius-bottom-left);
-  background: var(--ntg-color-background-general-secondary);
+  gap: var(--otpds-size-space-s2-lg);
+  padding: var(--otpds-size-space-s2-lg);
+  border-radius: var(--otpds-info-card-radius-top-left) var(--otpds-info-card-radius-top-right) var(--otpds-info-card-radius-bottom-right) var(--otpds-info-card-radius-bottom-left);
+  background: var(--otpds-color-background-general-secondary);
 }
 /* ชิ้นตัวอย่างกว้าง 200 กล่อง 200x120 ชิ้นที่มีคำอธิบายกว้าง 300 (96 x 3 + 12) ระหว่างส่วนห่าง 16 ยืมสเกลระยะ */
-.effectItem { display: flex; flex-direction: column; gap: var(--ntg-size-space-s2-sm); width: calc(var(--ntg-size-space-s4-lg) + var(--ntg-size-space-s4-xl)); }
-.effectItemLabeled { width: calc(var(--ntg-size-space-s4-lg) * 3 + var(--ntg-size-space-s2-xs)); }
-.effectInfo { display: flex; flex-direction: column; gap: var(--ntg-size-space-s1-sm); padding-inline: var(--ntg-size-space-s1-lg); overflow-wrap: anywhere; }
+.effectItem { display: flex; flex-direction: column; gap: var(--otpds-size-space-s2-sm); width: calc(var(--otpds-size-space-s4-lg) + var(--otpds-size-space-s4-xl)); }
+.effectItemLabeled { width: calc(var(--otpds-size-space-s4-lg) * 3 + var(--otpds-size-space-s2-xs)); }
+.effectInfo { display: flex; flex-direction: column; gap: var(--otpds-size-space-s1-sm); padding-inline: var(--otpds-size-space-s1-lg); overflow-wrap: anywhere; }
 .effectBox {
   box-sizing: border-box;
-  width: calc(var(--ntg-size-space-s4-lg) + var(--ntg-size-space-s4-xl));
-  height: var(--ntg-size-space-s5-sm);
-  border-radius: var(--ntg-info-card-radius-top-left) var(--ntg-info-card-radius-top-right) var(--ntg-info-card-radius-bottom-right) var(--ntg-info-card-radius-bottom-left);
-  background: var(--ntg-color-background-general-primary);
+  width: calc(var(--otpds-size-space-s4-lg) + var(--otpds-size-space-s4-xl));
+  height: var(--otpds-size-space-s5-sm);
+  border-radius: var(--otpds-info-card-radius-top-left) var(--otpds-info-card-radius-top-right) var(--otpds-info-card-radius-bottom-right) var(--otpds-info-card-radius-bottom-left);
+  background: var(--otpds-color-background-general-primary);
 }
 .effectBackdrop {
   box-sizing: border-box;
-  width: calc(var(--ntg-size-space-s4-lg) + var(--ntg-size-space-s4-xl));
-  height: var(--ntg-size-space-s5-sm);
-  padding: var(--ntg-size-space-s2-sm);
-  border-radius: var(--ntg-info-card-radius-top-left) var(--ntg-info-card-radius-top-right) var(--ntg-info-card-radius-bottom-right) var(--ntg-info-card-radius-bottom-left);
+  width: calc(var(--otpds-size-space-s4-lg) + var(--otpds-size-space-s4-xl));
+  height: var(--otpds-size-space-s5-sm);
+  padding: var(--otpds-size-space-s2-sm);
+  border-radius: var(--otpds-info-card-radius-top-left) var(--otpds-info-card-radius-top-right) var(--otpds-info-card-radius-bottom-right) var(--otpds-info-card-radius-bottom-left);
   overflow: hidden;
-  background: repeating-linear-gradient(45deg, var(--ntg-color-background-brand-solid) 0 var(--ntg-size-space-s1-lg), var(--ntg-color-background-general-primary) 0 var(--ntg-size-space-s2-sm));
+  background: repeating-linear-gradient(45deg, var(--otpds-color-background-brand-solid) 0 var(--otpds-size-space-s1-lg), var(--otpds-color-background-general-primary) 0 var(--otpds-size-space-s2-sm));
 }
-.effectBlur { width: 100%; height: 100%; background: var(--ntg-color-background-alpha-white-30); }
+.effectBlur { width: 100%; height: 100%; background: var(--otpds-color-background-alpha-white-30); }
 
 /* กล่องมุมโค้ง (06 Shape) ขนาดเท่าไฟล์ออกแบบ 240x120 ยืมสเกลระยะ เพราะยังไม่มี token ขนาดของเอกสาร
    ชิ้นห่างกัน 20 แถวเดียวไม่ตัดบรรทัด (ทุกชุดมีไม่เกิน 5 ชิ้น) กว้างสูงสุด 240 และย่อได้ เพื่อให้อยู่แถวเดียวแม้แถบเลื่อนกินที่ เงา shadows/center/sm ตามไฟล์ออกแบบ */
-.radiusRow { display: flex; gap: var(--ntg-size-space-s2-md); }
-.radiusItem { display: flex; flex: 0 1 calc(var(--ntg-size-space-s5-sm) * 2); flex-direction: column; gap: var(--ntg-size-space-s1-lg); min-width: 0; }
+.radiusRow { display: flex; gap: var(--otpds-size-space-s2-md); }
+.radiusItem { display: flex; flex: 0 1 calc(var(--otpds-size-space-s5-sm) * 2); flex-direction: column; gap: var(--otpds-size-space-s1-lg); min-width: 0; }
 .radiusBox {
   box-sizing: border-box;
   width: 100%;
-  height: var(--ntg-size-space-s5-sm);
-  border: var(--ntg-divider-thickness) solid var(--ntg-color-border-general-primary);
-  background: var(--ntg-color-background-general-primary);
-  box-shadow: var(--ntg-shadows-center-sm);
+  height: var(--otpds-size-space-s5-sm);
+  border: var(--otpds-divider-thickness) solid var(--otpds-color-border-general-primary);
+  background: var(--otpds-color-background-general-primary);
+  box-shadow: var(--otpds-shadows-center-sm);
 }
-.warn { color: var(--ntg-color-text-system-error); }
+.warn { color: var(--otpds-color-text-system-error); }
 
 /* ภาพหลักการกล่องซ้อน ระยะขอบ 8 ตามสูตรของหน้า ความสูงกล่องในใกล้เคียง 180 ในไฟล์ออกแบบ */
-.nestedOuter { box-sizing: border-box; width: 100%; padding: var(--ntg-size-space-s1-lg); }
-.nestedInner { height: calc(var(--ntg-size-space-s5-xl) + var(--ntg-size-space-s3-sm)); }
+.nestedOuter { box-sizing: border-box; width: 100%; padding: var(--otpds-size-space-s1-lg); }
+.nestedInner { height: calc(var(--otpds-size-space-s5-xl) + var(--otpds-size-space-s3-sm)); }
 
-.spaceList { display: flex; flex-direction: column; gap: var(--ntg-size-space-s1-lg); }
-.spaceRow { display: flex; align-items: center; gap: var(--ntg-size-space-s2-sm); }
-.spaceName { width: calc(var(--ntg-size-space-s5-xs) * 2); color: var(--ntg-color-text-general-label); }
-.spaceValue { min-width: var(--ntg-size-space-s4-xs); color: var(--ntg-color-text-general-text); }
-.spaceTrack { display: block; width: var(--ntg-size-space-s5-xl); height: var(--ntg-size-space-s2-lg); }
+.spaceList { display: flex; flex-direction: column; gap: var(--otpds-size-space-s1-lg); }
+.spaceRow { display: flex; align-items: center; gap: var(--otpds-size-space-s2-sm); }
+.spaceName { width: calc(var(--otpds-size-space-s5-xs) * 2); color: var(--otpds-color-text-general-label); }
+.spaceValue { min-width: var(--otpds-size-space-s4-xs); color: var(--otpds-color-text-general-text); }
+.spaceTrack { display: block; width: var(--otpds-size-space-s5-xl); height: var(--otpds-size-space-s2-lg); }
 .spaceBar { display: block; height: 100%; }
 
-.logoGrid { display: flex; flex-wrap: wrap; gap: var(--ntg-size-space-s2-lg); }
-.logoItem { display: flex; flex-direction: column; align-items: flex-start; gap: var(--ntg-size-space-s1-lg); }
-.logoCell { display: flex; flex-direction: column; align-items: center; gap: var(--ntg-size-space-s1-lg); text-align: center; }
-.logoBox { display: flex; align-items: center; justify-content: center; height: var(--ntg-size-space-s3-xl); border-radius: var(--ntg-info-card-radius-top-left); background: var(--ntg-color-background-general-secondary); }
-.logoLabel { color: var(--ntg-color-text-general-supporting-text); overflow-wrap: anywhere; white-space: pre-wrap; }
+.logoGrid { display: flex; flex-wrap: wrap; gap: var(--otpds-size-space-s2-lg); }
+.logoItem { display: flex; flex-direction: column; align-items: flex-start; gap: var(--otpds-size-space-s1-lg); }
+.logoCell { display: flex; flex-direction: column; align-items: center; gap: var(--otpds-size-space-s1-lg); text-align: center; }
+.logoBox { display: flex; align-items: center; justify-content: center; height: var(--otpds-size-space-s3-xl); border-radius: var(--otpds-info-card-radius-top-left); background: var(--otpds-color-background-general-secondary); }
+.logoLabel { color: var(--otpds-color-text-general-supporting-text); overflow-wrap: anywhere; white-space: pre-wrap; }
 .logoStretchBox { display: block; }
 .logoStretched { display: block; transform-origin: left center; }
 
 /* ตัวอย่าง component (ชั้น Molecules) วาดด้วย component จริง ชุด variant วางแต่ละตัวตามตำแหน่งในไฟล์ออกแบบ
    ความกว้างสูงของกรอบชุดและตำแหน่งมาจากไฟล์ออกแบบ (ผู้ใช้อนุมัติ 2026-11-04) เพราะเป็นการจัดวางของแบบ ไม่ใช่ค่าระยะของระบบ */
-.sampleRow { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--ntg-size-space-s2-lg); }
-.sampleItem { display: flex; flex-direction: column; align-items: flex-start; gap: var(--ntg-size-space-s1-lg); }
+.sampleRow { display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--otpds-size-space-s2-lg); }
+.sampleItem { display: flex; flex-direction: column; align-items: flex-start; gap: var(--otpds-size-space-s1-lg); }
 .variantSet { position: relative; flex: none; }
 .variantItem { position: absolute; display: flex; }
-.sampleColumn { display: flex; flex-direction: column; align-items: flex-start; gap: var(--ntg-size-space-s2-lg); }
-.sampleGroup { display: flex; flex-wrap: wrap; align-items: center; gap: var(--ntg-size-space-s1-lg); }
+.sampleColumn { display: flex; flex-direction: column; align-items: flex-start; gap: var(--otpds-size-space-s2-lg); }
+.sampleGroup { display: flex; flex-wrap: wrap; align-items: center; gap: var(--otpds-size-space-s1-lg); }
 /* กรอบของตัวอย่างหนึ่งชิ้นกว้างเท่าชิ้นงานในไฟล์ออกแบบ ช่องกรอกที่ยืดเต็มกรอบจึงกว้างเท่าแบบ ส่วนปุ่มและอวาตาร์ยังกว้างตามตัวเอง */
 .sampleBox { display: flex; max-width: 100%; }

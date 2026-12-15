@@ -41,12 +41,12 @@ sources_of_truth:
 7. อย่าใช้กับช่วงวันที่ ขนาดตัวอักษรที่มีไม่กี่ระดับ หรือความคืบหน้า เหตุผลเต็มอยู่ในเอกสาร `Slider Usage` บนหน้า 17
 
 ### สำหรับ Developer
-1. ครอบด้วยแถวที่กดได้เสมอ ใช้ `--ntg-slider-row-height-{ขนาด}` เป็นความสูงของแถว ไม่ใช่ความสูงของปุ่มจับ
-2. บนอุปกรณ์สัมผัสยกความสูงแถวเป็น `--ntg-slider-row-height-touch-{ขนาด}` ได้ 48 ทุกขนาดยกเว้น `xl` ที่สูง 56 อยู่แล้ว
+1. ครอบด้วยแถวที่กดได้เสมอ ใช้ `--otpds-slider-row-height-{ขนาด}` เป็นความสูงของแถว ไม่ใช่ความสูงของปุ่มจับ
+2. บนอุปกรณ์สัมผัสยกความสูงแถวเป็น `--otpds-slider-row-height-touch-{ขนาด}` ได้ 48 ทุกขนาดยกเว้น `xl` ที่สูง 56 อยู่แล้ว
 3. ประกาศปุ่มจับแต่ละอันด้วย `role="slider"` พร้อม `aria-valuemin` `aria-valuemax` `aria-valuenow` แบบช่วงประกาศสองอัน แต่ละอันเป็นจุดโฟกัสของตัวเอง
 4. แป้นพิมพ์ตามมาตรฐาน WAI-ARIA คือ ลูกศรเลื่อนทีละก้าวเล็ก Page Up และ Page Down เลื่อนทีละก้าวใหญ่ Home และ End ไปสุดปลายทั้งสองข้าง
 5. **ปุ่มจับสองอันห้ามเลื่อนข้ามกัน** ขอบเขตของแต่ละอันคือปุ่มจับอีกอัน
-6. มุมโค้งใช้ `--ntg-slider-radius-full` เท่านั้น ทั้งรางและปุ่มจับ ห้ามคำนวณครึ่งหนึ่งของขนาดเอง
+6. มุมโค้งใช้ `--otpds-slider-radius-full` เท่านั้น ทั้งรางและปุ่มจับ ห้ามคำนวณครึ่งหนึ่งของขนาดเอง
 7. **ความยาวยืดเต็มกรอบแม่** ไม่มี token ความยาวโดยตั้งใจ ห้ามตรึงความกว้าง
 8. **สถานะกดเปลี่ยนแค่สี** ห้ามขยายหรือหดปุ่มจับ ให้ตรงกับที่ตัดสินไว้กับสวิตช์
 
@@ -109,18 +109,18 @@ sources_of_truth:
 
 ### 4.4 ตัวแปรและ token
 
-ตัวแปรในไฟล์ออกแบบ **36 ตัว** อยู่ใน collection `component` ขึ้นต้นด้วย `slider` และ token ฝั่งโค้ด **36 ตัว** ขึ้นต้นด้วย `--ntg-slider`
+ตัวแปรในไฟล์ออกแบบ **36 ตัว** อยู่ใน collection `component` ขึ้นต้นด้วย `slider` และ token ฝั่งโค้ด **36 ตัว** ขึ้นต้นด้วย `--otpds-slider`
 
 | ชื่อใน Figma | ชื่อในโค้ด | จำนวน |
 |---|---|---:|
-| `slider/handle/{ขนาด}` | `--ntg-slider-handle-{ขนาด}` | 5 |
-| `slider/track/{ขนาด}` | `--ntg-slider-track-{ขนาด}` | 5 |
-| `slider/inset/{ขนาด}` | `--ntg-slider-inset-{ขนาด}` | 5 |
-| `slider/overhang/{ขนาด}` | `--ntg-slider-overhang-{ขนาด}` | 5 |
-| `slider/row/height/{ขนาด}` | `--ntg-slider-row-height-{ขนาด}` | 5 |
-| `slider/row/height-touch/{ขนาด}` | `--ntg-slider-row-height-touch-{ขนาด}` | 5 |
-| `slider/row/handle-target/{ขนาด}` | `--ntg-slider-row-handle-target-{ขนาด}` | 5 |
-| `slider/radius/full` | `--ntg-slider-radius-full` | 1 |
+| `slider/handle/{ขนาด}` | `--otpds-slider-handle-{ขนาด}` | 5 |
+| `slider/track/{ขนาด}` | `--otpds-slider-track-{ขนาด}` | 5 |
+| `slider/inset/{ขนาด}` | `--otpds-slider-inset-{ขนาด}` | 5 |
+| `slider/overhang/{ขนาด}` | `--otpds-slider-overhang-{ขนาด}` | 5 |
+| `slider/row/height/{ขนาด}` | `--otpds-slider-row-height-{ขนาด}` | 5 |
+| `slider/row/height-touch/{ขนาด}` | `--otpds-slider-row-height-touch-{ขนาด}` | 5 |
+| `slider/row/handle-target/{ขนาด}` | `--otpds-slider-row-handle-target-{ขนาด}` | 5 |
+| `slider/radius/full` | `--otpds-slider-radius-full` | 1 |
 
 ### 4.5 โครงชั้นในของชุด
 

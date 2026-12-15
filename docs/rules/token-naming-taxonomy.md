@@ -42,7 +42,7 @@ ntg . category . property . role . prominence . state
 
 ### 1.3 กฎพื้นฐานการเขียนชื่อ
 - **ตัวเล็กทั้งหมด** + คั่นด้วย `-` (kebab-case) · ตรง naming convention layer ใน CLAUDE.md
-- prefix CSS variable = `--ntg-` (namespace), path คั่นด้วย `-` → `color.text.primary.default` = `--ntg-color-text-primary-default`
+- prefix CSS variable = `--otpds-` (namespace), path คั่นด้วย `-` → `color.text.primary.default` = `--otpds-color-text-primary-default`
 - **mode (light/dark) ไม่อยู่ในชื่อ token** → จัดการที่ชั้น build/selector (ดู §2.3 + workstream #4)
 
 ---
@@ -75,7 +75,7 @@ default · hover · active · disabled · selected
 - semantic token ตัวเดียว (เช่น `color.text.primary.default`) มี **2 ค่า** ใน `semantics-light-mode.json` และ `semantics-dark-mode.json` · **ชื่อ path เดียวกันเป๊ะ**
 - mode **ไม่เข้าไปในชื่อ** → build ต้องแยกออกเป็น selector (`:root` = light, `:root[data-theme="dark"]` = dark)
 - **โยงกับ workstream #4** (แก้ collision 2042) · ตราบใดที่ build ยังไม่แยก mode ชื่อซ้ำจะชนกัน อ้างอิง Material 3 / NYT / Carbon: *"สลับธีมโดยไม่แตะชื่อ role"*
-- ผล: consumer อ้าง `--ntg-color-text-primary-default` ตัวเดียว ค่าเปลี่ยนตาม scope
+- ผล: consumer อ้าง `--otpds-color-text-primary-default` ตัวเดียว ค่าเปลี่ยนตาม scope
 
 ### 2.4 กฎลำดับ modifier (lock)
 เรียงเสมอ: **`role → concept → prominence/variant → state`**
@@ -93,7 +93,7 @@ solid-error-hover   ❌   (variant สลับ concept · ผิด)
 
 ### 3.1 Color
 ```
-ntg.color.<property>.<role>.<prominence?>.<state?>
+otpds.color.<property>.<role>.<prominence?>.<state?>
 ```
 | Property | levels ที่ใช้ | template | ตัวอย่างจริง |
 |---|---|---|---|
@@ -105,16 +105,16 @@ ntg.color.<property>.<role>.<prominence?>.<state?>
 | base ramp | property(family).step | `color.<family>.<step>` | `color.brand.500` `color.gray-dark-50` `color.alpha.brand.30` |
 
 ### 3.2 Typography
-มี 2 หน้า: **variable atoms** (primitive) และ **preset classes** (Figma Styles → `.ntg-typography-*`)
+มี 2 หน้า: **variable atoms** (primitive) และ **preset classes** (Figma Styles → `.otpds-typography-*`)
 
 ```
-atom  : ntg.typography.<property>.<scale>
-preset: ntg.typography.<role>.<scale>[-<weight>]
+atom  : otpds.typography.<property>.<scale>
+preset: otpds.typography.<role>.<scale>[-<weight>]
 ```
 | แบบ | template | ตัวอย่างจริง |
 |---|---|---|
 | atom (font-size/line-height/…) | `typography.font-size.<scale>` | `typography.font-size.h1` `typography.line-height.text-md` `typography.font-weight.bold` |
-| preset class | `.ntg-typography.<role>.<scale>-<weight>` | `.ntg-typography-heading-h1-bold` `.ntg-typography-text-sm-regular` `.ntg-typography-article-lg-bold` |
+| preset class | `.otpds-typography.<role>.<scale>-<weight>` | `.otpds-typography-heading-h1-bold` `.otpds-typography-text-sm-regular` `.otpds-typography-article-lg-bold` |
 | role ที่อนุญาต (preset) | | `heading` `text` `article` (+ presets ใหม่จาก workstream #1: `label`, `byline`, `timestamp`, `caption`, `overline`, `pullquote`, `quote`, `lead`) |
 | weight | | `bold` (600) `regular` (400) |
 
@@ -206,11 +206,11 @@ nation.effect.<property>.<scale>
 
 **map ตัวอย่างจริงเข้า level:**
 ```
---ntg-color-text-primary-on-brand
+--otpds-color-text-primary-on-brand
   nation | color    | text     | primary | (prominence:-) | on-brand
   ns     | category | property | role    |                | pairing(state)
 
---ntg-color-background-system-error-solid-hover
+--otpds-color-background-system-error-solid-hover
   nation | color | background | system | error   | solid    | hover
          |       | property   | role   | concept | variant  | state
 ```
@@ -237,9 +237,9 @@ nation.effect.<property>.<scale>
 
 | token (ปัจจุบัน) | บรรทัด | ปัญหา | ควรเป็น |
 |---|---|---|---|
-| `--ntg-color-utility-brand-brand700alt` | 840 | hyphen หลุด (`700alt`) ไม่ตรงพี่น้อง `brand-600-alt` | `--ntg-color-utility-brand-brand-700-alt` |
-| `--ntg-color-utility-ams-ams-700alt` | 956 | hyphen หลุดก่อน `alt` (`700alt`) | `--ntg-color-utility-ams-ams-700-alt` |
-| `--ntg-color-icon-system-success-primar-alt-hover` | 1237 | typo `primar` (ตกตัว `y`) | `--ntg-color-icon-system-success-primary-alt-hover` |
+| `--otpds-color-utility-brand-brand700alt` | 840 | hyphen หลุด (`700alt`) ไม่ตรงพี่น้อง `brand-600-alt` | `--otpds-color-utility-brand-brand-700-alt` |
+| `--otpds-color-utility-ams-ams-700alt` | 956 | hyphen หลุดก่อน `alt` (`700alt`) | `--otpds-color-utility-ams-ams-700-alt` |
+| `--otpds-color-icon-system-success-primar-alt-hover` | 1237 | typo `primar` (ตกตัว `y`) | `--otpds-color-icon-system-success-primary-alt-hover` |
 
 > ทั้ง 3 ตัวมาจากชื่อ variable ใน Figma → แก้ต้องแก้ที่ Figma variables + rebuild (follow-up แยก ตามกฎ ask-first)
 
@@ -247,9 +247,9 @@ nation.effect.<property>.<scale>
 
 | token | บรรทัด | ทำไมยกเว้น |
 |---|---|---|
-| `--ntg-device-{จอ}-device-width` | config/responsive token แยกต่อจอ (desktop 1440 tablet 768 mobile 375) |
-| `--ntg-device-{จอ}-scale` | ตัวคูณขนาดต่อจอ (desktop 1 tablet 1 mobile 1.25) |
-| `--ntg-device-{จอ}-root-font-size` | ขนาดตัวอักษรฐานต่อจอ |
+| `--otpds-device-{จอ}-device-width` | config/responsive token แยกต่อจอ (desktop 1440 tablet 768 mobile 375) |
+| `--otpds-device-{จอ}-scale` | ตัวคูณขนาดต่อจอ (desktop 1 tablet 1 mobile 1.25) |
+| `--otpds-device-{จอ}-root-font-size` | ขนาดตัวอักษรฐานต่อจอ |
 
 > ยกเว้นได้เพราะเป็น **build/responsive config** ไม่ใช่ design value ที่ผูก UI ให้คงชื่อ flat ระดับ `nation.<property>` (มาจาก `*-responsive.json`)
 

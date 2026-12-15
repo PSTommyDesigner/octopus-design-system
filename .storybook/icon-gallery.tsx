@@ -48,8 +48,8 @@ export const IconGallery = ({ groups, renderIcon, placeholder = 'ค้นหา
   }
 
   return (
-    <div className="ntg-icon-gallery">
-      <div className="ntg-icon-gallery-toolbar">
+    <div className="otpds-icon-gallery">
+      <div className="otpds-icon-gallery-toolbar">
         <TextField
           aria-label="ค้นหาไอคอน"
           placeholder={placeholder}
@@ -57,27 +57,27 @@ export const IconGallery = ({ groups, renderIcon, placeholder = 'ค้นหา
           value={query}
           onChange={(e) => setQuery(e.target.value)}
         />
-        <span className="ntg-icon-gallery-count" aria-live="polite">
+        <span className="otpds-icon-gallery-count" aria-live="polite">
           {copied
             ? failed ? `คัดลอกไม่ได้ พิมพ์ชื่อเอง: ${copied}` : `คัดลอกแล้ว: ${copied}`
             : `${shown} จาก ${total} ตัว`}
         </span>
       </div>
-      {filtered.length === 0 && <p className="ntg-icon-gallery-empty">ไม่พบไอคอนที่ชื่อมี &quot;{query}&quot;</p>}
+      {filtered.length === 0 && <p className="otpds-icon-gallery-empty">ไม่พบไอคอนที่ชื่อมี &quot;{query}&quot;</p>}
       {filtered.map(([group, names]) => (
-        <section key={group} className="ntg-icon-gallery-group">
-          <h3 className="ntg-icon-gallery-heading">{group} <span className="ntg-icon-gallery-count">{names.length}</span></h3>
-          <div className="ntg-icon-gallery-grid">
+        <section key={group} className="otpds-icon-gallery-group">
+          <h3 className="otpds-icon-gallery-heading">{group} <span className="otpds-icon-gallery-count">{names.length}</span></h3>
+          <div className="otpds-icon-gallery-grid">
             {names.map((name) => (
               <button
                 key={name}
                 type="button"
-                className={`ntg-icon-gallery-item${copied === name ? ' is-copied' : ''}`}
+                className={`otpds-icon-gallery-item${copied === name ? ' is-copied' : ''}`}
                 title={`คัดลอกชื่อ ${name}`}
                 onClick={() => copy(name)}
               >
-                <span className="ntg-icon-gallery-glyph">{renderIcon(name)}</span>
-                <span className="ntg-icon-gallery-name">{name}</span>
+                <span className="otpds-icon-gallery-glyph">{renderIcon(name)}</span>
+                <span className="otpds-icon-gallery-name">{name}</span>
               </button>
             ))}
           </div>

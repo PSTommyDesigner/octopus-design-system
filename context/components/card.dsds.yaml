@@ -79,7 +79,7 @@ sections:
       - level: must-not
         statement: >-
           Change card spacing, image size, radius or colors with className or style. Spacing comes from the shared
-          --ntg-size-space-* scale and image sizes from --ntg-card-image-*, set per variant and size.
+          --otpds-size-space-* scale and image sizes from --otpds-card-image-*, set per variant and size.
         checkedBy: manual
 
   - kind: guidelines
@@ -147,54 +147,54 @@ sections:
     items:
       - term: Root
         definition: >-
-          An a element when href is set, so the whole card is one link with the focus ring --ntg-focused-ring-brand,
+          An a element when href is set, so the whole card is one link with the focus ring --otpds-focused-ring-brand,
           or an article otherwise. target _blank adds rel noopener noreferrer. The gap between image and text is, for
-          vertical, --ntg-size-space-s1-lg at xs and sm, s1-xl at md, s2-xs at lg and s2-sm at xl, and for horizontal,
-          --ntg-size-space-s2-sm at xs and sm and s2-lg at md, lg and xl. Vertical and horizontal cards have no box,
+          vertical, --otpds-size-space-s1-lg at xs and sm, s1-xl at md, s2-xs at lg and s2-sm at xl, and for horizontal,
+          --otpds-size-space-s2-sm at xs and sm and s2-lg at md, lg and xl. Vertical and horizontal cards have no box,
           fill or shadow.
       - term: Image
         definition: >-
-          Figma Image frame. Width --ntg-card-image-width-<size> and height --ntg-card-image-height-<size>
+          Figma Image frame. Width --otpds-card-image-width-<size> and height --otpds-card-image-height-<size>
           (184 by 104, 288 by 162, 392 by 220, 496 by 278, 600 by 336, about 16:9). The image covers the frame and loads
           lazily. Without src the frame shows MockupMedia kind image, sized by the short side of the frame (sm at xs, md at sm,
           lg at md, xl at lg and xl, sm in variant list), the same as the Figma image slot since 2026-11-12. In variant list the
-          image is square, --ntg-card-list-image (112) on both sides. In Figma the 16:9 frame is still an instance from an
+          image is square, --otpds-card-list-image (112) on both sides. In Figma the 16:9 frame is still an instance from an
           outside library.
       - term: Tag on image
         definition: >-
-          The tag slot, at the top left of the image with a margin of --ntg-size-space-s1-sm at xs, s1-md at sm,
+          The tag slot, at the top left of the image with a margin of --otpds-size-space-s1-sm at xs, s1-md at sm,
           s1-lg at md, s1-xl at lg and s2-xs at xl (in Figma an absolute position, which can't bind a variable).
-          In Figma it is pill-badge, hierarchy tertiary, from page 22 Badge, filled --ntg-color-background-general-primary
-          with border --ntg-color-border-brand-primary. Figma property Tag on image on horizontal-news-card.
+          In Figma it is pill-badge, hierarchy tertiary, from page 22 Badge, filled --otpds-color-background-general-primary
+          with border --otpds-color-border-brand-primary. Figma property Tag on image on horizontal-news-card.
       - term: Overlay
         definition: >-
           The overlay slot, centered on the image and hidden from screen readers. In variant list its fill is
-          --ntg-color-background-alpha-black-50 and its color --ntg-color-text-general-const-white. Figma axis Play
+          --otpds-color-background-alpha-black-50 and its color --otpds-color-text-general-const-white. Figma axis Play
           on video-list-card.
       - term: Category
         definition: >-
           The category prop, above the title. Figma layer Subheading (property Supheading on vertical-news-card,
           Subheading on horizontal-news-card). Text style label/sm at xs, sm and md, label/md at lg, title/md at xl.
-          Color --ntg-color-text-brand-primary.
+          Color --otpds-color-text-brand-primary.
       - term: Title
         definition: >-
           The title prop, the only required one. Figma layer Heading. Text style title/xs, title/sm, title/md,
-          title/lg or title/xl by size. Color --ntg-color-text-general-heading. In variant list Figma uses title/sm.
+          title/lg or title/xl by size. Color --otpds-color-text-general-heading. In variant list Figma uses title/sm.
       - term: Lead
         definition: >-
           The lead prop. Figma layer Supporting text. Text style body/sm at sm and md, body/md at lg, body/xl at xl,
-          and none at xs. Color --ntg-color-text-general-text. In variant list it is the date row, body/sm in Figma.
+          and none at xs. Color --otpds-color-text-general-text. In variant list it is the date row, body/sm in Figma.
       - term: Meta
         definition: >-
           The meta prop, the last row, for a time, an author or the video list card's link button. Its parts sit in a row
-          with gap --ntg-size-space-s1-lg. It uses the lead text style, and in variant list the color
-          --ntg-color-text-general-text. Figma property More Button on video-list-card, off by default.
+          with gap --otpds-size-space-s1-lg. It uses the lead text style, and in variant list the color
+          --otpds-color-text-general-text. Figma property More Button on video-list-card, off by default.
       - term: List box
         definition: >-
-          Variant list only. Fill --ntg-color-background-general-primary, a 1 pixel border --ntg-color-border-general-tertiary
-          drawn inset, shadow --ntg-shadows-center-xs, corner radius --ntg-card-radius-<corner> (4). The text box has padding
-          --ntg-size-space-s1-lg and gap --ntg-size-space-s1-sm. Only a list card with href reacts to hover, with fill
-          --ntg-color-background-general-primary-hover and border --ntg-color-border-general-tertiary-hover. Figma axis State
+          Variant list only. Fill --otpds-color-background-general-primary, a 1 pixel border --otpds-color-border-general-tertiary
+          drawn inset, shadow --otpds-shadows-center-xs, corner radius --otpds-card-radius-<corner> (4). The text box has padding
+          --otpds-size-space-s1-lg and gap --otpds-size-space-s1-sm. Only a list card with href reacts to hover, with fill
+          --otpds-color-background-general-primary-hover and border --otpds-color-border-general-tertiary-hover. Figma axis State
           (Default, Hover). Vertical and horizontal cards have no state axis in Figma.
       # NEEDS CLARIFICATION: Figma sets title/sm on the news-list-card and video-list-card heading and body/sm on the date, but the generated Card.module.css never defines --card-list-title-font-* or --card-list-meta-font-*, so in code the title, lead and meta of a list card take the parent's font. Should the CSS generator emit them?
       # NEEDS CLARIFICATION: Figma vertical-news-card and horizontal-news-card have no time or author row, yet Card renders meta on them in the lead text style (the Storybook default passes meta 5 นาทีที่แล้ว) and docs/27 section 4.4 says the time uses body/sm. Which text style should meta use on news cards, and at size xs where lead has none?

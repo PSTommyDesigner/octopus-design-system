@@ -340,16 +340,16 @@
         {
           "type": "p",
           "text": "ค่าทุกตัวสร้างจากสูตรในไฟล์ tokens/scale/card.mjs ไฟล์เดียว ไม่มีค่าไหนพิมพ์มือ มุมโค้งเลือกหนึ่งขั้นจากสเกลกลาง ส่วนขนาดรูปเป็นลำดับเลขคณิตที่วัดจากไฟล์ออกแบบจริง",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11392:2083",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ช่องไฟในการ์ดไม่อยู่ในตารางนี้ เพราะไม่ได้ทำเป็นตัวแปรของการ์ด ให้ผูกกับสเกลระยะห่างกลาง size/space/* แทน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11392:2083",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -384,91 +384,91 @@
           "rows": [
             [
               "card/radius/top-left",
-              "--ntg-card-radius-top-left",
+              "--otpds-card-radius-top-left",
               "4px",
               "มุมโค้งบนซ้ายของการ์ดทุกใบ เลือกหนึ่งขั้นจากสเกลกลาง"
             ],
             [
               "card/radius/top-right",
-              "--ntg-card-radius-top-right",
+              "--otpds-card-radius-top-right",
               "4px",
               "มุมโค้งบนขวา แยกสี่มุมเพราะ Figma ผูกตัวแปรทีละมุม"
             ],
             [
               "card/radius/bottom-right",
-              "--ntg-card-radius-bottom-right",
+              "--otpds-card-radius-bottom-right",
               "4px",
               "มุมโค้งล่างขวา"
             ],
             [
               "card/radius/bottom-left",
-              "--ntg-card-radius-bottom-left",
+              "--otpds-card-radius-bottom-left",
               "4px",
               "มุมโค้งล่างซ้าย"
             ],
             [
               "card/radius/full",
-              "--ntg-card-radius-full",
+              "--otpds-card-radius-full",
               "9999px",
               "มุมโค้งเต็มสำหรับป้ายและตัวนับเวลาที่อยู่ในการ์ด"
             ],
             [
               "card/image-width/xs",
-              "--ntg-card-image-width-xs",
+              "--otpds-card-image-width-xs",
               "184px",
               "ความกว้างรูปขนาด xs ค่าตั้งต้นของสูตร"
             ],
             [
               "card/image-width/sm",
-              "--ntg-card-image-width-sm",
+              "--otpds-card-image-width-sm",
               "288px",
               "ความกว้างรูปขนาด sm"
             ],
             [
               "card/image-width/md",
-              "--ntg-card-image-width-md",
+              "--otpds-card-image-width-md",
               "392px",
               "ความกว้างรูปขนาด md ขนาดที่ใช้บ่อยที่สุด"
             ],
             [
               "card/image-width/lg",
-              "--ntg-card-image-width-lg",
+              "--otpds-card-image-width-lg",
               "496px",
               "ความกว้างรูปขนาด lg"
             ],
             [
               "card/image-width/xl",
-              "--ntg-card-image-width-xl",
+              "--otpds-card-image-width-xl",
               "600px",
               "ความกว้างรูปขนาด xl ขั้นใหญ่สุดหลังตัด 2xl และ 3xl ออก"
             ],
             [
               "card/image-height/xs",
-              "--ntg-card-image-height-xs",
+              "--otpds-card-image-height-xs",
               "104px",
               "ความสูงรูปขนาด xs ค่าตั้งต้นของสูตร"
             ],
             [
               "card/image-height/sm",
-              "--ntg-card-image-height-sm",
+              "--otpds-card-image-height-sm",
               "162px",
               "ความสูงรูปขนาด sm"
             ],
             [
               "card/image-height/md",
-              "--ntg-card-image-height-md",
+              "--otpds-card-image-height-md",
               "220px",
               "ความสูงรูปขนาด md"
             ],
             [
               "card/image-height/lg",
-              "--ntg-card-image-height-lg",
+              "--otpds-card-image-height-lg",
               "278px",
               "ความสูงรูปขนาด lg"
             ],
             [
               "card/image-height/xl",
-              "--ntg-card-image-height-xl",
+              "--otpds-card-image-height-xl",
               "336px",
               "ความสูงรูปขนาด xl"
             ]
@@ -1680,7 +1680,7 @@
         {
           "type": "p",
           "text": "Do",
-          "color": "--ntg-color-text-general-heading",
+          "color": "--otpds-color-text-general-heading",
           "textStyle": "title-sm"
         },
         {
@@ -1697,7 +1697,7 @@
         {
           "type": "p",
           "text": "Don’t",
-          "color": "--ntg-color-text-general-heading",
+          "color": "--otpds-color-text-general-heading",
           "textStyle": "title-sm"
         },
         {
@@ -1714,7 +1714,7 @@
         {
           "type": "p",
           "text": "หัวการ์ด",
-          "color": "--ntg-color-text-general-heading",
+          "color": "--otpds-color-text-general-heading",
           "textStyle": "title-sm"
         },
         {

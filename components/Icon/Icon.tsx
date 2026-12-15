@@ -5,7 +5,7 @@ export interface IconProps extends Omit<React.SVGProps<SVGSVGElement>, 'name'> {
   /** Icon name from the Nation UI Icons set. */
   name: IconName;
   /**
-   * Size token ('xs'|'sm'|'md'|'lg'|'xl'|'2xl' → --ntg-size-icon-*),
+   * Size token ('xs'|'sm'|'md'|'lg'|'xl'|'2xl' → --otpds-size-icon-*),
    * or an explicit number/CSS length. Defaults to 'lg' (24px).
    */
   size?: IconSize | number | string;
@@ -26,7 +26,7 @@ function resolveSize(size: IconProps['size']): string | number {
  *
  * @example
  * <Icon name="search" />
- * <Icon name="favorite-fill" size="sm" style={{ color: 'var(--ntg-color-foreground-system-error-primary)' }} />
+ * <Icon name="favorite-fill" size="sm" style={{ color: 'var(--otpds-color-foreground-system-error-primary)' }} />
  * <Icon name="menu" title="Open menu" />
  */
 export const Icon = React.forwardRef<SVGSVGElement, IconProps>(function Icon(

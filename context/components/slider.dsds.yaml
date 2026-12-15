@@ -51,7 +51,7 @@ sections:
           Use Slider as the seek bar of an audio or video player. A seek bar changes value on its own while playing and
           shows a loaded part, which Slider doesn't have.
         checkedBy: manual
-      # NEEDS CLARIFICATION: docs/17-sliders.md (constraint 12) and the Figma Slider Usage frame say a media seek bar should be a separate component that may reuse the slider track and handle tokens, but no such component exists, and context/tokens/tokens.dsds.yaml says a component's spacing token must not be used on another component. What does a player use now, and may it use --ntg-slider-* tokens?
+      # NEEDS CLARIFICATION: docs/17-sliders.md (constraint 12) and the Figma Slider Usage frame say a media seek bar should be a separate component that may reuse the slider track and handle tokens, but no such component exists, and context/tokens/tokens.dsds.yaml says a component's spacing token must not be used on another component. What does a player use now, and may it use --otpds-slider-* tokens?
       - level: must-not
         statement: Use a Slider alone when the user must enter an exact value, such as an amount of money.
         alternatives:
@@ -90,7 +90,7 @@ sections:
       - level: must-not
         statement: >-
           Put a Slider in a parent that clips its content, such as overflow hidden or clip content in Figma.
-          The handle reaches past the track by --ntg-slider-overhang-<size> and the value tooltip sits above the handle.
+          The handle reaches past the track by --otpds-slider-overhang-<size> and the value tooltip sits above the handle.
         checkedBy: manual
       - level: must-not
         statement: >-
@@ -158,7 +158,7 @@ sections:
       - level: should
         statement: IF the layout is built for touch screens THEN set touchTarget.
         checkedBy: assisted
-      # NEEDS CLARIFICATION: docs/17-sliders.md (Developer step 2) says the touch row is --ntg-slider-row-height-touch-<size> (48, and 56 for xl), but Slider.base.css uses --ntg-slider-row-height-touch-md for every size, so an xl Slider with touchTarget gets 48, lower than its normal 56. Slider also has no coarse pointer rule, unlike Checkbox and Radio. Which is intended?
+      # NEEDS CLARIFICATION: docs/17-sliders.md (Developer step 2) says the touch row is --otpds-slider-row-height-touch-<size> (48, and 56 for xl), but Slider.base.css uses --otpds-slider-row-height-touch-md for every size, so an xl Slider with touchTarget gets 48, lower than its normal 56. Slider also has no coarse pointer rule, unlike Checkbox and Radio. Which is intended?
 
   - kind: definitions
     for: all
@@ -172,32 +172,32 @@ sections:
       - term: Root
         definition: >-
           A column that fills the width of its parent and holds the row and the min and max labels.
-          The gap between them is --ntg-size-space-s1-sm (4), the Figma variable size/space/s1/sm.
-      # NEEDS CLARIFICATION: the root gap uses the layout spacing token --ntg-size-space-s1-sm, in Figma and in code, while context/tokens/tokens.dsds.yaml says the layout scale must not be used for spacing inside a component. Should Slider get its own gap token?
+          The gap between them is --otpds-size-space-s1-sm (4), the Figma variable size/space/s1/sm.
+      # NEEDS CLARIFICATION: the root gap uses the layout spacing token --otpds-size-space-s1-sm, in Figma and in code, while context/tokens/tokens.dsds.yaml says the layout scale must not be used for spacing inside a component. Should Slider get its own gap token?
       - term: Row
         definition: >-
-          The area the user can press. Height is --ntg-slider-row-height-<size> (24, 32, 40, 48, 56), the same values as
-          --ntg-slider-row-handle-target-<size>. The handle sits centered with --ntg-slider-inset-<size> (4 to 12) above
-          and below it. With touchTarget the height is --ntg-slider-row-height-touch-md.
+          The area the user can press. Height is --otpds-slider-row-height-<size> (24, 32, 40, 48, 56), the same values as
+          --otpds-slider-row-handle-target-<size>. The handle sits centered with --otpds-slider-inset-<size> (4 to 12) above
+          and below it. With touchTarget the height is --otpds-slider-row-height-touch-md.
       - term: Track
         definition: >-
-          The full range. Height is --ntg-slider-track-<size> (4, 6, 8, 10, 12), corner radius --ntg-slider-radius-full,
-          color --ntg-color-background-general-quaternary, and --ntg-color-background-general-disabled-subtle when disabled.
+          The full range. Height is --otpds-slider-track-<size> (4, 6, 8, 10, 12), corner radius --otpds-slider-radius-full,
+          color --otpds-color-background-general-quaternary, and --otpds-color-background-general-disabled-subtle when disabled.
           Pressing anywhere on it moves the nearest handle there and lets the user drag, so one tap is enough (WCAG 2.5.7).
       - term: Fill
         definition: >-
           The picked part of the track, from the minimum to the handle, or between the two handles of a range. Same height
-          and radius as the track. Color --ntg-color-foreground-brand-primary, and --ntg-color-background-general-disabled
+          and radius as the track. Color --otpds-color-foreground-brand-primary, and --otpds-color-background-general-disabled
           when disabled. In Figma the slider set lays out fill, handle-anchor and rest, and the range-slider set lays out
           space-before, fill and rest with both handles inside fill.
       - term: Handle
         definition: >-
           The round knob, Figma set slider-handle (states default, hover, pressed, focused, disabled). Size is
-          --ntg-slider-handle-<size> (16, 20, 24, 28, 32), corner radius --ntg-slider-radius-full, fill
-          --ntg-color-background-general-primary, 1 wide inset border --ntg-color-background-brand-solid, on hover
-          --ntg-color-background-brand-solid-hover, pressed --ntg-color-background-brand-solid-pressed, and
-          --ntg-color-background-general-disabled when disabled. Focus adds --ntg-focused-ring-brand on :focus-visible.
-          It reaches past the track by --ntg-slider-overhang-<size> (6 to 10). Each handle has role slider, its own Tab stop,
+          --otpds-slider-handle-<size> (16, 20, 24, 28, 32), corner radius --otpds-slider-radius-full, fill
+          --otpds-color-background-general-primary, 1 wide inset border --otpds-color-background-brand-solid, on hover
+          --otpds-color-background-brand-solid-hover, pressed --otpds-color-background-brand-solid-pressed, and
+          --otpds-color-background-general-disabled when disabled. Focus adds --otpds-focused-ring-brand on :focus-visible.
+          It reaches past the track by --otpds-slider-overhang-<size> (6 to 10). Each handle has role slider, its own Tab stop,
           aria-valuemin, aria-valuemax, aria-valuenow and aria-orientation horizontal. In a range the two handles can't cross,
           because each one's limit is the other's value.
       - term: Keyboard
@@ -208,16 +208,16 @@ sections:
       - term: Value tooltip
         definition: >-
           Shown above every handle when showValueTooltip is true, Figma property value-tooltip. It shows formatValue's text,
-          or the plain number. Gap above the handle is --ntg-tooltip-offset-md, padding --ntg-tooltip-padding-xs top and bottom
-          and --ntg-tooltip-padding-sm left and right, radius --ntg-tooltip-radius-md, fill --ntg-color-background-general-primary,
-          text --ntg-color-text-general-section-heading in label/xs, shadow --ntg-shadows-center-xs. In Figma it is an instance
+          or the plain number. Gap above the handle is --otpds-tooltip-offset-md, padding --otpds-tooltip-padding-xs top and bottom
+          and --otpds-tooltip-padding-sm left and right, radius --otpds-tooltip-radius-md, fill --otpds-color-background-general-primary,
+          text --otpds-color-text-general-section-heading in label/xs, shadow --otpds-shadows-center-xs. In Figma it is an instance
           of the value-label set from page 20 Tooltips.
       # NEEDS CLARIFICATION: the value tooltip text is label/xs in code, but in Figma the value-label instance uses the text style Text/xs semibold from an outside library, not a local preset. Which preset is right?
       - term: Min and max labels
         definition: >-
           Shown under the track when showMinMaxLabel is true, Figma property min-max-label. The minimum sits at the start and
           the maximum at the end, in formatValue's text. Text style label/xs at every size, color
-          --ntg-color-text-general-supporting-text. Hidden from screen readers, which read the range from the handles.
+          --otpds-color-text-general-supporting-text. Hidden from screen readers, which read the range from the handles.
 
 alternatives:
   - to: text-field

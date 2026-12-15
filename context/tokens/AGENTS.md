@@ -10,8 +10,8 @@ The real values are in `../../tokens/tokens.json/*.json`. Don't open those files
 
 ## Rules
 - MUST use a token from token-list.md first. MAY use one from semantic-tokens.md in code when token-list.md has nothing for the job
-- MUST NOT use a primitive, such as `--ntg-color-brand-500`. A token is allowed only if it is in one of the two lists
-- MUST NOT use a component's own tokens (`--ntg-button-*`, `--ntg-input-*` and the like) outside that component
-- MUST use a `.ntg-typography-*` class for text. Never set font properties one by one
+- MUST NOT use a primitive, such as `--otpds-color-brand-500`. A token is allowed only if it is in one of the two lists
+- MUST NOT use a component's own tokens (`--otpds-button-*`, `--otpds-input-*` and the like) outside that component
+- MUST use a `.otpds-typography-*` class for text. Never set font properties one by one
 - IF no token fits THEN MUST ask. Never invent a value, and never fall back to a raw value
 - MUST NOT edit the token files or the generated lists yourself. Changes go through the Design System team (see `../../tokens/AGENTS.md`)

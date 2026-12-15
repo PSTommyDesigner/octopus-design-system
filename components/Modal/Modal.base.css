@@ -10,10 +10,10 @@
  *    ค่าเหล่านี้ไม่มีชั้นใน Figma ให้ผูก ส่วนอื่นทั้งหมดต้องมาจาก --md-*
  *
  * การตัดสินใจฝั่งเว็บที่ไม่มีในไฟล์ออกแบบ
- *   1. ตัวกล่องคือ <dialog> เอง เปิดด้วย showModal() จึงอยู่ใน top layer ชั้น --ntg-layer-overlay เป็นแค่ค่าสำรอง
+ *   1. ตัวกล่องคือ <dialog> เอง เปิดด้วย showModal() จึงอยู่ใน top layer ชั้น --otpds-layer-overlay เป็นแค่ค่าสำรอง
  *   2. ความสูงหดตามเนื้อหา และชนเพดานที่ความสูงจอลบขอบบนล่าง หัวกับท้ายอยู่กับที่ ส่วน body เลื่อนเอง
  *   3. ขอบจอ 32 (s3-xs) บนจอใหญ่ และ 16 (s2-sm) บนจอแคบ ตามงานวิจัยข้อ 2
- *   4. จอแคบกว่า 768 (--ntg-grid-breakpoint-tablet-v) กล่องกว้างเต็มจอลบขอบข้างละ 16 และระยะขอบเหลือ 16 ทุกขนาด
+ *   4. จอแคบกว่า 768 (--otpds-grid-breakpoint-tablet-v) กล่องกว้างเต็มจอลบขอบข้างละ 16 และระยะขอบเหลือ 16 ทุกขนาด
  *      ตัวแปร CSS ใช้ใน media query ไม่ได้ จึงเขียนเลขตรงแบบที่ Pagination ทำ (767.98px)
  *   5. ฉากหลังอ่าน --md-backdrop ที่สืบทอดจาก <dialog> และมีค่าสำรองเป็น token ตรง ๆ (อ้าง :root)
  *      เพราะ Safari และ Firefox รุ่นเก่ายังไม่ให้ ::backdrop สืบทอดค่าจากองค์ประกอบต้นทาง (งานวิจัยข้อ 3)
@@ -31,7 +31,7 @@
   inset: 0;
   margin: auto;
   border: 0;
-  z-index: var(--ntg-layer-overlay);
+  z-index: var(--otpds-layer-overlay);
 
   box-sizing: border-box;
   inline-size: var(--md-w);
@@ -51,25 +51,25 @@
 .dialog[open] {
   display: flex;
   flex-direction: column;
-  animation: modal-in var(--ntg-motion-duration-default) var(--ntg-motion-easing-enter);
+  animation: modal-in var(--otpds-motion-duration-default) var(--otpds-motion-easing-enter);
 }
 
 .dialog::backdrop {
-  background: var(--md-backdrop, var(--ntg-modal-color-backdrop));
-  -webkit-backdrop-filter: blur(var(--ntg-effect-background-blur-md));
-  backdrop-filter: blur(var(--ntg-effect-background-blur-md));
+  background: var(--md-backdrop, var(--otpds-modal-color-backdrop));
+  -webkit-backdrop-filter: blur(var(--otpds-effect-background-blur-md));
+  backdrop-filter: blur(var(--otpds-effect-background-blur-md));
 }
 .dialog[open]::backdrop {
-  animation: modal-fade-in var(--ntg-motion-duration-default) var(--ntg-motion-easing-enter);
+  animation: modal-fade-in var(--otpds-motion-duration-default) var(--otpds-motion-easing-enter);
 }
 
 /* ขาออก: JS ใส่ data-closing แล้วรอให้ภาพจบก่อนเรียก close() */
 .dialog[data-closing] {
-  animation: modal-out var(--ntg-motion-duration-fast) var(--ntg-motion-easing-exit) forwards;
+  animation: modal-out var(--otpds-motion-duration-fast) var(--otpds-motion-easing-exit) forwards;
   pointer-events: none;
 }
 .dialog[data-closing]::backdrop {
-  animation: modal-fade-out var(--ntg-motion-duration-fast) var(--ntg-motion-easing-exit) forwards;
+  animation: modal-fade-out var(--otpds-motion-duration-fast) var(--otpds-motion-easing-exit) forwards;
 }
 
 @keyframes modal-in {

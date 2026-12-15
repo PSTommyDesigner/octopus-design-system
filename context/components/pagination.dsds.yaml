@@ -93,7 +93,7 @@ sections:
         checkedBy: manual
       - level: must
         statement: >-
-          Number buttons and the ellipsis are at least --ntg-pagination-min-width-<size> wide (equal to the height),
+          Number buttons and the ellipsis are at least --otpds-pagination-min-width-<size> wide (equal to the height),
           as bound in Figma _pagination-number-button, so one digit gives a square and longer numbers grow. Below 768
           wide they hug their content, because Figma has no narrow layout and 7 buttons of 40 do not fit a 375 screen.
           Decided by the user 2026-10-28.
@@ -174,18 +174,18 @@ sections:
         definition: >-
           The root, a nav element named by label, holding a ul with one li per item. It renders nothing when totalPages
           is below 1. The bar stretches to its parent: previous at the start, next at the end, the number group centered
-          between them, as the FILL numbers frame in Figma. The row wraps when it does not fit. The gap between number items is --ntg-pagination-gap-<size>
+          between them, as the FILL numbers frame in Figma. The row wraps when it does not fit. The gap between number items is --otpds-pagination-gap-<size>
           (2, 3, 4, 5, 6) and between the previous button, the number group and the next button it is
-          --ntg-pagination-group-gap-<size> (12, 16, 20, 24, 28). No fill and no shadow.
+          --otpds-pagination-group-gap-<size> (12, 16, 20, 24, 28). No fill and no shadow.
       - term: Previous and next button
         definition: >-
           A link with rel prev or rel next when href is passed, a button otherwise. A chevron-left or chevron-right Icon
           and the previousLabel or nextLabel text. It takes the look of semi-rounded-button neutral secondary from
           Figma, built by the pagination code because Button can only render a button element: height
-          --ntg-button-size-<size>, padding --ntg-button-padding-<side>-<size>, gap --ntg-button-gap-<size>,
-          corner radius --ntg-button-radius-<corner>-<size>, icon --ntg-button-icon-<size>, fill
-          --ntg-button-color-neutral-background-secondary-default, border --ntg-button-color-neutral-border-secondary-default
-          drawn inset, shadow --ntg-shadows-bottom-xs. Below 768 pixels the text is hidden visually but stays the
+          --otpds-button-size-<size>, padding --otpds-button-padding-<side>-<size>, gap --otpds-button-gap-<size>,
+          corner radius --otpds-button-radius-<corner>-<size>, icon --otpds-button-icon-<size>, fill
+          --otpds-button-color-neutral-background-secondary-default, border --otpds-button-color-neutral-border-secondary-default
+          drawn inset, shadow --otpds-shadows-bottom-xs. Below 768 pixels the text is hidden visually but stays the
           accessible name. On the first or last page it is disabled, not hidden, so the row doesn't jump.
           A disabled link has no href, role link, aria-disabled true and tabindex -1, so it leaves the Tab order like a
           disabled button. Figma draws the arrows at rest only, so hover, pressed, focus and disabled text colors and the
@@ -193,23 +193,23 @@ sections:
       - term: Number button
         definition: >-
           One page, Figma set _pagination-number-button with states default, hover, pressed, focused, disabled and current.
-          Height --ntg-pagination-height-<size> (24, 32, 40, 48, 56, the same as --ntg-button-size-<size>), left and right
-          padding --ntg-pagination-padding-x-<size>, corner radius --ntg-pagination-radius-<size> (6, 7, 8, 9, 10).
+          Height --otpds-pagination-height-<size> (24, 32, 40, 48, 56, the same as --otpds-button-size-<size>), left and right
+          padding --otpds-pagination-padding-x-<size>, corner radius --otpds-pagination-radius-<size> (6, 7, 8, 9, 10).
           Text style label/xs, label/sm, label/md, label/lg or label/xl by size, with tabular numbers, and the number is
           written with th-TH grouping, such as 2,278. At rest it has no fill and text
-          --ntg-button-color-brand-gray-text-tertiary-default. Hover and pressed share one look, fill
-          --ntg-button-color-brand-gray-background-tertiary-hover and text --ntg-button-color-brand-gray-text-tertiary-hover.
-          Focus adds --ntg-focused-ring-default. Disabled text is --ntg-button-color-brand-gray-text-tertiary-disabled.
+          --otpds-button-color-brand-gray-text-tertiary-default. Hover and pressed share one look, fill
+          --otpds-button-color-brand-gray-background-tertiary-hover and text --otpds-button-color-brand-gray-text-tertiary-hover.
+          Focus adds --otpds-focused-ring-default. Disabled text is --otpds-button-color-brand-gray-text-tertiary-disabled.
       - term: Current page
         definition: >-
           The number button of currentPage, one per bar, marked with aria-current page, and its style is tied to that
-          attribute. Fill --ntg-color-background-brand-primary-alt and text --ntg-color-text-brand-primary. It doesn't react
+          attribute. Fill --otpds-color-background-brand-primary-alt and text --otpds-color-text-brand-primary. It doesn't react
           to hover, so current and hover never look the same. currentPage outside 1 to totalPages is clamped with a
           warning during development.
       - term: Ellipsis
         definition: >-
           Figma set _pagination-ellipsis. Marks skipped pages. Its li has aria-hidden true and it can't be pressed.
-          Same height and padding as a number button, text --ntg-button-color-brand-gray-text-tertiary-disabled.
+          Same height and padding as a number button, text --otpds-button-color-brand-gray-text-tertiary-disabled.
           When the gap is exactly one page, that page's number shows instead, because the ellipsis takes the same space.
       - term: Page list helpers
         definition: >-

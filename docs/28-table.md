@@ -102,12 +102,12 @@ sources_of_truth:
 
 | ชื่อใน Figma | ชื่อในโค้ด | ค่า | ใช้ตรงไหน |
 |---|---|---:|---|
-| `table/padding/t` | `--ntg-table-padding-top` | 12px | ระยะขอบบนของเซลทุกชนิด |
-| `table/padding/r` | `--ntg-table-padding-right` | 12px | ระยะขอบขวา |
-| `table/padding/b` | `--ntg-table-padding-bottom` | 12px | ระยะขอบล่าง |
-| `table/padding/l` | `--ntg-table-padding-left` | 12px | ระยะขอบซ้าย |
-| `table/gap` | `--ntg-table-gap` | 8px | ระยะระหว่างลูกในเซลที่มีลูกหลายชิ้น เช่น `user` `link` `star` |
-| `table/radius/*` | `--ntg-table-radius-*` | 8px | มุมโค้งของกรอบนอกตาราง ทั้ง 4 มุม |
+| `table/padding/t` | `--otpds-table-padding-top` | 12px | ระยะขอบบนของเซลทุกชนิด |
+| `table/padding/r` | `--otpds-table-padding-right` | 12px | ระยะขอบขวา |
+| `table/padding/b` | `--otpds-table-padding-bottom` | 12px | ระยะขอบล่าง |
+| `table/padding/l` | `--otpds-table-padding-left` | 12px | ระยะขอบซ้าย |
+| `table/gap` | `--otpds-table-gap` | 8px | ระยะระหว่างลูกในเซลที่มีลูกหลายชิ้น เช่น `user` `link` `star` |
+| `table/radius/*` | `--otpds-table-radius-*` | 8px | มุมโค้งของกรอบนอกตาราง ทั้ง 4 มุม |
 
 **ระยะขอบ 12 กับระยะภายใน 8 บังเอิญตรงกับขั้น `s2/xs` และ `s1/lg` ของสเกลจัดหน้า แต่ไม่ได้อ้างถึงกัน** เพราะระยะห่างภายในชิ้นงานเป็นของชิ้นงานนั้นเอง (ขอบเขตที่ตัดสิน 2026-08-26)
 

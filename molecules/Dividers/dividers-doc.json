@@ -145,16 +145,16 @@
         {
           "type": "p",
           "text": "ค่ามาจากไฟล์ tokens/scale/divider.mjs ซึ่งไม่มีสูตร base กับ step เพราะเส้นคั่นไม่มีหลายขนาด ความหนาจึงเป็นค่าคงที่",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11408:969",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "สีของเส้นไม่อยู่ในตารางนี้ เพราะใช้ตัวแปรกลาง color/border/general/primary ซึ่งเป็นของหน้า 01 Color ไม่ใช่ของหน้านี้",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11408:969",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -189,7 +189,7 @@
           "rows": [
             [
               "divider/thickness",
-              "--ntg-divider-thickness",
+              "--otpds-divider-thickness",
               "1px",
               "ความหนาเส้นคั่นทั้งแนวนอนและแนวตั้ง ทั้งเส้นทึบและเส้นประ ผูกแล้วทั้ง 4 แบบ"
             ]

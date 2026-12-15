@@ -40,7 +40,7 @@ export interface RadioProps extends Omit<React.InputHTMLAttributes<HTMLInputElem
   size?: RadioSize;
   /**
    * บังคับความสูงแถวให้ถึงพื้นที่แตะขั้นต่ำ ใช้กับจอสัมผัส
-   * อ้าง `--ntg-radio-row-height-touch` ไม่ใช่ขนาดภาพวงกลม
+   * อ้าง `--otpds-radio-row-height-touch` ไม่ใช่ขนาดภาพวงกลม
    */
   touchTarget?: boolean;
 }

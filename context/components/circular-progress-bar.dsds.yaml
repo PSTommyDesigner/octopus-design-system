@@ -129,20 +129,20 @@ sections:
     items:
       - term: Box
         definition: >-
-          The div with role progressbar and the aria values. Width and height are --ntg-circular-progress-bar-size-<size>
+          The div with role progressbar and the aria values. Width and height are --otpds-circular-progress-bar-size-<size>
           (44, 62, 80, 98, 116), derived as diameter plus stroke because the stroke is drawn on the middle of the path
           and spills half its width outside it.
       - term: Ring
         definition: >-
           An svg with aria-hidden and focusable false that holds two circles, the track and the fill. Diameter is
-          --ntg-circular-progress-bar-diameter-<size> (40, 56, 72, 88, 104), stroke --ntg-circular-progress-bar-stroke-<size>
-          (4, 6, 8, 10, 12), with round ends. Track color --ntg-color-background-general-tertiary, fill color
-          --ntg-color-background-brand-solid. The radius and center are set in CSS, not as svg attributes, and pathLength is 100
+          --otpds-circular-progress-bar-diameter-<size> (40, 56, 72, 88, 104), stroke --otpds-circular-progress-bar-stroke-<size>
+          (4, 6, 8, 10, 12), with round ends. Track color --otpds-color-background-general-tertiary, fill color
+          --otpds-color-background-brand-solid. The radius and center are set in CSS, not as svg attributes, and pathLength is 100
           so the dash length equals the percentage.
       - term: Fill
         definition: >-
-          Starts at 12 o'clock and sweeps clockwise. A change of value moves with --ntg-motion-duration-default and
-          --ntg-motion-easing-enter, and jumps at once with reduced motion. At 0 the fill is hidden with visibility,
+          Starts at 12 o'clock and sweeps clockwise. A change of value moves with --otpds-motion-duration-default and
+          --otpds-motion-easing-enter, and jumps at once with reduced motion. At 0 the fill is hidden with visibility,
           because a round end would still show a dot.
       - term: Indeterminate ring
         definition: >-
@@ -151,7 +151,7 @@ sections:
       - term: Number
         definition: >-
           Shown in the middle when showLabel is true and value is set. The percentage rounded to a whole number, with
-          aria-hidden. Text style label/<size>, color --ntg-color-text-general-heading, tabular digits.
+          aria-hidden. Text style label/<size>, color --otpds-color-text-general-heading, tabular digits.
 
 alternatives:
   - to: progress-bar

@@ -19,7 +19,7 @@ sources_of_truth:
 |---|---|
 | **Title** | 12 Buttons |
 | **Description** | Button component-tier tokens ทุก family ผูก (bind) เข้ากับ Figma component set จริงบนหน้า 12 Buttons flow `component → semantic → primitive` |
-| **Target Audience** | Designer (เลือก variant + ผูก variable), Developer (ใช้ `--ntg-button-color-*`), Maintainer (ดูแล token/sync) |
+| **Target Audience** | Designer (เลือก variant + ผูก variable), Developer (ใช้ `--otpds-button-color-*`), Maintainer (ดูแล token/sync) |
 | **Source of Truth** | Figma page "12 Buttons" `tokens/tokens.json/component.json` (`button.color.*`) |
 | **Version / Updated** | 1.1.0, 2026-09-23 |
 
@@ -37,7 +37,7 @@ sources_of_truth:
 3. สี fill/text/icon/stroke ผูก `color/button/<family>/*` อยู่แล้ว ไม่ต้องแตะสีเอง (ห้ามใส่ hex)
 
 ### สำหรับ Developer
-1. ใช้ CSS var `--ntg-button-color-<family>-<property>-<hierarchy>-<state>` เช่น `--ntg-button-color-brand-background-primary-hover`
+1. ใช้ CSS var `--otpds-button-color-<family>-<property>-<hierarchy>-<state>` เช่น `--otpds-button-color-brand-background-primary-hover`
 2. ห้าม hardcode สี อ้าง token เสมอ · dark mode สลับอัตโนมัติผ่าน `[data-theme="dark"]`
 3. token เปลี่ยน → `npm run tokens:build` → CSS/JS regenerate
 
@@ -68,9 +68,9 @@ sources_of_truth:
 
 | ระดับ | รูปแบบ | ตัวอย่าง CSS var |
 |---|---|---|
-| มี hierarchy | `button.color.<family>.<property>.<hierarchy>.<state>` | `--ntg-button-color-brand-background-primary-hover` |
-| ไม่มี hierarchy (alpha) | `button.color.alpha.<property>.<state>` | `--ntg-button-color-alpha-background-default` |
-| link | `button.color.link.<subfamily>.<property>.<state>` | `--ntg-button-color-link-brand-text-hover` |
+| มี hierarchy | `button.color.<family>.<property>.<hierarchy>.<state>` | `--otpds-button-color-brand-background-primary-hover` |
+| ไม่มี hierarchy (alpha) | `button.color.alpha.<property>.<state>` | `--otpds-button-color-alpha-background-default` |
+| link | `button.color.link.<subfamily>.<property>.<state>` | `--otpds-button-color-link-brand-text-hover` |
 
 - **property:** `background` · `text` · `icon` · `border` (border เฉพาะ secondary)
 - **state (lock):** `default` · `hover` · `focused` · `pressed` · `disabled`
@@ -100,4 +100,4 @@ sources_of_truth:
 | 8 | **ความสูงปุ่มลิงก์ไม่มีสูตร** | ตัวคุมจริงคือ text style ต่อขนาด xs ใช้ `meta/overline` sm `label/md` md `label/lg` lg `label/xl` xl `title/lg` จะเปลี่ยนความสูงต้องเปลี่ยนที่ preset ห้ามพิมพ์ตัวเลขทับใน `tokens/scale/link-button.mjs` |
 | 9 | **กรอบไอคอนต้องล็อกสัดส่วน 1 ต่อ 1** | Figma ยอมให้ผูกตัวแปรได้มิติเดียวเมื่อล็อกสัดส่วน จึงผูกเฉพาะความสูงแล้วให้ความกว้างวิ่งตาม กรอบที่ไม่ล็อกเคยเพี้ยนเป็น 24x22 ที่ขนาด lg ของ Neutral กับ Error โดยไม่มีใครเห็น (แก้ 2026-09-02) |
 | 10 | **ช่องไฟของ `link-icon-button` เป็น 0** | มีลูกตัวเดียว ช่องไฟไม่มีผล ค่าเดิม 4, 4, 5, 6, 4 หลอกคนอ่านเปล่า ๆ |
-| 11 | **ชื่อ token ของปุ่มยึดตามไฟล์ออกแบบแล้ว** | ยกเลิก namespace `space/` เมื่อ 2026-09-23 ชื่อปัจจุบันคือ `--ntg-button-padding-top-md` `--ntg-button-size-md` `--ntg-icon-button-padding-top-md` `--ntg-link-icon-button-icon-only-padding-top-md` ตรวจแล้วว่า `prototype/buttons.html` กับ `components/` ไม่เหลือชื่อเก่า ตรวจซ้ำได้ด้วย `npm run tokens:verify` |
+| 11 | **ชื่อ token ของปุ่มยึดตามไฟล์ออกแบบแล้ว** | ยกเลิก namespace `space/` เมื่อ 2026-09-23 ชื่อปัจจุบันคือ `--otpds-button-padding-top-md` `--otpds-button-size-md` `--otpds-icon-button-padding-top-md` `--otpds-link-icon-button-icon-only-padding-top-md` ตรวจแล้วว่า `prototype/buttons.html` กับ `components/` ไม่เหลือชื่อเก่า ตรวจซ้ำได้ด้วย `npm run tokens:verify` |

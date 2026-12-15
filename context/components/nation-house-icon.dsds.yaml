@@ -59,8 +59,8 @@ sections:
         checkedBy: manual
       - level: must
         statement: >-
-          Set the line color only through currentColor: set color on the icon or its parent with an --ntg-icon-* token.
-          Figma binds the line to icon/general/primary (--ntg-icon-general-primary).
+          Set the line color only through currentColor: set color on the icon or its parent with an --otpds-icon-* token.
+          Figma binds the line to icon/general/primary (--otpds-icon-general-primary).
         checkedBy: manual
       - level: should
         statement: Show the icon at 40px, the native size of its grid and the default of size.
@@ -69,12 +69,12 @@ sections:
         statement: Turn on filled only for the selected item or the one focal point of the page.
         checkedBy: manual
       # NEEDS CLARIFICATION: the Filled story in NationHouseIcon.stories.tsx says not to turn filled on for every icon at once, but the Do example in the same file shows two menu icons (leave and time-attendance) both filled. How many filled icons may one menu show?
-      # NEEDS CLARIFICATION: size takes a number or any CSS length and has no token, and every example passes typed numbers (24, 32, 40, 48, 64), while AGENTS.md forbids typed px for size. Should callers pass a --ntg-size-icon-* token, such as var(--ntg-size-icon-2xl) for 40?
+      # NEEDS CLARIFICATION: size takes a number or any CSS length and has no token, and every example passes typed numbers (24, 32, 40, 48, 64), while AGENTS.md forbids typed px for size. Should callers pass a --otpds-size-icon-* token, such as var(--otpds-size-icon-2xl) for 40?
       - level: should-not
         statement: Show the icon smaller than 24px. Below that the details of the solid layer start to disappear.
         checkedBy: manual
       - level: must-not
-        statement: Color the solid layer yourself. It is always --ntg-icon-brand-primary, as bound in Figma.
+        statement: Color the solid layer yourself. It is always --otpds-icon-brand-primary, as bound in Figma.
         checkedBy: manual
       - level: must-not
         statement: >-
@@ -123,11 +123,11 @@ sections:
       - term: Line layer
         definition: >-
           Always drawn. Paths stroked with currentColor at stroke width 1 on the 40 grid, so the line gets thinner as the icon
-          gets smaller. In Figma this is the layer stroke, bound to icon/general/primary (--ntg-icon-general-primary).
+          gets smaller. In Figma this is the layer stroke, bound to icon/general/primary (--otpds-icon-general-primary).
       # In Figma 2 of the 151 line layers bind other variables: cursor uses color/border/general/solid and create-tv-programe uses color/text/general/heading
       - term: Solid layer
         definition: >-
-          Drawn under the line layer only when filled is true, filled with --ntg-icon-brand-primary. In Figma this is the layer
+          Drawn under the line layer only when filled is true, filled with --otpds-icon-brand-primary. In Figma this is the layer
           primary-vector (icon/brand/primary), hidden on all 151 components and turned on per instance with the boolean
           property primary-vector.
       - term: Size

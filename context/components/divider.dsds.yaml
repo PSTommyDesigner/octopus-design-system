@@ -64,8 +64,8 @@ sections:
         checkedBy: manual
       - level: must-not
         statement: >-
-          Change the thickness, color or dash of a divider with className or style. Thickness is --ntg-divider-thickness and
-          color is --ntg-color-border-general-primary, for all four variants.
+          Change the thickness, color or dash of a divider with className or style. Thickness is --otpds-divider-thickness and
+          color is --otpds-color-border-general-primary, for all four variants.
         checkedBy: manual
 
   - kind: guidelines
@@ -103,15 +103,15 @@ sections:
     items:
       - term: Line
         definition: >-
-          The only part, a div with no children. Horizontal is as wide as its parent and --ntg-divider-thickness (1) high.
-          Vertical is as high as its parent and --ntg-divider-thickness wide, so its parent needs a height or must stretch it.
-          Color is --ntg-color-border-general-primary. Solid is a filled box. Dash is a repeating gradient of 8 on and
+          The only part, a div with no children. Horizontal is as wide as its parent and --otpds-divider-thickness (1) high.
+          Vertical is as high as its parent and --otpds-divider-thickness wide, so its parent needs a height or must stretch it.
+          Color is --otpds-color-border-general-primary. Solid is a filled box. Dash is a repeating gradient of 8 on and
           8 off, a fixed value with no token because Figma can't bind a variable to a dash pattern. In Figma the line is a
           vector whose stroke weight is bound to divider/thickness and stroke to color/border/general/primary, with dash
           pattern 8, 8 on type dash.
       - term: Divider and tab divider
         definition: >-
-          --ntg-divider-thickness belongs to this component, a line placed on its own between sections. tab/divider on
+          --otpds-divider-thickness belongs to this component, a line placed on its own between sections. tab/divider on
           page 18 is the line between tabs inside Tabs. They are 1 thick by chance and change apart.
 
 alternatives:

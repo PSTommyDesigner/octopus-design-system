@@ -28,28 +28,28 @@
 .root {
   display: flex;
   flex-direction: column;
-  gap: var(--ntg-input-stack-gap);
+  gap: var(--otpds-input-stack-gap);
 }
 .fieldWrap { position: relative; display: flex; flex-direction: column; }
 .label {
   display: inline-flex;
   align-items: center;
-  gap: var(--ntg-input-label-gap);
-  color: var(--ntg-color-text-general-section-heading);
-  font-family: var(--ntg-typography-font-family-body-sm);
-  font-size: var(--ntg-typography-font-size-body-sm);
-  line-height: var(--ntg-typography-line-height-body-sm);
-  font-weight: var(--ntg-typography-font-weight-body-sm);
+  gap: var(--otpds-input-label-gap);
+  color: var(--otpds-color-text-general-section-heading);
+  font-family: var(--otpds-typography-font-family-body-sm);
+  font-size: var(--otpds-typography-font-size-body-sm);
+  line-height: var(--otpds-typography-line-height-body-sm);
+  font-weight: var(--otpds-typography-font-weight-body-sm);
 }
-.required { color: var(--ntg-color-system-error); }
+.required { color: var(--otpds-color-system-error); }
 .hint {
-  color: var(--ntg-color-text-general-text);
-  font-family: var(--ntg-typography-font-family-body-sm);
-  font-size: var(--ntg-typography-font-size-body-sm);
-  line-height: var(--ntg-typography-line-height-body-sm);
-  font-weight: var(--ntg-typography-font-weight-body-sm);
+  color: var(--otpds-color-text-general-text);
+  font-family: var(--otpds-typography-font-family-body-sm);
+  font-size: var(--otpds-typography-font-size-body-sm);
+  line-height: var(--otpds-typography-line-height-body-sm);
+  font-weight: var(--otpds-typography-font-weight-body-sm);
 }
-.hint[data-error='true'] { color: var(--ntg-color-text-system-error); }
+.hint[data-error='true'] { color: var(--otpds-color-text-system-error); }
 
 .field {
   display: flex;
@@ -67,7 +67,7 @@
   cursor: pointer;
   background: var(--dd-bg, transparent);
   box-shadow: inset 0 0 0 var(--dd-border-w, 1px) var(--dd-border, transparent), var(--dd-shadow, 0 0 0 0 transparent);
-  color: var(--dd-text, var(--ntg-color-text-general-section-heading));
+  color: var(--dd-text, var(--otpds-color-text-general-section-heading));
   font-family: var(--dd-font-family);
   font-size: var(--dd-font-size);
   line-height: var(--dd-line-height);
@@ -93,7 +93,7 @@
   height: var(--dd-icon);
   color: var(--dd-icon-color, currentColor);
 }
-.chevron { transition: transform var(--ntg-motion-duration-fast) var(--ntg-motion-easing-enter); }
+.chevron { transition: transform var(--otpds-motion-duration-fast) var(--otpds-motion-easing-enter); }
 .root[data-open] .chevron { transform: rotate(180deg); }
 .fieldIcon svg, .chevron svg { display: block; width: 100%; height: 100%; }
 
@@ -124,14 +124,14 @@
   left: var(--dd-float-left, auto);
   width: var(--dd-float-width, auto);
 }
-.sm .panel { --dd-panel-offset: var(--ntg-dropdown-panel-offset-sm); margin-top: var(--dd-panel-offset); max-height: var(--ntg-dropdown-panel-max-height-sm); }
-.md .panel { --dd-panel-offset: var(--ntg-dropdown-panel-offset-md); margin-top: var(--dd-panel-offset); max-height: var(--ntg-dropdown-panel-max-height-md); }
-.lg .panel { --dd-panel-offset: var(--ntg-dropdown-panel-offset-lg); margin-top: var(--dd-panel-offset); max-height: var(--ntg-dropdown-panel-max-height-lg); }
+.sm .panel { --dd-panel-offset: var(--otpds-dropdown-panel-offset-sm); margin-top: var(--dd-panel-offset); max-height: var(--otpds-dropdown-panel-max-height-sm); }
+.md .panel { --dd-panel-offset: var(--otpds-dropdown-panel-offset-md); margin-top: var(--dd-panel-offset); max-height: var(--otpds-dropdown-panel-max-height-md); }
+.lg .panel { --dd-panel-offset: var(--otpds-dropdown-panel-offset-lg); margin-top: var(--dd-panel-offset); max-height: var(--otpds-dropdown-panel-max-height-lg); }
 /* เปิดขึ้นด้านบน ย้ายระยะห่างจากช่องไปไว้ด้านล่างของแผง */
 .panel[data-placement='top'] { margin-top: 0; margin-bottom: var(--dd-panel-offset); }
-.sm[data-supporting='true'] .panel { max-height: var(--ntg-dropdown-panel-max-height-supporting-sm); }
-.md[data-supporting='true'] .panel { max-height: var(--ntg-dropdown-panel-max-height-supporting-md); }
-.lg[data-supporting='true'] .panel { max-height: var(--ntg-dropdown-panel-max-height-supporting-lg); }
+.sm[data-supporting='true'] .panel { max-height: var(--otpds-dropdown-panel-max-height-supporting-sm); }
+.md[data-supporting='true'] .panel { max-height: var(--otpds-dropdown-panel-max-height-supporting-md); }
+.lg[data-supporting='true'] .panel { max-height: var(--otpds-dropdown-panel-max-height-supporting-lg); }
 
 .group { display: block; }
 .groupHeader {
@@ -206,51 +206,51 @@
 
 /* ═══ ส่วนที่สร้างจากไฟล์ออกแบบ ═══ */
 /* ── ตัวอักษรต่อขนาด จาก text style ของชั้นข้อความในไฟล์ออกแบบ ── */
-.sm { --dd-font-family: var(--ntg-typography-font-family-body-sm); --dd-font-size: var(--ntg-typography-font-size-body-sm); --dd-line-height: var(--ntg-typography-line-height-body-sm); --dd-font-weight: var(--ntg-typography-font-weight-body-sm); --dd-letter-space: var(--ntg-typography-letter-space-body-sm); --dd-opt-font-family: var(--ntg-typography-font-family-body-sm); --dd-opt-font-size: var(--ntg-typography-font-size-body-sm); --dd-opt-line-height: var(--ntg-typography-line-height-body-sm); --dd-opt-font-weight: var(--ntg-typography-font-weight-body-sm); --dd-opt-letter-space: var(--ntg-typography-letter-space-body-sm); --dd-sup-font-family: var(--ntg-typography-font-family-body-xs); --dd-sup-font-size: var(--ntg-typography-font-size-body-xs); --dd-sup-line-height: var(--ntg-typography-line-height-body-xs); --dd-sup-font-weight: var(--ntg-typography-font-weight-body-xs); --dd-sup-letter-space: var(--ntg-typography-letter-space-body-xs); --dd-group-font-family: var(--ntg-typography-font-family-label-sm); --dd-group-font-size: var(--ntg-typography-font-size-label-sm); --dd-group-line-height: var(--ntg-typography-line-height-label-sm); --dd-group-font-weight: var(--ntg-typography-font-weight-label-sm); --dd-group-letter-space: var(--ntg-typography-letter-space-label-sm); }
-.md { --dd-font-family: var(--ntg-typography-font-family-body-md); --dd-font-size: var(--ntg-typography-font-size-body-md); --dd-line-height: var(--ntg-typography-line-height-body-md); --dd-font-weight: var(--ntg-typography-font-weight-body-md); --dd-letter-space: var(--ntg-typography-letter-space-body-md); --dd-opt-font-family: var(--ntg-typography-font-family-body-md); --dd-opt-font-size: var(--ntg-typography-font-size-body-md); --dd-opt-line-height: var(--ntg-typography-line-height-body-md); --dd-opt-font-weight: var(--ntg-typography-font-weight-body-md); --dd-opt-letter-space: var(--ntg-typography-letter-space-body-md); --dd-sup-font-family: var(--ntg-typography-font-family-body-sm); --dd-sup-font-size: var(--ntg-typography-font-size-body-sm); --dd-sup-line-height: var(--ntg-typography-line-height-body-sm); --dd-sup-font-weight: var(--ntg-typography-font-weight-body-sm); --dd-sup-letter-space: var(--ntg-typography-letter-space-body-sm); --dd-group-font-family: var(--ntg-typography-font-family-label-md); --dd-group-font-size: var(--ntg-typography-font-size-label-md); --dd-group-line-height: var(--ntg-typography-line-height-label-md); --dd-group-font-weight: var(--ntg-typography-font-weight-label-md); --dd-group-letter-space: var(--ntg-typography-letter-space-label-md); }
-.lg { --dd-font-family: var(--ntg-typography-font-family-body-lg); --dd-font-size: var(--ntg-typography-font-size-body-lg); --dd-line-height: var(--ntg-typography-line-height-body-lg); --dd-font-weight: var(--ntg-typography-font-weight-body-lg); --dd-letter-space: var(--ntg-typography-letter-space-body-lg); --dd-opt-font-family: var(--ntg-typography-font-family-body-lg); --dd-opt-font-size: var(--ntg-typography-font-size-body-lg); --dd-opt-line-height: var(--ntg-typography-line-height-body-lg); --dd-opt-font-weight: var(--ntg-typography-font-weight-body-lg); --dd-opt-letter-space: var(--ntg-typography-letter-space-body-lg); --dd-sup-font-family: var(--ntg-typography-font-family-body-md); --dd-sup-font-size: var(--ntg-typography-font-size-body-md); --dd-sup-line-height: var(--ntg-typography-line-height-body-md); --dd-sup-font-weight: var(--ntg-typography-font-weight-body-md); --dd-sup-letter-space: var(--ntg-typography-letter-space-body-md); --dd-group-font-family: var(--ntg-typography-font-family-label-lg); --dd-group-font-size: var(--ntg-typography-font-size-label-lg); --dd-group-line-height: var(--ntg-typography-line-height-label-lg); --dd-group-font-weight: var(--ntg-typography-font-weight-label-lg); --dd-group-letter-space: var(--ntg-typography-letter-space-label-lg); }
+.sm { --dd-font-family: var(--otpds-typography-font-family-body-sm); --dd-font-size: var(--otpds-typography-font-size-body-sm); --dd-line-height: var(--otpds-typography-line-height-body-sm); --dd-font-weight: var(--otpds-typography-font-weight-body-sm); --dd-letter-space: var(--otpds-typography-letter-space-body-sm); --dd-opt-font-family: var(--otpds-typography-font-family-body-sm); --dd-opt-font-size: var(--otpds-typography-font-size-body-sm); --dd-opt-line-height: var(--otpds-typography-line-height-body-sm); --dd-opt-font-weight: var(--otpds-typography-font-weight-body-sm); --dd-opt-letter-space: var(--otpds-typography-letter-space-body-sm); --dd-sup-font-family: var(--otpds-typography-font-family-body-xs); --dd-sup-font-size: var(--otpds-typography-font-size-body-xs); --dd-sup-line-height: var(--otpds-typography-line-height-body-xs); --dd-sup-font-weight: var(--otpds-typography-font-weight-body-xs); --dd-sup-letter-space: var(--otpds-typography-letter-space-body-xs); --dd-group-font-family: var(--otpds-typography-font-family-label-sm); --dd-group-font-size: var(--otpds-typography-font-size-label-sm); --dd-group-line-height: var(--otpds-typography-line-height-label-sm); --dd-group-font-weight: var(--otpds-typography-font-weight-label-sm); --dd-group-letter-space: var(--otpds-typography-letter-space-label-sm); }
+.md { --dd-font-family: var(--otpds-typography-font-family-body-md); --dd-font-size: var(--otpds-typography-font-size-body-md); --dd-line-height: var(--otpds-typography-line-height-body-md); --dd-font-weight: var(--otpds-typography-font-weight-body-md); --dd-letter-space: var(--otpds-typography-letter-space-body-md); --dd-opt-font-family: var(--otpds-typography-font-family-body-md); --dd-opt-font-size: var(--otpds-typography-font-size-body-md); --dd-opt-line-height: var(--otpds-typography-line-height-body-md); --dd-opt-font-weight: var(--otpds-typography-font-weight-body-md); --dd-opt-letter-space: var(--otpds-typography-letter-space-body-md); --dd-sup-font-family: var(--otpds-typography-font-family-body-sm); --dd-sup-font-size: var(--otpds-typography-font-size-body-sm); --dd-sup-line-height: var(--otpds-typography-line-height-body-sm); --dd-sup-font-weight: var(--otpds-typography-font-weight-body-sm); --dd-sup-letter-space: var(--otpds-typography-letter-space-body-sm); --dd-group-font-family: var(--otpds-typography-font-family-label-md); --dd-group-font-size: var(--otpds-typography-font-size-label-md); --dd-group-line-height: var(--otpds-typography-line-height-label-md); --dd-group-font-weight: var(--otpds-typography-font-weight-label-md); --dd-group-letter-space: var(--otpds-typography-letter-space-label-md); }
+.lg { --dd-font-family: var(--otpds-typography-font-family-body-lg); --dd-font-size: var(--otpds-typography-font-size-body-lg); --dd-line-height: var(--otpds-typography-line-height-body-lg); --dd-font-weight: var(--otpds-typography-font-weight-body-lg); --dd-letter-space: var(--otpds-typography-letter-space-body-lg); --dd-opt-font-family: var(--otpds-typography-font-family-body-lg); --dd-opt-font-size: var(--otpds-typography-font-size-body-lg); --dd-opt-line-height: var(--otpds-typography-line-height-body-lg); --dd-opt-font-weight: var(--otpds-typography-font-weight-body-lg); --dd-opt-letter-space: var(--otpds-typography-letter-space-body-lg); --dd-sup-font-family: var(--otpds-typography-font-family-body-md); --dd-sup-font-size: var(--otpds-typography-font-size-body-md); --dd-sup-line-height: var(--otpds-typography-line-height-body-md); --dd-sup-font-weight: var(--otpds-typography-font-weight-body-md); --dd-sup-letter-space: var(--otpds-typography-letter-space-body-md); --dd-group-font-family: var(--otpds-typography-font-family-label-lg); --dd-group-font-size: var(--otpds-typography-font-size-label-lg); --dd-group-line-height: var(--otpds-typography-line-height-label-lg); --dd-group-font-weight: var(--otpds-typography-font-weight-label-lg); --dd-group-letter-space: var(--otpds-typography-letter-space-label-lg); }
 
 /* ── โครง (ระยะ ขนาด มุมโค้ง เงา) ต่อ ชุด × ขนาด อ่านจากชั้นของตระกูลอ้างอิง ── */
-.sm .field { --dd-h: var(--ntg-dropdown-height-sm); --dd-px: var(--ntg-dropdown-padding-x-sm); --dd-gap: var(--ntg-dropdown-gap-sm); --dd-r-tl: var(--ntg-dropdown-radius-sm); --dd-r-tr: var(--ntg-dropdown-radius-sm); --dd-r-br: var(--ntg-dropdown-radius-sm); --dd-r-bl: var(--ntg-dropdown-radius-sm); --dd-icon: var(--ntg-dropdown-icon-sm); }
-.md .field { --dd-h: var(--ntg-dropdown-height-md); --dd-px: var(--ntg-dropdown-padding-x-md); --dd-gap: var(--ntg-dropdown-gap-md); --dd-r-tl: var(--ntg-dropdown-radius-md); --dd-r-tr: var(--ntg-dropdown-radius-md); --dd-r-br: var(--ntg-dropdown-radius-md); --dd-r-bl: var(--ntg-dropdown-radius-md); --dd-icon: var(--ntg-dropdown-icon-md); }
-.lg .field { --dd-h: var(--ntg-dropdown-height-lg); --dd-px: var(--ntg-dropdown-padding-x-lg); --dd-gap: var(--ntg-dropdown-gap-lg); --dd-r-tl: var(--ntg-dropdown-radius-lg); --dd-r-tr: var(--ntg-dropdown-radius-lg); --dd-r-br: var(--ntg-dropdown-radius-lg); --dd-r-bl: var(--ntg-dropdown-radius-lg); --dd-icon: var(--ntg-dropdown-icon-lg); }
-.sm .panel { --dd-panel-py: var(--ntg-dropdown-panel-padding-y-sm); --dd-panel-px: var(--ntg-dropdown-panel-padding-x-sm); --dd-panel-r-tl: var(--ntg-dropdown-radius-sm); --dd-panel-r-tr: var(--ntg-dropdown-radius-sm); --dd-panel-r-br: var(--ntg-dropdown-radius-sm); --dd-panel-r-bl: var(--ntg-dropdown-radius-sm); }
-.md .panel { --dd-panel-py: var(--ntg-dropdown-panel-padding-y-md); --dd-panel-px: var(--ntg-dropdown-panel-padding-x-md); --dd-panel-r-tl: var(--ntg-dropdown-radius-md); --dd-panel-r-tr: var(--ntg-dropdown-radius-md); --dd-panel-r-br: var(--ntg-dropdown-radius-md); --dd-panel-r-bl: var(--ntg-dropdown-radius-md); }
-.lg .panel { --dd-panel-py: var(--ntg-dropdown-panel-padding-y-lg); --dd-panel-px: var(--ntg-dropdown-panel-padding-x-lg); --dd-panel-r-tl: var(--ntg-dropdown-radius-lg); --dd-panel-r-tr: var(--ntg-dropdown-radius-lg); --dd-panel-r-br: var(--ntg-dropdown-radius-lg); --dd-panel-r-bl: var(--ntg-dropdown-radius-lg); }
-.sm .option { --dd-row-py: var(--ntg-dropdown-row-padding-y-sm); --dd-px: var(--ntg-dropdown-row-padding-x-sm); --dd-gap: var(--ntg-dropdown-gap-sm); --dd-icon: var(--ntg-dropdown-icon-sm); --dd-text-gap: 0; --dd-check: var(--ntg-dropdown-icon-sm); }
-.md .option { --dd-row-py: var(--ntg-dropdown-row-padding-y-md); --dd-px: var(--ntg-dropdown-row-padding-x-md); --dd-gap: var(--ntg-dropdown-gap-md); --dd-icon: var(--ntg-dropdown-icon-md); --dd-avatar: var(--ntg-dropdown-leading-avatar-md); --dd-text-gap: 0; --dd-check: var(--ntg-dropdown-icon-md); }
-.lg .option { --dd-row-py: var(--ntg-dropdown-row-padding-y-lg); --dd-px: var(--ntg-dropdown-row-padding-x-lg); --dd-gap: var(--ntg-dropdown-gap-lg); --dd-icon: var(--ntg-dropdown-icon-lg); --dd-avatar: var(--ntg-dropdown-leading-avatar-lg); --dd-text-gap: 0; --dd-check: var(--ntg-dropdown-icon-lg); }
-.sm .groupHeader { --dd-row-py: var(--ntg-dropdown-row-padding-y-sm); --dd-px: var(--ntg-dropdown-row-padding-x-sm); --dd-gap: 0; }
-.md .groupHeader { --dd-row-py: var(--ntg-dropdown-row-padding-y-md); --dd-px: var(--ntg-dropdown-row-padding-x-md); --dd-gap: 0; }
-.lg .groupHeader { --dd-row-py: var(--ntg-dropdown-row-padding-y-lg); --dd-px: var(--ntg-dropdown-row-padding-x-lg); --dd-gap: 0; }
+.sm .field { --dd-h: var(--otpds-dropdown-height-sm); --dd-px: var(--otpds-dropdown-padding-x-sm); --dd-gap: var(--otpds-dropdown-gap-sm); --dd-r-tl: var(--otpds-dropdown-radius-sm); --dd-r-tr: var(--otpds-dropdown-radius-sm); --dd-r-br: var(--otpds-dropdown-radius-sm); --dd-r-bl: var(--otpds-dropdown-radius-sm); --dd-icon: var(--otpds-dropdown-icon-sm); }
+.md .field { --dd-h: var(--otpds-dropdown-height-md); --dd-px: var(--otpds-dropdown-padding-x-md); --dd-gap: var(--otpds-dropdown-gap-md); --dd-r-tl: var(--otpds-dropdown-radius-md); --dd-r-tr: var(--otpds-dropdown-radius-md); --dd-r-br: var(--otpds-dropdown-radius-md); --dd-r-bl: var(--otpds-dropdown-radius-md); --dd-icon: var(--otpds-dropdown-icon-md); }
+.lg .field { --dd-h: var(--otpds-dropdown-height-lg); --dd-px: var(--otpds-dropdown-padding-x-lg); --dd-gap: var(--otpds-dropdown-gap-lg); --dd-r-tl: var(--otpds-dropdown-radius-lg); --dd-r-tr: var(--otpds-dropdown-radius-lg); --dd-r-br: var(--otpds-dropdown-radius-lg); --dd-r-bl: var(--otpds-dropdown-radius-lg); --dd-icon: var(--otpds-dropdown-icon-lg); }
+.sm .panel { --dd-panel-py: var(--otpds-dropdown-panel-padding-y-sm); --dd-panel-px: var(--otpds-dropdown-panel-padding-x-sm); --dd-panel-r-tl: var(--otpds-dropdown-radius-sm); --dd-panel-r-tr: var(--otpds-dropdown-radius-sm); --dd-panel-r-br: var(--otpds-dropdown-radius-sm); --dd-panel-r-bl: var(--otpds-dropdown-radius-sm); }
+.md .panel { --dd-panel-py: var(--otpds-dropdown-panel-padding-y-md); --dd-panel-px: var(--otpds-dropdown-panel-padding-x-md); --dd-panel-r-tl: var(--otpds-dropdown-radius-md); --dd-panel-r-tr: var(--otpds-dropdown-radius-md); --dd-panel-r-br: var(--otpds-dropdown-radius-md); --dd-panel-r-bl: var(--otpds-dropdown-radius-md); }
+.lg .panel { --dd-panel-py: var(--otpds-dropdown-panel-padding-y-lg); --dd-panel-px: var(--otpds-dropdown-panel-padding-x-lg); --dd-panel-r-tl: var(--otpds-dropdown-radius-lg); --dd-panel-r-tr: var(--otpds-dropdown-radius-lg); --dd-panel-r-br: var(--otpds-dropdown-radius-lg); --dd-panel-r-bl: var(--otpds-dropdown-radius-lg); }
+.sm .option { --dd-row-py: var(--otpds-dropdown-row-padding-y-sm); --dd-px: var(--otpds-dropdown-row-padding-x-sm); --dd-gap: var(--otpds-dropdown-gap-sm); --dd-icon: var(--otpds-dropdown-icon-sm); --dd-text-gap: 0; --dd-check: var(--otpds-dropdown-icon-sm); }
+.md .option { --dd-row-py: var(--otpds-dropdown-row-padding-y-md); --dd-px: var(--otpds-dropdown-row-padding-x-md); --dd-gap: var(--otpds-dropdown-gap-md); --dd-icon: var(--otpds-dropdown-icon-md); --dd-avatar: var(--otpds-dropdown-leading-avatar-md); --dd-text-gap: 0; --dd-check: var(--otpds-dropdown-icon-md); }
+.lg .option { --dd-row-py: var(--otpds-dropdown-row-padding-y-lg); --dd-px: var(--otpds-dropdown-row-padding-x-lg); --dd-gap: var(--otpds-dropdown-gap-lg); --dd-icon: var(--otpds-dropdown-icon-lg); --dd-avatar: var(--otpds-dropdown-leading-avatar-lg); --dd-text-gap: 0; --dd-check: var(--otpds-dropdown-icon-lg); }
+.sm .groupHeader { --dd-row-py: var(--otpds-dropdown-row-padding-y-sm); --dd-px: var(--otpds-dropdown-row-padding-x-sm); --dd-gap: 0; }
+.md .groupHeader { --dd-row-py: var(--otpds-dropdown-row-padding-y-md); --dd-px: var(--otpds-dropdown-row-padding-x-md); --dd-gap: 0; }
+.lg .groupHeader { --dd-row-py: var(--otpds-dropdown-row-padding-y-lg); --dd-px: var(--otpds-dropdown-row-padding-x-lg); --dd-gap: 0; }
 
 /* ── สี ต่อ ชุด × ตระกูล × แกน × สถานะ อ่านจาก fill/stroke ของทุกชั้น ── */
-.field { --dd-bg: var(--ntg-color-background-general-primary); --dd-border: var(--ntg-color-border-general-primary); --dd-border-w: 1px; --dd-shadow: 0 0 0 0 transparent; --dd-placeholder: var(--ntg-color-text-general-placeholder); --dd-icon-color: var(--ntg-color-text-general-placeholder); }
-.panel { --dd-panel-bg: var(--ntg-color-background-general-primary); --dd-panel-border: var(--ntg-color-border-general-primary); --dd-panel-border-w: 1px; --dd-panel-shadow: var(--ntg-shadows-bottom-md); }
+.field { --dd-bg: var(--otpds-color-background-general-primary); --dd-border: var(--otpds-color-border-general-primary); --dd-border-w: 1px; --dd-shadow: 0 0 0 0 transparent; --dd-placeholder: var(--otpds-color-text-general-placeholder); --dd-icon-color: var(--otpds-color-text-general-placeholder); }
+.panel { --dd-panel-bg: var(--otpds-color-background-general-primary); --dd-panel-border: var(--otpds-color-border-general-primary); --dd-panel-border-w: 1px; --dd-panel-shadow: var(--otpds-shadows-bottom-md); }
 .sm .option,
 .md .option,
-.lg .option { --dd-opt-icon: var(--ntg-icon-general-quaternary); --dd-opt-fg: var(--ntg-color-text-general-text); --dd-sup-fg: var(--ntg-color-text-general-supporting-text); }
-.groupHeader { --dd-group-fg: var(--ntg-color-text-general-label); }
-.root:not([data-error]):not([data-disabled]):not([data-readonly]):not([data-open]) .field:hover { --dd-bg: var(--ntg-color-background-general-primary-hover); --dd-border: var(--ntg-color-border-general-primary-hover); --dd-border-w: 1px; --dd-shadow: var(--ntg-shadows-bottom-xs); --dd-text: var(--ntg-color-text-general-heading); --dd-icon-color: var(--ntg-color-text-general-heading); }
-.root[data-disabled] .field { --dd-bg: var(--ntg-color-background-general-disabled-subtle); --dd-border: var(--ntg-color-border-general-disabled-subtle); --dd-border-w: 1px; --dd-shadow: 0 0 0 0 transparent; --dd-placeholder: var(--ntg-color-text-general-placeholder-subtle); --dd-icon-color: var(--ntg-color-text-general-placeholder-subtle); }
+.lg .option { --dd-opt-icon: var(--otpds-icon-general-quaternary); --dd-opt-fg: var(--otpds-color-text-general-text); --dd-sup-fg: var(--otpds-color-text-general-supporting-text); }
+.groupHeader { --dd-group-fg: var(--otpds-color-text-general-label); }
+.root:not([data-error]):not([data-disabled]):not([data-readonly]):not([data-open]) .field:hover { --dd-bg: var(--otpds-color-background-general-primary-hover); --dd-border: var(--otpds-color-border-general-primary-hover); --dd-border-w: 1px; --dd-shadow: var(--otpds-shadows-bottom-xs); --dd-text: var(--otpds-color-text-general-heading); --dd-icon-color: var(--otpds-color-text-general-heading); }
+.root[data-disabled] .field { --dd-bg: var(--otpds-color-background-general-disabled-subtle); --dd-border: var(--otpds-color-border-general-disabled-subtle); --dd-border-w: 1px; --dd-shadow: 0 0 0 0 transparent; --dd-placeholder: var(--otpds-color-text-general-placeholder-subtle); --dd-icon-color: var(--otpds-color-text-general-placeholder-subtle); }
 .sm .option:hover:not([aria-disabled]):not([aria-selected="true"]),
 .md .option:hover:not([aria-disabled]):not([aria-selected="true"]),
-.lg .option:hover:not([aria-disabled]):not([aria-selected="true"]) { --dd-opt-bg: var(--ntg-color-background-general-primary-hover); --dd-opt-ring: 0 0 0 0 transparent; --dd-opt-icon: var(--ntg-icon-general-quaternary); --dd-opt-fg: var(--ntg-color-text-general-text); --dd-sup-fg: var(--ntg-color-text-general-supporting-text); }
+.lg .option:hover:not([aria-disabled]):not([aria-selected="true"]) { --dd-opt-bg: var(--otpds-color-background-general-primary-hover); --dd-opt-ring: 0 0 0 0 transparent; --dd-opt-icon: var(--otpds-icon-general-quaternary); --dd-opt-fg: var(--otpds-color-text-general-text); --dd-sup-fg: var(--otpds-color-text-general-supporting-text); }
 .sm .option[aria-disabled],
 .md .option[aria-disabled],
-.lg .option[aria-disabled] { --dd-opt-icon: var(--ntg-icon-general-quaternary); --dd-opt-fg: var(--ntg-color-text-general-disabled); --dd-sup-fg: var(--ntg-color-text-general-supporting-text); }
-.root:not([data-error]) .field:focus-visible { --dd-bg: var(--ntg-color-background-general-primary); --dd-border: var(--ntg-color-border-brand-solid); --dd-border-w: 1px; --dd-shadow: var(--ntg-focused-ring-brand); --dd-text: var(--ntg-color-text-general-heading); --dd-icon-color: var(--ntg-color-text-general-heading); }
+.lg .option[aria-disabled] { --dd-opt-icon: var(--otpds-icon-general-quaternary); --dd-opt-fg: var(--otpds-color-text-general-disabled); --dd-sup-fg: var(--otpds-color-text-general-supporting-text); }
+.root:not([data-error]) .field:focus-visible { --dd-bg: var(--otpds-color-background-general-primary); --dd-border: var(--otpds-color-border-brand-solid); --dd-border-w: 1px; --dd-shadow: var(--otpds-focused-ring-brand); --dd-text: var(--otpds-color-text-general-heading); --dd-icon-color: var(--otpds-color-text-general-heading); }
 .sm .option[data-active]:not([aria-selected="true"]),
 .md .option[data-active]:not([aria-selected="true"]),
-.lg .option[data-active]:not([aria-selected="true"]) { --dd-opt-ring: var(--ntg-focused-ring-default); --dd-opt-icon: var(--ntg-icon-general-quaternary); --dd-opt-fg: var(--ntg-color-text-general-text); --dd-sup-fg: var(--ntg-color-text-general-supporting-text); }
-.root[data-open] .field { --dd-bg: var(--ntg-color-background-general-primary); --dd-border: var(--ntg-color-border-brand-solid); --dd-border-w: 1px; --dd-shadow: var(--ntg-focused-ring-brand); --dd-text: var(--ntg-color-text-general-heading); --dd-icon-color: var(--ntg-color-text-general-heading); }
+.lg .option[data-active]:not([aria-selected="true"]) { --dd-opt-ring: var(--otpds-focused-ring-default); --dd-opt-icon: var(--otpds-icon-general-quaternary); --dd-opt-fg: var(--otpds-color-text-general-text); --dd-sup-fg: var(--otpds-color-text-general-supporting-text); }
+.root[data-open] .field { --dd-bg: var(--otpds-color-background-general-primary); --dd-border: var(--otpds-color-border-brand-solid); --dd-border-w: 1px; --dd-shadow: var(--otpds-focused-ring-brand); --dd-text: var(--otpds-color-text-general-heading); --dd-icon-color: var(--otpds-color-text-general-heading); }
 .sm .option[aria-selected="true"],
 .md .option[aria-selected="true"],
-.lg .option[aria-selected="true"] { --dd-opt-bg: var(--ntg-color-background-brand-primary-alt); --dd-opt-ring: 0 0 0 0 transparent; --dd-opt-icon: var(--ntg-icon-general-quaternary); --dd-opt-fg: var(--ntg-color-text-brand-primary); --dd-sup-fg: var(--ntg-color-text-general-supporting-text); --dd-check-color: var(--ntg-color-text-brand-primary); }
+.lg .option[aria-selected="true"] { --dd-opt-bg: var(--otpds-color-background-brand-primary-alt); --dd-opt-ring: 0 0 0 0 transparent; --dd-opt-icon: var(--otpds-icon-general-quaternary); --dd-opt-fg: var(--otpds-color-text-brand-primary); --dd-sup-fg: var(--otpds-color-text-general-supporting-text); --dd-check-color: var(--otpds-color-text-brand-primary); }
 .sm .option[aria-selected="true"]:hover:not([aria-disabled]), .sm .option[aria-selected="true"][data-active],
 .md .option[aria-selected="true"]:hover:not([aria-disabled]), .md .option[aria-selected="true"][data-active],
-.lg .option[aria-selected="true"]:hover:not([aria-disabled]), .lg .option[aria-selected="true"][data-active] { --dd-opt-bg: var(--ntg-color-background-brand-primary-alt-hover); --dd-opt-ring: 0 0 0 0 transparent; --dd-opt-icon: var(--ntg-icon-general-quaternary); --dd-opt-fg: var(--ntg-color-text-brand-primary); --dd-sup-fg: var(--ntg-color-text-general-supporting-text); --dd-check-color: var(--ntg-color-text-brand-primary); }
-.root[data-error] .field { --dd-bg: var(--ntg-color-background-general-primary); --dd-border: var(--ntg-color-system-error); --dd-border-w: 1px; --dd-shadow: 0 0 0 0 transparent; --dd-placeholder: var(--ntg-color-text-general-placeholder); --dd-icon-color: var(--ntg-color-text-general-placeholder); }
-.root[data-error]:not([data-disabled]):not([data-readonly]) .field:hover { --dd-bg: var(--ntg-color-background-general-primary-hover); --dd-border: var(--ntg-color-system-error-hover); --dd-border-w: 1px; --dd-shadow: var(--ntg-shadows-bottom-xs); --dd-text: var(--ntg-color-text-general-heading); --dd-icon-color: var(--ntg-color-text-general-heading); }
-.root[data-error] .field:focus-visible { --dd-bg: var(--ntg-color-background-general-primary); --dd-border: var(--ntg-color-border-system-error-solid); --dd-border-w: 1px; --dd-shadow: var(--ntg-focused-ring-error); --dd-text: var(--ntg-color-text-general-heading); --dd-icon-color: var(--ntg-color-text-general-heading); }
-.root[data-readonly] .field { --dd-bg: var(--ntg-color-background-general-secondary); --dd-border: var(--ntg-color-border-general-secondary); --dd-border-w: 1px; --dd-shadow: 0 0 0 0 transparent; --dd-placeholder: var(--ntg-color-text-general-placeholder); --dd-icon-color: var(--ntg-color-text-general-placeholder); }
+.lg .option[aria-selected="true"]:hover:not([aria-disabled]), .lg .option[aria-selected="true"][data-active] { --dd-opt-bg: var(--otpds-color-background-brand-primary-alt-hover); --dd-opt-ring: 0 0 0 0 transparent; --dd-opt-icon: var(--otpds-icon-general-quaternary); --dd-opt-fg: var(--otpds-color-text-brand-primary); --dd-sup-fg: var(--otpds-color-text-general-supporting-text); --dd-check-color: var(--otpds-color-text-brand-primary); }
+.root[data-error] .field { --dd-bg: var(--otpds-color-background-general-primary); --dd-border: var(--otpds-color-system-error); --dd-border-w: 1px; --dd-shadow: 0 0 0 0 transparent; --dd-placeholder: var(--otpds-color-text-general-placeholder); --dd-icon-color: var(--otpds-color-text-general-placeholder); }
+.root[data-error]:not([data-disabled]):not([data-readonly]) .field:hover { --dd-bg: var(--otpds-color-background-general-primary-hover); --dd-border: var(--otpds-color-system-error-hover); --dd-border-w: 1px; --dd-shadow: var(--otpds-shadows-bottom-xs); --dd-text: var(--otpds-color-text-general-heading); --dd-icon-color: var(--otpds-color-text-general-heading); }
+.root[data-error] .field:focus-visible { --dd-bg: var(--otpds-color-background-general-primary); --dd-border: var(--otpds-color-border-system-error-solid); --dd-border-w: 1px; --dd-shadow: var(--otpds-focused-ring-error); --dd-text: var(--otpds-color-text-general-heading); --dd-icon-color: var(--otpds-color-text-general-heading); }
+.root[data-readonly] .field { --dd-bg: var(--otpds-color-background-general-secondary); --dd-border: var(--otpds-color-border-general-secondary); --dd-border-w: 1px; --dd-shadow: 0 0 0 0 transparent; --dd-placeholder: var(--otpds-color-text-general-placeholder); --dd-icon-color: var(--otpds-color-text-general-placeholder); }

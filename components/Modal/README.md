@@ -51,7 +51,7 @@ const cancelRef = useRef<HTMLButtonElement>(null);
 
 ### โหมด bare (ไม่มีหัว)
 
-ใช้เมื่อเนื้อหาเริ่มด้วยรูปเต็มความกว้าง ปุ่มปิดเป็นวงกลม (IconButton alpha ขนาด sm) ลอยมุมบนขวา ห่างจากขอบในของกล่อง 8 (`--ntg-size-space-s1-lg`) **ต้องส่ง `aria-label`** เพราะไม่มีหัวข้อให้เป็นชื่อของกล่อง
+ใช้เมื่อเนื้อหาเริ่มด้วยรูปเต็มความกว้าง ปุ่มปิดเป็นวงกลม (IconButton alpha ขนาด sm) ลอยมุมบนขวา ห่างจากขอบในของกล่อง 8 (`--otpds-size-space-s1-lg`) **ต้องส่ง `aria-label`** เพราะไม่มีหัวข้อให้เป็นชื่อของกล่อง
 
 ```tsx
 <Modal open={open} onClose={close} header={false} aria-label="ภาพข่าวและรายละเอียด">
@@ -87,11 +87,11 @@ const cancelRef = useRef<HTMLButtonElement>(null);
 
 | ขนาด | กว้าง | คอลัมน์กริด v2022 | ระยะขอบ | ใช้เมื่อ |
 | --- | --- | --- | --- | --- |
-| `sm` | 392 (`--ntg-modal-width-sm`) | 4 | 20 (`--ntg-modal-padding-sm`) | ยืนยันหรือแจ้งเรื่องเดียว ปุ่มไม่เกินสองปุ่ม |
-| `md` | 600 (`--ntg-modal-width-md`) | 6 | 24 (`--ntg-modal-padding-md`) | ค่าเริ่มต้น ฟอร์มสั้นหรือรายละเอียดของรายการเดียว |
-| `lg` | 808 (`--ntg-modal-width-lg`) | 8 | 28 (`--ntg-modal-padding-lg`) | เนื้อหามีแท็บหรือรายการหลายชิ้น |
+| `sm` | 392 (`--otpds-modal-width-sm`) | 4 | 20 (`--otpds-modal-padding-sm`) | ยืนยันหรือแจ้งเรื่องเดียว ปุ่มไม่เกินสองปุ่ม |
+| `md` | 600 (`--otpds-modal-width-md`) | 6 | 24 (`--otpds-modal-padding-md`) | ค่าเริ่มต้น ฟอร์มสั้นหรือรายละเอียดของรายการเดียว |
+| `lg` | 808 (`--otpds-modal-width-lg`) | 8 | 28 (`--otpds-modal-padding-lg`) | เนื้อหามีแท็บหรือรายการหลายชิ้น |
 
-มุมโค้ง 12 ทุกขนาด (`--ntg-modal-radius-*`) เงา `--ntg-shadows-bottom-xl`
+มุมโค้ง 12 ทุกขนาด (`--otpds-modal-radius-*`) เงา `--otpds-shadows-bottom-xl`
 
 ## ความสูงและการเลื่อน
 
@@ -102,16 +102,16 @@ const cancelRef = useRef<HTMLButtonElement>(null);
 
 ## จอแคบกว่า 768
 
-ต่ำกว่า `--ntg-grid-breakpoint-tablet-v` กล่องกว้างเต็มจอลบขอบข้างละ 16 (`--ntg-size-space-s2-sm`) และระยะขอบเหลือ 16 ทุกขนาด ตัวแปร CSS ใช้ใน media query ไม่ได้ จึงเขียน `767.98px` แบบเดียวกับ Pagination
+ต่ำกว่า `--otpds-grid-breakpoint-tablet-v` กล่องกว้างเต็มจอลบขอบข้างละ 16 (`--otpds-size-space-s2-sm`) และระยะขอบเหลือ 16 ทุกขนาด ตัวแปร CSS ใช้ใน media query ไม่ได้ จึงเขียน `767.98px` แบบเดียวกับ Pagination
 
 ## ฉากหลัง
 
-`::backdrop` สี `--ntg-modal-color-backdrop` (ดำโปร่ง 50 เปอร์เซ็นต์) เบลอ `--ntg-effect-background-blur-md` ค่าสีอ่านจาก `--md-backdrop` ที่สืบทอดจาก `<dialog>` และมีค่าสำรองเป็น token ตรง ๆ สำหรับเบราว์เซอร์ที่ `::backdrop` ยังไม่สืบทอดค่า
+`::backdrop` สี `--otpds-modal-color-backdrop` (ดำโปร่ง 50 เปอร์เซ็นต์) เบลอ `--otpds-effect-background-blur-md` ค่าสีอ่านจาก `--md-backdrop` ที่สืบทอดจาก `<dialog>` และมีค่าสำรองเป็น token ตรง ๆ สำหรับเบราว์เซอร์ที่ `::backdrop` ยังไม่สืบทอดค่า
 
 ## การเคลื่อนไหว
 
-- เปิด จางเข้าและขยายจาก 0.95 ใน `--ntg-motion-duration-default` (250ms) เส้นโค้ง `--ntg-motion-easing-enter`
-- ปิด จางออกใน `--ntg-motion-duration-fast` (150ms) เส้นโค้ง `--ntg-motion-easing-exit`
+- เปิด จางเข้าและขยายจาก 0.95 ใน `--otpds-motion-duration-default` (250ms) เส้นโค้ง `--otpds-motion-easing-enter`
+- ปิด จางออกใน `--otpds-motion-duration-fast` (150ms) เส้นโค้ง `--otpds-motion-easing-exit`
 - ขาออกใช้ `data-closing` กับ `@keyframes` แล้วรอ `animationend` ก่อนเรียก `close()` ไม่ใช้ `@starting-style` กับ `allow-discrete` เพราะ Firefox ยังเปลี่ยนค่า `overlay` ไม่ได้ ขาออกจะหายวับ
 - `prefers-reduced-motion` ปิดภาพเคลื่อนไหวทั้งหมด และปิดทันที
 

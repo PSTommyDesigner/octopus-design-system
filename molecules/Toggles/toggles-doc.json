@@ -17,7 +17,7 @@
         {
           "type": "p",
           "text": "สวิตช์คือตัวควบคุมสองสถานะที่มีผลทันทีเมื่อผู้ใช้แตะ ใช้กับการตั้งค่าที่เปิดหรือปิดได้ ไม่ใช้ในฟอร์มที่ต้องกดปุ่มบันทึก หน้านี้มีชุดเดียวชื่อ toggle ครอบคลุมทั้งสวิตช์ล้วนและสวิตช์พร้อมหัวข้อกับคำอธิบาย",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         },
         {
           "type": "components",
@@ -85,7 +85,7 @@
         {
           "type": "p",
           "text": "ภาพด้านล่างคือขนาด xl ที่ใหญ่ที่สุด เพื่อให้เห็นสัดส่วนชัด ทุกขนาดใช้โครงเดียวกัน",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         },
         {
           "type": "components",
@@ -120,7 +120,7 @@
         {
           "type": "p",
           "text": "ทั้งสองรูปแบบมาจากชุดเดียวกัน ต่างกันแค่เปิดคุณสมบัติหัวข้อและคำอธิบาย ไม่ใช่ component คนละตัว จึงแก้สวิตช์ครั้งเดียวแล้วได้ทั้งสองแบบ",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         },
         {
           "type": "components",
@@ -173,7 +173,7 @@
         {
           "type": "p",
           "text": "สวิตช์ไม่มีแกน primary secondary tertiary แบบปุ่ม เพราะสวิตช์ผูกกับข้อความของตัวเองหนึ่งต่อหนึ่ง ไม่ได้แข่งกับสวิตช์ตัวอื่นในหน้า วิธีบอกว่าอันไหนสำคัญกว่าจึงใช้ขนาดกับตำแหน่งแทน ตัวอย่างข้างล่างคือการตั้งค่าสามระดับในหน้าเดียวกัน",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         },
         {
           "type": "components",
@@ -244,7 +244,7 @@
         {
           "type": "p",
           "text": "ทุกขนาดสัดส่วนกว้างเป็นสองเท่าของสูงเท่ากันหมด ความสูงแถวอ้างสเกลเดียวกับปุ่มและช่องกรอก ทำให้วางเรียงแถวเดียวกันได้พอดี ค่าตั้งต้นคือ md ดูตารางเต็มในเอกสาร Toggles Space",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         },
         {
           "type": "components",
@@ -351,7 +351,7 @@
         {
           "type": "p",
           "text": "แกนเปิดปิดแยกจากแกนการโต้ตอบ ทุกสถานะจึงมีทั้งตอนเปิดและตอนปิด ชุด variant ในไฟล์มี 4 สถานะ ส่วนสถานะกดไม่ได้แตกเป็น variant เพราะเป็นสถานะชั่วขณะที่คนออกแบบไม่ได้วางลงงานจริง ฝั่งโค้ดใช้ตัวแปรสีชุด pressed ที่สร้างไว้ทั้งระบบเมื่อ 4 กันยายน 2569 ผูกกับ active ใน CSS และห้ามให้ปุ่มกลมขยายหรือยืดตอนกดเด็ดขาด สถานะกดของสวิตช์บอกด้วยสีอย่างเดียว",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         },
         {
           "type": "sampleTable",
@@ -509,7 +509,7 @@
         {
           "type": "p",
           "text": "ใช้สวิตช์เมื่อการเปลี่ยนมีผลทันที ใช้ช่องติ๊กเมื่อต้องกดบันทึกก่อน ห้ามผสมสองอย่างในฟอร์มเดียวกัน กติกาเต็มสี่ข้ออยู่ในเอกสาร Toggle Usage",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         },
         {
           "type": "card",
@@ -624,7 +624,7 @@
         {
           "type": "p",
           "text": "• พื้นที่แตะ  แถวสูง 24 ถึง 56 ตามขนาด บนอุปกรณ์สัมผัสยกเป็น 48 ทุกขนาด ผ่านทั้งเกณฑ์ 48dp ของ Android และ 44pt ของ Apple\n• ไม่พึ่งสีอย่างเดียว  สถานะบอกด้วยตำแหน่งปุ่มกลม จึงผ่าน WCAG SC 1.4.1 โดยไม่ต้องเพิ่มไอคอนหรือข้อความ\n• ชื่อที่โปรแกรมอ่านหน้าจออ่านได้  ต้องมีเสมอ ถ้าไม่มีข้อความข้างนอกให้เปิดคุณสมบัติหัวข้อ\n• ป้ายกำกับห้ามเปลี่ยนตามสถานะ  กฎของ WAI-ARIA เป็นข้อที่ทีมส่วนใหญ่พลาด\n• ภาพเคลื่อนไหว  ฝั่งโค้ดต้องใส่ transition none ใน prefers-reduced-motion\n• ข้อจำกัดที่รู้ตัว  สถานะปิดกับปิดใช้งานใช้สีเดียวกัน แยกด้วยตาไม่ออก ถ้าจำเป็นต้องแยกให้ใส่ข้อความกำกับเพิ่ม",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         },
         {
           "type": "h",
@@ -634,8 +634,8 @@
         },
         {
           "type": "p",
-          "text": "• รูปแบบชื่อใน Figma  toggle/<ส่วน>/<ขนาด> เช่น toggle/track/width/md\n• รูปแบบชื่อในโค้ด  --ntg-space-toggle-<ส่วน>-<ขนาด> และ --ntg-toggle-radius-full\n• สามตัวมีเฉพาะฝั่งโค้ด  ระยะเลื่อนสองขนาดกับความสูงแถวบนอุปกรณ์สัมผัส เพราะไม่มีอะไรใน Figma ผูกได้จริง\n• ตารางจับคู่ชื่อเต็ม  อยู่ในเอกสาร Toggles Token\n• สูตรต้นทาง  tokens/scale/toggle.mjs และเอกสารในเครื่องที่ docs/14-toggles.md",
-          "color": "--ntg-color-text-general-supporting-text"
+          "text": "• รูปแบบชื่อใน Figma  toggle/<ส่วน>/<ขนาด> เช่น toggle/track/width/md\n• รูปแบบชื่อในโค้ด  --otpds-space-toggle-<ส่วน>-<ขนาด> และ --otpds-toggle-radius-full\n• สามตัวมีเฉพาะฝั่งโค้ด  ระยะเลื่อนสองขนาดกับความสูงแถวบนอุปกรณ์สัมผัส เพราะไม่มีอะไรใน Figma ผูกได้จริง\n• ตารางจับคู่ชื่อเต็ม  อยู่ในเอกสาร Toggles Token\n• สูตรต้นทาง  tokens/scale/toggle.mjs และเอกสารในเครื่องที่ docs/14-toggles.md",
+          "color": "--otpds-color-text-general-supporting-text"
         },
         {
           "type": "h",
@@ -646,7 +646,7 @@
         {
           "type": "p",
           "text": "• ค่าตั้งต้น  ความสูงราง base 16 step 4 ให้ 16, 20, 24, 28, 32\n• ความกว้างราง  ความสูงคูณสอง ให้ 32, 40, 48, 56, 64\n• ปุ่มกลม  ความสูงลบระยะขอบในสองข้าง ให้ 12, 16, 20, 24, 28\n• ความสูงแถว  อ้างสเกลความสูงตัวควบคุมกลาง ให้ 24, 32, 40, 48, 56\n• ค่าคงที่ทุกขนาด  ระยะขอบใน 2, ระยะห่างสวิตช์กับข้อความ 8, มุมโค้งใช้ค่าเต็มวง\n• ด่านตรวจสองข้อ  ระยะขอบในคูณสองบวกปุ่มกลมเท่าความสูงราง และความกว้างรางเท่าความสูงรางคูณสอง ถ้าไม่ผ่านจะสร้างไฟล์ไม่ได้",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         },
         {
           "type": "h",
@@ -657,7 +657,7 @@
         {
           "type": "p",
           "text": "• 15 Checkbox  ใช้แทนเมื่อต้องกดปุ่มบันทึกก่อนค่าจึงมีผล\n• 16 Radio  ใช้เมื่อเลือกได้อย่างเดียวจากหลายตัวเลือก\n• 27 Lists  ที่ที่หยิบสวิตช์ไปใช้จริงในรายการตั้งค่า\n• 13 Input  สำหรับฟอร์มที่ต้องกดบันทึก ใช้สเกลความสูงร่วมกับสวิตช์\n• 12 Buttons  ใช้สเกลความสูงตัวควบคุมกลางร่วมกัน วางเรียงแถวเดียวกันได้พอดี",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         }
       ]
     },
@@ -676,16 +676,16 @@
         {
           "type": "p",
           "text": "สวิตช์มีตัวแปรขนาด 28 ตัวในคอลเลกชัน component และมี token ฝั่งโค้ด 34 ตัว ส่วนต่าง 6 ตัวคือค่าที่ไม่มีอะไรใน Figma ผูกได้จริง ได้แก่ระยะเลื่อนของปุ่มกลมทั้ง 5 ขนาด ซึ่งเป็นผลจากการจัดตำแหน่งด้วย auto-layout ไม่ใช่ค่าที่ตั้งเอง และความสูงแถวบนอุปกรณ์สัมผัส ซึ่งยังไม่มีแบบสำหรับอุปกรณ์สัมผัสในไฟล์ออกแบบ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10517:80",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ทุกค่าในตารางนี้เป็นผลลัพธ์จากสูตรในไฟล์ tokens/scale/toggle.mjs ค่าตั้งต้นมีตัวเดียวคือความสูงราง ที่เหลือคำนวณต่อทั้งหมด ถ้าจะแก้ค่าใดค่าหนึ่ง ต้องแก้ที่สูตรแล้วสร้างใหม่ ห้ามพิมพ์ทับลงไฟล์ผลลัพธ์",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10517:80",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -720,205 +720,205 @@
           "rows": [
             [
               "toggle/track/height/xs\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-track-height-xs\n",
+              "--otpds-space-toggle-track-height-xs\n",
               "16px",
               "ความสูงราง ค่าตั้งต้นของชุด"
             ],
             [
               "toggle/track/height/sm\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-track-height-sm\n",
+              "--otpds-space-toggle-track-height-sm\n",
               "20px",
               "ความสูงราง ค่าตั้งต้นของชุด"
             ],
             [
               "toggle/track/height/md\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-track-height-md\n",
+              "--otpds-space-toggle-track-height-md\n",
               "24px",
               "ความสูงราง ค่าตั้งต้นของชุด"
             ],
             [
               "toggle/track/height/lg\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-track-height-lg\n",
+              "--otpds-space-toggle-track-height-lg\n",
               "28px",
               "ความสูงราง ค่าตั้งต้นของชุด"
             ],
             [
               "toggle/track/height/xl\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-track-height-xl\n",
+              "--otpds-space-toggle-track-height-xl\n",
               "32px",
               "ความสูงราง ค่าตั้งต้นของชุด"
             ],
             [
               "toggle/track/width/xs\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-track-width-xs\n",
+              "--otpds-space-toggle-track-width-xs\n",
               "32px",
               "ความกว้างราง มาจากความสูงคูณสอง"
             ],
             [
               "toggle/track/width/sm\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-track-width-sm\n",
+              "--otpds-space-toggle-track-width-sm\n",
               "40px",
               "ความกว้างราง มาจากความสูงคูณสอง"
             ],
             [
               "toggle/track/width/md\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-track-width-md\n",
+              "--otpds-space-toggle-track-width-md\n",
               "48px",
               "ความกว้างราง มาจากความสูงคูณสอง"
             ],
             [
               "toggle/track/width/lg\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-track-width-lg\n",
+              "--otpds-space-toggle-track-width-lg\n",
               "56px",
               "ความกว้างราง มาจากความสูงคูณสอง"
             ],
             [
               "toggle/track/width/xl\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-track-width-xl\n",
+              "--otpds-space-toggle-track-width-xl\n",
               "64px",
               "ความกว้างราง มาจากความสูงคูณสอง"
             ],
             [
               "toggle/knob/size/xs\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-knob-size-xs\n",
+              "--otpds-space-toggle-knob-size-xs\n",
               "12px",
               "ปุ่มกลม มาจากความสูงรางลบระยะขอบใน"
             ],
             [
               "toggle/knob/size/sm\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-knob-size-sm\n",
+              "--otpds-space-toggle-knob-size-sm\n",
               "16px",
               "ปุ่มกลม มาจากความสูงรางลบระยะขอบใน"
             ],
             [
               "toggle/knob/size/md\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-knob-size-md\n",
+              "--otpds-space-toggle-knob-size-md\n",
               "20px",
               "ปุ่มกลม มาจากความสูงรางลบระยะขอบใน"
             ],
             [
               "toggle/knob/size/lg\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-knob-size-lg\n",
+              "--otpds-space-toggle-knob-size-lg\n",
               "24px",
               "ปุ่มกลม มาจากความสูงรางลบระยะขอบใน"
             ],
             [
               "toggle/knob/size/xl\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-knob-size-xl\n",
+              "--otpds-space-toggle-knob-size-xl\n",
               "28px",
               "ปุ่มกลม มาจากความสูงรางลบระยะขอบใน"
             ],
             [
               "toggle/row/height/xs\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-row-height-xs\n",
+              "--otpds-space-toggle-row-height-xs\n",
               "24px",
               "ความสูงแถวที่กดได้ อ้างสเกลกลาง"
             ],
             [
               "toggle/row/height/sm\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-row-height-sm\n",
+              "--otpds-space-toggle-row-height-sm\n",
               "32px",
               "ความสูงแถวที่กดได้ อ้างสเกลกลาง"
             ],
             [
               "toggle/row/height/md\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-row-height-md\n",
+              "--otpds-space-toggle-row-height-md\n",
               "40px",
               "ความสูงแถวที่กดได้ อ้างสเกลกลาง"
             ],
             [
               "toggle/row/height/lg\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-row-height-lg\n",
+              "--otpds-space-toggle-row-height-lg\n",
               "48px",
               "ความสูงแถวที่กดได้ อ้างสเกลกลาง"
             ],
             [
               "toggle/row/height/xl\nWIDTH_HEIGHT",
-              "--ntg-space-toggle-row-height-xl\n",
+              "--otpds-space-toggle-row-height-xl\n",
               "56px",
               "ความสูงแถวที่กดได้ อ้างสเกลกลาง"
             ],
             [
               "toggle/indent/xs\nGAP",
-              "--ntg-space-toggle-indent-xs\n",
+              "--otpds-space-toggle-indent-xs\n",
               "40px",
               "ระยะเยื้องคำอธิบาย กว้างรางบวกระยะห่าง"
             ],
             [
               "toggle/indent/sm\nGAP",
-              "--ntg-space-toggle-indent-sm\n",
+              "--otpds-space-toggle-indent-sm\n",
               "48px",
               "ระยะเยื้องคำอธิบาย กว้างรางบวกระยะห่าง"
             ],
             [
               "toggle/indent/md\nGAP",
-              "--ntg-space-toggle-indent-md\n",
+              "--otpds-space-toggle-indent-md\n",
               "56px",
               "ระยะเยื้องคำอธิบาย กว้างรางบวกระยะห่าง"
             ],
             [
               "toggle/indent/lg\nGAP",
-              "--ntg-space-toggle-indent-lg\n",
+              "--otpds-space-toggle-indent-lg\n",
               "64px",
               "ระยะเยื้องคำอธิบาย กว้างรางบวกระยะห่าง"
             ],
             [
               "toggle/indent/xl\nGAP",
-              "--ntg-space-toggle-indent-xl\n",
+              "--otpds-space-toggle-indent-xl\n",
               "72px",
               "ระยะเยื้องคำอธิบาย กว้างรางบวกระยะห่าง"
             ],
             [
               "toggle/inset\nGAP",
-              "--ntg-space-toggle-inset\n",
+              "--otpds-space-toggle-inset\n",
               "2px",
               "ระยะขอบในราง เท่ากันทุกขนาดทั้งสี่ด้าน"
             ],
             [
               "toggle/gap\nGAP",
-              "--ntg-space-toggle-gap\n",
+              "--otpds-space-toggle-gap\n",
               "8px",
               "ระยะระหว่างสวิตช์กับข้อความ"
             ],
             [
               "toggle/radius/full\nCORNER_RADIUS",
-              "--ntg-toggle-radius-full\n",
+              "--otpds-toggle-radius-full\n",
               "9999px",
               "มุมโค้งราง ใช้ค่าเต็มวงให้เป็นแคปซูล"
             ],
             [
               "ไม่มีใน Figma\nมีเฉพาะฝั่งโค้ด",
-              "--ntg-space-toggle-travel-xs\n",
+              "--otpds-space-toggle-travel-xs\n",
               "16px",
               "ระยะเลื่อนปุ่มกลม Figma ได้จาก auto-layout"
             ],
             [
               "ไม่มีใน Figma\nมีเฉพาะฝั่งโค้ด",
-              "--ntg-space-toggle-travel-sm\n",
+              "--otpds-space-toggle-travel-sm\n",
               "20px",
               "ระยะเลื่อนปุ่มกลม Figma ได้จาก auto-layout"
             ],
             [
               "ไม่มีใน Figma\nมีเฉพาะฝั่งโค้ด",
-              "--ntg-space-toggle-travel-md\n",
+              "--otpds-space-toggle-travel-md\n",
               "24px",
               "ระยะเลื่อนปุ่มกลม Figma ได้จาก auto-layout"
             ],
             [
               "ไม่มีใน Figma\nมีเฉพาะฝั่งโค้ด",
-              "--ntg-space-toggle-travel-lg\n",
+              "--otpds-space-toggle-travel-lg\n",
               "28px",
               "ระยะเลื่อนปุ่มกลม Figma ได้จาก auto-layout"
             ],
             [
               "ไม่มีใน Figma\nมีเฉพาะฝั่งโค้ด",
-              "--ntg-space-toggle-travel-xl\n",
+              "--otpds-space-toggle-travel-xl\n",
               "32px",
               "ระยะเลื่อนปุ่มกลม Figma ได้จาก auto-layout"
             ],
             [
               "ไม่มีใน Figma\nมีเฉพาะฝั่งโค้ด",
-              "--ntg-space-toggle-row-height-touch\n",
+              "--otpds-space-toggle-row-height-touch\n",
               "48px",
               "ความสูงแถวบนอุปกรณ์สัมผัส ยังไม่มีแบบในไฟล์"
             ]
@@ -1002,37 +1002,37 @@
         {
           "type": "p",
           "text": "ชั้นภาพสวิตช์ไม่ผูกกับสเกลความสูงกลาง เพราะไม่มีระบบไหนใน 12 เจ้าที่วิจัยเอาตัวสวิตช์ไปผูกกับความสูงปุ่ม หลักฐานที่ชี้ขาดคือ IBM Carbon ซึ่งผูกความสูงปุ่มกับช่องกรอกด้วยสูตรเดียวกัน แต่จงใจไม่ลากสวิตช์เข้ามาในสูตรนั้น",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10527:512",
-          "stackGap": "--ntg-size-space-s2-md"
+          "stackGap": "--otpds-size-space-s2-md"
         },
         {
           "type": "p",
           "text": "เหตุผลเชิงการวางเลย์เอาต์คือสวิตช์ไม่ได้วางเรียงกับปุ่มแบบที่ช่องค้นหาวางคู่ปุ่มค้นหา แต่วางอยู่ในบรรทัดเดียวกับข้อความในรายการตั้งค่า กรณีของสวิตช์จึงเหมือนอวาตาร์ที่เราตัดสินว่าไม่รวมสูตรกับปุ่ม มากกว่าจะเหมือนช่องกรอกที่เราตัดสินว่ารวม",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10527:512",
-          "stackGap": "--ntg-size-space-s2-md"
+          "stackGap": "--otpds-size-space-s2-md"
         },
         {
           "type": "p",
           "text": "ชั้นแถวที่กดได้ผูกกับสเกลความสูงกลางตรง ๆ ผลคือได้สองอย่างพร้อมกันด้วยกลไกเดียว สวิตช์วางเรียงแถวเดียวกับปุ่มและช่องกรอกได้พอดีเพราะแถวสูงเท่ากัน และได้พื้นที่แตะที่ผ่านเกณฑ์โดยไม่ต้องทำให้สวิตช์ที่ตาเห็นอ้วนขึ้น",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10527:512",
-          "stackGap": "--ntg-size-space-s2-md"
+          "stackGap": "--otpds-size-space-s2-md"
         },
         {
           "type": "p",
           "text": "ข้อควรระวังที่สำคัญที่สุด ตอนที่เปิดใช้แค่ sm กับ md ความสูงรางห่างจากความสูงแถวเท่ากันพอดีที่ 12 ทั้งคู่ ซึ่งชวนให้คิดว่าสองชั้นนี้ผูกกันได้ แต่พอเปิดครบ 5 ขนาดแล้วระยะห่างกลายเป็น 8, 12, 16, 20, 24 ไม่คงที่เลย เพราะความสูงรางใช้ step 4 ส่วนความสูงแถวใช้ step 8 นี่คือหลักฐานตรง ๆ ว่าสองชั้นนี้ไม่ได้มีความสัมพันธ์กันจริง ถ้าเผลอผูกไว้ตั้งแต่ตอนมีสองขนาด พอเปิดขนาดที่สามค่าจะเพี้ยนทันที",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10527:512",
-          "stackGap": "--ntg-size-space-s2-md"
+          "stackGap": "--otpds-size-space-s2-md"
         },
         {
           "type": "p",
           "text": "แต่ความสูงแถวต้องอ้างสเกลกลางจริง ห้ามพิมพ์ค่า 32 กับ 40 ซ้ำลงไป เพราะนั่นคือจุดประสงค์ทั้งหมดของชั้นที่สอง ถ้าพิมพ์ค่าตายจะเกิดอาการเดียวกับ GitHub Primer ที่ฝั่งหนึ่งอ้างตัวแปร อีกฝั่งพิมพ์ค่าตาย แล้วหลุดจากกันโดยไม่มีใครรู้",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10527:512",
-          "stackGap": "--ntg-size-space-s2-md"
+          "stackGap": "--otpds-size-space-s2-md"
         }
       ]
     },
@@ -1051,37 +1051,37 @@
         {
           "type": "p",
           "text": "1. สวิตช์ต้องมีผลทันที ผู้ใช้แตะแล้วระบบต้องบันทึกและเปลี่ยนพฤติกรรมเดี๋ยวนั้น ห้ามใช้ในฟอร์มที่ต้องกดปุ่มบันทึกก่อน ถ้าต้องกดบันทึกให้ใช้ช่องติ๊กแทน ข้อนี้ Material 3 Atlassian และ Fluent เขียนตรงกันถึงขั้นเอ่ยชื่อปุ่มบันทึก",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10528:512",
-          "stackGap": "--ntg-size-space-s2-md"
+          "stackGap": "--otpds-size-space-s2-md"
         },
         {
           "type": "p",
           "text": "2. ห้ามผสมตัวควบคุมที่บันทึกเองกับตัวควบคุมที่ต้องกดบันทึกไว้ในฟอร์มเดียวกัน ผู้ใช้จะเดาไม่ออกว่าอะไรบันทึกไปแล้วและอะไรยังไม่ได้บันทึก ข้อนี้มาจาก GitHub Primer",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10528:512",
-          "stackGap": "--ntg-size-space-s2-md"
+          "stackGap": "--otpds-size-space-s2-md"
         },
         {
           "type": "p",
           "text": "3. ป้ายกำกับห้ามเปลี่ยนตามสถานะ ข้อความต้องเป็นชื่อของสิ่งที่เปิดปิด ไม่ใช่คำว่าเปิดหรือปิด เพราะโปรแกรมอ่านหน้าจอประกาศสถานะให้เองอยู่แล้ว ถ้าป้ายเปลี่ยนตามด้วยผู้ใช้จะได้ยินซ้ำซ้อนและสับสน ข้อนี้มาจาก WAI-ARIA และเป็นข้อที่ทีมส่วนใหญ่พลาด",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10528:512",
-          "stackGap": "--ntg-size-space-s2-md"
+          "stackGap": "--otpds-size-space-s2-md"
         },
         {
           "type": "p",
           "text": "4. สวิตช์ต้องมีชื่อที่โปรแกรมอ่านหน้าจออ่านได้เสมอ ถ้าหน้าจอนั้นไม่มีข้อความกำกับอยู่ข้างนอก ให้เปิดคุณสมบัติหัวข้อของ component แล้วใส่ชื่อลงไป",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10528:512",
-          "stackGap": "--ntg-size-space-s2-md"
+          "stackGap": "--otpds-size-space-s2-md"
         },
         {
           "type": "p",
           "text": "ข้อจำกัดที่รู้ตัวอยู่ สถานะปิดกับสถานะปิดใช้งานใช้สีเดียวกัน จึงแยกด้วยตาไม่ออก ถ้าหน้าจอไหนจำเป็นต้องแยกให้ชัด ให้ใส่ข้อความกำกับเพิ่ม จนกว่าจะแก้เรื่องสีทั้งระบบ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10528:512",
-          "stackGap": "--ntg-size-space-s2-md"
+          "stackGap": "--otpds-size-space-s2-md"
         },
         {
           "type": "h",
@@ -1759,23 +1759,23 @@
         {
           "type": "p",
           "text": "สูตรอยู่ที่ tokens/scale/toggle.mjs มิติที่มีสูตร base และ step จริงมีสองตัว คือความสูงราง กับความสูงแถวที่กดได้ ส่วนความกว้างราง ปุ่มกลม ระยะเลื่อน และระยะเยื้องคำอธิบาย เป็นผลลัพธ์ที่คำนวณจากสองตัวนั้น ห้ามตั้งเป็นตัวเลขอิสระ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10517:159",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "มิติที่ไม่มีสูตรเพราะเป็นค่าคงที่ทุกขนาด คือระยะขอบในราง 2 ระยะห่างระหว่างสวิตช์กับข้อความ 8 และมุมโค้งที่ใช้ค่าเต็มวงเพื่อให้เป็นแคปซูลไม่ว่าความสูงจะเปลี่ยนไปเท่าไร",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10517:159",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "สวิตช์เปิดใช้ครบ 5 ขนาดเท่าปุ่ม ตัดสิน 4 กันยายน 2569 เหตุผลคือความสม่ำเสมอ ถ้าปุ่มมี 5 ขนาดแต่สวิตช์มี 2 คนออกแบบต้องจำว่าชิ้นไหนมีขนาดไหน ซึ่งเป็นภาระที่ไม่จำเป็น สูตรรองรับอยู่แล้วจึงไม่ต้องแก้สูตร",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10517:159",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -1873,169 +1873,169 @@
           "rows": [
             [
               "toggle/track/height/xs",
-              "--ntg-space-toggle-track-height-xs",
+              "--otpds-space-toggle-track-height-xs",
               "16",
               "ความสูงของราง"
             ],
             [
               "toggle/track/height/sm",
-              "--ntg-space-toggle-track-height-sm",
+              "--otpds-space-toggle-track-height-sm",
               "20",
               "ความสูงของราง"
             ],
             [
               "toggle/track/height/md",
-              "--ntg-space-toggle-track-height-md",
+              "--otpds-space-toggle-track-height-md",
               "24",
               "ความสูงของราง"
             ],
             [
               "toggle/track/height/lg",
-              "--ntg-space-toggle-track-height-lg",
+              "--otpds-space-toggle-track-height-lg",
               "28",
               "ความสูงของราง"
             ],
             [
               "toggle/track/height/xl",
-              "--ntg-space-toggle-track-height-xl",
+              "--otpds-space-toggle-track-height-xl",
               "32",
               "ความสูงของราง"
             ],
             [
               "toggle/track/width/xs",
-              "--ntg-space-toggle-track-width-xs",
+              "--otpds-space-toggle-track-width-xs",
               "32",
               "ความกว้างของราง"
             ],
             [
               "toggle/track/width/sm",
-              "--ntg-space-toggle-track-width-sm",
+              "--otpds-space-toggle-track-width-sm",
               "40",
               "ความกว้างของราง"
             ],
             [
               "toggle/track/width/md",
-              "--ntg-space-toggle-track-width-md",
+              "--otpds-space-toggle-track-width-md",
               "48",
               "ความกว้างของราง"
             ],
             [
               "toggle/track/width/lg",
-              "--ntg-space-toggle-track-width-lg",
+              "--otpds-space-toggle-track-width-lg",
               "56",
               "ความกว้างของราง"
             ],
             [
               "toggle/track/width/xl",
-              "--ntg-space-toggle-track-width-xl",
+              "--otpds-space-toggle-track-width-xl",
               "64",
               "ความกว้างของราง"
             ],
             [
               "toggle/knob/size/xs",
-              "--ntg-space-toggle-knob-size-xs",
+              "--otpds-space-toggle-knob-size-xs",
               "12",
               "ปุ่มกลม ทั้งกว้างและสูง"
             ],
             [
               "toggle/knob/size/sm",
-              "--ntg-space-toggle-knob-size-sm",
+              "--otpds-space-toggle-knob-size-sm",
               "16",
               "ปุ่มกลม ทั้งกว้างและสูง"
             ],
             [
               "toggle/knob/size/md",
-              "--ntg-space-toggle-knob-size-md",
+              "--otpds-space-toggle-knob-size-md",
               "20",
               "ปุ่มกลม ทั้งกว้างและสูง"
             ],
             [
               "toggle/knob/size/lg",
-              "--ntg-space-toggle-knob-size-lg",
+              "--otpds-space-toggle-knob-size-lg",
               "24",
               "ปุ่มกลม ทั้งกว้างและสูง"
             ],
             [
               "toggle/knob/size/xl",
-              "--ntg-space-toggle-knob-size-xl",
+              "--otpds-space-toggle-knob-size-xl",
               "28",
               "ปุ่มกลม ทั้งกว้างและสูง"
             ],
             [
               "toggle/row/height/xs",
-              "--ntg-space-toggle-row-height-xs",
+              "--otpds-space-toggle-row-height-xs",
               "24",
               "ความสูงแถวที่กดได้"
             ],
             [
               "toggle/row/height/sm",
-              "--ntg-space-toggle-row-height-sm",
+              "--otpds-space-toggle-row-height-sm",
               "32",
               "ความสูงแถวที่กดได้"
             ],
             [
               "toggle/row/height/md",
-              "--ntg-space-toggle-row-height-md",
+              "--otpds-space-toggle-row-height-md",
               "40",
               "ความสูงแถวที่กดได้"
             ],
             [
               "toggle/row/height/lg",
-              "--ntg-space-toggle-row-height-lg",
+              "--otpds-space-toggle-row-height-lg",
               "48",
               "ความสูงแถวที่กดได้"
             ],
             [
               "toggle/row/height/xl",
-              "--ntg-space-toggle-row-height-xl",
+              "--otpds-space-toggle-row-height-xl",
               "56",
               "ความสูงแถวที่กดได้"
             ],
             [
               "toggle/indent/xs",
-              "--ntg-space-toggle-indent-xs",
+              "--otpds-space-toggle-indent-xs",
               "40",
               "ระยะขอบซ้ายของแถวคำอธิบาย"
             ],
             [
               "toggle/indent/sm",
-              "--ntg-space-toggle-indent-sm",
+              "--otpds-space-toggle-indent-sm",
               "48",
               "ระยะขอบซ้ายของแถวคำอธิบาย"
             ],
             [
               "toggle/indent/md",
-              "--ntg-space-toggle-indent-md",
+              "--otpds-space-toggle-indent-md",
               "56",
               "ระยะขอบซ้ายของแถวคำอธิบาย"
             ],
             [
               "toggle/indent/lg",
-              "--ntg-space-toggle-indent-lg",
+              "--otpds-space-toggle-indent-lg",
               "64",
               "ระยะขอบซ้ายของแถวคำอธิบาย"
             ],
             [
               "toggle/indent/xl",
-              "--ntg-space-toggle-indent-xl",
+              "--otpds-space-toggle-indent-xl",
               "72",
               "ระยะขอบซ้ายของแถวคำอธิบาย"
             ],
             [
               "toggle/inset",
-              "--ntg-space-toggle-inset",
+              "--otpds-space-toggle-inset",
               "2",
               "ระยะขอบในของราง ทั้งสี่ด้าน"
             ],
             [
               "toggle/gap",
-              "--ntg-space-toggle-gap",
+              "--otpds-space-toggle-gap",
               "8",
               "ระยะระหว่างรางกับข้อความในแถว"
             ],
             [
               "toggle/radius/full",
-              "--ntg-toggle-radius-full",
+              "--otpds-toggle-radius-full",
               "9999",
               "มุมโค้งทั้งสี่มุมของราง"
             ]

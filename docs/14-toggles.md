@@ -41,8 +41,8 @@ sources_of_truth:
 ### สำหรับ Developer
 1. อ่านค่าจาก `tokens/output/css/variables.css` อย่าพิมพ์ตัวเลขเอง
 2. ความกว้างราง ปุ่มกลม และระยะเลื่อน เป็นผลลัพธ์ของสูตร ห้ามตั้งเป็นค่าอิสระ ให้อ้าง token
-3. ครอบสวิตช์ด้วยแถวที่สูงเท่า `--ntg-space-toggle-row-height-*` เสมอ แม้จะมองไม่เห็นก็ตาม เพราะแถวคือพื้นที่แตะ
-4. บนอุปกรณ์สัมผัสให้ยกความสูงแถวเป็น `--ntg-space-toggle-row-height-touch` ผ่าน `@media (pointer: coarse)`
+3. ครอบสวิตช์ด้วยแถวที่สูงเท่า `--otpds-space-toggle-row-height-*` เสมอ แม้จะมองไม่เห็นก็ตาม เพราะแถวคือพื้นที่แตะ
+4. บนอุปกรณ์สัมผัสให้ยกความสูงแถวเป็น `--otpds-space-toggle-row-height-touch` ผ่าน `@media (pointer: coarse)`
 5. ใส่ `transition: none` ใน `@media (prefers-reduced-motion: reduce)` ตามแบบ Carbon และ Primer
 6. ใช้ `role="switch"` พร้อมชื่อที่โปรแกรมอ่านหน้าจออ่านได้เสมอ
 
@@ -93,14 +93,14 @@ sources_of_truth:
 | ที่อยู่ | จำนวน | หมายเหตุ |
 |---|---|---|
 | ตัวแปรใน Figma คอลเลกชัน `component` | 28 | ชื่อขึ้นต้นด้วย `toggle/` |
-| token ฝั่งโค้ด | 34 | ชื่อขึ้นต้นด้วย `--ntg-space-toggle-` และ `--ntg-toggle-radius-full` |
+| token ฝั่งโค้ด | 34 | ชื่อขึ้นต้นด้วย `--otpds-space-toggle-` และ `--otpds-toggle-radius-full` |
 
 หกตัวที่มีเฉพาะฝั่งโค้ด เพราะไม่มีอะไรใน Figma ผูกได้จริง
 
 | token | ค่า | ทำไมไม่มีใน Figma |
 |---|---|---|
-| `--ntg-space-toggle-travel-xs` ถึง `-xl` | 16px ถึง 32px | ตำแหน่งปุ่มกลมมาจากการจัดวางด้วย auto-layout ไม่ใช่ค่าที่ตั้งเอง (5 ตัว) |
-| `--ntg-space-toggle-row-height-touch` | 48px | ยังไม่มีแบบสำหรับอุปกรณ์สัมผัสในไฟล์ออกแบบ |
+| `--otpds-space-toggle-travel-xs` ถึง `-xl` | 16px ถึง 32px | ตำแหน่งปุ่มกลมมาจากการจัดวางด้วย auto-layout ไม่ใช่ค่าที่ตั้งเอง (5 ตัว) |
+| `--otpds-space-toggle-row-height-touch` | 48px | ยังไม่มีแบบสำหรับอุปกรณ์สัมผัสในไฟล์ออกแบบ |
 
 ### 4.5 ไฟล์ที่เกี่ยวข้อง
 

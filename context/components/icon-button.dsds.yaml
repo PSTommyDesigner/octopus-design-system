@@ -74,7 +74,7 @@ sections:
       - level: must-not
         statement: Set icon button colors, size, padding or radius with className or style. Button colors change at the button tokens, never per screen.
         checkedBy: manual
-      # NEEDS CLARIFICATION: the Accessibility notes on Figma page 12 ask for a touch area of at least 44 by 44 and recommend size md and up, but md is 40 (--ntg-icon-button-size-md) and IconButton has no touch target option. What minimum size, or what extra touch area, must an IconButton have on touch screens?
+      # NEEDS CLARIFICATION: the Accessibility notes on Figma page 12 ask for a touch area of at least 44 by 44 and recommend size md and up, but md is 40 (--otpds-icon-button-size-md) and IconButton has no touch target option. What minimum size, or what extra touch area, must an IconButton have on touch screens?
 
   - kind: guidelines
     for: all
@@ -141,24 +141,24 @@ sections:
     items:
       - term: Container
         definition: >-
-          The button box, as wide as it is high. Width and height are --ntg-icon-button-size-<size> (24, 32, 40, 48, 56,
-          the same as --ntg-button-size-<size>), padding is --ntg-icon-button-padding-<side>-<size>, corner radius is
-          --ntg-icon-button-radius-<corner>-<size> for shape semi-rounded and --ntg-button-radius-full for shape circular.
-          Fill is --ntg-button-color-<family>-background-<hierarchy>-<state>, and for family alpha
-          --ntg-button-color-alpha-background-<state>. Tertiary has no fill at rest or when disabled, only on hover, focus and press.
-      # NEEDS CLARIFICATION: components/IconButton/README.md says circular uses icon-button/radius/full, but Figma binds button/radius/full and the code uses --ntg-button-radius-full. --ntg-icon-button-radius-full exists and nothing uses it. Which one is meant?
+          The button box, as wide as it is high. Width and height are --otpds-icon-button-size-<size> (24, 32, 40, 48, 56,
+          the same as --otpds-button-size-<size>), padding is --otpds-icon-button-padding-<side>-<size>, corner radius is
+          --otpds-icon-button-radius-<corner>-<size> for shape semi-rounded and --otpds-button-radius-full for shape circular.
+          Fill is --otpds-button-color-<family>-background-<hierarchy>-<state>, and for family alpha
+          --otpds-button-color-alpha-background-<state>. Tertiary has no fill at rest or when disabled, only on hover, focus and press.
+      # NEEDS CLARIFICATION: components/IconButton/README.md says circular uses icon-button/radius/full, but Figma binds button/radius/full and the code uses --otpds-button-radius-full. --otpds-icon-button-radius-full exists and nothing uses it. Which one is meant?
       - term: Shadow and focus ring
         definition: >-
-          Shadow is --ntg-shadows-bottom-xs, except family alpha, whose shadow grows with size (--ntg-shadows-bottom-<size>).
-          Tertiary has no shadow at rest or when disabled. On keyboard focus the shadow is replaced by --ntg-focused-ring-brand
-          for brand, --ntg-focused-ring-error for error and --ntg-focused-ring-default for neutral and alpha.
+          Shadow is --otpds-shadows-bottom-xs, except family alpha, whose shadow grows with size (--otpds-shadows-bottom-<size>).
+          Tertiary has no shadow at rest or when disabled. On keyboard focus the shadow is replaced by --otpds-focused-ring-brand
+          for brand, --otpds-focused-ring-error for error and --otpds-focused-ring-default for neutral and alpha.
       - term: Border
-        definition: Secondary hierarchy only. --ntg-button-color-<family>-border-secondary-<state>, drawn as an inset box-shadow so it takes no space.
+        definition: Secondary hierarchy only. --otpds-button-color-<family>-border-secondary-<state>, drawn as an inset box-shadow so it takes no space.
       - term: Icon
         definition: >-
-          The icon prop, an Icon from Nation UI Icons. Figma property swap-icon. Size is --ntg-icon-button-icon-<size>
-          (16, 18, 20, 22, 24, the same as --ntg-button-icon-<size>). Color is --ntg-button-color-<family>-icon-<hierarchy>-<state>,
-          and for family alpha --ntg-button-color-alpha-icon-<state>. Rendered with no title, so it is aria-hidden.
+          The icon prop, an Icon from Nation UI Icons. Figma property swap-icon. Size is --otpds-icon-button-icon-<size>
+          (16, 18, 20, 22, 24, the same as --otpds-button-icon-<size>). Color is --otpds-button-color-<family>-icon-<hierarchy>-<state>,
+          and for family alpha --otpds-button-color-alpha-icon-<state>. Rendered with no title, so it is aria-hidden.
       - term: Accessible name
         definition: The label prop, set on the button as both aria-label and title. The icon itself adds nothing for screen readers.
       - term: Gray and neutral

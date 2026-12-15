@@ -139,7 +139,7 @@ export const NearViewportBottom: Story = {
   name: 'ทดสอบ: ชิดขอบล่างของจอ',
   parameters: { layout: 'fullscreen' },
   render: () => (
-    <div style={{ minHeight: '100vh', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', justifyContent: 'flex-end', padding: 'var(--ntg-size-space-s2-sm)' }}>
+    <div style={{ minHeight: '100vh', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', justifyContent: 'flex-end', padding: 'var(--otpds-size-space-s2-sm)' }}>
       <ReporterTable />
     </div>
   ),

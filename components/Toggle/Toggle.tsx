@@ -23,7 +23,7 @@ export interface ToggleProps extends Omit<React.InputHTMLAttributes<HTMLInputEle
   size?: ToggleSize;
   /**
    * บังคับความสูงแถวให้ถึงพื้นที่แตะขั้นต่ำ ใช้กับจอสัมผัส
-   * อ้าง `--ntg-toggle-row-height-touch` ไม่ใช่ขนาดภาพสวิตช์
+   * อ้าง `--otpds-toggle-row-height-touch` ไม่ใช่ขนาดภาพสวิตช์
    */
   touchTarget?: boolean;
 }

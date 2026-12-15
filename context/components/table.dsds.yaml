@@ -121,7 +121,7 @@ sections:
       - level: must-not
         statement: >-
           Change the cell padding, row lines, fills or corner radius with className or style. They come from
-          --ntg-table-* and the shared border and background tokens.
+          --otpds-table-* and the shared border and background tokens.
         checkedBy: manual
       # NEEDS CLARIFICATION: the column width prop takes any CSS length such as '180px' or '20%' (Table.tsx), but the shared rule tokens-only forbids typed px. Is a px column width allowed, or must widths be percentages or left out?
 
@@ -187,7 +187,7 @@ sections:
           - href: https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html
             role: WCAG 2.2 SC 2.1.1 (A)
         checkedBy: manual
-      # NEEDS CLARIFICATION: shared-a11y focus-visible names a --ntg-focused-ring-* token, but Table.module.css draws the focus ring of the scroll box and the sort button as a typed 0 0 0 4px shadow with the color --ntg-color-effect-focused-ring-brand. Should Table use --ntg-focused-ring-brand?
+      # NEEDS CLARIFICATION: shared-a11y focus-visible names a --otpds-focused-ring-* token, but Table.module.css draws the focus ring of the scroll box and the sort button as a typed 0 0 0 4px shadow with the color --otpds-color-effect-focused-ring-brand. Should Table use --otpds-focused-ring-brand?
 
   - kind: guidelines
     for: agent
@@ -216,53 +216,53 @@ sections:
       - term: Scroll box
         definition: >-
           The root div. It scrolls sideways, takes keyboard focus (tabIndex 0) and has role region when caption or
-          scrollRegionLabel names it. Fill --ntg-color-background-general-primary, border --ntg-divider-thickness solid
-          --ntg-color-border-general-primary, corner radius --ntg-table-radius-<corner> (8). In Figma this is the frame
+          scrollRegionLabel names it. Fill --otpds-color-background-general-primary, border --otpds-divider-thickness solid
+          --otpds-color-border-general-primary, corner radius --otpds-table-radius-<corner> (8). In Figma this is the frame
           around the rows, such as Team members, with table/radius bound.
       - term: Caption
         definition: >-
           The caption element, Figma caption-table-cell (added 2026-10-27), the first row inside the frame above the header
-          row. Padding --ntg-table-padding-<side>, text style title/xs, color --ntg-color-text-general-heading, and a line
-          under it of --ntg-divider-thickness solid --ntg-color-border-general-primary. captionHidden hides it from sight only.
+          row. Padding --otpds-table-padding-<side>, text style title/xs, color --otpds-color-text-general-heading, and a line
+          under it of --otpds-divider-thickness solid --otpds-color-border-general-primary. captionHidden hides it from sight only.
       - term: Header cell
         definition: >-
-          A th with scope col, Figma header-table-cell. Fill --ntg-color-background-general-primary, text style title/xs,
-          color --ntg-color-text-general-heading, no wrapping. With sortable the header text sits in a button with the
+          A th with scope col, Figma header-table-cell. Fill --otpds-color-background-general-primary, text style title/xs,
+          color --otpds-color-text-general-heading, no wrapping. With sortable the header text sits in a button with the
           sort Icon right after the text in every column, also when the column aligns to the end (unfold-more unsorted,
-          arrow-up asc, arrow-down desc) in --ntg-icon-general-quaternary,
-          gap --ntg-table-gap. On a coarse pointer the button is at least 44 pixels high. Figma toggle show-sort.
+          arrow-up asc, arrow-down desc) in --otpds-icon-general-quaternary,
+          gap --otpds-table-gap. On a coarse pointer the button is at least 44 pixels high. Figma toggle show-sort.
       - term: Select cells
         definition: >-
           Shown with selectable. Figma header-select-table-cell (show-checkbox, show-sort) and select-table-cell.
           A Checkbox at size sm in each row, and one in the header that picks every row that isn't disabled and shows
-          indeterminate when only some are picked. The column is as wide as --ntg-checkbox-size-sm plus
-          --ntg-table-padding-left and --ntg-table-padding-right.
+          indeterminate when only some are picked. The column is as wide as --otpds-checkbox-size-sm plus
+          --otpds-table-padding-left and --otpds-table-padding-right.
       - term: Body cell
         definition: >-
-          A td, or a th with scope row when rowHeader is set. Padding --ntg-table-padding-<side> (12 on every side),
-          vertically centered, and a line under it of --ntg-divider-thickness solid --ntg-color-border-general-primary,
+          A td, or a th with scope row when rowHeader is set. Padding --otpds-table-padding-<side> (12 on every side),
+          vertically centered, and a line under it of --otpds-divider-thickness solid --otpds-color-border-general-primary,
           except in the last row. Its height comes from its content: 12 plus the content plus 12, from 40 (select) to
-          70 (text with a second line). inline lays the children out in a row with gap --ntg-table-gap (8).
+          70 (text with a second line). inline lays the children out in a row with gap --otpds-table-gap (8).
       - term: Cell types
         definition: >-
-          Set with the column's variant. text (text-table-cell) is title/xs in --ntg-color-text-general-text, and its
-          supporting line is meta/caption in --ntg-color-text-general-supporting-text. number, currency and index
-          (number-table-cell, currency-table-cell, index-table-cell) are meta/caption in --ntg-color-text-general-text
+          Set with the column's variant. text (text-table-cell) is title/xs in --otpds-color-text-general-text, and its
+          supporting line is meta/caption in --otpds-color-text-general-supporting-text. number, currency and index
+          (number-table-cell, currency-table-cell, index-table-cell) are meta/caption in --otpds-color-text-general-text
           with tabular numbers, aligned to the start, the end and the center in that order. date (date-table-cell)
-          is body/sm with no wrapping. link (link-table-cell) is label/md in --ntg-color-text-brand-primary. icon and action
-          (icon-table-cell, action-table-cell) color icons with --ntg-button-color-link-gray-icon-default and lay them out
+          is body/sm with no wrapping. link (link-table-cell) is label/md in --otpds-color-text-brand-primary. icon and action
+          (icon-table-cell, action-table-cell) color icons with --otpds-button-color-link-gray-icon-default and lay them out
           inline. custom adds no style and is filled by render.
       - term: Row states
         definition: >-
-          At rest a row is --ntg-color-background-general-primary and on hover --ntg-color-background-general-primary-hover.
-          A selected row is --ntg-color-background-brand-primary-alt and its checkbox is checked. A disabled row is
-          --ntg-color-background-general-disabled with text --ntg-color-text-general-disabled and can't be selected.
-          With zebra every even row is --ntg-color-background-general-secondary. Fills change over --ntg-motion-duration-fast.
+          At rest a row is --otpds-color-background-general-primary and on hover --otpds-color-background-general-primary-hover.
+          A selected row is --otpds-color-background-brand-primary-alt and its checkbox is checked. A disabled row is
+          --otpds-color-background-general-disabled with text --otpds-color-text-general-disabled and can't be selected.
+          With zebra every even row is --otpds-color-background-general-secondary. Fills change over --otpds-motion-duration-fast.
       # NEEDS CLARIFICATION: docs/26 (pending work) says the row fills for hover, selected, zebra and disabled have no values in Figma, only state names, so the values above come from Table.module.css alone. Are they approved?
       - term: Empty row
         definition: >-
           Shown when data is empty. One cell across every column with emptyMessage, centered, text style body/sm,
-          color --ntg-color-text-general-supporting-text.
+          color --otpds-color-text-general-supporting-text.
       - term: Not part of Table
         definition: >-
           The -color-cell components on page 28 (light-color-cell, dark-color-cell, header-color-cell, number-color-cell,
@@ -341,7 +341,7 @@ traits:
   - traitType: variant
     kind: boolean
     id: zebra
-    description: Fills every even row with --ntg-color-background-general-secondary. Code only, not in Figma. Default false.
+    description: Fills every even row with --otpds-color-background-general-secondary. Code only, not in Figma. Default false.
   - traitType: variant
     kind: boolean
     id: stickyHeader

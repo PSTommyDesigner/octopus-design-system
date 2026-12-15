@@ -31,9 +31,9 @@ import { MockupMedia } from '@/components/MockupMedia'
 
 | ส่วน | token |
 | --- | --- |
-| พื้น | `--ntg-color-background-general-secondary` |
-| ไอคอน | `--ntg-mockup-media-icon-size-{xs..xl}` สี `--ntg-icon-general-disable-subtle` |
-| ข้อความ | `.ntg-typography-body-sm` สี `--ntg-color-text-general-disabled` |
+| พื้น | `--otpds-color-background-general-secondary` |
+| ไอคอน | `--otpds-mockup-media-icon-size-{xs..xl}` สี `--otpds-icon-general-disable-subtle` |
+| ข้อความ | `.otpds-typography-body-sm` สี `--otpds-color-text-general-disabled` |
 
 ## กติกา
 

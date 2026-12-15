@@ -65,7 +65,7 @@ sections:
       - level: must-not
         statement: >-
           Change the overlap, the gap or the rings with className or style. The overlap comes from
-          --ntg-avatar-group-overlap-<size>, and each Avatar's own ring is what separates the faces.
+          --otpds-avatar-group-overlap-<size>, and each Avatar's own ring is what separates the faces.
         checkedBy: manual
       # NEEDS CLARIFICATION: the Figma set avatar-group has 10 boolean properties avatar-1 to avatar-10, but only avatar-1 to avatar-5 are bound to layers, and docs/11-avatar.md, the Figma Avatar Guide and AVATAR_GROUP_MAX all say 5. docs/research/avatar-component.md section 16.6 (draft) proposes allowing up to 10 on wide screens. Should avatar-6 to avatar-10 be removed from Figma, or is a higher max planned?
       # NEEDS CLARIFICATION: should AvatarGroup set its size on the children itself? Avatar.stories.tsx (GoodAndBad, Do) and Table.stories.tsx both put Avatars with no size (md) inside a group of size sm or xs.
@@ -128,8 +128,8 @@ sections:
       - term: Faces
         definition: >-
           The children, cut to the first max (default 5, AVATAR_GROUP_MAX). Each face after the first overlaps the one
-          before it by --ntg-avatar-group-overlap-<size> (-4, -8, -12), a negative margin in code because a gap can't be
-          negative. Each face keeps its own ring (--ntg-avatar-ring), which separates it from the one under it.
+          before it by --otpds-avatar-group-overlap-<size> (-4, -8, -12), a negative margin in code because a gap can't be
+          negative. Each face keeps its own ring (--otpds-avatar-ring), which separates it from the one under it.
           There is no separate separator token.
       - term: Count
         definition: >-

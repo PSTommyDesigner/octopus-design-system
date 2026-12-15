@@ -33,12 +33,12 @@ const Actions = ({ primary = 'บันทึก', danger = false }: { primary?:
 
 const placeholderStyle = {
   aspectRatio: '16 / 9',
-  background: 'var(--ntg-color-background-general-tertiary)',
-  borderRadius: 'var(--ntg-modal-radius-top-left)',
+  background: 'var(--otpds-color-background-general-tertiary)',
+  borderRadius: 'var(--otpds-modal-radius-top-left)',
 }
 const Paragraphs = ({ count }: { count: number }): ReactNode =>
   Array.from({ length: count }, (_, i) => (
-    <p key={i} style={{ margin: 0, paddingBlockEnd: 'var(--ntg-size-space-s2-sm)' }}>
+    <p key={i} style={{ margin: 0, paddingBlockEnd: 'var(--otpds-size-space-s2-sm)' }}>
       ย่อหน้าที่ {i + 1} รายละเอียดของข่าวที่ยาวกว่าความสูงของจอ ส่วนเนื้อหาจะเลื่อนเองข้างในกล่อง ส่วนหัวกับส่วนท้ายอยู่กับที่ ปุ่มการกระทำจึงกดได้ตลอดโดยไม่ต้องเลื่อนลงไปหา
     </p>
   ))
@@ -103,7 +103,7 @@ export const WithoutHeader: Story = {
       footer={<Actions primary="อ่านต่อ" />}
     >
       <div style={placeholderStyle} />
-      <p style={{ margin: 0, paddingBlockStart: 'var(--ntg-size-space-s2-sm)' }}>
+      <p style={{ margin: 0, paddingBlockStart: 'var(--otpds-size-space-s2-sm)' }}>
         โหมด bare ซ่อนหัว ให้รูปเต็มความกว้างที่หัวเนื้อหา ปุ่มปิดวงกลมลอยมุมบนขวาทับรูป ต้องส่ง aria-label เพราะไม่มีหัวข้อให้เป็นชื่อของกล่อง
       </p>
     </Demo>

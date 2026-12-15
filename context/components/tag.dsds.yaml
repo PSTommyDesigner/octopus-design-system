@@ -67,7 +67,7 @@ sections:
           - to: tag-field
         checkedBy: manual
       # NEEDS CLARIFICATION: may a Tag take the user to another page (for example a news category tag)? Tag renders a span with no href, yet Tag.tsx shows shape="link" with the text อ่านต่อ
-      # NEEDS CLARIFICATION: when is leading left-indicator the right choice? docs/21-tags.md section 4.1 says indicator-tag shows a status, and the Figma 21 Tags Documentation frame says tags show the category or status of content, but the Tag vs Badge rule (Tag.tsx, README) says a status the system sets is a Badge. The dot is also --ntg-icon-system-success-secondary in every family in Figma and in Tag.module.css, so it can't show more than one status
+      # NEEDS CLARIFICATION: when is leading left-indicator the right choice? docs/21-tags.md section 4.1 says indicator-tag shows a status, and the Figma 21 Tags Documentation frame says tags show the category or status of content, but the Tag vs Badge rule (Tag.tsx, README) says a status the system sets is a Badge. The dot is also --otpds-icon-system-success-secondary in every family in Figma and in Tag.module.css, so it can't show more than one status
 
   - kind: guidelines
     for: all
@@ -240,46 +240,46 @@ sections:
       - term: Container
         definition: >-
           The tag box, a span that never wraps its text. It has no set height: as in Figma, height comes from the top and bottom
-          padding plus the line height of the text style. The result equals --ntg-<shape>-tag-size-<size> (18, 22, 26, 30, 34
-          for semi-rounded and pill), the same as --ntg-semi-rounded-badge-size-<size>, so a Tag and a Badge sit in one row.
+          padding plus the line height of the text style. The result equals --otpds-<shape>-tag-size-<size> (18, 22, 26, 30, 34
+          for semi-rounded and pill), the same as --otpds-semi-rounded-badge-size-<size>, so a Tag and a Badge sit in one row.
           TagField on page 13 Input works out its padding from this height in tokens/scale/input.mjs.
-          Padding is --ntg-<shape>-tag-padding-<side>-<size>, or --ntg-<shape>-tag-<kind>-padding-<side>-<size> in a kind with
-          a leading item. Gap is --ntg-<shape>-tag-gap-<size>. Corner radius is --ntg-semi-rounded-tag-radius-<size>-<corner>
-          for semi-rounded and --ntg-pill-tag-radius-full for pill and circular. Shadow is --ntg-shadows-bottom-xs on every shape except link.
+          Padding is --otpds-<shape>-tag-padding-<side>-<size>, or --otpds-<shape>-tag-<kind>-padding-<side>-<size> in a kind with
+          a leading item. Gap is --otpds-<shape>-tag-gap-<size>. Corner radius is --otpds-semi-rounded-tag-radius-<size>-<corner>
+          for semi-rounded and --otpds-pill-tag-radius-full for pill and circular. Shadow is --otpds-shadows-bottom-xs on every shape except link.
       - term: Border
         definition: >-
           A 1px ring in the family border color, drawn as an inset box-shadow on a layer above the children so the number
           box at the left edge can't cover it. It takes no space, like the INSIDE stroke in Figma.
       - term: Link shape
         definition: >-
-          Shape link has no fill, no border and no shadow, padding --ntg-link-tag-padding-no on every side, gap
-          --ntg-link-tag-gap-<size>, and a height equal to the text line, --ntg-link-tag-size-<size> (16, 16, 22, 24, 26).
+          Shape link has no fill, no border and no shadow, padding --otpds-link-tag-padding-no on every side, gap
+          --otpds-link-tag-gap-<size>, and a height equal to the text line, --otpds-link-tag-size-<size> (16, 16, 22, 24, 26).
       - term: Label
         definition: >-
-          The children. Left and right padding is --ntg-<shape>-tag-title-padding-<side>-<size>
-          (--ntg-link-tag-title-padding-<side>-<size> for link, --ntg-<shape>-tag-<kind>-title-padding-<side>-<size> in a kind
+          The children. Left and right padding is --otpds-<shape>-tag-title-padding-<side>-<size>
+          (--otpds-link-tag-title-padding-<side>-<size> for link, --otpds-<shape>-tag-<kind>-title-padding-<side>-<size> in a kind
           with a leading item). Text style is label/xs for sizes xs and sm, label/sm for md, label/md for lg and label/lg for xl.
           sm keeps the xs text style on purpose.
       - term: Content
         definition: >-
           The layer that holds the left icon, the label and the close button, matching the Figma layer content in the number,
-          image and checkbox sets. In those kinds its gap is --ntg-<shape>-tag-<kind>-content-gap-<size>. In other kinds it adds
+          image and checkbox sets. In those kinds its gap is --otpds-<shape>-tag-<kind>-content-gap-<size>. In other kinds it adds
           no padding and uses the gap of the box.
       - term: Leading item
         definition: >-
           Set with leading and always at the far left, before the content (Figma layers left-number, left-image, left-checkbox
           and indicator). The number and image boxes fill the full height, so the box has no top or bottom padding
-          (--ntg-<shape>-tag-<kind>-padding-no) and --ntg-<shape>-tag-<kind>-title-padding-<side>-<size> on the label sets the height.
-          Sizes are --ntg-<shape>-tag-number-tag-number-<size>, --ntg-<shape>-tag-image-tag-image-<size>,
-          --ntg-<shape>-tag-checkbox-tag-checkbox-<size> and --ntg-<shape>-tag-indicator-tag-dot-<size>.
-          The number box takes the family solid color with --ntg-color-text-general-const-white text. The image has an empty alt text, so only the label names it.
-          The dot is --ntg-icon-system-success-secondary in every family.
+          (--otpds-<shape>-tag-<kind>-padding-no) and --otpds-<shape>-tag-<kind>-title-padding-<side>-<size> on the label sets the height.
+          Sizes are --otpds-<shape>-tag-number-tag-number-<size>, --otpds-<shape>-tag-image-tag-image-<size>,
+          --otpds-<shape>-tag-checkbox-tag-checkbox-<size> and --otpds-<shape>-tag-indicator-tag-dot-<size>.
+          The number box takes the family solid color with --otpds-color-text-general-const-white text. The image has an empty alt text, so only the label names it.
+          The dot is --otpds-icon-system-success-secondary in every family.
       - term: Checkbox
         definition: >-
           The tick box of leading left-checkbox. It is the tag's own part, not the Checkbox component, with its own radius
-          --ntg-<shape>-tag-checkbox-tag-radius-<size>. Unchecked it is --ntg-color-background-general-primary with a
-          --ntg-color-border-general-primary border. Checked it fills with the tag text color and shows the check icon in
-          --ntg-color-text-general-const-white.
+          --otpds-<shape>-tag-checkbox-tag-radius-<size>. Unchecked it is --otpds-color-background-general-primary with a
+          --otpds-color-border-general-primary border. Checked it fills with the tag text color and shows the check icon in
+          --otpds-color-text-general-const-white.
       - term: Left icon
         definition: >-
           Optional Icon from Nation UI Icons, set with leftIcon (Figma left-icon and left-icon-swap).
@@ -288,23 +288,23 @@ sections:
         definition: >-
           A native button at the far right, drawn when closable is true and disabled is false. Its accessible name
           is closeLabel, default ลบแท็ก. The icon is closeIcon, default the close icon (Figma right-icon-swap).
-          Icon size is --ntg-<shape>-tag-icon-<size>, --ntg-<shape>-tag-<kind>-icon-<size> in a kind with a leading item,
-          and --ntg-link-tag-icon-<size> for link. Pressing it calls onClose and does not call onSelect.
+          Icon size is --otpds-<shape>-tag-icon-<size>, --otpds-<shape>-tag-<kind>-icon-<size> in a kind with a leading item,
+          and --otpds-link-tag-icon-<size> for link. Pressing it calls onClose and does not call onSelect.
       - term: Icon-only
         definition: >-
           iconOnly, or shape circular, draws one icon (icon, default the close icon, Figma swap-icon) and label as screen-reader-only text.
-          The box is padding around the icon: --ntg-semi-rounded-tag-icon-tag-padding-<side>-<size> (icon-tag),
-          --ntg-circular-tag-padding-<side>-<size> (circular-icon-tag) or --ntg-link-tag-icon-tag-padding-<side>-<size> (link-icon-tag),
-          which gives the heights in --ntg-semi-rounded-tag-icon-tag-size-<size>, --ntg-circular-tag-size-<size> and
-          --ntg-link-tag-icon-tag-size-<size>. Icon size is --ntg-semi-rounded-tag-icon-tag-icon-<size>,
-          --ntg-circular-tag-icon-<size> or --ntg-link-tag-icon-tag-icon-<size>.
+          The box is padding around the icon: --otpds-semi-rounded-tag-icon-tag-padding-<side>-<size> (icon-tag),
+          --otpds-circular-tag-padding-<side>-<size> (circular-icon-tag) or --otpds-link-tag-icon-tag-padding-<side>-<size> (link-icon-tag),
+          which gives the heights in --otpds-semi-rounded-tag-icon-tag-size-<size>, --otpds-circular-tag-size-<size> and
+          --otpds-link-tag-icon-tag-size-<size>. Icon size is --otpds-semi-rounded-tag-icon-tag-icon-<size>,
+          --otpds-circular-tag-icon-<size> or --otpds-link-tag-icon-tag-icon-<size>.
       - term: Color
         definition: >-
           Fill, border, text and icon come from the family and are bound in Tag.module.css, which is generated from Figma.
           variables.css has no tag color variables. Red, green, yellow, cyan, blue, purple, pink, bamboo and brown use
-          --ntg-color-utility-u-<family>-<step>. Brand uses brand tokens such as --ntg-color-background-brand-solid, and neutral uses
-          general tokens such as --ntg-color-background-general-solid-secondary. Primary text is --ntg-color-text-general-const-white,
-          and the secondary fill is --ntg-color-background-general-primary. Steps differ by family, so read them from Figma one
+          --otpds-color-utility-u-<family>-<step>. Brand uses brand tokens such as --otpds-color-background-brand-solid, and neutral uses
+          general tokens such as --otpds-color-background-general-solid-secondary. Primary text is --otpds-color-text-general-const-white,
+          and the secondary fill is --otpds-color-background-general-primary. Steps differ by family, so read them from Figma one
           family at a time, never by formula. The solid fill is step 600 for red, green, yellow and purple, and step 400 for
           cyan, blue, bamboo, pink and brown. Hover is step 500 for blue and brown, and step 600 for cyan, bamboo and pink.
       - term: Gray and neutral
@@ -313,11 +313,11 @@ sections:
           does nothing on it and Figma has no default-gray axis for neutral. They are different looks, not two names for one.
       - term: Focus ring
         definition: >-
-          A tag with onSelect shows a 4px ring in --ntg-color-effect-focused-ring-brand on :focus-visible, added to its shadow.
+          A tag with onSelect shows a 4px ring in --otpds-color-effect-focused-ring-brand on :focus-visible, added to its shadow.
       - term: Variable names
         definition: >-
           Every tag variable carries its shape, and a kind with a leading item carries the kind too:
-          --ntg-<shape>-tag-<dimension>-<size> or --ntg-<shape>-tag-<kind>-<dimension>-<size>, with shape semi-rounded,
+          --otpds-<shape>-tag-<dimension>-<size> or --otpds-<shape>-tag-<kind>-<dimension>-<size>, with shape semi-rounded,
           pill, link or circular. No name works for every shape. Names without the shape were removed on 2026-09-18.
 
 uses:

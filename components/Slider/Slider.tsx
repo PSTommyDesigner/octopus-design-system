@@ -51,7 +51,7 @@ export interface SliderProps
   showMinMaxLabel?: boolean;
   /**
    * บังคับความสูงแถวให้ถึงพื้นที่แตะขั้นต่ำ ใช้กับจอสัมผัส
-   * อ้าง `--ntg-slider-row-height-touch-*` ไม่ใช่ขนาดภาพ
+   * อ้าง `--otpds-slider-row-height-touch-*` ไม่ใช่ขนาดภาพ
    */
   touchTarget?: boolean;
 }

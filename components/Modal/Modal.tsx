@@ -331,11 +331,11 @@ export function Modal(props: ModalProps) {
       {header ? (
         <div className={styles.header}>
           <div className={styles.titleGroup}>
-            <h2 id={titleId} className={cx(styles.title, 'ntg-typography-title-lg')}>
+            <h2 id={titleId} className={cx(styles.title, 'otpds-typography-title-lg')}>
               {title}
             </h2>
             {hasDesc && (
-              <p id={descId} className={cx(styles.description, 'ntg-typography-body-md')}>
+              <p id={descId} className={cx(styles.description, 'otpds-typography-body-md')}>
                 {description}
               </p>
             )}
@@ -366,7 +366,7 @@ export function Modal(props: ModalProps) {
           />
         )
       )}
-      {children != null && <div className={cx(styles.body, contentScroll && styles.contentScroll, 'ntg-typography-body-md')}>{children}</div>}
+      {children != null && <div className={cx(styles.body, contentScroll && styles.contentScroll, 'otpds-typography-body-md')}>{children}</div>}
       {footer != null && <div className={styles.footer}>{footer}</div>}
     </dialog>
   );

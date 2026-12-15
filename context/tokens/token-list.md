@@ -10,326 +10,326 @@ If nothing here fits the job, look in [semantic-tokens.md](semantic-tokens.md). 
 
 | CSS variable | Points to | Description |
 | --- | --- | --- |
-| `--ntg-color-text-general-heading` | {color.text.primary.default} |  |
-| `--ntg-color-text-general-supporting-text` | {color.text.quaternary.default} |  |
-| `--ntg-color-text-general-label` | {color.text.secondary.default} |  |
-| `--ntg-color-text-general-placeholder` | {color.text.system.placeholder} |  |
-| `--ntg-color-text-general-placeholder-subtle` | {color.text.system.placeholder-subtle} |  |
-| `--ntg-color-text-general-text` | {color.text.tertiary.default} |  |
-| `--ntg-color-text-general-footer-text` | {color.text.quaternary.default} |  |
-| `--ntg-color-text-general-section-heading` | {color.text.secondary.default} |  |
-| `--ntg-color-text-general-caption` | {color.text.quaternary.default} |  |
-| `--ntg-color-text-general-const-white` | {color.text.system.white} |  |
-| `--ntg-color-text-general-const-black` | {color.text.system.black} |  |
-| `--ntg-color-text-general-disabled` | {color.text.system.disabled} |  |
-| `--ntg-color-text-general-disabled-subtle` | {color.text.system.disabled-subtle} |  |
+| `--otpds-color-text-general-heading` | {color.text.primary.default} |  |
+| `--otpds-color-text-general-supporting-text` | {color.text.quaternary.default} |  |
+| `--otpds-color-text-general-label` | {color.text.secondary.default} |  |
+| `--otpds-color-text-general-placeholder` | {color.text.system.placeholder} |  |
+| `--otpds-color-text-general-placeholder-subtle` | {color.text.system.placeholder-subtle} |  |
+| `--otpds-color-text-general-text` | {color.text.tertiary.default} |  |
+| `--otpds-color-text-general-footer-text` | {color.text.quaternary.default} |  |
+| `--otpds-color-text-general-section-heading` | {color.text.secondary.default} |  |
+| `--otpds-color-text-general-caption` | {color.text.quaternary.default} |  |
+| `--otpds-color-text-general-const-white` | {color.text.system.white} |  |
+| `--otpds-color-text-general-const-black` | {color.text.system.black} |  |
+| `--otpds-color-text-general-disabled` | {color.text.system.disabled} |  |
+| `--otpds-color-text-general-disabled-subtle` | {color.text.system.disabled-subtle} |  |
 
 ## Brand text and on-brand
 
 | CSS variable | Points to | Description |
 | --- | --- | --- |
-| `--ntg-color-brand-on-brand-primary` | {color.text.primary.on-brand} |  |
-| `--ntg-color-brand-on-brand-secondary` | {color.text.secondary.on-brand} |  |
-| `--ntg-color-brand-on-brand-tertiary` | {color.text.quaternary.on-brand} |  |
-| `--ntg-color-brand-tertiary` | {color.text.brand.tertiary} |  |
-| `--ntg-color-brand-tertiary-hover` | {color.text.brand.tertiary-hover} |  |
-| `--ntg-color-brand-secondary-alt` | {color.text.brand.secondary-alt} |  |
-| `--ntg-color-brand-secondary-alt-hover` | {color.text.brand.secondary-alt-hover} |  |
-| `--ntg-color-brand-tertiary-alt` | {color.text.brand.tertiary-alt} |  |
-| `--ntg-color-brand-tertiary-alt-hover` | {color.text.brand.tertiary-alt-hover} |  |
-| `--ntg-color-brand-solid-alt` | {color.border.brand.solid-alt} |  |
-| `--ntg-color-brand-tertiary-pressed` | {color.text.brand.tertiary-pressed} |  |
-| `--ntg-color-brand-secondary-alt-pressed` | {color.text.brand.secondary-alt-pressed} |  |
-| `--ntg-color-brand-tertiary-alt-pressed` | {color.text.brand.tertiary-alt-pressed} |  |
+| `--otpds-color-brand-on-brand-primary` | {color.text.primary.on-brand} |  |
+| `--otpds-color-brand-on-brand-secondary` | {color.text.secondary.on-brand} |  |
+| `--otpds-color-brand-on-brand-tertiary` | {color.text.quaternary.on-brand} |  |
+| `--otpds-color-brand-tertiary` | {color.text.brand.tertiary} |  |
+| `--otpds-color-brand-tertiary-hover` | {color.text.brand.tertiary-hover} |  |
+| `--otpds-color-brand-secondary-alt` | {color.text.brand.secondary-alt} |  |
+| `--otpds-color-brand-secondary-alt-hover` | {color.text.brand.secondary-alt-hover} |  |
+| `--otpds-color-brand-tertiary-alt` | {color.text.brand.tertiary-alt} |  |
+| `--otpds-color-brand-tertiary-alt-hover` | {color.text.brand.tertiary-alt-hover} |  |
+| `--otpds-color-brand-solid-alt` | {color.border.brand.solid-alt} |  |
+| `--otpds-color-brand-tertiary-pressed` | {color.text.brand.tertiary-pressed} |  |
+| `--otpds-color-brand-secondary-alt-pressed` | {color.text.brand.secondary-alt-pressed} |  |
+| `--otpds-color-brand-tertiary-alt-pressed` | {color.text.brand.tertiary-alt-pressed} |  |
 
 ## Background
 
 | CSS variable | Points to | Description |
 | --- | --- | --- |
-| `--ntg-color-background-alpha-black-10` | {color.alpha.constant.black-10} |  |
-| `--ntg-color-background-alpha-black-20` | {color.alpha.constant.black-20} |  |
-| `--ntg-color-background-alpha-black-30` | {color.alpha.constant.black-30} |  |
-| `--ntg-color-background-alpha-black-40` | {color.alpha.constant.black-40} |  |
-| `--ntg-color-background-alpha-black-50` | {color.alpha.constant.black-50} |  |
-| `--ntg-color-background-alpha-white-10` | {color.alpha.constant.white-10} |  |
-| `--ntg-color-background-alpha-white-20` | {color.alpha.constant.white-20} |  |
-| `--ntg-color-background-alpha-white-30` | {color.alpha.constant.white-30} |  |
-| `--ntg-color-background-alpha-white-40` | {color.alpha.constant.white-40} |  |
-| `--ntg-color-background-alpha-white-50` | {color.alpha.constant.white-50} |  |
-| `--ntg-color-background-general-primary` | {color.background.primary.default} |  |
-| `--ntg-color-background-general-secondary` | {color.background.secondary.default} |  |
-| `--ntg-color-background-general-tertiary` | {color.background.tertiary.default} |  |
-| `--ntg-color-background-general-quaternary` | {color.background.quaternary.default} |  |
-| `--ntg-color-background-general-active` | {color.background.system.active} |  |
-| `--ntg-color-background-general-disabled` | {color.background.system.disabled} |  |
-| `--ntg-color-background-general-disabled-subtle` | {color.background.system.disabled-subtle} |  |
-| `--ntg-color-background-general-const-white` | {color.foreground.system.white} |  |
-| `--ntg-color-background-general-solid` | {color.background.primary.solid} |  |
-| `--ntg-color-background-general-solid-secondary` | {color.background.secondary.solid} |  |
-| `--ntg-color-background-general-const-black` | {color.foreground.system.black} |  |
-| `--ntg-color-background-general-primary-hover` | {color.background.primary.hover} |  |
-| `--ntg-color-background-general-secondary-hover` | {color.background.secondary.hover} |  |
-| `--ntg-color-background-general-primary-pressed` | {color.background.primary.pressed} |  |
-| `--ntg-color-background-general-secondary-pressed` | {color.background.secondary.pressed} |  |
-| `--ntg-color-background-system-error-primary-hover-alt` | {color.background.system.error-primary-alt-hover} |  |
-| `--ntg-color-background-system-error-secondary-hover-alt` | {color.background.system.error-secondary-alt-hover} |  |
-| `--ntg-color-background-system-error-solid-hover-alt` | {color.background.system.error-solid-alt-hover} |  |
+| `--otpds-color-background-alpha-black-10` | {color.alpha.constant.black-10} |  |
+| `--otpds-color-background-alpha-black-20` | {color.alpha.constant.black-20} |  |
+| `--otpds-color-background-alpha-black-30` | {color.alpha.constant.black-30} |  |
+| `--otpds-color-background-alpha-black-40` | {color.alpha.constant.black-40} |  |
+| `--otpds-color-background-alpha-black-50` | {color.alpha.constant.black-50} |  |
+| `--otpds-color-background-alpha-white-10` | {color.alpha.constant.white-10} |  |
+| `--otpds-color-background-alpha-white-20` | {color.alpha.constant.white-20} |  |
+| `--otpds-color-background-alpha-white-30` | {color.alpha.constant.white-30} |  |
+| `--otpds-color-background-alpha-white-40` | {color.alpha.constant.white-40} |  |
+| `--otpds-color-background-alpha-white-50` | {color.alpha.constant.white-50} |  |
+| `--otpds-color-background-general-primary` | {color.background.primary.default} |  |
+| `--otpds-color-background-general-secondary` | {color.background.secondary.default} |  |
+| `--otpds-color-background-general-tertiary` | {color.background.tertiary.default} |  |
+| `--otpds-color-background-general-quaternary` | {color.background.quaternary.default} |  |
+| `--otpds-color-background-general-active` | {color.background.system.active} |  |
+| `--otpds-color-background-general-disabled` | {color.background.system.disabled} |  |
+| `--otpds-color-background-general-disabled-subtle` | {color.background.system.disabled-subtle} |  |
+| `--otpds-color-background-general-const-white` | {color.foreground.system.white} |  |
+| `--otpds-color-background-general-solid` | {color.background.primary.solid} |  |
+| `--otpds-color-background-general-solid-secondary` | {color.background.secondary.solid} |  |
+| `--otpds-color-background-general-const-black` | {color.foreground.system.black} |  |
+| `--otpds-color-background-general-primary-hover` | {color.background.primary.hover} |  |
+| `--otpds-color-background-general-secondary-hover` | {color.background.secondary.hover} |  |
+| `--otpds-color-background-general-primary-pressed` | {color.background.primary.pressed} |  |
+| `--otpds-color-background-general-secondary-pressed` | {color.background.secondary.pressed} |  |
+| `--otpds-color-background-system-error-primary-hover-alt` | {color.background.system.error-primary-alt-hover} |  |
+| `--otpds-color-background-system-error-secondary-hover-alt` | {color.background.system.error-secondary-alt-hover} |  |
+| `--otpds-color-background-system-error-solid-hover-alt` | {color.background.system.error-solid-alt-hover} |  |
 
 ## Border
 
 | CSS variable | Points to | Description |
 | --- | --- | --- |
-| `--ntg-color-border-general-solid` | {color.utility.u-gray-800} |  |
-| `--ntg-color-border-general-disabled` | {color.border.system.disabled} |  |
-| `--ntg-color-border-general-disabled-subtle` | {color.border.system.disabled-subtle} |  |
-| `--ntg-color-border-general-solid-secondary` | {color.utility.u-gray-600} |  |
-| `--ntg-color-border-general-secondary-hover` | {color.utility.u-gray-300} |  |
-| `--ntg-color-border-general-tertiary-hover` | {color.utility.u-gray-200} |  |
-| `--ntg-color-border-general-primary-hover` | {color.utility.u-gray-400} |  |
-| `--ntg-color-border-general-primary-pressed` | {color.utility.u-gray-400} |  |
-| `--ntg-color-border-general-secondary-pressed` | {color.utility.u-gray-300} |  |
-| `--ntg-color-border-general-tertiary-pressed` | {color.utility.u-gray-200} |  |
-| `--ntg-color-border-brand-primary` | {color.border.brand.default} |  |
-| `--ntg-color-border-brand-primary-hover` | {color.border.brand.default-hover} |  |
-| `--ntg-color-border-brand-primary-pressed` | {color.border.brand.default-pressed} |  |
-| `--ntg-color-border-ams-primary` | {color.border.ams.default} |  |
-| `--ntg-color-border-ams-primary-hover` | {color.border.ams.default-hover} |  |
-| `--ntg-color-border-ams-primary-pressed` | {color.border.ams.default-pressed} |  |
+| `--otpds-color-border-general-solid` | {color.utility.u-gray-800} |  |
+| `--otpds-color-border-general-disabled` | {color.border.system.disabled} |  |
+| `--otpds-color-border-general-disabled-subtle` | {color.border.system.disabled-subtle} |  |
+| `--otpds-color-border-general-solid-secondary` | {color.utility.u-gray-600} |  |
+| `--otpds-color-border-general-secondary-hover` | {color.utility.u-gray-300} |  |
+| `--otpds-color-border-general-tertiary-hover` | {color.utility.u-gray-200} |  |
+| `--otpds-color-border-general-primary-hover` | {color.utility.u-gray-400} |  |
+| `--otpds-color-border-general-primary-pressed` | {color.utility.u-gray-400} |  |
+| `--otpds-color-border-general-secondary-pressed` | {color.utility.u-gray-300} |  |
+| `--otpds-color-border-general-tertiary-pressed` | {color.utility.u-gray-200} |  |
+| `--otpds-color-border-brand-primary` | {color.border.brand.default} |  |
+| `--otpds-color-border-brand-primary-hover` | {color.border.brand.default-hover} |  |
+| `--otpds-color-border-brand-primary-pressed` | {color.border.brand.default-pressed} |  |
+| `--otpds-color-border-ams-primary` | {color.border.ams.default} |  |
+| `--otpds-color-border-ams-primary-hover` | {color.border.ams.default-hover} |  |
+| `--otpds-color-border-ams-primary-pressed` | {color.border.ams.default-pressed} |  |
 
 ## Foreground
 
 | CSS variable | Points to | Description |
 | --- | --- | --- |
-| `--ntg-color-foreground-general-primary` | {color.foreground.primary.default} |  |
-| `--ntg-color-foreground-general-secondary` | {color.foreground.secondary.default} |  |
-| `--ntg-color-foreground-general-tertiary` | {color.foreground.tertiary.default} |  |
-| `--ntg-color-foreground-general-quaternary` | {color.foreground.quaternary.default} |  |
-| `--ntg-color-foreground-general-quinary` | {color.foreground.quinary.default} |  |
-| `--ntg-color-foreground-general-senary` | {color.foreground.senary.default} |  |
-| `--ntg-color-foreground-general-disable` | {color.foreground.system.disabled} |  |
-| `--ntg-color-foreground-general-disable-subtle` | {color.foreground.system.disabled-subtle} |  |
-| `--ntg-color-foreground-general-const-white` | {color.foreground.system.white} |  |
-| `--ntg-color-foreground-general-const-black` | {color.foreground.system.black} |  |
-| `--ntg-color-foreground-general-secondary-hover` | {color.foreground.secondary.hover} |  |
-| `--ntg-color-foreground-general-tertiary-hover` | {color.foreground.tertiary.hover} |  |
-| `--ntg-color-foreground-general-quaternary-hover` | {color.foreground.quaternary.hover} |  |
-| `--ntg-color-foreground-general-quinary-hover` | {color.foreground.quinary.hover} |  |
-| `--ntg-color-foreground-general-senary-hover` | {color.utility.u-gray-400} |  |
-| `--ntg-color-foreground-general-secondary-pressed` | {color.foreground.secondary.pressed} |  |
-| `--ntg-color-foreground-general-tertiary-pressed` | {color.foreground.tertiary.pressed} |  |
-| `--ntg-color-foreground-general-quaternary-pressed` | {color.foreground.quaternary.pressed} |  |
-| `--ntg-color-foreground-general-quinary-pressed` | {color.foreground.quinary.pressed} |  |
-| `--ntg-color-foreground-general-senary-pressed` | {color.utility.u-gray-400} |  |
-| `--ntg-color-foreground-brand-on-brand-primary` | {color.foreground.primary.on-brand} |  |
-| `--ntg-color-foreground-brand-on-brand-secondary` | {color.foreground.secondary.on-brand} |  |
-| `--ntg-color-foreground-brand-on-brand-tertiary` | {color.foreground.quaternary.on-brand} |  |
-| `--ntg-color-foreground-system-success-secondary-alt-hover` | {color.foreground.system.success-secondary-hover-alt} |  |
-| `--ntg-color-foreground-system-success-secondary-alt-pressed` | {color.foreground.system.success-secondary-hover-alt} |  |
-| `--ntg-color-foreground-ams-on-brand` | {color.foreground.primary.on-brand} |  |
+| `--otpds-color-foreground-general-primary` | {color.foreground.primary.default} |  |
+| `--otpds-color-foreground-general-secondary` | {color.foreground.secondary.default} |  |
+| `--otpds-color-foreground-general-tertiary` | {color.foreground.tertiary.default} |  |
+| `--otpds-color-foreground-general-quaternary` | {color.foreground.quaternary.default} |  |
+| `--otpds-color-foreground-general-quinary` | {color.foreground.quinary.default} |  |
+| `--otpds-color-foreground-general-senary` | {color.foreground.senary.default} |  |
+| `--otpds-color-foreground-general-disable` | {color.foreground.system.disabled} |  |
+| `--otpds-color-foreground-general-disable-subtle` | {color.foreground.system.disabled-subtle} |  |
+| `--otpds-color-foreground-general-const-white` | {color.foreground.system.white} |  |
+| `--otpds-color-foreground-general-const-black` | {color.foreground.system.black} |  |
+| `--otpds-color-foreground-general-secondary-hover` | {color.foreground.secondary.hover} |  |
+| `--otpds-color-foreground-general-tertiary-hover` | {color.foreground.tertiary.hover} |  |
+| `--otpds-color-foreground-general-quaternary-hover` | {color.foreground.quaternary.hover} |  |
+| `--otpds-color-foreground-general-quinary-hover` | {color.foreground.quinary.hover} |  |
+| `--otpds-color-foreground-general-senary-hover` | {color.utility.u-gray-400} |  |
+| `--otpds-color-foreground-general-secondary-pressed` | {color.foreground.secondary.pressed} |  |
+| `--otpds-color-foreground-general-tertiary-pressed` | {color.foreground.tertiary.pressed} |  |
+| `--otpds-color-foreground-general-quaternary-pressed` | {color.foreground.quaternary.pressed} |  |
+| `--otpds-color-foreground-general-quinary-pressed` | {color.foreground.quinary.pressed} |  |
+| `--otpds-color-foreground-general-senary-pressed` | {color.utility.u-gray-400} |  |
+| `--otpds-color-foreground-brand-on-brand-primary` | {color.foreground.primary.on-brand} |  |
+| `--otpds-color-foreground-brand-on-brand-secondary` | {color.foreground.secondary.on-brand} |  |
+| `--otpds-color-foreground-brand-on-brand-tertiary` | {color.foreground.quaternary.on-brand} |  |
+| `--otpds-color-foreground-system-success-secondary-alt-hover` | {color.foreground.system.success-secondary-hover-alt} |  |
+| `--otpds-color-foreground-system-success-secondary-alt-pressed` | {color.foreground.system.success-secondary-hover-alt} |  |
+| `--otpds-color-foreground-ams-on-brand` | {color.foreground.primary.on-brand} |  |
 
 ## Status
 
 | CSS variable | Points to | Description |
 | --- | --- | --- |
-| `--ntg-color-system-error` | {color.border.system.error} |  |
-| `--ntg-color-system-warning` | {color.border.system.warning} |  |
-| `--ntg-color-system-success` | {color.border.system.success} |  |
-| `--ntg-color-system-error-alt` | {color.text.system.error-alt} |  |
-| `--ntg-color-system-error-hover-alt` | {color.text.system.error-alt-hover} |  |
-| `--ntg-color-system-warning-alt` | {color.text.system.warning-alt} |  |
-| `--ntg-color-system-warning-hover-alt` | {color.text.system.warning-alt-hover} |  |
-| `--ntg-color-system-success-alt` | {color.text.system.success-alt} |  |
-| `--ntg-color-system-success-hover-alt` | {color.text.system.success-alt-hover} |  |
-| `--ntg-color-system-error-hover` | {color.utility.u-red-400} |  |
-| `--ntg-color-system-warning-hover` | {color.utility.u-yellow-400} |  |
-| `--ntg-color-system-success-hover` | {color.utility.u-green-400} |  |
-| `--ntg-color-system-error-pressed` | {color.utility.u-red-400} |  |
-| `--ntg-color-system-warning-pressed` | {color.utility.u-yellow-400} |  |
-| `--ntg-color-system-success-pressed` | {color.utility.u-green-400} |  |
+| `--otpds-color-system-error` | {color.border.system.error} |  |
+| `--otpds-color-system-warning` | {color.border.system.warning} |  |
+| `--otpds-color-system-success` | {color.border.system.success} |  |
+| `--otpds-color-system-error-alt` | {color.text.system.error-alt} |  |
+| `--otpds-color-system-error-hover-alt` | {color.text.system.error-alt-hover} |  |
+| `--otpds-color-system-warning-alt` | {color.text.system.warning-alt} |  |
+| `--otpds-color-system-warning-hover-alt` | {color.text.system.warning-alt-hover} |  |
+| `--otpds-color-system-success-alt` | {color.text.system.success-alt} |  |
+| `--otpds-color-system-success-hover-alt` | {color.text.system.success-alt-hover} |  |
+| `--otpds-color-system-error-hover` | {color.utility.u-red-400} |  |
+| `--otpds-color-system-warning-hover` | {color.utility.u-yellow-400} |  |
+| `--otpds-color-system-success-hover` | {color.utility.u-green-400} |  |
+| `--otpds-color-system-error-pressed` | {color.utility.u-red-400} |  |
+| `--otpds-color-system-warning-pressed` | {color.utility.u-yellow-400} |  |
+| `--otpds-color-system-success-pressed` | {color.utility.u-green-400} |  |
 
 ## AMS
 
 | CSS variable | Points to | Description |
 | --- | --- | --- |
-| `--ntg-color-ams-tertiary` | {color.text.ams.tertiary} |  |
-| `--ntg-color-ams-tertiary-hover` | {color.text.ams.tertiary-hover} |  |
-| `--ntg-color-ams-secondary-alt` | {color.text.ams.secondary-alt} |  |
-| `--ntg-color-ams-secondary-alt-hover` | {color.text.ams.secondary-alt-hover} |  |
-| `--ntg-color-ams-tertiary-alt` | {color.text.ams.tertiary-alt} |  |
-| `--ntg-color-ams-tertiary-alt-hover` | {color.text.ams.tertiary-alt-hover} |  |
-| `--ntg-color-ams-on-brand` | {color.text.primary.on-brand} |  |
-| `--ntg-color-ams-solid-alt` | {color.border.ams.solid-alt} |  |
-| `--ntg-color-ams-tertiary-pressed` | {color.text.ams.tertiary-pressed} |  |
-| `--ntg-color-ams-secondary-alt-pressed` | {color.text.ams.secondary-alt-pressed} |  |
-| `--ntg-color-ams-tertiary-alt-pressed` | {color.text.ams.tertiary-alt-pressed} |  |
+| `--otpds-color-ams-tertiary` | {color.text.ams.tertiary} |  |
+| `--otpds-color-ams-tertiary-hover` | {color.text.ams.tertiary-hover} |  |
+| `--otpds-color-ams-secondary-alt` | {color.text.ams.secondary-alt} |  |
+| `--otpds-color-ams-secondary-alt-hover` | {color.text.ams.secondary-alt-hover} |  |
+| `--otpds-color-ams-tertiary-alt` | {color.text.ams.tertiary-alt} |  |
+| `--otpds-color-ams-tertiary-alt-hover` | {color.text.ams.tertiary-alt-hover} |  |
+| `--otpds-color-ams-on-brand` | {color.text.primary.on-brand} |  |
+| `--otpds-color-ams-solid-alt` | {color.border.ams.solid-alt} |  |
+| `--otpds-color-ams-tertiary-pressed` | {color.text.ams.tertiary-pressed} |  |
+| `--otpds-color-ams-secondary-alt-pressed` | {color.text.ams.secondary-alt-pressed} |  |
+| `--otpds-color-ams-tertiary-alt-pressed` | {color.text.ams.tertiary-alt-pressed} |  |
 
 ## Effect colors
 
 | CSS variable | Points to | Description |
 | --- | --- | --- |
-| `--ntg-color-effect-shadows-xs` | {color.alpha.constant.black-5} |  |
-| `--ntg-color-effect-shadows-sm` | {color.alpha.constant.black-10} |  |
-| `--ntg-color-effect-shadows-md` | {color.alpha.constant.black-15} |  |
-| `--ntg-color-effect-shadows-lg` | {color.alpha.constant.black-20} |  |
-| `--ntg-color-effect-shadows-xl` | {color.alpha.constant.black-25} |  |
-| `--ntg-color-effect-focused-ring-default` | {color.alpha.effect.default} |  |
-| `--ntg-color-effect-focused-ring-brand` | {color.alpha.effect.brand} |  |
-| `--ntg-color-effect-focused-ring-error` | {color.alpha.effect.error} |  |
-| `--ntg-color-effect-focused-ring-warning` | {color.alpha.effect.warning} |  |
-| `--ntg-color-effect-focused-ring-success` | {color.alpha.effect.success} |  |
+| `--otpds-color-effect-shadows-xs` | {color.alpha.constant.black-5} |  |
+| `--otpds-color-effect-shadows-sm` | {color.alpha.constant.black-10} |  |
+| `--otpds-color-effect-shadows-md` | {color.alpha.constant.black-15} |  |
+| `--otpds-color-effect-shadows-lg` | {color.alpha.constant.black-20} |  |
+| `--otpds-color-effect-shadows-xl` | {color.alpha.constant.black-25} |  |
+| `--otpds-color-effect-focused-ring-default` | {color.alpha.effect.default} |  |
+| `--otpds-color-effect-focused-ring-brand` | {color.alpha.effect.brand} |  |
+| `--otpds-color-effect-focused-ring-error` | {color.alpha.effect.error} |  |
+| `--otpds-color-effect-focused-ring-warning` | {color.alpha.effect.warning} |  |
+| `--otpds-color-effect-focused-ring-success` | {color.alpha.effect.success} |  |
 
 ## Fixed colors
 
 | CSS variable | Points to | Description |
 | --- | --- | --- |
-| `--ntg-color-other-excel` | rgb(55, 183, 62) |  |
-| `--ntg-color-other-pdf` | rgb(250, 50, 50) |  |
-| `--ntg-color-other-powerpoint` | rgb(225, 79, 20) |  |
-| `--ntg-color-other-word` | rgb(1, 126, 196) |  |
-| `--ntg-color-other-bin-blue` | rgb(82, 115, 224) |  |
-| `--ntg-color-other-icon-dark` | rgb(38, 38, 38) |  |
-| `--ntg-color-other-icon-gray` | rgb(144, 144, 144) |  |
+| `--otpds-color-other-excel` | rgb(55, 183, 62) |  |
+| `--otpds-color-other-pdf` | rgb(250, 50, 50) |  |
+| `--otpds-color-other-powerpoint` | rgb(225, 79, 20) |  |
+| `--otpds-color-other-word` | rgb(1, 126, 196) |  |
+| `--otpds-color-other-bin-blue` | rgb(82, 115, 224) |  |
+| `--otpds-color-other-icon-dark` | rgb(38, 38, 38) |  |
+| `--otpds-color-other-icon-gray` | rgb(144, 144, 144) |  |
 
 ## Icon colors
 
 | CSS variable | Points to | Description |
 | --- | --- | --- |
-| `--ntg-icon-general-quinary` | {color.foreground.quinary.default} |  |
-| `--ntg-icon-general-quinary-hover` | {color.foreground.quinary.hover} |  |
-| `--ntg-icon-general-disable` | {color.foreground.system.disabled} |  |
-| `--ntg-icon-general-disable-subtle` | {color.foreground.system.disabled-subtle} |  |
-| `--ntg-icon-general-const-white` | {color.foreground.general.const-white} |  |
-| `--ntg-icon-general-const-black` | {color.foreground.general.const-black} |  |
-| `--ntg-icon-general-primary` | {color.foreground.primary.default} |  |
-| `--ntg-icon-general-secondary` | {color.foreground.secondary.default} |  |
-| `--ntg-icon-general-secondary-hover` | {color.foreground.secondary.hover} |  |
-| `--ntg-icon-general-tertiary` | {color.foreground.tertiary.default} |  |
-| `--ntg-icon-general-tertiary-hover` | {color.foreground.tertiary.hover} |  |
-| `--ntg-icon-general-quaternary` | {color.foreground.quaternary.default} |  |
-| `--ntg-icon-general-quaternary-hover` | {color.foreground.quaternary.hover} |  |
-| `--ntg-icon-general-secondary-pressed` | {color.foreground.secondary.pressed} |  |
-| `--ntg-icon-general-tertiary-pressed` | {color.foreground.tertiary.pressed} |  |
-| `--ntg-icon-general-quaternary-pressed` | {color.foreground.quaternary.pressed} |  |
-| `--ntg-icon-general-quinary-pressed` | {color.foreground.quinary.pressed} |  |
-| `--ntg-icon-brand-primary` | {color.foreground.brand.primary} |  |
-| `--ntg-icon-brand-primary-hover` | {color.utility.u-brand-700} |  |
-| `--ntg-icon-brand-secondary` | {color.foreground.brand.secondary} |  |
-| `--ntg-icon-brand-secondary-hover` | {color.utility.u-brand-600} |  |
-| `--ntg-icon-brand-primary-alt` | {color.foreground.brand.primary-alt} |  |
-| `--ntg-icon-brand-on-brand-primary` | {color.foreground.primary.on-brand} |  |
-| `--ntg-icon-brand-on-brand-secondary` | {color.foreground.secondary.on-brand} |  |
-| `--ntg-icon-brand-on-brand-tertiary` | {color.foreground.quaternary.on-brand} |  |
-| `--ntg-icon-brand-primary-alt-hover` | {color.foreground.brand.primary-alt-hover} |  |
-| `--ntg-icon-brand-secondary-alt` | {color.foreground.brand.secondary-alt} |  |
-| `--ntg-icon-brand-secondary-alt-hover` | {color.foreground.brand.secondary-alt-hover} |  |
-| `--ntg-icon-brand-primary-pressed` | {color.utility.u-brand-700} |  |
-| `--ntg-icon-brand-primary-alt-pressed` | {color.foreground.brand.primary-alt-pressed} |  |
-| `--ntg-icon-brand-secondary-pressed` | {color.utility.u-brand-600} |  |
-| `--ntg-icon-brand-secondary-alt-pressed` | {color.foreground.brand.secondary-alt-pressed} |  |
-| `--ntg-icon-brand-on-subtle` | {color.foreground.brand.on-subtle} | สีไอคอนและสัญลักษณ์ของชนิดแบรนด์ สำหรับวางบนพื้นสีอ่อนของตระกูลเดียวกัน ใช้ขั้นเดียวกับตระกูลอื่นเพื่อให้เป็นกฎเดียวทั้งชุด |
-| `--ntg-icon-system-error-primary` | {color.foreground.system.error-primary} |  |
-| `--ntg-icon-system-error-primary-hover` | {color.foreground.system.error-primary-hover} |  |
-| `--ntg-icon-system-error-secondary` | {color.foreground.system.error-secondary} |  |
-| `--ntg-icon-system-error-secondary-hover` | {color.foreground.system.error-secondary-hover} |  |
-| `--ntg-icon-system-warning-primary` | {color.foreground.system.warning-primary} |  |
-| `--ntg-icon-system-warning-primary-hover` | {color.foreground.system.warning-primary-hover} |  |
-| `--ntg-icon-system-warning-secondary` | {color.foreground.system.warning-secondary} |  |
-| `--ntg-icon-system-warning-secondary-hover` | {color.foreground.system.warning-secondary-hover} |  |
-| `--ntg-icon-system-success-primary` | {color.foreground.system.success-primary} |  |
-| `--ntg-icon-system-success-primary-hover` | {color.foreground.system.success-primary-hover} |  |
-| `--ntg-icon-system-success-secondary` | {color.foreground.system.success-secondary} |  |
-| `--ntg-icon-system-success-secondary-hover` | {color.foreground.system.success-secondary-hover} |  |
-| `--ntg-icon-system-error-primary-alt` | {color.foreground.system.error-primary-alt} |  |
-| `--ntg-icon-system-error-primary-alt-hover` | {color.foreground.system.error-primary-alt-hover} |  |
-| `--ntg-icon-system-success-secondary-alt` | {color.foreground.system.success-secondary-alt} |  |
-| `--ntg-icon-system-success-secondary-alt-hover` | {color.foreground.system.success-secondary-hover-alt} |  |
-| `--ntg-icon-system-error-secondary-alt` | {color.foreground.system.error-secondary-alt} |  |
-| `--ntg-icon-system-error-secondary-alt-hover` | {color.foreground.system.error-secondary-alt-hover} |  |
-| `--ntg-icon-system-warning-primary-alt` | {color.foreground.system.warning-primary-alt} |  |
-| `--ntg-icon-system-warning-primary-alt-hover` | {color.foreground.system.warning-primary-alt-hover} |  |
-| `--ntg-icon-system-warning-secondary-alt` | {color.foreground.system.warning-secondary-alt} |  |
-| `--ntg-icon-system-warning-secondary-alt-hover` | {color.foreground.system.warning-secondary-alt-hover} |  |
-| `--ntg-icon-system-success-primary-alt` | {color.foreground.system.success-primary-alt} |  |
-| `--ntg-icon-system-success-primary-alt-hover` | {color.foreground.system.success-primary-alt-hover} |  |
-| `--ntg-icon-system-error-primary-pressed` | {color.foreground.system.error-primary-pressed} |  |
-| `--ntg-icon-system-error-secondary-pressed` | {color.foreground.system.error-secondary-pressed} |  |
-| `--ntg-icon-system-warning-primary-pressed` | {color.foreground.system.warning-primary-pressed} |  |
-| `--ntg-icon-system-warning-secondary-pressed` | {color.foreground.system.warning-secondary-pressed} |  |
-| `--ntg-icon-system-success-primary-pressed` | {color.foreground.system.success-primary-pressed} |  |
-| `--ntg-icon-system-success-secondary-pressed` | {color.foreground.system.success-secondary-pressed} |  |
-| `--ntg-icon-system-error-primary-alt-pressed` | {color.foreground.system.error-primary-alt-pressed} |  |
-| `--ntg-icon-system-error-secondary-alt-pressed` | {color.foreground.system.error-secondary-alt-pressed} |  |
-| `--ntg-icon-system-warning-primary-alt-pressed` | {color.foreground.system.warning-primary-alt-pressed} |  |
-| `--ntg-icon-system-warning-secondary-alt-pressed` | {color.foreground.system.warning-secondary-alt-pressed} |  |
-| `--ntg-icon-system-success-primary-alt-pressed` | {color.foreground.system.success-primary-alt-pressed} |  |
-| `--ntg-icon-system-success-secondary-alt-pressed` | {color.foreground.system.success-secondary-hover-alt} |  |
-| `--ntg-icon-system-error-on-subtle` | {color.foreground.system.error-on-subtle} | สีไอคอนและสัญลักษณ์ของชนิดผิดพลาด สำหรับวางบนพื้นสีอ่อนของตระกูลเดียวกัน ใช้ขั้นเข้มกว่าสีพักปกติหนึ่งขั้น เพราะสีพักปกติบนพื้นอ่อนได้คอนทราสต์ไม่ถึง 3.0 ตามเกณฑ์ของส่วนที่ไม่ใช่ตัวอักษร |
-| `--ntg-icon-system-warning-on-subtle` | {color.foreground.system.warning-on-subtle} | สีไอคอนและสัญลักษณ์ของชนิดเตือน สำหรับวางบนพื้นสีอ่อนของตระกูลเดียวกัน ตระกูลนี้คือตัวที่ตกเกณฑ์จริงที่ 2.94 จึงเป็นเหตุผลตั้งต้นของ token ชุดนี้ |
-| `--ntg-icon-system-success-on-subtle` | {color.foreground.system.success-on-subtle} | สีไอคอนและสัญลักษณ์ของชนิดสำเร็จ สำหรับวางบนพื้นสีอ่อนของตระกูลเดียวกัน ใช้ขั้นเดียวกับตระกูลอื่นเพื่อให้เป็นกฎเดียวทั้งชุด |
-| `--ntg-icon-ams-primary` | {color.foreground.ams.primary} |  |
-| `--ntg-icon-ams-primary-hover` | {color.utility.u-ams-700} |  |
-| `--ntg-icon-ams-primary-alt` | {color.foreground.ams.primary-alt} |  |
-| `--ntg-icon-ams-primary-alt-hover` | {color.foreground.ams.primary-alt-hover} |  |
-| `--ntg-icon-ams-secondary` | {color.foreground.ams.secondary} |  |
-| `--ntg-icon-ams-secondary-hover` | {color.utility.u-ams-600} |  |
-| `--ntg-icon-ams-secondary-alt` | {color.foreground.ams.secondary-alt} |  |
-| `--ntg-icon-ams-secondary-alt-hover` | {color.foreground.ams.secondary-alt-hover} |  |
-| `--ntg-icon-ams-on-brand` | {color.foreground.primary.on-brand} |  |
-| `--ntg-icon-ams-primary-pressed` | {color.utility.u-ams-700} |  |
-| `--ntg-icon-ams-primary-alt-pressed` | {color.foreground.ams.primary-alt-pressed} |  |
-| `--ntg-icon-ams-secondary-pressed` | {color.utility.u-ams-600} |  |
-| `--ntg-icon-ams-secondary-alt-pressed` | {color.foreground.ams.secondary-alt-pressed} |  |
+| `--otpds-icon-general-quinary` | {color.foreground.quinary.default} |  |
+| `--otpds-icon-general-quinary-hover` | {color.foreground.quinary.hover} |  |
+| `--otpds-icon-general-disable` | {color.foreground.system.disabled} |  |
+| `--otpds-icon-general-disable-subtle` | {color.foreground.system.disabled-subtle} |  |
+| `--otpds-icon-general-const-white` | {color.foreground.general.const-white} |  |
+| `--otpds-icon-general-const-black` | {color.foreground.general.const-black} |  |
+| `--otpds-icon-general-primary` | {color.foreground.primary.default} |  |
+| `--otpds-icon-general-secondary` | {color.foreground.secondary.default} |  |
+| `--otpds-icon-general-secondary-hover` | {color.foreground.secondary.hover} |  |
+| `--otpds-icon-general-tertiary` | {color.foreground.tertiary.default} |  |
+| `--otpds-icon-general-tertiary-hover` | {color.foreground.tertiary.hover} |  |
+| `--otpds-icon-general-quaternary` | {color.foreground.quaternary.default} |  |
+| `--otpds-icon-general-quaternary-hover` | {color.foreground.quaternary.hover} |  |
+| `--otpds-icon-general-secondary-pressed` | {color.foreground.secondary.pressed} |  |
+| `--otpds-icon-general-tertiary-pressed` | {color.foreground.tertiary.pressed} |  |
+| `--otpds-icon-general-quaternary-pressed` | {color.foreground.quaternary.pressed} |  |
+| `--otpds-icon-general-quinary-pressed` | {color.foreground.quinary.pressed} |  |
+| `--otpds-icon-brand-primary` | {color.foreground.brand.primary} |  |
+| `--otpds-icon-brand-primary-hover` | {color.utility.u-brand-700} |  |
+| `--otpds-icon-brand-secondary` | {color.foreground.brand.secondary} |  |
+| `--otpds-icon-brand-secondary-hover` | {color.utility.u-brand-600} |  |
+| `--otpds-icon-brand-primary-alt` | {color.foreground.brand.primary-alt} |  |
+| `--otpds-icon-brand-on-brand-primary` | {color.foreground.primary.on-brand} |  |
+| `--otpds-icon-brand-on-brand-secondary` | {color.foreground.secondary.on-brand} |  |
+| `--otpds-icon-brand-on-brand-tertiary` | {color.foreground.quaternary.on-brand} |  |
+| `--otpds-icon-brand-primary-alt-hover` | {color.foreground.brand.primary-alt-hover} |  |
+| `--otpds-icon-brand-secondary-alt` | {color.foreground.brand.secondary-alt} |  |
+| `--otpds-icon-brand-secondary-alt-hover` | {color.foreground.brand.secondary-alt-hover} |  |
+| `--otpds-icon-brand-primary-pressed` | {color.utility.u-brand-700} |  |
+| `--otpds-icon-brand-primary-alt-pressed` | {color.foreground.brand.primary-alt-pressed} |  |
+| `--otpds-icon-brand-secondary-pressed` | {color.utility.u-brand-600} |  |
+| `--otpds-icon-brand-secondary-alt-pressed` | {color.foreground.brand.secondary-alt-pressed} |  |
+| `--otpds-icon-brand-on-subtle` | {color.foreground.brand.on-subtle} | สีไอคอนและสัญลักษณ์ของชนิดแบรนด์ สำหรับวางบนพื้นสีอ่อนของตระกูลเดียวกัน ใช้ขั้นเดียวกับตระกูลอื่นเพื่อให้เป็นกฎเดียวทั้งชุด |
+| `--otpds-icon-system-error-primary` | {color.foreground.system.error-primary} |  |
+| `--otpds-icon-system-error-primary-hover` | {color.foreground.system.error-primary-hover} |  |
+| `--otpds-icon-system-error-secondary` | {color.foreground.system.error-secondary} |  |
+| `--otpds-icon-system-error-secondary-hover` | {color.foreground.system.error-secondary-hover} |  |
+| `--otpds-icon-system-warning-primary` | {color.foreground.system.warning-primary} |  |
+| `--otpds-icon-system-warning-primary-hover` | {color.foreground.system.warning-primary-hover} |  |
+| `--otpds-icon-system-warning-secondary` | {color.foreground.system.warning-secondary} |  |
+| `--otpds-icon-system-warning-secondary-hover` | {color.foreground.system.warning-secondary-hover} |  |
+| `--otpds-icon-system-success-primary` | {color.foreground.system.success-primary} |  |
+| `--otpds-icon-system-success-primary-hover` | {color.foreground.system.success-primary-hover} |  |
+| `--otpds-icon-system-success-secondary` | {color.foreground.system.success-secondary} |  |
+| `--otpds-icon-system-success-secondary-hover` | {color.foreground.system.success-secondary-hover} |  |
+| `--otpds-icon-system-error-primary-alt` | {color.foreground.system.error-primary-alt} |  |
+| `--otpds-icon-system-error-primary-alt-hover` | {color.foreground.system.error-primary-alt-hover} |  |
+| `--otpds-icon-system-success-secondary-alt` | {color.foreground.system.success-secondary-alt} |  |
+| `--otpds-icon-system-success-secondary-alt-hover` | {color.foreground.system.success-secondary-hover-alt} |  |
+| `--otpds-icon-system-error-secondary-alt` | {color.foreground.system.error-secondary-alt} |  |
+| `--otpds-icon-system-error-secondary-alt-hover` | {color.foreground.system.error-secondary-alt-hover} |  |
+| `--otpds-icon-system-warning-primary-alt` | {color.foreground.system.warning-primary-alt} |  |
+| `--otpds-icon-system-warning-primary-alt-hover` | {color.foreground.system.warning-primary-alt-hover} |  |
+| `--otpds-icon-system-warning-secondary-alt` | {color.foreground.system.warning-secondary-alt} |  |
+| `--otpds-icon-system-warning-secondary-alt-hover` | {color.foreground.system.warning-secondary-alt-hover} |  |
+| `--otpds-icon-system-success-primary-alt` | {color.foreground.system.success-primary-alt} |  |
+| `--otpds-icon-system-success-primary-alt-hover` | {color.foreground.system.success-primary-alt-hover} |  |
+| `--otpds-icon-system-error-primary-pressed` | {color.foreground.system.error-primary-pressed} |  |
+| `--otpds-icon-system-error-secondary-pressed` | {color.foreground.system.error-secondary-pressed} |  |
+| `--otpds-icon-system-warning-primary-pressed` | {color.foreground.system.warning-primary-pressed} |  |
+| `--otpds-icon-system-warning-secondary-pressed` | {color.foreground.system.warning-secondary-pressed} |  |
+| `--otpds-icon-system-success-primary-pressed` | {color.foreground.system.success-primary-pressed} |  |
+| `--otpds-icon-system-success-secondary-pressed` | {color.foreground.system.success-secondary-pressed} |  |
+| `--otpds-icon-system-error-primary-alt-pressed` | {color.foreground.system.error-primary-alt-pressed} |  |
+| `--otpds-icon-system-error-secondary-alt-pressed` | {color.foreground.system.error-secondary-alt-pressed} |  |
+| `--otpds-icon-system-warning-primary-alt-pressed` | {color.foreground.system.warning-primary-alt-pressed} |  |
+| `--otpds-icon-system-warning-secondary-alt-pressed` | {color.foreground.system.warning-secondary-alt-pressed} |  |
+| `--otpds-icon-system-success-primary-alt-pressed` | {color.foreground.system.success-primary-alt-pressed} |  |
+| `--otpds-icon-system-success-secondary-alt-pressed` | {color.foreground.system.success-secondary-hover-alt} |  |
+| `--otpds-icon-system-error-on-subtle` | {color.foreground.system.error-on-subtle} | สีไอคอนและสัญลักษณ์ของชนิดผิดพลาด สำหรับวางบนพื้นสีอ่อนของตระกูลเดียวกัน ใช้ขั้นเข้มกว่าสีพักปกติหนึ่งขั้น เพราะสีพักปกติบนพื้นอ่อนได้คอนทราสต์ไม่ถึง 3.0 ตามเกณฑ์ของส่วนที่ไม่ใช่ตัวอักษร |
+| `--otpds-icon-system-warning-on-subtle` | {color.foreground.system.warning-on-subtle} | สีไอคอนและสัญลักษณ์ของชนิดเตือน สำหรับวางบนพื้นสีอ่อนของตระกูลเดียวกัน ตระกูลนี้คือตัวที่ตกเกณฑ์จริงที่ 2.94 จึงเป็นเหตุผลตั้งต้นของ token ชุดนี้ |
+| `--otpds-icon-system-success-on-subtle` | {color.foreground.system.success-on-subtle} | สีไอคอนและสัญลักษณ์ของชนิดสำเร็จ สำหรับวางบนพื้นสีอ่อนของตระกูลเดียวกัน ใช้ขั้นเดียวกับตระกูลอื่นเพื่อให้เป็นกฎเดียวทั้งชุด |
+| `--otpds-icon-ams-primary` | {color.foreground.ams.primary} |  |
+| `--otpds-icon-ams-primary-hover` | {color.utility.u-ams-700} |  |
+| `--otpds-icon-ams-primary-alt` | {color.foreground.ams.primary-alt} |  |
+| `--otpds-icon-ams-primary-alt-hover` | {color.foreground.ams.primary-alt-hover} |  |
+| `--otpds-icon-ams-secondary` | {color.foreground.ams.secondary} |  |
+| `--otpds-icon-ams-secondary-hover` | {color.utility.u-ams-600} |  |
+| `--otpds-icon-ams-secondary-alt` | {color.foreground.ams.secondary-alt} |  |
+| `--otpds-icon-ams-secondary-alt-hover` | {color.foreground.ams.secondary-alt-hover} |  |
+| `--otpds-icon-ams-on-brand` | {color.foreground.primary.on-brand} |  |
+| `--otpds-icon-ams-primary-pressed` | {color.utility.u-ams-700} |  |
+| `--otpds-icon-ams-primary-alt-pressed` | {color.foreground.ams.primary-alt-pressed} |  |
+| `--otpds-icon-ams-secondary-pressed` | {color.utility.u-ams-600} |  |
+| `--otpds-icon-ams-secondary-alt-pressed` | {color.foreground.ams.secondary-alt-pressed} |  |
 
 ## Layout spacing
 
 | CSS variable | Points to | Description |
 | --- | --- | --- |
-| `--ntg-size-space-none` | 0px | ไม่มีระยะห่าง ใช้เมื่อต้องการให้ชิดกันสนิท |
-| `--ntg-size-space-s1-xs` | 2px | 2px, ระยะชิดภายในกลุ่มเนื้อหา เช่นหัวข้อกับคำโปรย ป้ายกำกับกับค่า ผู้เขียนกับเวลา, กลุ่ม s1 base 2 step 2 |
-| `--ntg-size-space-s1-sm` | 4px | 4px, ระยะชิดภายในกลุ่มเนื้อหา เช่นหัวข้อกับคำโปรย ป้ายกำกับกับค่า ผู้เขียนกับเวลา, กลุ่ม s1 base 2 step 2 |
-| `--ntg-size-space-s1-md` | 6px | 6px, ระยะชิดภายในกลุ่มเนื้อหา เช่นหัวข้อกับคำโปรย ป้ายกำกับกับค่า ผู้เขียนกับเวลา, กลุ่ม s1 base 2 step 2 |
-| `--ntg-size-space-s1-lg` | 8px | 8px, ระยะชิดภายในกลุ่มเนื้อหา เช่นหัวข้อกับคำโปรย ป้ายกำกับกับค่า ผู้เขียนกับเวลา, กลุ่ม s1 base 2 step 2 |
-| `--ntg-size-space-s1-xl` | 10px | 10px, ระยะชิดภายในกลุ่มเนื้อหา เช่นหัวข้อกับคำโปรย ป้ายกำกับกับค่า ผู้เขียนกับเวลา, กลุ่ม s1 base 2 step 2 |
-| `--ntg-size-space-s2-xs` | 12px | 12px, ระยะระหว่างชิ้นในกลุ่ม เช่น gap ของกลุ่มการ์ด ระยะระหว่างการ์ดในกริด padding ของกล่องเนื้อหา, กลุ่ม s2 base 12 step 4 |
-| `--ntg-size-space-s2-sm` | 16px | 16px, ระยะระหว่างชิ้นในกลุ่ม เช่น gap ของกลุ่มการ์ด ระยะระหว่างการ์ดในกริด padding ของกล่องเนื้อหา, กลุ่ม s2 base 12 step 4 |
-| `--ntg-size-space-s2-md` | 20px | 20px, ระยะระหว่างชิ้นในกลุ่ม เช่น gap ของกลุ่มการ์ด ระยะระหว่างการ์ดในกริด padding ของกล่องเนื้อหา, กลุ่ม s2 base 12 step 4 |
-| `--ntg-size-space-s2-lg` | 24px | 24px, ระยะระหว่างชิ้นในกลุ่ม เช่น gap ของกลุ่มการ์ด ระยะระหว่างการ์ดในกริด padding ของกล่องเนื้อหา, กลุ่ม s2 base 12 step 4 |
-| `--ntg-size-space-s2-xl` | 28px | 28px, ระยะระหว่างชิ้นในกลุ่ม เช่น gap ของกลุ่มการ์ด ระยะระหว่างการ์ดในกริด padding ของกล่องเนื้อหา, กลุ่ม s2 base 12 step 4 |
-| `--ntg-size-space-s3-xs` | 32px | 32px, ระยะระดับ section เช่น padding ของ section และ gap ระหว่างบล็อกเนื้อหา, กลุ่ม s3 base 32 step 8 |
-| `--ntg-size-space-s3-sm` | 40px | 40px, ระยะระดับ section เช่น padding ของ section และ gap ระหว่างบล็อกเนื้อหา, กลุ่ม s3 base 32 step 8 |
-| `--ntg-size-space-s3-md` | 48px | 48px, ระยะระดับ section เช่น padding ของ section และ gap ระหว่างบล็อกเนื้อหา, กลุ่ม s3 base 32 step 8 |
-| `--ntg-size-space-s3-lg` | 56px | 56px, ระยะระดับ section เช่น padding ของ section และ gap ระหว่างบล็อกเนื้อหา, กลุ่ม s3 base 32 step 8 |
-| `--ntg-size-space-s3-xl` | 64px | 64px, ระยะระดับ section เช่น padding ของ section และ gap ระหว่างบล็อกเนื้อหา, กลุ่ม s3 base 32 step 8 |
-| `--ntg-size-space-s4-xs` | 72px | 72px, ระยะระดับหน้า เช่นกรอบนอกของหน้าและช่องไฟระหว่าง section ใหญ่, กลุ่ม s4 base 72 step 8 |
-| `--ntg-size-space-s4-sm` | 80px | 80px, ระยะระดับหน้า เช่นกรอบนอกของหน้าและช่องไฟระหว่าง section ใหญ่, กลุ่ม s4 base 72 step 8 |
-| `--ntg-size-space-s4-md` | 88px | 88px, ระยะระดับหน้า เช่นกรอบนอกของหน้าและช่องไฟระหว่าง section ใหญ่, กลุ่ม s4 base 72 step 8 |
-| `--ntg-size-space-s4-lg` | 96px | 96px, ระยะระดับหน้า เช่นกรอบนอกของหน้าและช่องไฟระหว่าง section ใหญ่, กลุ่ม s4 base 72 step 8 |
-| `--ntg-size-space-s4-xl` | 104px | 104px, ระยะระดับหน้า เช่นกรอบนอกของหน้าและช่องไฟระหว่าง section ใหญ่, กลุ่ม s4 base 72 step 8 |
-| `--ntg-size-space-s5-xs` | 112px | 112px, ระยะเปิดหน้าขนาดใหญ่ ใช้กับหน้าที่ต้องการพื้นที่ว่างมากเป็นพิเศษ, กลุ่ม s5 base 112 step 8 |
-| `--ntg-size-space-s5-sm` | 120px | 120px, ระยะเปิดหน้าขนาดใหญ่ ใช้กับหน้าที่ต้องการพื้นที่ว่างมากเป็นพิเศษ, กลุ่ม s5 base 112 step 8 |
-| `--ntg-size-space-s5-md` | 128px | 128px, ระยะเปิดหน้าขนาดใหญ่ ใช้กับหน้าที่ต้องการพื้นที่ว่างมากเป็นพิเศษ, กลุ่ม s5 base 112 step 8 |
-| `--ntg-size-space-s5-lg` | 136px | 136px, ระยะเปิดหน้าขนาดใหญ่ ใช้กับหน้าที่ต้องการพื้นที่ว่างมากเป็นพิเศษ, กลุ่ม s5 base 112 step 8 |
-| `--ntg-size-space-s5-xl` | 144px | 144px, ระยะเปิดหน้าขนาดใหญ่ ใช้กับหน้าที่ต้องการพื้นที่ว่างมากเป็นพิเศษ, กลุ่ม s5 base 112 step 8 |
+| `--otpds-size-space-none` | 0px | ไม่มีระยะห่าง ใช้เมื่อต้องการให้ชิดกันสนิท |
+| `--otpds-size-space-s1-xs` | 2px | 2px, ระยะชิดภายในกลุ่มเนื้อหา เช่นหัวข้อกับคำโปรย ป้ายกำกับกับค่า ผู้เขียนกับเวลา, กลุ่ม s1 base 2 step 2 |
+| `--otpds-size-space-s1-sm` | 4px | 4px, ระยะชิดภายในกลุ่มเนื้อหา เช่นหัวข้อกับคำโปรย ป้ายกำกับกับค่า ผู้เขียนกับเวลา, กลุ่ม s1 base 2 step 2 |
+| `--otpds-size-space-s1-md` | 6px | 6px, ระยะชิดภายในกลุ่มเนื้อหา เช่นหัวข้อกับคำโปรย ป้ายกำกับกับค่า ผู้เขียนกับเวลา, กลุ่ม s1 base 2 step 2 |
+| `--otpds-size-space-s1-lg` | 8px | 8px, ระยะชิดภายในกลุ่มเนื้อหา เช่นหัวข้อกับคำโปรย ป้ายกำกับกับค่า ผู้เขียนกับเวลา, กลุ่ม s1 base 2 step 2 |
+| `--otpds-size-space-s1-xl` | 10px | 10px, ระยะชิดภายในกลุ่มเนื้อหา เช่นหัวข้อกับคำโปรย ป้ายกำกับกับค่า ผู้เขียนกับเวลา, กลุ่ม s1 base 2 step 2 |
+| `--otpds-size-space-s2-xs` | 12px | 12px, ระยะระหว่างชิ้นในกลุ่ม เช่น gap ของกลุ่มการ์ด ระยะระหว่างการ์ดในกริด padding ของกล่องเนื้อหา, กลุ่ม s2 base 12 step 4 |
+| `--otpds-size-space-s2-sm` | 16px | 16px, ระยะระหว่างชิ้นในกลุ่ม เช่น gap ของกลุ่มการ์ด ระยะระหว่างการ์ดในกริด padding ของกล่องเนื้อหา, กลุ่ม s2 base 12 step 4 |
+| `--otpds-size-space-s2-md` | 20px | 20px, ระยะระหว่างชิ้นในกลุ่ม เช่น gap ของกลุ่มการ์ด ระยะระหว่างการ์ดในกริด padding ของกล่องเนื้อหา, กลุ่ม s2 base 12 step 4 |
+| `--otpds-size-space-s2-lg` | 24px | 24px, ระยะระหว่างชิ้นในกลุ่ม เช่น gap ของกลุ่มการ์ด ระยะระหว่างการ์ดในกริด padding ของกล่องเนื้อหา, กลุ่ม s2 base 12 step 4 |
+| `--otpds-size-space-s2-xl` | 28px | 28px, ระยะระหว่างชิ้นในกลุ่ม เช่น gap ของกลุ่มการ์ด ระยะระหว่างการ์ดในกริด padding ของกล่องเนื้อหา, กลุ่ม s2 base 12 step 4 |
+| `--otpds-size-space-s3-xs` | 32px | 32px, ระยะระดับ section เช่น padding ของ section และ gap ระหว่างบล็อกเนื้อหา, กลุ่ม s3 base 32 step 8 |
+| `--otpds-size-space-s3-sm` | 40px | 40px, ระยะระดับ section เช่น padding ของ section และ gap ระหว่างบล็อกเนื้อหา, กลุ่ม s3 base 32 step 8 |
+| `--otpds-size-space-s3-md` | 48px | 48px, ระยะระดับ section เช่น padding ของ section และ gap ระหว่างบล็อกเนื้อหา, กลุ่ม s3 base 32 step 8 |
+| `--otpds-size-space-s3-lg` | 56px | 56px, ระยะระดับ section เช่น padding ของ section และ gap ระหว่างบล็อกเนื้อหา, กลุ่ม s3 base 32 step 8 |
+| `--otpds-size-space-s3-xl` | 64px | 64px, ระยะระดับ section เช่น padding ของ section และ gap ระหว่างบล็อกเนื้อหา, กลุ่ม s3 base 32 step 8 |
+| `--otpds-size-space-s4-xs` | 72px | 72px, ระยะระดับหน้า เช่นกรอบนอกของหน้าและช่องไฟระหว่าง section ใหญ่, กลุ่ม s4 base 72 step 8 |
+| `--otpds-size-space-s4-sm` | 80px | 80px, ระยะระดับหน้า เช่นกรอบนอกของหน้าและช่องไฟระหว่าง section ใหญ่, กลุ่ม s4 base 72 step 8 |
+| `--otpds-size-space-s4-md` | 88px | 88px, ระยะระดับหน้า เช่นกรอบนอกของหน้าและช่องไฟระหว่าง section ใหญ่, กลุ่ม s4 base 72 step 8 |
+| `--otpds-size-space-s4-lg` | 96px | 96px, ระยะระดับหน้า เช่นกรอบนอกของหน้าและช่องไฟระหว่าง section ใหญ่, กลุ่ม s4 base 72 step 8 |
+| `--otpds-size-space-s4-xl` | 104px | 104px, ระยะระดับหน้า เช่นกรอบนอกของหน้าและช่องไฟระหว่าง section ใหญ่, กลุ่ม s4 base 72 step 8 |
+| `--otpds-size-space-s5-xs` | 112px | 112px, ระยะเปิดหน้าขนาดใหญ่ ใช้กับหน้าที่ต้องการพื้นที่ว่างมากเป็นพิเศษ, กลุ่ม s5 base 112 step 8 |
+| `--otpds-size-space-s5-sm` | 120px | 120px, ระยะเปิดหน้าขนาดใหญ่ ใช้กับหน้าที่ต้องการพื้นที่ว่างมากเป็นพิเศษ, กลุ่ม s5 base 112 step 8 |
+| `--otpds-size-space-s5-md` | 128px | 128px, ระยะเปิดหน้าขนาดใหญ่ ใช้กับหน้าที่ต้องการพื้นที่ว่างมากเป็นพิเศษ, กลุ่ม s5 base 112 step 8 |
+| `--otpds-size-space-s5-lg` | 136px | 136px, ระยะเปิดหน้าขนาดใหญ่ ใช้กับหน้าที่ต้องการพื้นที่ว่างมากเป็นพิเศษ, กลุ่ม s5 base 112 step 8 |
+| `--otpds-size-space-s5-xl` | 144px | 144px, ระยะเปิดหน้าขนาดใหญ่ ใช้กับหน้าที่ต้องการพื้นที่ว่างมากเป็นพิเศษ, กลุ่ม s5 base 112 step 8 |
 
 ## Layers (z-index)
 
 | CSS variable | Points to | Description |
 | --- | --- | --- |
-| `--ntg-layer-content` | 0 | ชั้นเนื้อหาปกติของหน้า ของที่ไม่ได้ลอยทับอะไรอยู่ที่ชั้นนี้ |
-| `--ntg-layer-sticky` | 100 | แถบที่ตรึงไว้กับขอบจอ เช่นหัวเว็บที่ติดอยู่ตอนเลื่อน ต้องอยู่เหนือเนื้อหาแต่ใต้ของที่ผู้ใช้เพิ่งเปิด |
-| `--ntg-layer-floating` | 200 | ของที่โผล่มาจากสิ่งที่ผู้ใช้ชี้หรือกด เช่นคำใบ้และแผงเลือก อยู่เหนือแถบที่ตรึงไว้ |
-| `--ntg-layer-overlay` | 300 | แผงที่กินความสนใจทั้งหน้า เช่นกล่องโต้ตอบและฉากหลังมืด อยู่เหนือทุกอย่างที่เป็นเนื้อหา |
-| `--ntg-layer-notification` | 400 | ข้อความแจ้งลอย อยู่สูงที่สุดโดยตั้งใจ เพราะต้องอ่านออกแม้ขณะที่กล่องโต้ตอบเปิดอยู่ ไม่อย่างนั้นผลของสิ่งที่ผู้ใช้เพิ่งสั่งจะถูกบัง |
+| `--otpds-layer-content` | 0 | ชั้นเนื้อหาปกติของหน้า ของที่ไม่ได้ลอยทับอะไรอยู่ที่ชั้นนี้ |
+| `--otpds-layer-sticky` | 100 | แถบที่ตรึงไว้กับขอบจอ เช่นหัวเว็บที่ติดอยู่ตอนเลื่อน ต้องอยู่เหนือเนื้อหาแต่ใต้ของที่ผู้ใช้เพิ่งเปิด |
+| `--otpds-layer-floating` | 200 | ของที่โผล่มาจากสิ่งที่ผู้ใช้ชี้หรือกด เช่นคำใบ้และแผงเลือก อยู่เหนือแถบที่ตรึงไว้ |
+| `--otpds-layer-overlay` | 300 | แผงที่กินความสนใจทั้งหน้า เช่นกล่องโต้ตอบและฉากหลังมืด อยู่เหนือทุกอย่างที่เป็นเนื้อหา |
+| `--otpds-layer-notification` | 400 | ข้อความแจ้งลอย อยู่สูงที่สุดโดยตั้งใจ เพราะต้องอ่านออกแม้ขณะที่กล่องโต้ตอบเปิดอยู่ ไม่อย่างนั้นผลของสิ่งที่ผู้ใช้เพิ่งสั่งจะถูกบัง |
 
 ## Motion
 
 | CSS variable | Points to | Description |
 | --- | --- | --- |
-| `--ntg-motion-duration-fast` | 150ms | ใช้กับการเปลี่ยนที่เกิดในที่เดิม เช่นสีตอนเมาส์ชี้ และกับขาออกของของที่ลอยทับเนื้อหา เพราะขาออกต้องเร็วกว่าหรือเท่ากับขาเข้าเสมอ |
-| `--ntg-motion-duration-default` | 250ms | ค่าเริ่มต้นของระบบ ใช้กับขาเข้าของของที่ลอยทับเนื้อหา เช่นข้อความแจ้งลอย คำใบ้ และแผงเลือก มาจากมัธยฐานของตลาดในงานวิจัยหน้า 19 |
-| `--ntg-motion-duration-slow` | 400ms | ใช้กับของที่เคลื่อนเป็นระยะทางไกล เช่นแผงที่เลื่อนขึ้นมาจากขอบจอ ถ้าใช้กับของเล็กจะรู้สึกหน่วง |
-| `--ntg-motion-easing-enter` | cubic-bezier(0, 0, 0.2, 1) | เส้นโค้งขาเข้า ออกตัวเร็วแล้วค่อยชะลอเข้าที่ ทำให้ของที่โผล่มาดูเหมือนหยุดเองไม่ใช่ถูกตัดจบ |
-| `--ntg-motion-easing-exit` | cubic-bezier(0.4, 0, 1, 1) | เส้นโค้งขาออก ออกตัวช้าแล้วเร่งหายไป ทำให้ของที่หายไปไม่ดึงสายตาค้างไว้ |
+| `--otpds-motion-duration-fast` | 150ms | ใช้กับการเปลี่ยนที่เกิดในที่เดิม เช่นสีตอนเมาส์ชี้ และกับขาออกของของที่ลอยทับเนื้อหา เพราะขาออกต้องเร็วกว่าหรือเท่ากับขาเข้าเสมอ |
+| `--otpds-motion-duration-default` | 250ms | ค่าเริ่มต้นของระบบ ใช้กับขาเข้าของของที่ลอยทับเนื้อหา เช่นข้อความแจ้งลอย คำใบ้ และแผงเลือก มาจากมัธยฐานของตลาดในงานวิจัยหน้า 19 |
+| `--otpds-motion-duration-slow` | 400ms | ใช้กับของที่เคลื่อนเป็นระยะทางไกล เช่นแผงที่เลื่อนขึ้นมาจากขอบจอ ถ้าใช้กับของเล็กจะรู้สึกหน่วง |
+| `--otpds-motion-easing-enter` | cubic-bezier(0, 0, 0.2, 1) | เส้นโค้งขาเข้า ออกตัวเร็วแล้วค่อยชะลอเข้าที่ ทำให้ของที่โผล่มาดูเหมือนหยุดเองไม่ใช่ถูกตัดจบ |
+| `--otpds-motion-easing-exit` | cubic-bezier(0.4, 0, 1, 1) | เส้นโค้งขาออก ออกตัวช้าแล้วเร่งหายไป ทำให้ของที่หายไปไม่ดึงสายตาค้างไว้ |
 
 ## Typography presets
 
@@ -337,84 +337,84 @@ Use the class. Never set the font properties one by one.
 
 | Class | Family | Size | Weight | Line height |
 | --- | --- | --- | --- | --- |
-| `.ntg-typography-display-xl` | Prompt | 56px | 600 | 84px |
-| `.ntg-typography-display-lg` | Prompt | 48px | 600 | 72px |
-| `.ntg-typography-display-md` | Prompt | 40px | 600 | 58px |
-| `.ntg-typography-display-sm` | Prompt | 32px | 600 | 46px |
-| `.ntg-typography-display-xs` | Prompt | 26px | 600 | 36px |
-| `.ntg-typography-page-heading-xl` | Prompt | 40px | 600 | 58px |
-| `.ntg-typography-page-heading-lg` | Prompt | 32px | 600 | 46px |
-| `.ntg-typography-page-heading-md` | Prompt | 26px | 600 | 36px |
-| `.ntg-typography-page-heading-sm` | Prompt | 24px | 600 | 34px |
-| `.ntg-typography-page-heading-xs` | Prompt | 22px | 600 | 34px |
-| `.ntg-typography-section-heading-xl` | Prompt | 26px | 500 | 36px |
-| `.ntg-typography-section-heading-lg` | Prompt | 24px | 500 | 34px |
-| `.ntg-typography-section-heading-md` | Prompt | 22px | 500 | 34px |
-| `.ntg-typography-section-heading-sm` | Prompt | 20px | 500 | 30px |
-| `.ntg-typography-section-heading-xs` | Prompt | 18px | 500 | 28px |
-| `.ntg-typography-title-xl` | Prompt | 22px | 500 | 34px |
-| `.ntg-typography-title-lg` | Prompt | 20px | 500 | 30px |
-| `.ntg-typography-title-md` | Prompt | 18px | 500 | 28px |
-| `.ntg-typography-title-sm` | Prompt | 16px | 500 | 26px |
-| `.ntg-typography-title-xs` | Prompt | 14px | 500 | 24px |
-| `.ntg-typography-body-xl` | Prompt | 20px | 400 | 30px |
-| `.ntg-typography-body-lg` | Prompt | 18px | 400 | 28px |
-| `.ntg-typography-body-md` | Prompt | 16px | 400 | 26px |
-| `.ntg-typography-body-sm` | Prompt | 14px | 400 | 24px |
-| `.ntg-typography-body-xs` | Prompt | 12px | 400 | 22px |
-| `.ntg-typography-article-xl` | Sarabun | 20px | 400 | 36px |
-| `.ntg-typography-article-lg` | Sarabun | 18px | 400 | 34px |
-| `.ntg-typography-article-md` | Sarabun | 16px | 400 | 32px |
-| `.ntg-typography-article-sm` | Sarabun | 14px | 400 | 30px |
-| `.ntg-typography-article-xs` | Sarabun | 12px | 400 | 28px |
-| `.ntg-typography-article-pullquote-xl` | Sarabun | 20px | 500 | 36px |
-| `.ntg-typography-article-pullquote-lg` | Sarabun | 18px | 500 | 34px |
-| `.ntg-typography-article-pullquote-md` | Sarabun | 16px | 500 | 32px |
-| `.ntg-typography-article-pullquote-sm` | Sarabun | 14px | 500 | 30px |
-| `.ntg-typography-article-pullquote-xs` | Sarabun | 12px | 500 | 28px |
-| `.ntg-typography-meta-byline` | Prompt | 14px | 500 | 24px |
-| `.ntg-typography-meta-overline` | Prompt | 12px | 600 | 22px |
-| `.ntg-typography-meta-timestamp` | Prompt | 12px | 400 | 22px |
-| `.ntg-typography-meta-caption` | Prompt | 12px | 400 | 22px |
-| `.ntg-typography-meta-read-time` | Prompt | 12px | 500 | 22px |
-| `.ntg-typography-meta-helper` | Prompt | 12px | 400 | 22px |
-| `.ntg-typography-meta-credit` | Prompt | 10px | 400 | 16px |
-| `.ntg-typography-meta-micro` | Prompt | 8px | 400 | 12px |
-| `.ntg-typography-label-xl` | Prompt | 18px | 500 | 28px |
-| `.ntg-typography-label-lg` | Prompt | 16px | 500 | 26px |
-| `.ntg-typography-label-md` | Prompt | 14px | 500 | 24px |
-| `.ntg-typography-label-sm` | Prompt | 12px | 500 | 22px |
-| `.ntg-typography-label-xs` | Prompt | 10px | 500 | 16px |
+| `.otpds-typography-display-xl` | Prompt | 56px | 600 | 84px |
+| `.otpds-typography-display-lg` | Prompt | 48px | 600 | 72px |
+| `.otpds-typography-display-md` | Prompt | 40px | 600 | 58px |
+| `.otpds-typography-display-sm` | Prompt | 32px | 600 | 46px |
+| `.otpds-typography-display-xs` | Prompt | 26px | 600 | 36px |
+| `.otpds-typography-page-heading-xl` | Prompt | 40px | 600 | 58px |
+| `.otpds-typography-page-heading-lg` | Prompt | 32px | 600 | 46px |
+| `.otpds-typography-page-heading-md` | Prompt | 26px | 600 | 36px |
+| `.otpds-typography-page-heading-sm` | Prompt | 24px | 600 | 34px |
+| `.otpds-typography-page-heading-xs` | Prompt | 22px | 600 | 34px |
+| `.otpds-typography-section-heading-xl` | Prompt | 26px | 500 | 36px |
+| `.otpds-typography-section-heading-lg` | Prompt | 24px | 500 | 34px |
+| `.otpds-typography-section-heading-md` | Prompt | 22px | 500 | 34px |
+| `.otpds-typography-section-heading-sm` | Prompt | 20px | 500 | 30px |
+| `.otpds-typography-section-heading-xs` | Prompt | 18px | 500 | 28px |
+| `.otpds-typography-title-xl` | Prompt | 22px | 500 | 34px |
+| `.otpds-typography-title-lg` | Prompt | 20px | 500 | 30px |
+| `.otpds-typography-title-md` | Prompt | 18px | 500 | 28px |
+| `.otpds-typography-title-sm` | Prompt | 16px | 500 | 26px |
+| `.otpds-typography-title-xs` | Prompt | 14px | 500 | 24px |
+| `.otpds-typography-body-xl` | Prompt | 20px | 400 | 30px |
+| `.otpds-typography-body-lg` | Prompt | 18px | 400 | 28px |
+| `.otpds-typography-body-md` | Prompt | 16px | 400 | 26px |
+| `.otpds-typography-body-sm` | Prompt | 14px | 400 | 24px |
+| `.otpds-typography-body-xs` | Prompt | 12px | 400 | 22px |
+| `.otpds-typography-article-xl` | Sarabun | 20px | 400 | 36px |
+| `.otpds-typography-article-lg` | Sarabun | 18px | 400 | 34px |
+| `.otpds-typography-article-md` | Sarabun | 16px | 400 | 32px |
+| `.otpds-typography-article-sm` | Sarabun | 14px | 400 | 30px |
+| `.otpds-typography-article-xs` | Sarabun | 12px | 400 | 28px |
+| `.otpds-typography-article-pullquote-xl` | Sarabun | 20px | 500 | 36px |
+| `.otpds-typography-article-pullquote-lg` | Sarabun | 18px | 500 | 34px |
+| `.otpds-typography-article-pullquote-md` | Sarabun | 16px | 500 | 32px |
+| `.otpds-typography-article-pullquote-sm` | Sarabun | 14px | 500 | 30px |
+| `.otpds-typography-article-pullquote-xs` | Sarabun | 12px | 500 | 28px |
+| `.otpds-typography-meta-byline` | Prompt | 14px | 500 | 24px |
+| `.otpds-typography-meta-overline` | Prompt | 12px | 600 | 22px |
+| `.otpds-typography-meta-timestamp` | Prompt | 12px | 400 | 22px |
+| `.otpds-typography-meta-caption` | Prompt | 12px | 400 | 22px |
+| `.otpds-typography-meta-read-time` | Prompt | 12px | 500 | 22px |
+| `.otpds-typography-meta-helper` | Prompt | 12px | 400 | 22px |
+| `.otpds-typography-meta-credit` | Prompt | 10px | 400 | 16px |
+| `.otpds-typography-meta-micro` | Prompt | 8px | 400 | 12px |
+| `.otpds-typography-label-xl` | Prompt | 18px | 500 | 28px |
+| `.otpds-typography-label-lg` | Prompt | 16px | 500 | 26px |
+| `.otpds-typography-label-md` | Prompt | 14px | 500 | 24px |
+| `.otpds-typography-label-sm` | Prompt | 12px | 500 | 22px |
+| `.otpds-typography-label-xs` | Prompt | 10px | 500 | 16px |
 
 ## Shadows, focus rings and blur
 
 | CSS variable | Used for |
 | --- | --- |
-| `--ntg-effect-background-blur-xs` |  |
-| `--ntg-effect-background-blur-sm` |  |
-| `--ntg-effect-background-blur-md` |  |
-| `--ntg-effect-background-blur-lg` |  |
-| `--ntg-effect-background-blur-xl` |  |
-| `--ntg-shadows-center-xs` | element เล็กที่ต้องมีเงารอบด้าน เช่น หัวลูกศร tooltip, slider, progress |
-| `--ntg-shadows-center-sm` | ตาราง, กริด, การ์ดที่ต้องการเงารอบด้านเท่ากัน |
-| `--ntg-shadows-center-md` | element ลอยรอบด้านขนาดกลาง (ใช้น้อย) |
-| `--ntg-shadows-center-lg` | element ลอยรอบด้านขนาดใหญ่ (ใช้น้อย) |
-| `--ntg-shadows-center-xl` | element ลอยรอบด้านขนาดใหญ่มาก (ใช้น้อย) |
-| `--ntg-shadows-bottom-xs` | ค่าเริ่มต้นของระบบ, การ์ด แถบ และ element ที่ยกจากพื้นเล็กน้อย |
-| `--ntg-shadows-bottom-sm` | ปุ่มในรายการ, toggle, ช่องกรอก, ปุ่มขนาด sm |
-| `--ntg-shadows-bottom-md` | tooltip, dropdown, แถบข้าง, ปุ่มขนาด md |
-| `--ntg-shadows-bottom-lg` | ปุ่มขนาด lg, การ์ดที่ต้องเด่นกว่าปกติ |
-| `--ntg-shadows-bottom-xl` | โมดัล, ไดอะล็อก, ปุ่มขนาด xl |
-| `--ntg-shadows-top-xs` | เงาทอดขึ้นบนบางที่สุด, แถบล่างที่ตรึงไว้แบบบาง |
-| `--ntg-shadows-top-sm` | เงาทอดขึ้นบน, แถบเครื่องมือล่างจอ |
-| `--ntg-shadows-top-md` | element ที่เงาต้องทอดขึ้นบน เช่น แถบล่างที่ตรึงไว้ |
-| `--ntg-shadows-top-lg` | เงาทอดขึ้นบนเด่นชัด, แผงที่เลื่อนขึ้นจากขอบล่าง |
-| `--ntg-shadows-top-xl` | เงาทอดขึ้นบนหนาที่สุด, แผงซ้อนที่ดึงขึ้นจากขอบล่างเต็มจอ |
-| `--ntg-focused-ring-brand` | วงแหวนโฟกัสสีแบรนด์, ปุ่มหลักและลิงก์ |
-| `--ntg-focused-ring-default` | วงแหวนโฟกัสกลาง |
-| `--ntg-focused-ring-error` | วงแหวนโฟกัสสถานะผิดพลาด |
-| `--ntg-focused-ring-warning` | วงแหวนโฟกัสสถานะเตือน |
-| `--ntg-focused-ring-success` | วงแหวนโฟกัสสถานะสำเร็จ |
+| `--otpds-effect-background-blur-xs` |  |
+| `--otpds-effect-background-blur-sm` |  |
+| `--otpds-effect-background-blur-md` |  |
+| `--otpds-effect-background-blur-lg` |  |
+| `--otpds-effect-background-blur-xl` |  |
+| `--otpds-shadows-center-xs` | element เล็กที่ต้องมีเงารอบด้าน เช่น หัวลูกศร tooltip, slider, progress |
+| `--otpds-shadows-center-sm` | ตาราง, กริด, การ์ดที่ต้องการเงารอบด้านเท่ากัน |
+| `--otpds-shadows-center-md` | element ลอยรอบด้านขนาดกลาง (ใช้น้อย) |
+| `--otpds-shadows-center-lg` | element ลอยรอบด้านขนาดใหญ่ (ใช้น้อย) |
+| `--otpds-shadows-center-xl` | element ลอยรอบด้านขนาดใหญ่มาก (ใช้น้อย) |
+| `--otpds-shadows-bottom-xs` | ค่าเริ่มต้นของระบบ, การ์ด แถบ และ element ที่ยกจากพื้นเล็กน้อย |
+| `--otpds-shadows-bottom-sm` | ปุ่มในรายการ, toggle, ช่องกรอก, ปุ่มขนาด sm |
+| `--otpds-shadows-bottom-md` | tooltip, dropdown, แถบข้าง, ปุ่มขนาด md |
+| `--otpds-shadows-bottom-lg` | ปุ่มขนาด lg, การ์ดที่ต้องเด่นกว่าปกติ |
+| `--otpds-shadows-bottom-xl` | โมดัล, ไดอะล็อก, ปุ่มขนาด xl |
+| `--otpds-shadows-top-xs` | เงาทอดขึ้นบนบางที่สุด, แถบล่างที่ตรึงไว้แบบบาง |
+| `--otpds-shadows-top-sm` | เงาทอดขึ้นบน, แถบเครื่องมือล่างจอ |
+| `--otpds-shadows-top-md` | element ที่เงาต้องทอดขึ้นบน เช่น แถบล่างที่ตรึงไว้ |
+| `--otpds-shadows-top-lg` | เงาทอดขึ้นบนเด่นชัด, แผงที่เลื่อนขึ้นจากขอบล่าง |
+| `--otpds-shadows-top-xl` | เงาทอดขึ้นบนหนาที่สุด, แผงซ้อนที่ดึงขึ้นจากขอบล่างเต็มจอ |
+| `--otpds-focused-ring-brand` | วงแหวนโฟกัสสีแบรนด์, ปุ่มหลักและลิงก์ |
+| `--otpds-focused-ring-default` | วงแหวนโฟกัสกลาง |
+| `--otpds-focused-ring-error` | วงแหวนโฟกัสสถานะผิดพลาด |
+| `--otpds-focused-ring-warning` | วงแหวนโฟกัสสถานะเตือน |
+| `--otpds-focused-ring-success` | วงแหวนโฟกัสสถานะสำเร็จ |
 
 ## Tokens owned by one component
 
@@ -422,78 +422,78 @@ Use these only inside that component's own code. Never on a screen and never on 
 
 | Prefix | Tokens |
 | --- | --- |
-| `--ntg-button-*` | 376 |
-| `--ntg-icon-button-*` | 56 |
-| `--ntg-card-*` | 16 |
-| `--ntg-input-*` | 67 |
-| `--ntg-info-card-*` | 4 |
-| `--ntg-doc-table-*` | 4 |
-| `--ntg-table-*` | 9 |
-| `--ntg-avatar-*` | 25 |
-| `--ntg-toggle-*` | 34 |
-| `--ntg-checkbox-*` | 43 |
-| `--ntg-radio-*` | 24 |
-| `--ntg-semi-rounded-badge-*` | 86 |
-| `--ntg-pill-badge-*` | 47 |
-| `--ntg-circular-badge-*` | 21 |
-| `--ntg-link-badge-*` | 26 |
-| `--ntg-semi-rounded-tag-*` | 330 |
-| `--ntg-pill-tag-*` | 281 |
-| `--ntg-link-tag-*` | 56 |
-| `--ntg-link-button-*` | 35 |
-| `--ntg-link-icon-button-*` | 20 |
-| `--ntg-slider-*` | 36 |
-| `--ntg-tab-*` | 58 |
-| `--ntg-toast-*` | 40 |
-| `--ntg-banner-*` | 31 |
-| `--ntg-tooltip-*` | 45 |
-| `--ntg-progress-bar-*` | 16 |
-| `--ntg-circular-progress-bar-*` | 15 |
-| `--ntg-semi-circular-progress-bar-*` | 20 |
-| `--ntg-pagination-*` | 30 |
-| `--ntg-dropdown-*` | 47 |
-| `--ntg-divider-*` | 1 |
-| `--ntg-circular-tag-*` | 30 |
-| `--ntg-chart-*` | 33 |
-| `--ntg-modal-*` | 11 |
-| `--ntg-mockup-media-*` | 5 |
+| `--otpds-button-*` | 376 |
+| `--otpds-icon-button-*` | 56 |
+| `--otpds-card-*` | 16 |
+| `--otpds-input-*` | 67 |
+| `--otpds-info-card-*` | 4 |
+| `--otpds-doc-table-*` | 4 |
+| `--otpds-table-*` | 9 |
+| `--otpds-avatar-*` | 25 |
+| `--otpds-toggle-*` | 34 |
+| `--otpds-checkbox-*` | 43 |
+| `--otpds-radio-*` | 24 |
+| `--otpds-semi-rounded-badge-*` | 86 |
+| `--otpds-pill-badge-*` | 47 |
+| `--otpds-circular-badge-*` | 21 |
+| `--otpds-link-badge-*` | 26 |
+| `--otpds-semi-rounded-tag-*` | 330 |
+| `--otpds-pill-tag-*` | 281 |
+| `--otpds-link-tag-*` | 56 |
+| `--otpds-link-button-*` | 35 |
+| `--otpds-link-icon-button-*` | 20 |
+| `--otpds-slider-*` | 36 |
+| `--otpds-tab-*` | 58 |
+| `--otpds-toast-*` | 40 |
+| `--otpds-banner-*` | 31 |
+| `--otpds-tooltip-*` | 45 |
+| `--otpds-progress-bar-*` | 16 |
+| `--otpds-circular-progress-bar-*` | 15 |
+| `--otpds-semi-circular-progress-bar-*` | 20 |
+| `--otpds-pagination-*` | 30 |
+| `--otpds-dropdown-*` | 47 |
+| `--otpds-divider-*` | 1 |
+| `--otpds-circular-tag-*` | 30 |
+| `--otpds-chart-*` | 33 |
+| `--otpds-modal-*` | 11 |
+| `--otpds-mockup-media-*` | 5 |
 
 ## Primitives (never use)
 
 These are raw ramps and values from `primitive.json`. Components and screens MUST NOT use them.
-Some component and semantic tokens start with the same words (for example `--ntg-color-brand-on-brand-primary` is a component token,
-`--ntg-color-brand-500` is a primitive). When in doubt, a token is allowed only if it is listed above or in semantic-tokens.md.
-Exceptions: `--ntg-effect-background-blur-*` for backdrop-filter (listed above), and icon sizes, which you set with the `size` prop of Icon.
+Some component and semantic tokens start with the same words (for example `--otpds-color-brand-on-brand-primary` is a component token,
+`--otpds-color-brand-500` is a primitive). When in doubt, a token is allowed only if it is listed above or in semantic-tokens.md.
+Exceptions: `--otpds-effect-background-blur-*` for backdrop-filter (listed above), and icon sizes, which you set with the `size` prop of Icon.
 
 | Group | Example names | Tokens |
 | --- | --- | --- |
-| color.alpha | `--ntg-color-alpha-brand-5`, `--ntg-color-alpha-brand-10`, `--ntg-color-alpha-brand-15` | 115 |
-| color.ams | `--ntg-color-ams-25`, `--ntg-color-ams-50`, `--ntg-color-ams-100` | 12 |
-| color.bamboo | `--ntg-color-bamboo-25`, `--ntg-color-bamboo-50`, `--ntg-color-bamboo-100` | 12 |
-| color.base | `--ntg-color-base-white-100`, `--ntg-color-base-black-100`, `--ntg-color-base-white-80` | 60 |
-| color.blue | `--ntg-color-blue-25`, `--ntg-color-blue-50`, `--ntg-color-blue-100` | 12 |
-| color.brand | `--ntg-color-brand-25`, `--ntg-color-brand-50`, `--ntg-color-brand-100` | 12 |
-| color.brown | `--ntg-color-brown-25`, `--ntg-color-brown-50`, `--ntg-color-brown-100` | 12 |
-| color.cyan | `--ntg-color-cyan-25`, `--ntg-color-cyan-50`, `--ntg-color-cyan-100` | 12 |
-| color.effect | `--ntg-color-effect-overlay-black-5`, `--ntg-color-effect-overlay-black-10`, `--ntg-color-effect-focus-ring-brand` | 7 |
-| color.fuchsia | `--ntg-color-fuchsia-25`, `--ntg-color-fuchsia-50`, `--ntg-color-fuchsia-100` | 12 |
-| color.gold | `--ntg-color-gold-25`, `--ntg-color-gold-50`, `--ntg-color-gold-100` | 12 |
-| color.gray-dark | `--ntg-color-gray-dark-25`, `--ntg-color-gray-dark-50`, `--ntg-color-gray-dark-100` | 12 |
-| color.gray-light | `--ntg-color-gray-light-25`, `--ntg-color-gray-light-50`, `--ntg-color-gray-light-100` | 12 |
-| color.green | `--ntg-color-green-25`, `--ntg-color-green-50`, `--ntg-color-green-100` | 12 |
-| color.ntgds1 | `--ntg-color-ntgds1-25`, `--ntg-color-ntgds1-50`, `--ntg-color-ntgds1-100` | 12 |
-| color.ntgds2 | `--ntg-color-ntgds2-25`, `--ntg-color-ntgds2-50`, `--ntg-color-ntgds2-100` | 12 |
-| color.orange | `--ntg-color-orange-25`, `--ntg-color-orange-50`, `--ntg-color-orange-100` | 12 |
-| color.pink | `--ntg-color-pink-25`, `--ntg-color-pink-50`, `--ntg-color-pink-100` | 12 |
-| color.purple | `--ntg-color-purple-25`, `--ntg-color-purple-50`, `--ntg-color-purple-100` | 12 |
-| color.red | `--ntg-color-red-25`, `--ntg-color-red-50`, `--ntg-color-red-100` | 12 |
-| color.rose | `--ntg-color-rose-25`, `--ntg-color-rose-50`, `--ntg-color-rose-100` | 12 |
-| color.yellow | `--ntg-color-yellow-25`, `--ntg-color-yellow-50`, `--ntg-color-yellow-100` | 12 |
-| effect.background-blur | `--ntg-effect-background-blur-xs`, `--ntg-effect-background-blur-sm`, `--ntg-effect-background-blur-md` | 5 |
-| typography.font-family | `--ntg-typography-font-family-primary`, `--ntg-typography-font-family-article` | 2 |
-| typography.font-weight | `--ntg-typography-font-weight-regular`, `--ntg-typography-font-weight-medium`, `--ntg-typography-font-weight-bold` | 3 |
-| typography.font-size | `--ntg-typography-font-size-h1`, `--ntg-typography-font-size-h2`, `--ntg-typography-font-size-h3` | 20 |
-| typography.line-height | `--ntg-typography-line-height-h1`, `--ntg-typography-line-height-h2`, `--ntg-typography-line-height-h3` | 20 |
-| typography.letter-space | `--ntg-typography-letter-space-h1`, `--ntg-typography-letter-space-h2`, `--ntg-typography-letter-space-h3` | 20 |
-| size.icon | `--ntg-size-icon-xs`, `--ntg-size-icon-sm`, `--ntg-size-icon-md` | 6 |
-| size.effect | `--ntg-size-effect-position-0`, `--ntg-size-effect-position-1`, `--ntg-size-effect-position-3` | 22 |
+| color.alpha | `--otpds-color-alpha-brand-5`, `--otpds-color-alpha-brand-10`, `--otpds-color-alpha-brand-15` | 115 |
+| color.ams | `--otpds-color-ams-25`, `--otpds-color-ams-50`, `--otpds-color-ams-100` | 12 |
+| color.bamboo | `--otpds-color-bamboo-25`, `--otpds-color-bamboo-50`, `--otpds-color-bamboo-100` | 12 |
+| color.base | `--otpds-color-base-white-100`, `--otpds-color-base-black-100`, `--otpds-color-base-white-80` | 60 |
+| color.blue | `--otpds-color-blue-25`, `--otpds-color-blue-50`, `--otpds-color-blue-100` | 12 |
+| color.brand | `--otpds-color-brand-25`, `--otpds-color-brand-50`, `--otpds-color-brand-100` | 12 |
+| color.brown | `--otpds-color-brown-25`, `--otpds-color-brown-50`, `--otpds-color-brown-100` | 12 |
+| color.cyan | `--otpds-color-cyan-25`, `--otpds-color-cyan-50`, `--otpds-color-cyan-100` | 12 |
+| color.effect | `--otpds-color-effect-overlay-black-5`, `--otpds-color-effect-overlay-black-10`, `--otpds-color-effect-focus-ring-brand` | 7 |
+| color.fuchsia | `--otpds-color-fuchsia-25`, `--otpds-color-fuchsia-50`, `--otpds-color-fuchsia-100` | 12 |
+| color.gold | `--otpds-color-gold-25`, `--otpds-color-gold-50`, `--otpds-color-gold-100` | 12 |
+| color.gray-dark | `--otpds-color-gray-dark-25`, `--otpds-color-gray-dark-50`, `--otpds-color-gray-dark-100` | 12 |
+| color.gray-light | `--otpds-color-gray-light-25`, `--otpds-color-gray-light-50`, `--otpds-color-gray-light-100` | 12 |
+| color.green | `--otpds-color-green-25`, `--otpds-color-green-50`, `--otpds-color-green-100` | 12 |
+| color.ntgds1 | `--otpds-color-ntgds1-25`, `--otpds-color-ntgds1-50`, `--otpds-color-ntgds1-100` | 12 |
+| color.ntgds2 | `--otpds-color-ntgds2-25`, `--otpds-color-ntgds2-50`, `--otpds-color-ntgds2-100` | 12 |
+| color.orange | `--otpds-color-orange-25`, `--otpds-color-orange-50`, `--otpds-color-orange-100` | 12 |
+| color.pink | `--otpds-color-pink-25`, `--otpds-color-pink-50`, `--otpds-color-pink-100` | 12 |
+| color.purple | `--otpds-color-purple-25`, `--otpds-color-purple-50`, `--otpds-color-purple-100` | 12 |
+| color.red | `--otpds-color-red-25`, `--otpds-color-red-50`, `--otpds-color-red-100` | 12 |
+| color.rose | `--otpds-color-rose-25`, `--otpds-color-rose-50`, `--otpds-color-rose-100` | 12 |
+| color.yellow | `--otpds-color-yellow-25`, `--otpds-color-yellow-50`, `--otpds-color-yellow-100` | 12 |
+| effect.background-blur | `--otpds-effect-background-blur-xs`, `--otpds-effect-background-blur-sm`, `--otpds-effect-background-blur-md` | 5 |
+| typography.font-family | `--otpds-typography-font-family-primary`, `--otpds-typography-font-family-article` | 2 |
+| typography.font-weight | `--otpds-typography-font-weight-regular`, `--otpds-typography-font-weight-medium`, `--otpds-typography-font-weight-bold` | 3 |
+| typography.font-size | `--otpds-typography-font-size-h1`, `--otpds-typography-font-size-h2`, `--otpds-typography-font-size-h3` | 20 |
+| typography.line-height | `--otpds-typography-line-height-h1`, `--otpds-typography-line-height-h2`, `--otpds-typography-line-height-h3` | 20 |
+| typography.letter-space | `--otpds-typography-letter-space-h1`, `--otpds-typography-letter-space-h2`, `--otpds-typography-letter-space-h3` | 20 |
+| size.icon | `--otpds-size-icon-xs`, `--otpds-size-icon-sm`, `--otpds-size-icon-md` | 6 |
+| size.effect | `--otpds-size-effect-position-0`, `--otpds-size-effect-position-1`, `--otpds-size-effect-position-3` | 22 |

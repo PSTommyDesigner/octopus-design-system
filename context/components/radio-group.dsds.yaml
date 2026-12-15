@@ -72,7 +72,7 @@ sections:
           the option out of the group's single choice and arrow keys.
         checkedBy: manual
       # NEEDS CLARIFICATION: RadioGroup stacks options in a column with no space between them, and Figma has no group set. What space goes between options, and may options sit in a row?
-      # NEEDS CLARIFICATION: Radio.base.css (note 6) says the group label uses the option title's text and color and has --ntg-radio-gap under it, but the generated CSS sets --rd-fg and --rd-gap only on each Radio's root, so the group label inherits its color and has no space under it. Which is intended?
+      # NEEDS CLARIFICATION: Radio.base.css (note 6) says the group label uses the option title's text and color and has --otpds-radio-gap under it, but the generated CSS sets --rd-fg and --rd-gap only on each Radio's root, so the group label inherits its color and has no space under it. Which is intended?
 
   - kind: guidelines
     for: all

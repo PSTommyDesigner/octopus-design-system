@@ -50,8 +50,8 @@ sources_of_truth:
 5. ถ้าต้องอ้างถึงภาพกริดในเอกสาร ให้ใช้ instance จาก `Grid Components` ห้ามวาดใหม่
 
 ### สำหรับ Developer
-1. ใช้ตัวแปร CSS จาก `tokens/output/css/variables.css` เช่น `--ntg-grid-v2022-desktop-container` แทนการพิมพ์ค่าดิบ
-2. ตั้ง breakpoint จาก `--ntg-grid-breakpoint-*` ให้ตรงกับที่ออกแบบไว้
+1. ใช้ตัวแปร CSS จาก `tokens/output/css/variables.css` เช่น `--otpds-grid-v2022-desktop-container` แทนการพิมพ์ค่าดิบ
+2. ตั้ง breakpoint จาก `--otpds-grid-breakpoint-*` ให้ตรงกับที่ออกแบบไว้
 3. ถ้าต้องใช้ในไฟล์ JS/TS import จาก `tokens/output/js/tokens.mjs` (เช่น `GridV2022DesktopColumns`)
 
 ### สำหรับการ Sync
@@ -65,11 +65,11 @@ sources_of_truth:
 
 | ชื่อจอ | ความกว้าง | Token |
 |---|---|---|
-| Full HD | 1920 px | `--ntg-grid-breakpoint-fullhd` |
-| Desktop | 1440 px | `--ntg-grid-breakpoint-desktop` |
-| Tablet แนวนอน | 1024 px | `--ntg-grid-breakpoint-tablet-h` |
-| Tablet แนวตั้ง | 768 px | `--ntg-grid-breakpoint-tablet-v` |
-| Mobile | 375 px | `--ntg-grid-breakpoint-mobile` |
+| Full HD | 1920 px | `--otpds-grid-breakpoint-fullhd` |
+| Desktop | 1440 px | `--otpds-grid-breakpoint-desktop` |
+| Tablet แนวนอน | 1024 px | `--otpds-grid-breakpoint-tablet-h` |
+| Tablet แนวตั้ง | 768 px | `--otpds-grid-breakpoint-tablet-v` |
+| Mobile | 375 px | `--otpds-grid-breakpoint-mobile` |
 
 ### 4.2 ค่ากริด เว็บทั่วไป (Version 2022)
 
@@ -118,7 +118,7 @@ sources_of_truth:
 |---|---|
 | `tokens/tokens.json/grid.json` | ต้นทางฝั่งโค้ด 53 token (breakpoint 5 v2022 20 v2026 3 nation-digital 25) |
 | `tokens/style-dictionary.config.mjs` | ต้องมี path ของ `grid.json` ใน `source` ไม่งั้นไฟล์จะไม่ถูก build |
-| `tokens/output/css/variables.css` | ตัวแปร CSS `--ntg-grid-<system>-<screen>-<prop>` |
+| `tokens/output/css/variables.css` | ตัวแปร CSS `--otpds-grid-<system>-<screen>-<prop>` |
 | `tokens/output/js/tokens.mjs` | ตัวแปรฝั่ง JS เช่น `GridV2022DesktopColumns` |
 
 รูปแบบชื่อ token: `grid/<system>/<screen>/<property>` โดย `<system>` = `breakpoint` \| `v2022` \| `v2026` \| `nation-digital` `<property>` = `columns` \| `gutter` \| `margin` \| `container` \| `column-width` **`v2026` มีเฉพาะ 3 ตัวแรก** เพราะ container กับ column-width เป็นค่าที่คำนวณได้

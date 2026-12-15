@@ -7,13 +7,13 @@ import styles from './AtomDoc.module.css'
  * เอกสารหนึ่งใบของหน้าชั้น Atoms (Identity) วาดจาก <key>-doc.json ที่ดึงจากไฟล์ออกแบบ
  * (scripts/extract-figma-atom-doc.mjs) ห้ามพิมพ์เนื้อหาหรือสีเพิ่มที่นี่ แก้ที่ Figma แล้วดึงใหม่
  *
- * ⚠️ สีของทุกช่องอ่านจากตัวแปร CSS จริง (--ntg-*) ไม่ใช่รหัสสีที่พิมพ์ลงไป
+ * ⚠️ สีของทุกช่องอ่านจากตัวแปร CSS จริง (--otpds-*) ไม่ใช่รหัสสีที่พิมพ์ลงไป
  *    ช่องโหมดมืดห่อด้วย data-theme="dark" และใช้ darkVar ที่สคริปต์ไล่หาไว้ให้ (ดูเหตุผลที่สคริปต์)
  * ⚠️ หน้า Color palette แสดงตัวแปรชั้น primitive ได้ เพราะหน้านี้มีไว้แสดงแรมป์สีดิบ
  * ⚠️ หน้า Type Scale ตั้งตระกูลฟอนต์ ขนาด ความสูงบรรทัด และความหนาเองจากตัวแปร primitive (ผู้ใช้อนุญาต 2026-10-28)
- *    เพราะหน้านี้แสดงชุดขนาดพื้นฐานที่ไม่มีคลาส .ntg-typography-* ตรงตัว งานจริงยังต้องใช้คลาสเท่านั้น
+ *    เพราะหน้านี้แสดงชุดขนาดพื้นฐานที่ไม่มีคลาส .otpds-typography-* ตรงตัว งานจริงยังต้องใช้คลาสเท่านั้น
  * ⚠️ ภาพ grid ตั้งความกว้างแคนวาสตามไฟล์ออกแบบ (ผู้ใช้ตัดสิน 2026-11-02) เพราะมือถือรุ่น 2026 ใช้แคนวาส 360 ซึ่งไม่มี token
- *    คอลัมน์ ร่อง ขอบ และพื้นที่เนื้อหายังอ่านจาก token --ntg-grid-* ทั้งหมด
+ *    คอลัมน์ ร่อง ขอบ และพื้นที่เนื้อหายังอ่านจาก token --otpds-grid-* ทั้งหมด
  *    สามจุดนี้คือข้อยกเว้นเดียวของกฎ ดู foundations/AGENTS.md
  * ⚠️ ภาพหลักการกล่องซ้อน (06 Shape Nested Radius) ใช้มุมโค้งตามตัวเลขในไฟล์ออกแบบ (ผู้ใช้ตัดสิน 2026-11-02)
  *    เพราะเป็นตัวเลขใหญ่ที่ตั้งใจให้เห็นความต่าง ไม่ใช่ค่าจริงของระบบ และไม่มี token สีพื้นยังผูกตัวแปร
@@ -69,7 +69,7 @@ const clean = (s: string) => s.replace(/\s*\u00b7\s*/g, ' ').replace(/\u2014/g, 
 const ColorChip = ({ cssVar, label, dark }: { cssVar: string; label: string; dark?: boolean }) => (
   <span className={`${styles.colorBadge} ${dark ? styles.colorBadgeDark : ''}`} data-theme={dark ? 'dark' : undefined}>
     <span className={styles.swatch} style={{ background: `var(${cssVar})` }} />
-    <span className={dark ? 'ntg-typography-body-md' : 'ntg-typography-label-lg'}>{label}</span>
+    <span className={dark ? 'otpds-typography-body-md' : 'otpds-typography-label-lg'}>{label}</span>
   </span>
 )
 
@@ -88,7 +88,7 @@ const HexOf = ({ cssVar }: { cssVar: string }) => {
   return (
     <>
       <span ref={ref} className={styles.probe} style={{ background: `var(${cssVar})` }} />
-      <span className="ntg-typography-meta-caption">{hex}</span>
+      <span className="otpds-typography-meta-caption">{hex}</span>
     </>
   )
 }
@@ -105,7 +105,7 @@ const Samples = createContext<Record<string, SampleRenderer>>({})
 const Sample = ({ set, props, image }: { set: string; props: SampleProps; image?: string }) => {
   const render = useContext(Samples)[set]
   const urls = useContext(LogoUrls)
-  if (!render) return <span className={`ntg-typography-meta-caption ${styles.warn}`}>ยังไม่มี component ในโค้ดของชุด {set}</span>
+  if (!render) return <span className={`otpds-typography-meta-caption ${styles.warn}`}>ยังไม่มี component ในโค้ดของชุด {set}</span>
   return <>{render(props, image ? assetUrl(urls, image) : undefined)}</>
 }
 // กรอบของตัวอย่างกว้างเท่าชิ้นงานในไฟล์ออกแบบ ส่วนความสูงส่งเป็นตัวแปร --sample-h ไว้ให้ตัวอย่างที่ยืดตามกรอบแม่ใช้
@@ -122,14 +122,14 @@ const ComponentsRow = ({ block }: { block: Extract<Block, { type: 'components' }
     <div className={block.vertical ? styles.sampleColumn : styles.sampleRow}>
       {known.map((it, i) => (
         <div key={i} className={styles.sampleItem} style={it.cell ? { width: it.cell } : undefined}>
-          {it.label && <span className={`ntg-typography-meta-caption ${styles.logoLabel}`}>{clean(it.label)}</span>}
+          {it.label && <span className={`otpds-typography-meta-caption ${styles.logoLabel}`}>{clean(it.label)}</span>}
           {it.group
             ? <span className={styles.sampleGroup}>{it.group.map((g, j) => <Sample key={j} set={g.set} props={g.props} image={g.image} />)}</span>
             : <span className={styles.sampleBox} style={sampleSize(it)}><Sample set={it.set} props={it.props} image={it.image} /></span>}
         </div>
       ))}
       {missing.length > 0 && (
-        <span className={`ntg-typography-meta-caption ${styles.warn}`}>ยังไม่มี component ในโค้ดของชุด {missing.join(', ')}</span>
+        <span className={`otpds-typography-meta-caption ${styles.warn}`}>ยังไม่มี component ในโค้ดของชุด {missing.join(', ')}</span>
       )}
     </div>
   )
@@ -158,7 +158,7 @@ const VariantSetView = ({ block: b }: { block: Extract<Block, { type: 'variantSe
           </div>
         )
         : <Sample set={b.set} props={{}} />}
-      {b.caption && <span className={`ntg-typography-meta-caption ${styles.logoLabel}`}>{clean(b.caption)}</span>}
+      {b.caption && <span className={`otpds-typography-meta-caption ${styles.logoLabel}`}>{clean(b.caption)}</span>}
     </div>
   )
 }
@@ -166,13 +166,13 @@ const VariantSetView = ({ block: b }: { block: Extract<Block, { type: 'variantSe
 // เส้นวัดหนึ่งช่วง ตัวเลขอยู่เหนือเส้น ปลายสองข้างมีขีดตั้ง ตาม Redlines ในภาพ grid ของไฟล์ออกแบบ
 const Measure = ({ x, w }: { x: number; w: number }) => (
   <span className={styles.measure} style={{ left: `${x}px`, width: `${w}px` }}>
-    <span className={`ntg-typography-meta-caption ${styles.measureValue}`}>{Math.round(w)}px</span>
+    <span className={`otpds-typography-meta-caption ${styles.measureValue}`}>{Math.round(w)}px</span>
     <span className={styles.measureLine} />
   </span>
 )
 
 // ภาพ grid หนึ่งขนาดจอ ตามชิ้นงาน nation-*-* ในไฟล์ออกแบบ กรอบขาวขนาดเท่าจอ (สัดส่วนจากไฟล์ออกแบบ) พร้อมเส้นวัดสี error
-// ความกว้างทั้งจอ container ขอบ ร่อง และคอลัมน์ ค่าตัวเลขวัดจากคอลัมน์ที่เบราว์เซอร์วาดจริงจาก token --ntg-grid-*
+// ความกว้างทั้งจอ container ขอบ ร่อง และคอลัมน์ ค่าตัวเลขวัดจากคอลัมน์ที่เบราว์เซอร์วาดจริงจาก token --otpds-grid-*
 // จอที่กว้างกว่าพื้นที่เนื้อหาย่อทั้งภาพให้พอดี (ผู้ใช้ตัดสิน 2026-11-05) จอเล็กแสดงขนาดจริง
 const GridSpecimen = ({ block: b, fit = true }: { block: Extract<Block, { type: 'grid' }>; fit?: boolean }) => {
   const wrap = useRef<HTMLDivElement>(null)
@@ -256,11 +256,11 @@ const EffectSample = ({ item: it }: { item: EffectItem }) => {
     : <div className={styles.effectBox} style={{ boxShadow: `var(${it.cssVar})` }} />
   return (
     <div className={`${styles.effectItem} ${it.label ? styles.effectItemLabeled : ''}`}>
-      {it.label && <span className={`ntg-typography-meta-caption ${styles.muted}`}>{clean(it.label)}</span>}
+      {it.label && <span className={`otpds-typography-meta-caption ${styles.muted}`}>{clean(it.label)}</span>}
       {box}
       <span className={styles.effectInfo}>
-        <span className={`ntg-typography-meta-credit ${styles.heading}`}>{it.style}</span>
-        <span className={`ntg-typography-meta-credit ${styles.muted}`}>{it.cssVar}</span>
+        <span className={`otpds-typography-meta-credit ${styles.heading}`}>{it.style}</span>
+        <span className={`otpds-typography-meta-credit ${styles.muted}`}>{it.cssVar}</span>
       </span>
     </div>
   )
@@ -282,10 +282,10 @@ const RadiusSample = ({ item: it }: { item: RadiusItem }) => {
         }}
       />
       {/* ชื่อ label/md สี label คำอธิบาย body/sm สีรอง ตามไฟล์ออกแบบ ต่อด้วยชื่อตัวแปร CSS ค่าที่วัดได้เอาออก (ผู้ใช้ตัดสิน 2026-11-05 หลักเดียวกับการ์ดเอฟเฟค) */}
-      <span className={`ntg-typography-label-md ${styles.labelText}`}>{it.label}</span>
-      <span className={`ntg-typography-body-sm ${styles.muted}`}>{clean(it.meta)}</span>
-      {it.corners[0] && <span className={`ntg-typography-meta-caption ${styles.muted}`}>{it.corners[0].replace(/-top-left/, '-*')}</span>}
-      {unbound && <span className={`ntg-typography-body-xs ${styles.warn}`}>ตัวแปรใน Figma ไม่มีในโค้ด ดู radiusMismatch</span>}
+      <span className={`otpds-typography-label-md ${styles.labelText}`}>{it.label}</span>
+      <span className={`otpds-typography-body-sm ${styles.muted}`}>{clean(it.meta)}</span>
+      {it.corners[0] && <span className={`otpds-typography-meta-caption ${styles.muted}`}>{it.corners[0].replace(/-top-left/, '-*')}</span>}
+      {unbound && <span className={`otpds-typography-body-xs ${styles.warn}`}>ตัวแปรใน Figma ไม่มีในโค้ด ดู radiusMismatch</span>}
     </div>
   )
 }
@@ -303,14 +303,14 @@ const EffectRow = ({ items }: { items: EffectItem[] }) => (
 
 const Ramp = ({ label, path, steps }: { label: string; path: string; steps: { step: number; cssVar: string }[] }) => (
   <div className={styles.ramp}>
-    <p className={`ntg-typography-title-md ${styles.heading}`}>
+    <p className={`otpds-typography-title-md ${styles.heading}`}>
       {label} <span className={styles.muted}>{path}</span>
     </p>
     <div className={styles.rampSteps}>
       {steps.map(s => (
         <div key={s.step} className={styles.rampStep}>
           <span className={styles.rampColor} style={{ background: `var(${s.cssVar})` }} />
-          <span className="ntg-typography-label-sm">{s.step}</span>
+          <span className="otpds-typography-label-sm">{s.step}</span>
           <HexOf cssVar={s.cssVar} />
         </div>
       ))}
@@ -329,8 +329,8 @@ const colorColumns: TableColumn<ColorRow>[] = [
     render: r => (
       <span className={styles.nameCell} style={r.gap ? { gap: `var(${r.gap})` } : undefined}>
         {r.lineTop && <span className={`${styles.hierLine} ${styles.hierLineTop}`} style={{ marginLeft: `var(${r.lineTop})` }} />}
-        <span className={`ntg-typography-meta-caption ${styles.hierNo}`}>{r.no}</span>
-        <span className={`ntg-typography-body-md ${styles.hierName} ${r.level !== 'primary' ? styles.hierNameNested : ''}`} title={r.name}>{r.name}</span>
+        <span className={`otpds-typography-meta-caption ${styles.hierNo}`}>{r.no}</span>
+        <span className={`otpds-typography-body-md ${styles.hierName} ${r.level !== 'primary' ? styles.hierNameNested : ''}`} title={r.name}>{r.name}</span>
         {r.lineBottom && <span className={`${styles.hierLine} ${styles.hierLineBottom}`} style={{ marginLeft: `var(${r.lineBottom})` }} />}
       </span>
     ),
@@ -343,8 +343,8 @@ const colorColumns: TableColumn<ColorRow>[] = [
     header: 'รายละเอียด',
     render: r => (
       <span className={styles.descCell}>
-        {r.description.trim() && <span className="ntg-typography-body-sm">{clean(r.description)}</span>}
-        <code className={`ntg-typography-meta-caption ${styles.muted}`}>{r.cssVar}</code>
+        {r.description.trim() && <span className="otpds-typography-body-sm">{clean(r.description)}</span>}
+        <code className={`otpds-typography-meta-caption ${styles.muted}`}>{r.cssVar}</code>
       </span>
     ),
   },
@@ -358,25 +358,25 @@ const BlockView = ({ block, index }: { block: Block; index: number }) => {
     case 'h':
       return (
         <div className={styles.sectionHead}>
-          <h2 className={`ntg-typography-section-heading-xl ${styles.heading}`}>{clean(block.text)}</h2>
+          <h2 className={`otpds-typography-section-heading-xl ${styles.heading}`}>{clean(block.text)}</h2>
           {/* คำอธิบายใต้หัวข้อเป็นข้อความชิ้นเดียวในไฟล์ออกแบบ บรรทัดชิดกัน ไม่เว้นเพิ่ม */}
-          {block.sub && <p className={`ntg-typography-body-xl ${styles.muted} ${styles.paragraph}`}>{clean(block.sub)}</p>}
+          {block.sub && <p className={`otpds-typography-body-xl ${styles.muted} ${styles.paragraph}`}>{clean(block.sub)}</p>}
         </div>
       )
     case 'h3':
-      return <h3 className={`ntg-typography-title-md ${styles.heading}`}>{clean(block.text)}</h3>
+      return <h3 className={`otpds-typography-title-md ${styles.heading}`}>{clean(block.text)}</h3>
     case 'p':
       // ข้อความสั้นคำเดียวก่อนตาราง คือชื่อตระกูลสี เช่น Gray Bamboo ในหน้า Utility Color
       return /^[A-Za-z]{2,12}$/.test(block.text.trim())
-        ? <h3 className={`ntg-typography-section-heading-sm ${styles.heading}`}>{block.text}</h3>
-        : <p className={`ntg-typography-${block.textStyle ?? 'body-xl'} ${styles.paragraph}`} style={block.color ? { color: `var(${block.color})` } : undefined}>{clean(block.text)}</p>
+        ? <h3 className={`otpds-typography-section-heading-sm ${styles.heading}`}>{block.text}</h3>
+        : <p className={`otpds-typography-${block.textStyle ?? 'body-xl'} ${styles.paragraph}`} style={block.color ? { color: `var(${block.color})` } : undefined}>{clean(block.text)}</p>
     case 'card':
       if (block.kind === 'do') return <Do text={clean(block.body)}>{block.effects?.length ? <EffectRow items={block.effects} /> : null}{block.logos?.map((it, i) => <LogoImage key={i} item={it} />)}{block.components?.map((it, i) => <span key={i} className={styles.sampleBox} style={sampleSize(it)}><Sample set={it.set} props={it.props} image={it.image} /></span>)}</Do>
       if (block.kind === 'dont') return <Dont text={clean(block.body)}>{block.effects?.length ? <EffectRow items={block.effects} /> : null}{block.logos?.map((it, i) => <LogoImage key={i} item={it} />)}{block.components?.map((it, i) => <span key={i} className={styles.sampleBox} style={sampleSize(it)}><Sample set={it.set} props={it.props} image={it.image} /></span>)}</Dont>
       return (
-        <div className="ntg-docs-card">
-          <span className="ntg-typography-title-sm">{clean(block.title)}</span>
-          <p className={`ntg-typography-body-sm ${styles.paragraph}`}>{clean(block.body)}</p>
+        <div className="otpds-docs-card">
+          <span className="otpds-typography-title-sm">{clean(block.title)}</span>
+          <p className={`otpds-typography-body-sm ${styles.paragraph}`}>{clean(block.body)}</p>
         </div>
       )
     case 'sampleTable':
@@ -419,31 +419,31 @@ const BlockView = ({ block, index }: { block: Block; index: number }) => {
           <p className={`${block.className} ${styles.heading}`}>{block.sample}</p>
           {/* 3 บรรทัดตามไฟล์ออกแบบ ชื่อคลาสต่อท้ายบรรทัดขนาด (ผู้ใช้ตัดสิน 2026-11-05) */}
           <div className={styles.specimenInfo}>
-            <span className={`ntg-typography-label-md ${styles.heading}`}>{block.style}</span>
-            <span className={`ntg-typography-meta-caption ${styles.labelText}`}>{block.meta} .{block.className}</span>
-            <span className={`ntg-typography-meta-caption ${styles.captionText}`}>{clean(block.usage)}</span>
+            <span className={`otpds-typography-label-md ${styles.heading}`}>{block.style}</span>
+            <span className={`otpds-typography-meta-caption ${styles.labelText}`}>{block.meta} .{block.className}</span>
+            <span className={`otpds-typography-meta-caption ${styles.captionText}`}>{clean(block.usage)}</span>
           </div>
         </div>
       )
     case 'scale':
       return (
         <div className={styles.scale}>
-          <span className={`ntg-typography-meta-caption ${styles.labelText}`}>{block.name} {block.spec}</span>
+          <span className={`otpds-typography-meta-caption ${styles.labelText}`}>{block.name} {block.spec}</span>
           {/* ข้อยกเว้นของหน้า Type Scale ดูหมายเหตุบนสุดของไฟล์ */}
-          <p className={styles.heading} style={{ fontFamily: `var(${block.family})`, fontSize: `var(${block.size})`, lineHeight: `var(${block.lineHeight})`, fontWeight: 'var(--ntg-typography-font-weight-regular)' }}>{block.sample}</p>
+          <p className={styles.heading} style={{ fontFamily: `var(${block.family})`, fontSize: `var(${block.size})`, lineHeight: `var(${block.lineHeight})`, fontWeight: 'var(--otpds-typography-font-weight-regular)' }}>{block.sample}</p>
         </div>
       )
     case 'fontFamily':
       return (
         <div className={styles.family}>
-          <p className={`ntg-typography-display-md ${styles.heading}`} style={{ fontFamily: `var(${block.family})` }}>{block.sample}</p>
-          <span className="ntg-typography-title-sm">{clean(block.title)}</span>
-          <span className={`ntg-typography-body-sm ${styles.labelText}`}>{clean(block.usage)}</span>
+          <p className={`otpds-typography-display-md ${styles.heading}`} style={{ fontFamily: `var(${block.family})` }}>{block.sample}</p>
+          <span className="otpds-typography-title-sm">{clean(block.title)}</span>
+          <span className={`otpds-typography-body-sm ${styles.labelText}`}>{clean(block.usage)}</span>
           <div className={styles.weights}>
             {block.weights.map(w => (
               <div key={w.label} className={styles.weight}>
-                <span className={`ntg-typography-display-xs ${styles.heading}`} style={{ fontFamily: `var(${block.family})`, fontWeight: `var(${w.weight})` }}>Aa</span>
-                <span className={`ntg-typography-meta-caption ${styles.muted}`}>{w.label}</span>
+                <span className={`otpds-typography-display-xs ${styles.heading}`} style={{ fontFamily: `var(${block.family})`, fontWeight: `var(${w.weight})` }}>Aa</span>
+                <span className={`otpds-typography-meta-caption ${styles.muted}`}>{w.label}</span>
               </div>
             ))}
           </div>
@@ -466,14 +466,14 @@ const BlockView = ({ block, index }: { block: Block; index: number }) => {
               ? (
                 <div key={i} className={styles.logoCell} style={{ width: it.cell }}>
                   <span className={styles.logoBox} style={{ width: it.box }}><LogoImage item={it} /></span>
-                  <span className={`ntg-typography-meta-caption ${styles.logoLabel}`}>{clean(it.label)}</span>
+                  <span className={`otpds-typography-meta-caption ${styles.logoLabel}`}>{clean(it.label)}</span>
                 </div>
               )
               : (
                 <div key={i} className={styles.logoItem} style={it.cell ? { width: it.cell } : undefined}>
-                  {!it.labelBelow && <span className={`ntg-typography-meta-caption ${styles.logoLabel}`}>{clean(it.label)}</span>}
+                  {!it.labelBelow && <span className={`otpds-typography-meta-caption ${styles.logoLabel}`}>{clean(it.label)}</span>}
                   {it.file && <LogoImage item={it} />}
-                  {it.labelBelow && <span className={`ntg-typography-meta-caption ${styles.logoLabel}`}>{clean(it.label)}</span>}
+                  {it.labelBelow && <span className={`otpds-typography-meta-caption ${styles.logoLabel}`}>{clean(it.label)}</span>}
                 </div>
               )
           ))}
@@ -489,12 +489,12 @@ const BlockView = ({ block, index }: { block: Block; index: number }) => {
         <div className={styles.spaceList}>
           {block.items.map(it => (
             <div key={it.name} className={styles.spaceRow}>
-              <span className={`ntg-typography-label-md ${styles.spaceName}`}>{it.name}</span>
-              <span className={`ntg-typography-label-md ${styles.spaceValue}`}>{it.value}</span>
+              <span className={`otpds-typography-label-md ${styles.spaceName}`}>{it.name}</span>
+              <span className={`otpds-typography-label-md ${styles.spaceValue}`}>{it.value}</span>
               <span className={styles.spaceTrack}>
                 {it.fill && <span className={styles.spaceBar} style={{ width: `var(${it.cssVar})`, background: `var(${it.fill})` }} />}
               </span>
-              {it.usage && <span className={`ntg-typography-label-md ${styles.spaceValue}`}>{clean(it.usage)}</span>}
+              {it.usage && <span className={`otpds-typography-label-md ${styles.spaceValue}`}>{clean(it.usage)}</span>}
             </div>
           ))}
         </div>
@@ -515,7 +515,7 @@ const BlockView = ({ block, index }: { block: Block; index: number }) => {
           {block.items.map((it, i) => (
             <span key={i} className={styles.chipItem}>
               <span className={styles.chipBox} style={it.cssVar ? { background: `var(${it.cssVar})` } : undefined} />
-              <span className={`ntg-typography-meta-caption ${styles.muted}`}>{it.label}</span>
+              <span className={`otpds-typography-meta-caption ${styles.muted}`}>{it.label}</span>
             </span>
           ))}
         </div>
@@ -526,7 +526,7 @@ const BlockView = ({ block, index }: { block: Block; index: number }) => {
         <div className={styles.swatchRow}>
           {block.items.map((it, i) => (
             <span key={i} className={styles.swatchCell}>
-              {it.cssVar ? <ColorChip cssVar={it.cssVar} label={it.label} /> : <span className="ntg-typography-label-lg">{it.label}</span>}
+              {it.cssVar ? <ColorChip cssVar={it.cssVar} label={it.label} /> : <span className="otpds-typography-label-lg">{it.label}</span>}
             </span>
           ))}
         </div>
@@ -536,7 +536,7 @@ const BlockView = ({ block, index }: { block: Block; index: number }) => {
 
 export const AtomDoc = ({ data, name, logos = {}, samples = {} }: { data: AtomDocData; name: string; logos?: Record<string, string>; samples?: Record<string, SampleRenderer> }) => {
   const d = (data.documents as Doc[]).find(x => x.name === name)
-  if (!d) return <p className="ntg-typography-body-md">ไม่พบเอกสาร {name}</p>
+  if (!d) return <p className="otpds-typography-body-md">ไม่พบเอกสาร {name}</p>
   // การ์ด do กับ don't ที่อยู่ติดกันวางคู่กันเหมือนในไฟล์ออกแบบ
   // ชุด variant ที่อยู่ติดกันวางเรียงแถวเดียวกันแล้วตัดบรรทัดเอง เหมือนกริดในไฟล์ออกแบบ
   const items: (Block | Block[])[] = []
@@ -578,8 +578,8 @@ export const AtomDoc = ({ data, name, logos = {}, samples = {} }: { data: AtomDo
     <Samples.Provider value={samples}>
     <article className={styles.page}>
       <header className={styles.header}>
-        <h1 className={`ntg-typography-display-xl ${styles.heading}`}>{clean(d.title)}</h1>
-        {d.subtitle && <p className={`ntg-typography-body-xl ${styles.muted}`}>{clean(d.subtitle)}</p>}
+        <h1 className={`otpds-typography-display-xl ${styles.heading}`}>{clean(d.title)}</h1>
+        {d.subtitle && <p className={`otpds-typography-body-xl ${styles.muted}`}>{clean(d.subtitle)}</p>}
       </header>
       {items.map((it, i) => {
         const view = pairGroups.has(i) && Array.isArray(it)

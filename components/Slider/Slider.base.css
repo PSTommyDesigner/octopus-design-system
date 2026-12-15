@@ -26,7 +26,7 @@
   block-size: var(--sl-row);
   overflow: visible;
 }
-.touchTarget .row { block-size: var(--ntg-slider-row-height-touch-md); }
+.touchTarget .row { block-size: var(--otpds-slider-row-height-touch-md); }
 .track {
   position: relative;
   inline-size: 100%;
@@ -63,14 +63,14 @@
 
 .tooltip {
   position: absolute;
-  inset-block-end: calc(100% + var(--ntg-tooltip-offset-md));
+  inset-block-end: calc(100% + var(--otpds-tooltip-offset-md));
   inset-inline-start: 50%;
   translate: -50% 0;
-  padding: var(--ntg-tooltip-padding-xs) var(--ntg-tooltip-padding-sm);
-  border-radius: var(--ntg-tooltip-radius-md);
-  background: var(--ntg-color-background-general-primary);
-  color: var(--ntg-color-text-general-section-heading);
-  box-shadow: var(--ntg-shadows-center-xs);
+  padding: var(--otpds-tooltip-padding-xs) var(--otpds-tooltip-padding-sm);
+  border-radius: var(--otpds-tooltip-radius-md);
+  background: var(--otpds-color-background-general-primary);
+  color: var(--otpds-color-text-general-section-heading);
+  box-shadow: var(--otpds-shadows-center-xs);
   white-space: nowrap;
   pointer-events: none;
   font-family: var(--sl-label-font-family);

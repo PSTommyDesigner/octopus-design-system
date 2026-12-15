@@ -19,8 +19,8 @@ const noop = () => {}
 
 const image: React.CSSProperties = {
   aspectRatio: '16 / 9',
-  background: 'var(--ntg-color-background-general-quaternary)',
-  borderRadius: 'var(--ntg-card-radius-top-left) var(--ntg-card-radius-top-right) var(--ntg-card-radius-bottom-right) var(--ntg-card-radius-bottom-left)',
+  background: 'var(--otpds-color-background-general-quaternary)',
+  borderRadius: 'var(--otpds-card-radius-top-left) var(--otpds-card-radius-top-right) var(--otpds-card-radius-bottom-right) var(--otpds-card-radius-bottom-left)',
 }
 
 const actions = (

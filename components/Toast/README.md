@@ -88,13 +88,13 @@ import { Toast } from '@/components/Toast';
 
 | ชนิด | พื้นหลัง | ไอคอน |
 |---|---|---|
-| `default` | `--ntg-color-background-general-secondary` | `--ntg-icon-general-primary` |
-| `brand` | `--ntg-color-background-brand-primary` | `--ntg-icon-brand-on-subtle` |
-| `error` | `--ntg-color-background-system-error-primary` | `--ntg-icon-system-error-on-subtle` |
-| `warning` | `--ntg-color-background-system-warning-primary` | `--ntg-icon-system-warning-on-subtle` |
-| `success` | `--ntg-color-background-system-success-primary` | `--ntg-icon-system-success-on-subtle` |
+| `default` | `--otpds-color-background-general-secondary` | `--otpds-icon-general-primary` |
+| `brand` | `--otpds-color-background-brand-primary` | `--otpds-icon-brand-on-subtle` |
+| `error` | `--otpds-color-background-system-error-primary` | `--otpds-icon-system-error-on-subtle` |
+| `warning` | `--otpds-color-background-system-warning-primary` | `--otpds-icon-system-warning-on-subtle` |
+| `success` | `--otpds-color-background-system-success-primary` | `--otpds-icon-system-success-on-subtle` |
 
-หัวข้อใช้ `--ntg-color-text-general-heading` ข้อความรองใช้ `--ntg-color-text-general-text` ปุ่มปิดใช้ `--ntg-icon-general-secondary`
+หัวข้อใช้ `--otpds-color-text-general-heading` ข้อความรองใช้ `--otpds-color-text-general-text` ปุ่มปิดใช้ `--otpds-icon-general-secondary`
 
 ไม่มีชนิด `info` ผู้ใช้ตัดสินแล้วว่าไม่เอา เพราะทับกับ `default` และ `brand`
 
@@ -134,7 +134,7 @@ import { Toast } from '@/components/Toast';
 
 | จอ | ตำแหน่ง | ความกว้าง |
 |---|---|---|
-| เดสก์ท็อป | ล่างขวา | `--ntg-toast-width-{size}` คือ 280 ถึง 440 |
+| เดสก์ท็อป | ล่างขวา | `--otpds-toast-width-{size}` คือ 280 ถึง 440 |
 | มือถือ (แคบกว่า 768) | ล่างกลาง | ยืดเต็มจอ เว้นขอบข้างละเท่ากับระยะขอบของขนาดเดียวกัน |
 
 ซ้อนได้ 3 ใบ เป็นรายการ ไม่ใช่ซ้อนไพ่ ใบใหม่เข้าด้านล่าง ใบที่เกิน 3 จะรออยู่จนกว่าใบเก่าจะหาย
@@ -153,8 +153,8 @@ import { Toast } from '@/components/Toast';
 
 | ขา | token เวลา | token เส้นโค้ง | ระยะ |
 |---|---|---|---|
-| เข้า | `--ntg-motion-duration-default` (250ms) | `--ntg-motion-easing-enter` | เลื่อนขึ้นจากด้านล่าง 50 เปอร์เซ็นต์ บวกจางเข้า |
-| ออก | `--ntg-motion-duration-fast` (150ms) | `--ntg-motion-easing-exit` | เลื่อนลง 15 เปอร์เซ็นต์ บวกจางออก |
+| เข้า | `--otpds-motion-duration-default` (250ms) | `--otpds-motion-easing-enter` | เลื่อนขึ้นจากด้านล่าง 50 เปอร์เซ็นต์ บวกจางเข้า |
+| ออก | `--otpds-motion-duration-fast` (150ms) | `--otpds-motion-easing-exit` | เลื่อนลง 15 เปอร์เซ็นต์ บวกจางออก |
 
 ขาเข้าใช้ชั้นเวลา default และขาออกใช้ชั้น fast ไม่ใช่ชั้นเดียวกัน เพราะขาออกต้องเร็วกว่าหรือเท่ากับขาเข้า ซึ่งเป็นข้อที่ตลาดทำตรงกันทุกเจ้าในงานวิจัยหัวข้อ 9 ถ้าสลับกันจะรู้สึกว่าใบนั้นไม่ยอมไปตอนกดปิด ส่วนระยะขาออกสั้นกว่าขาเข้าตามที่ Atlassian ทำ เพราะขาออกสายตาไม่ต้องตามไปถึงไหน
 
@@ -164,7 +164,7 @@ import { Toast } from '@/components/Toast';
 
 ## ชั้นการวางซ้อน
 
-กองข้อความแจ้งอยู่ที่ `--ntg-layer-notification` (400) ซึ่งเป็นชั้นสูงสุดของระบบ เพราะข้อความแจ้งต้องอยู่เหนือทั้งแผงลอยและชั้นฉากทับ
+กองข้อความแจ้งอยู่ที่ `--otpds-layer-notification` (400) ซึ่งเป็นชั้นสูงสุดของระบบ เพราะข้อความแจ้งต้องอยู่เหนือทั้งแผงลอยและชั้นฉากทับ
 
 ถ้าแอปปลายทางมีชั้นที่สูงกว่านี้ ให้ตั้ง `--toast-layer` ทับจากข้างนอก ไม่ต้องแก้ไฟล์ของ component
 
@@ -181,7 +181,7 @@ import { Toast } from '@/components/Toast';
 - **ปุ่มกระทำไม่ไล่สีตามชนิดของกล่อง** เหตุผลข้อแรกคือไอคอนกับพื้นหลังบอกชนิดอยู่แล้ว ปุ่มไม่ต้องย้ำอีกชั้น ข้อสองคือตระกูลสีของปุ่มไม่มี warning และ success ให้จับคู่ ถ้าไล่สีตามชนิดจะต้อง fallback 2 ใน 5 ชนิด ซึ่งไม่สม่ำเสมอ
 - **ข้อความเดิมซ้ำสองรอบติดกันจะไม่ถูกประกาศรอบที่สอง** เป็นพฤติกรรมของ live region เอง ถ้าต้องประกาศซ้ำจริง ให้ใส่สิ่งที่ต่างกันลงใน `announcement` เช่นจำนวนครั้ง
 - **`items` ของ `ToastStack` ต้องเรียงจากเก่าไปใหม่** เพราะกองหยิบท้ายรายการมาแสดง ถ้าเรียงกลับด้าน ใบใหม่จะไม่ขึ้น
-- **จุดตัดมือถือ 768 เขียนเป็นเลขในไฟล์ CSS** เพราะ `@media` อ่าน custom property ไม่ได้ตามข้อกำหนดของ CSS ค่านี้ตรงกับ `--ntg-grid-breakpoint-tablet-v` ถ้าแก้ token ต้องมาแก้บรรทัดนั้นด้วย
+- **จุดตัดมือถือ 768 เขียนเป็นเลขในไฟล์ CSS** เพราะ `@media` อ่าน custom property ไม่ได้ตามข้อกำหนดของ CSS ค่านี้ตรงกับ `--otpds-grid-breakpoint-tablet-v` ถ้าแก้ token ต้องมาแก้บรรทัดนั้นด้วย
 
 ## ยังไม่มีในรุ่นนี้
 

@@ -39,8 +39,8 @@ sources_of_truth:
 5. ถ้าไม่มีตัวไหนเหมาะจริง **ขออนุมัติก่อนสร้างสไตล์ใหม่** แล้วแจ้งให้ sync เข้าโค้ด
 
 ### สำหรับ Developer
-1. เรียกตัวแปรจากตารางในหัวข้อ 4.2 เช่น `box-shadow: var(--ntg-shadows-bottom-xs);`
-2. พื้นหลังเบลอใช้กับ `backdrop-filter: blur(var(--ntg-effect-background-blur-md));`
+1. เรียกตัวแปรจากตารางในหัวข้อ 4.2 เช่น `box-shadow: var(--otpds-shadows-bottom-xs);`
+2. พื้นหลังเบลอใช้กับ `backdrop-filter: blur(var(--otpds-effect-background-blur-md));`
 3. วงแหวนโฟกัสใช้ที่ `:focus-visible` เท่านั้น ไม่ใช้ที่ `:focus` เพื่อไม่ให้วงแหวนเด้งตอนคลิกเมาส์
 4. **ห้ามคัดลอกตัวเลขจากคอลัมน์ค่า** ตัวเลขมีไว้ตรวจสอบว่าสองฝั่งตรงกันเท่านั้น
 5. ค่าเปลี่ยนเมื่อไหร่ให้ดึงใหม่ด้วย Token Press หรือแก้ไฟล์ token แล้วรัน `npm run tokens:build`
@@ -61,31 +61,31 @@ sources_of_truth:
 
 | ชื่อใน Figma | ตัวแปรในโค้ด | ค่า | ใช้ตรงไหน |
 |---|---|---|---|
-| `shadows/bottom/xs` | `--ntg-shadows-bottom-xs` | `0px 1px 2px 0px rgba(0,0,0,0.05)` | ค่าเริ่มต้นของระบบ การ์ด แถบ |
-| `shadows/bottom/sm` | `--ntg-shadows-bottom-sm` | `0px 1px 4px 0px rgba(0,0,0,0.1)` | ปุ่มในรายการ ช่องกรอก ปุ่มขนาด sm |
-| `shadows/bottom/md` | `--ntg-shadows-bottom-md` | `0px 3px 8px -2px rgba(0,0,0,0.1)` | คำแนะนำลอย เมนูดึงลง ปุ่มขนาด md |
-| `shadows/bottom/lg` | `--ntg-shadows-bottom-lg` | `0px 12px 16px -4px rgba(0,0,0,0.1)` | ปุ่มขนาด lg การ์ดที่ต้องเด่น |
-| `shadows/bottom/xl` | `--ntg-shadows-bottom-xl` | `0px 20px 24px -4px rgba(0,0,0,0.1)` | กล่องซ้อนหน้าจอ ปุ่มขนาด xl |
-| `shadows/top/xs` | `--ntg-shadows-top-xs` | `0px -1px 2px 0px rgba(0,0,0,0.05)` | แถบล่างที่ตรึงไว้แบบบาง |
-| `shadows/top/sm` | `--ntg-shadows-top-sm` | `0px -1px 4px 0px rgba(0,0,0,0.1)` | แถบเครื่องมือล่างจอ |
-| `shadows/top/md` | `--ntg-shadows-top-md` | `0px -3px 8px -2px rgba(0,0,0,0.1)` | แถบตรึงขอบล่างของจอ |
-| `shadows/top/lg` | `--ntg-shadows-top-lg` | `0px -12px 16px -4px rgba(0,0,0,0.1)` | แผงที่เลื่อนขึ้นจากขอบล่าง |
-| `shadows/top/xl` | `--ntg-shadows-top-xl` | `0px -20px 24px -4px rgba(0,0,0,0.1)` | แผงซ้อนที่ดึงขึ้นจากขอบล่างเต็มจอ |
-| `shadows/center/xs` | `--ntg-shadows-center-xs` | `0px 0px 4px 0px rgba(0,0,0,0.05)` | ปุ่มลากแถบเลื่อน หัวลูกศรคำแนะนำลอย |
-| `shadows/center/sm` | `--ntg-shadows-center-sm` | `0px 0px 4px 2px rgba(0,0,0,0.05)` | ตาราง กริด การ์ดเงารอบด้าน |
-| `shadows/center/md` | `--ntg-shadows-center-md` | `0px 0px 8px 2px rgba(0,0,0,0.1)` | ของลอยรอบด้านขนาดกลาง ใช้น้อย |
-| `shadows/center/lg` | `--ntg-shadows-center-lg` | `0px 0px 16px 4px rgba(0,0,0,0.1)` | ของลอยรอบด้านขนาดใหญ่ ใช้น้อย |
-| `shadows/center/xl` | `--ntg-shadows-center-xl` | `0px 0px 24px 8px rgba(0,0,0,0.1)` | ของลอยรอบด้านขนาดใหญ่มาก ใช้น้อย |
-| `background-blur/xs` | `--ntg-effect-background-blur-xs` | `4px` | แถบทับเนื้อหาที่ยังต้องอ่านข้างหลังได้ |
-| `background-blur/sm` | `--ntg-effect-background-blur-sm` | `8px` | แถบนำทางแบบโปร่ง |
-| `background-blur/md` | `--ntg-effect-background-blur-md` | `16px` | ฉากหลังกล่องซ้อนหน้าจอขนาดกลาง |
-| `background-blur/lg` | `--ntg-effect-background-blur-lg` | `24px` | ฉากหลังกล่องซ้อนหน้าจอขนาดใหญ่ |
-| `background-blur/xl` | `--ntg-effect-background-blur-xl` | `40px` | ตัดเนื้อหาด้านหลังออกจากสายตาเกือบหมด |
-| `focused-ring/brand` | `--ntg-focused-ring-brand` | `0px 0px 0px 4px rgba(30,88,242,0.2)` | ปุ่มหลักและลิงก์ |
-| `focused-ring/default` | `--ntg-focused-ring-default` | `0px 0px 0px 4px rgba(71,84,103,0.1)` | ปุ่มและช่องกรอกโทนกลาง |
-| `focused-ring/error` | `--ntg-focused-ring-error` | `0px 0px 0px 4px rgba(217,45,32,0.2)` | ช่องกรอกผิด ปุ่มลบ |
-| `focused-ring/warning` | `--ntg-focused-ring-warning` | `0px 0px 0px 4px rgba(202,133,4,0.2)` | สถานะเตือนให้ระวัง |
-| `focused-ring/success` | `--ntg-focused-ring-success` | `0px 0px 0px 4px rgba(3,152,85,0.2)` | สถานะทำสำเร็จ |
+| `shadows/bottom/xs` | `--otpds-shadows-bottom-xs` | `0px 1px 2px 0px rgba(0,0,0,0.05)` | ค่าเริ่มต้นของระบบ การ์ด แถบ |
+| `shadows/bottom/sm` | `--otpds-shadows-bottom-sm` | `0px 1px 4px 0px rgba(0,0,0,0.1)` | ปุ่มในรายการ ช่องกรอก ปุ่มขนาด sm |
+| `shadows/bottom/md` | `--otpds-shadows-bottom-md` | `0px 3px 8px -2px rgba(0,0,0,0.1)` | คำแนะนำลอย เมนูดึงลง ปุ่มขนาด md |
+| `shadows/bottom/lg` | `--otpds-shadows-bottom-lg` | `0px 12px 16px -4px rgba(0,0,0,0.1)` | ปุ่มขนาด lg การ์ดที่ต้องเด่น |
+| `shadows/bottom/xl` | `--otpds-shadows-bottom-xl` | `0px 20px 24px -4px rgba(0,0,0,0.1)` | กล่องซ้อนหน้าจอ ปุ่มขนาด xl |
+| `shadows/top/xs` | `--otpds-shadows-top-xs` | `0px -1px 2px 0px rgba(0,0,0,0.05)` | แถบล่างที่ตรึงไว้แบบบาง |
+| `shadows/top/sm` | `--otpds-shadows-top-sm` | `0px -1px 4px 0px rgba(0,0,0,0.1)` | แถบเครื่องมือล่างจอ |
+| `shadows/top/md` | `--otpds-shadows-top-md` | `0px -3px 8px -2px rgba(0,0,0,0.1)` | แถบตรึงขอบล่างของจอ |
+| `shadows/top/lg` | `--otpds-shadows-top-lg` | `0px -12px 16px -4px rgba(0,0,0,0.1)` | แผงที่เลื่อนขึ้นจากขอบล่าง |
+| `shadows/top/xl` | `--otpds-shadows-top-xl` | `0px -20px 24px -4px rgba(0,0,0,0.1)` | แผงซ้อนที่ดึงขึ้นจากขอบล่างเต็มจอ |
+| `shadows/center/xs` | `--otpds-shadows-center-xs` | `0px 0px 4px 0px rgba(0,0,0,0.05)` | ปุ่มลากแถบเลื่อน หัวลูกศรคำแนะนำลอย |
+| `shadows/center/sm` | `--otpds-shadows-center-sm` | `0px 0px 4px 2px rgba(0,0,0,0.05)` | ตาราง กริด การ์ดเงารอบด้าน |
+| `shadows/center/md` | `--otpds-shadows-center-md` | `0px 0px 8px 2px rgba(0,0,0,0.1)` | ของลอยรอบด้านขนาดกลาง ใช้น้อย |
+| `shadows/center/lg` | `--otpds-shadows-center-lg` | `0px 0px 16px 4px rgba(0,0,0,0.1)` | ของลอยรอบด้านขนาดใหญ่ ใช้น้อย |
+| `shadows/center/xl` | `--otpds-shadows-center-xl` | `0px 0px 24px 8px rgba(0,0,0,0.1)` | ของลอยรอบด้านขนาดใหญ่มาก ใช้น้อย |
+| `background-blur/xs` | `--otpds-effect-background-blur-xs` | `4px` | แถบทับเนื้อหาที่ยังต้องอ่านข้างหลังได้ |
+| `background-blur/sm` | `--otpds-effect-background-blur-sm` | `8px` | แถบนำทางแบบโปร่ง |
+| `background-blur/md` | `--otpds-effect-background-blur-md` | `16px` | ฉากหลังกล่องซ้อนหน้าจอขนาดกลาง |
+| `background-blur/lg` | `--otpds-effect-background-blur-lg` | `24px` | ฉากหลังกล่องซ้อนหน้าจอขนาดใหญ่ |
+| `background-blur/xl` | `--otpds-effect-background-blur-xl` | `40px` | ตัดเนื้อหาด้านหลังออกจากสายตาเกือบหมด |
+| `focused-ring/brand` | `--otpds-focused-ring-brand` | `0px 0px 0px 4px rgba(30,88,242,0.2)` | ปุ่มหลักและลิงก์ |
+| `focused-ring/default` | `--otpds-focused-ring-default` | `0px 0px 0px 4px rgba(71,84,103,0.1)` | ปุ่มและช่องกรอกโทนกลาง |
+| `focused-ring/error` | `--otpds-focused-ring-error` | `0px 0px 0px 4px rgba(217,45,32,0.2)` | ช่องกรอกผิด ปุ่มลบ |
+| `focused-ring/warning` | `--otpds-focused-ring-warning` | `0px 0px 0px 4px rgba(202,133,4,0.2)` | สถานะเตือนให้ระวัง |
+| `focused-ring/success` | `--otpds-focused-ring-success` | `0px 0px 0px 4px rgba(3,152,85,0.2)` | สถานะทำสำเร็จ |
 
 ### 4.3 ไฟล์ที่เกี่ยวข้อง
 

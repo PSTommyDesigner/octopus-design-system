@@ -7,5 +7,5 @@ Every number comes from `../tokens/`. Files here only say how tokens combine.
 
 ## Rules
 - MUST pick one grid system for the project (v2022, with v2026 for new mobile work, or nation-digital) and stay on it
-- MUST set z-index with `--ntg-layer-*` tokens only
-- MUST use `--ntg-motion-*` tokens for every transition
+- MUST set z-index with `--otpds-layer-*` tokens only
+- MUST use `--otpds-motion-*` tokens for every transition

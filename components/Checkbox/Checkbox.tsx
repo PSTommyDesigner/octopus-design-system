@@ -32,7 +32,7 @@ export interface CheckboxProps extends Omit<React.InputHTMLAttributes<HTMLInputE
   indeterminate?: boolean;
   /**
    * บังคับความสูงแถวให้ถึงพื้นที่แตะขั้นต่ำ ใช้กับจอสัมผัส
-   * อ้าง `--ntg-checkbox-row-height-touch` ไม่ใช่ขนาดภาพกล่องติ๊ก
+   * อ้าง `--otpds-checkbox-row-height-touch` ไม่ใช่ขนาดภาพกล่องติ๊ก
    */
   touchTarget?: boolean;
 }

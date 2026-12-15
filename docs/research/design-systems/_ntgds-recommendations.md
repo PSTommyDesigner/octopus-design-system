@@ -29,7 +29,7 @@
 
 - `semantics-light-mode.json` และ `semantics-dark-mode.json` เป็น **collection เดียวกัน** (`VariableCollectionId:4355:7291`, name `semantics`) แต่คนละ **mode** (`light-mode` / `dark-mode`)
 - แต่ละไฟล์มี **437 token** ชื่อ path เดียวกันเป๊ะ (เช่น `color.text.primary.default` มีทั้งใน light และ dark)
-- `style-dictionary.config.mjs` ใส่ทั้งสองไฟล์ใน `source[]` เดียว → Style Dictionary flatten รวมกัน → **ชื่อ `--ntg-color-text-primary-default` ถูกนิยาม 2 ครั้ง** ค่า dark เขียนทับค่า light (แล้วแต่ลำดับ source) โดยไม่มี selector แยก
+- `style-dictionary.config.mjs` ใส่ทั้งสองไฟล์ใน `source[]` เดียว → Style Dictionary flatten รวมกัน → **ชื่อ `--otpds-color-text-primary-default` ถูกนิยาม 2 ครั้ง** ค่า dark เขียนทับค่า light (แล้วแต่ลำดับ source) โดยไม่มี selector แยก
 - ตัวเลข 2042 = จำนวนคู่ที่ชนกัน (รวม nested references ที่ collision ลามต่อ) ผลจริงคือ **`:root` มีชุดสีเดียว ไม่ใช่ light/dark สองชุด** → dark mode ในโค้ดยังใช้ไม่ได้จริง แม้ Figma มี 2 mode
 
 **สาเหตุรากคือ:** โมเดล "mode" ของ Figma variables ไม่ได้ถูกแปลงเป็น "mode" ในฝั่ง CSS output SD ถูกป้อน 2 mode เป็น flat tokens ชุดเดียว
@@ -45,7 +45,7 @@ build: dark  → source = [primitive, component, semantics-dark,  ...] → :root
 ```
 - output รวมเป็น `variables.css` ไฟล์เดียว (light ใน `:root`, dark ใน `.dark`/`[data-theme=dark]`) หรือแยก `variables-dark.css`
 - อ้างอิง: **Material 3** "light/dark = map tone ต่างกันบน role เดียวกัน สลับธีมโดยไม่แตะชื่อ role" (material-3.md §2) · **NYT Games** "นิยาม token หลายชุด light/dark แล้วสลับ dynamically ผ่าน CSS variable" (nyt.md §2) · **Carbon** 4 ธีมใน library เดียว token ตัวเดียว map ต่างธีม (carbon.md §2)
-- **ข้อดี:** ชื่อ token คงเดิม (`--ntg-color-text-primary-default` ตัวเดียว) ค่าเปลี่ยนตาม scope · dark mode ใช้ได้จริงทันที · ไม่กระทบ consumer ที่อ้างชื่อ token · เป็น pattern มาตรฐานอุตสาหกรรม
+- **ข้อดี:** ชื่อ token คงเดิม (`--otpds-color-text-primary-default` ตัวเดียว) ค่าเปลี่ยนตาม scope · dark mode ใช้ได้จริงทันที · ไม่กระทบ consumer ที่อ้างชื่อ token · เป็น pattern มาตรฐานอุตสาหกรรม
 - **ข้อเสีย:** ต้องปรับ `style-dictionary.config.mjs` ให้ instantiate SD 2 รอบ (หรือใช้ SD `themes`/multi-file config) · ต้องตกลง selector convention (`.dark` vs `[data-theme=dark]`) กับ Frontend Builder
 
 **ทางเลือก B SD "themes" / โครง config หลาย instance Effort M**
@@ -137,7 +137,7 @@ Nation map แบบเดียวกัน:
   }
 }
 ```
-→ `css/typography-classes` format ที่มีอยู่จะ emit `.ntg-typography-label-md`, `.ntg-typography-byline` อัตโนมัติ (ไม่ต้องแตะ config)
+→ `css/typography-classes` format ที่มีอยู่จะ emit `.otpds-typography-label-md`, `.otpds-typography-byline` อัตโนมัติ (ไม่ต้องแตะ config)
 
 **1c. กฎ "preset lock" (Guardian guardian-source.md §4)**
 Guardian: *"~100 presets = ทุก combo ที่ valid ถูกตัดสินไว้แล้ว → ไม่มีใคร (คนหรือ AI agent) ประกอบ combination ผิดได้"*
@@ -158,7 +158,7 @@ Guardian: *"~100 presets = ทุก combo ที่ valid ถูกตัดส
 ## Workstream 2 Naming taxonomy เป็นทางการ (framework Nathan Curtis)
 
 ### ปัญหาปัจจุบัน
-ชื่อ token ปัจจุบัน **ถูกโดยสัญชาตญาณ** (เช่น `ntg-color-text-primary-default`) แต่:
+ชื่อ token ปัจจุบัน **ถูกโดยสัญชาตญาณ** (เช่น `otpds-color-text-primary-default`) แต่:
 - ไม่มีเอกสาร **level order** ที่เขียนไว้ → คนใหม่/agent เดา level เอง เวลาเพิ่ม token ใหม่ (เช่น #1 byline, #3 on-error) เสี่ยงวางผิดชั้น
 - ไม่มีตารางกฎว่า token type ไหนใช้ level ไหนบ้าง → ชื่ออาจ drift (บางตัวมี `-hover`, บางตัว `-alt-hover`, บางตัว `-solid-alt-hover` ลำดับ modifier ไม่ถูก lock)
 - Atlassian ชี้ว่า taxonomy ที่อ่านแล้วรู้ intent คือรากฐาน (atlassian.md §1, "สิ่งที่ควรเรียนรู้" ข้อ 1)
@@ -191,12 +191,12 @@ Level order ทางการของ Nation (map เข้าของที�
 
 **2b. token ปัจจุบัน map เข้า levels อย่างไร**
 
-`--ntg-color-text-primary-on-brand` แตกเป็น:
+`--otpds-color-text-primary-on-brand` แตกเป็น:
 ```
 nation   | color    | text     | primary  |  (prominence: -)  | on-brand
 namespace| category | property | role     |                   | state/pairing
 ```
-`--ntg-color-background-system-error-solid-hover`:
+`--otpds-color-background-system-error-solid-hover`:
 ```
 nation | color | background | system | error | solid | hover
        |       | property   | role   | concept(prominence) | variant | state
@@ -255,7 +255,7 @@ Nation **มี on-brand อยู่บ้างแล้ว** แต่ไม�
 // semantics-dark-mode.json role เดียวกัน ชื่อเดียวกัน ค่าอาจต่าง
 "text": { "system": { "on-error": { "$type":"color", "$value":"{color.base.white-100}" } } }
 ```
-→ ชื่อ token เดียว (`--ntg-color-text-system-on-error`) ค่าเปลี่ยนตาม selector ที่ #4 สร้าง
+→ ชื่อ token เดียว (`--otpds-color-text-system-on-error`) ค่าเปลี่ยนตาม selector ที่ #4 สร้าง
 
 **3b. กฎการใช้ (เขียนลง design-system.md):**
 > เมื่อวาง text/icon บน **solid surface ใดๆ** ต้องใช้ `on-<surface>` pair ที่จับคู่ไว้เท่านั้น ห้ามหยิบ text ทั่วไป (`text.primary.default`) ไปวางบนพื้นสี ตรงกฎ CLAUDE.md ที่ bind ผ่าน `component` collection (คู่ on-* ต้องมีตัวคู่ใน component ให้ bind)

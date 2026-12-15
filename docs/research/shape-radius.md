@@ -606,7 +606,7 @@ Bar และ Neta (2006) เผยแพร่ใน Psychological Science ท�
 |---|---|
 | สเกล radius กลาง (primitive) | **ไม่มี** |
 | semantic radius (ตามบทบาท) | **ไม่มี** |
-| component radius | **มี** แต่แตกเป็นรายมุม รายขนาด (`--ntg-button-radius-top-left-xs` … ครบ 4 มุม × 5 ขนาด × 3 component) |
+| component radius | **มี** แต่แตกเป็นรายมุม รายขนาด (`--otpds-button-radius-top-left-xs` … ครบ 4 มุม × 5 ขนาด × 3 component) |
 | ค่าที่ใช้จริง | button และ icon-button = 6, 7, 8, 9, 10 px ตาม xs sm md lg xl link-button = 0 `radius-full` = 9999px |
 | อยู่ในระบบสูตร `tokens/scale/` ไหม | **ไม่อยู่** `global-scale.config.mjs` มีแต่ `SIZES` และสูตร `size[i] = base + i × scale` ส่วน `button.mjs` ไม่ได้นิยาม radius (ค่ามาจาก Figma ตรง ๆ) |
 | จำนวน CSS variable ที่มีคำว่า radius | 62 |
@@ -720,7 +720,7 @@ radius ของลูก = radius ของแม่ - padding ของแม�
 | ทางเลือก | ข้อดี | ข้อเสีย | ตัดสิน |
 |---|---|---|---|
 | **ก. override ชั้น semantic ต่อแบรนด์** เช่น thansettakij ตั้ง `radius.card → {radius.100}` | ค่ายังเป็นจำนวนเต็ม px ตรวจสอบง่าย ทำงานกับ Figma variable mode ได้ตรง ๆ ไม่กระทบ pipeline Style Dictionary ที่มีอยู่ | ต้องประกาศ mapping ต่อแบรนด์ (8 บรรทัดต่อแบรนด์) | **แนะนำ** |
-| ข. radius factor แบบ Radix (`--ntg-radius-factor`) | เปลี่ยนบุคลิกทั้งระบบด้วยเลขตัวเดียว | ได้ค่าทศนิยม (12 × 0.75 = 9) ทำให้เส้นเบลอบนจอ 1x Figma variable คูณค่าไม่ได้ ต้องคำนวณล่วงหน้าอยู่ดี ขัดกับหลัก "ค่าต้องสอดคล้องกันเอง ตรวจย้อนได้" ใน CLAUDE.md | ไม่แนะนำตอนนี้ |
+| ข. radius factor แบบ Radix (`--otpds-radius-factor`) | เปลี่ยนบุคลิกทั้งระบบด้วยเลขตัวเดียว | ได้ค่าทศนิยม (12 × 0.75 = 9) ทำให้เส้นเบลอบนจอ 1x Figma variable คูณค่าไม่ได้ ต้องคำนวณล่วงหน้าอยู่ดี ขัดกับหลัก "ค่าต้องสอดคล้องกันเอง ตรวจย้อนได้" ใน CLAUDE.md | ไม่แนะนำตอนนี้ |
 
 **ทิศทางบุคลิกที่เสนอ (ต้องยืนยันกับฝ่ายแบรนด์ก่อน ยังเป็นสมมติฐาน ไม่ใช่ข้อเท็จจริง)**
 
@@ -749,7 +749,7 @@ radius ของลูก = radius ของแม่ - padding ของแม�
 |---|---|
 | **Page Documentation** (1 อัน) | หน้า Shape คืออะไร มีอะไรบ้าง ใช้เมื่อไหร่ ควร/ไม่ควร + link ไปเอกสารลูก |
 | **Information Document** | (1) Radius scale specimen ภาพชุด 10 ขั้นเรียงกัน (2) Radius ตามบทบาท ตาราง mapping component (3) Nested radius หลักการ + สูตร + ภาพผิด/ถูก (4) Multi-brand shape เทียบ 3 กลุ่มแบรนด์ |
-| **Token Document** (1 อัน) | ตารางจับคู่ ชื่อ Figma ↔ ชื่อโค้ด (`--ntg-radius-*`) ↔ ค่า px ↔ ใช้ตรงไหน |
+| **Token Document** (1 อัน) | ตารางจับคู่ ชื่อ Figma ↔ ชื่อโค้ด (`--otpds-radius-*`) ↔ ค่า px ↔ ใช้ตรงไหน |
 | **Component Previews** | ถ้าหน้านี้จะมี component ตัวอย่าง (เช่น shape swatch) ต้องแยกออกมา ไม่ยัดลง Page Doc |
 
 **เตือนตาม DoD:** ห้ามวาด swatch เอง ต้องใช้ instance ของ DS ตารางต้องใช้ `table-cell/*` จากหน้า 28 Table ล้างสีดิบของหน้า 06 ให้เหลือ 0 ก่อนบอกเสร็จ

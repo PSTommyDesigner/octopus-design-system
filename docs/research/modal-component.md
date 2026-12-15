@@ -14,7 +14,7 @@ owner: "ux-researcher"
 
 **ป้ายแหล่ง:** `[ทางการ]` เอกสารหรือไฟล์ต้นทางขององค์กรเอง `[มาตรฐาน]` W3C หรือ WHATWG `[แหล่งรอง]` ผู้เชี่ยวชาญหรือบริษัทภายนอก `[คำนวณ]` ผู้วิจัยคำนวณเอง `[ตีความ]` ความเห็นของผู้วิจัย ไม่ใช่ข้อเท็จจริง `[ของเรา]` ค่าที่อ่านจากไฟล์ในโปรเจกต์นี้ `[ยืนยันไม่ได้]` มาจากความรู้เดิมของผู้วิจัย ดึงหน้าต้นทางไม่ได้ในรอบนี้
 
-> **สิ่งที่ตัดสินแล้ว ไม่เปิดใหม่ในเอกสารนี้** ชื่อ `Modal` เป็นกล่องกลางจอเท่านั้น (Drawer ยังไม่ทำ), ความกว้างตามกริด v2022 (คอลัมน์ 80 ร่อง 24) sm 392 md 600 lg 808, ความสูงพอดีเนื้อหาจนถึงความสูงจอหักขอบแล้วให้ส่วนเนื้อหาเลื่อน, ช่อง header (ชื่อ คำอธิบาย ปุ่มปิด) body footer, โหมด bare ที่ซ่อน header ให้เนื้อหาชนขอบพร้อมปุ่มปิดวงกลมลอยมุมบนขวา, ปุ่มปิดเป็น IconButton semi-rounded neutral tertiary ซ่อนได้, ฉากหลังเป็น token ใหม่ `modal/color/backdrop` ดำ 50 เปอร์เซ็นต์กับ background-blur md, เงา `shadows-bottom-xl`, ชั้น `--ntg-layer-overlay` (300) โดย toast อยู่เหนือที่ 400, โค้ดใช้ `<dialog>` กับ `showModal()` พร้อมล็อกการเลื่อน คืนโฟกัส `aria-labelledby` `aria-describedby` คลิกฉากหลังปิดได้ และ Esc ปิดได้
+> **สิ่งที่ตัดสินแล้ว ไม่เปิดใหม่ในเอกสารนี้** ชื่อ `Modal` เป็นกล่องกลางจอเท่านั้น (Drawer ยังไม่ทำ), ความกว้างตามกริด v2022 (คอลัมน์ 80 ร่อง 24) sm 392 md 600 lg 808, ความสูงพอดีเนื้อหาจนถึงความสูงจอหักขอบแล้วให้ส่วนเนื้อหาเลื่อน, ช่อง header (ชื่อ คำอธิบาย ปุ่มปิด) body footer, โหมด bare ที่ซ่อน header ให้เนื้อหาชนขอบพร้อมปุ่มปิดวงกลมลอยมุมบนขวา, ปุ่มปิดเป็น IconButton semi-rounded neutral tertiary ซ่อนได้, ฉากหลังเป็น token ใหม่ `modal/color/backdrop` ดำ 50 เปอร์เซ็นต์กับ background-blur md, เงา `shadows-bottom-xl`, ชั้น `--otpds-layer-overlay` (300) โดย toast อยู่เหนือที่ 400, โค้ดใช้ `<dialog>` กับ `showModal()` พร้อมล็อกการเลื่อน คืนโฟกัส `aria-labelledby` `aria-describedby` คลิกฉากหลังปิดได้ และ Esc ปิดได้
 >
 > **ของที่มีอยู่แล้วในเครื่อง** `docs/research/toast-banner-component.md` และ `effect-elevation.md` แตะเรื่องชั้นวางซ้อนกับเงาแล้ว เอกสารนี้ไม่ทวนซ้ำ อ่านค่าจริงจาก `tokens/output/css/variables.css` ในข้อ 2.2
 >
@@ -47,15 +47,15 @@ owner: "ux-researcher"
 
 ### 2.2 ค่าในโปรเจกต์ที่เกี่ยวข้อง `[ของเรา]`
 
-- **ชั้นวางซ้อน** `--ntg-layer-overlay: 300` คำอธิบายใน token เขียนว่าใช้กับ "กล่องโต้ตอบและฉากหลังมืด" และ `--ntg-layer-notification: 400` เขียนว่าต้องอ่านออก "แม้ขณะที่กล่องโต้ตอบเปิดอยู่"
-- **Toast** ใน `components/Toast/Toast.module.css` ใช้ `z-index: var(--ts-layer, var(--ntg-layer-notification))` เป็น `position: fixed` ธรรมดา ไม่ได้อยู่ใน top layer
-- **เงา** `--ntg-shadows-bottom-xl: 0px 20px 24px -4px` สีดำ 10 เปอร์เซ็นต์ คำอธิบายใน token ระบุไว้แล้วว่าใช้กับโมดัลและไดอะล็อก
-- **ความเบลอ** `--ntg-effect-background-blur-md: 16px` (xs 4, sm 8, lg 24, xl 40)
-- **สีฉากหลังที่มีอยู่** `--ntg-color-background-system-overlay` ชี้ gray-light-950 (`#0c111d`) แบบทึบ และในโหมดมืดชี้ gray-dark-800 ส่วนสีดำโปร่งมี primitive `color/base/black-50` (`rgba(0, 0, 0, 0.5)`) อยู่แล้ว token `modal/color/backdrop` ชี้ไปที่ตัวนี้ได้เลย ไม่ต้องสร้าง primitive ใหม่
-- **การเคลื่อนไหว** `--ntg-motion-duration-fast` 150ms (ขาออกของของลอย), `-default` 250ms (ขาเข้าของของลอย), `-slow` 400ms (แผงที่เลื่อนจากขอบจอ), `--ntg-motion-easing-enter` และ `-exit` มีครบแล้ว
+- **ชั้นวางซ้อน** `--otpds-layer-overlay: 300` คำอธิบายใน token เขียนว่าใช้กับ "กล่องโต้ตอบและฉากหลังมืด" และ `--otpds-layer-notification: 400` เขียนว่าต้องอ่านออก "แม้ขณะที่กล่องโต้ตอบเปิดอยู่"
+- **Toast** ใน `components/Toast/Toast.module.css` ใช้ `z-index: var(--ts-layer, var(--otpds-layer-notification))` เป็น `position: fixed` ธรรมดา ไม่ได้อยู่ใน top layer
+- **เงา** `--otpds-shadows-bottom-xl: 0px 20px 24px -4px` สีดำ 10 เปอร์เซ็นต์ คำอธิบายใน token ระบุไว้แล้วว่าใช้กับโมดัลและไดอะล็อก
+- **ความเบลอ** `--otpds-effect-background-blur-md: 16px` (xs 4, sm 8, lg 24, xl 40)
+- **สีฉากหลังที่มีอยู่** `--otpds-color-background-system-overlay` ชี้ gray-light-950 (`#0c111d`) แบบทึบ และในโหมดมืดชี้ gray-dark-800 ส่วนสีดำโปร่งมี primitive `color/base/black-50` (`rgba(0, 0, 0, 0.5)`) อยู่แล้ว token `modal/color/backdrop` ชี้ไปที่ตัวนี้ได้เลย ไม่ต้องสร้าง primitive ใหม่
+- **การเคลื่อนไหว** `--otpds-motion-duration-fast` 150ms (ขาออกของของลอย), `-default` 250ms (ขาเข้าของของลอย), `-slow` 400ms (แผงที่เลื่อนจากขอบจอ), `--otpds-motion-easing-enter` และ `-exit` มีครบแล้ว
 - **ตัวอักษร** `title-lg` 20/30 น้ำหนัก 500, `title-md` 18/28, `title-sm` 16/26, `body-md` 16/26, `body-sm` 14/24 (`section-heading-sm` กับ `-xs` มีขนาดเท่า `title-lg` กับ `title-md`)
 - **ระยะห่าง** `s1-sm` 4, `s1-lg` 8, `s2-xs` 12, `s2-sm` 16, `s2-md` 20, `s2-lg` 24, `s3-xs` 32
-- **มุมโค้ง** ยังไม่มี token มุมของ modal ตัวที่ใกล้คือ `--ntg-info-card-radius-*` 12 และ `--ntg-card-radius-*` 4
+- **มุมโค้ง** ยังไม่มี token มุมของ modal ตัวที่ใกล้คือ `--otpds-info-card-radius-*` 12 และ `--otpds-card-radius-*` 4
 
 ---
 
@@ -127,16 +127,16 @@ MDN แนะนำให้ใส่ `autofocus` บนของที่ผู
 
 1. **`closedby` ยังใช้ไม่ได้ทุกที่** Chrome รองรับตั้งแต่ 134 ([19]) caniuse ระบุว่า Safari บน iOS ถึง 26.4 ยังไม่รองรับ และ bug ของ WebKit ยังเปิดอยู่ ([18]) Firefox เปิดใน Nightly 140 ยังยืนยันรุ่นเสถียรไม่ได้ `[แหล่งรอง]` **ต้องเขียนคลิกฉากหลังด้วย JavaScript** (ตรวจว่าจุดที่คลิกอยู่นอกกรอบของกล่อง) แล้วค่อยใช้ `closedby` เมื่อทุกเบราว์เซอร์รองรับ
 2. **ล็อกการเลื่อนบน iOS Safari** `overflow: hidden` บน body ไม่ได้ผลเต็มที่ ลากนิ้วแล้วหน้าหลังยังเด้งได้ และ bug ของ WebKit ยังเปิดอยู่ ([21]) วิธีที่หลายแหล่งแนะนำคือ ตั้ง body เป็น `position: fixed` พร้อมจำตำแหน่งเลื่อนแล้วคืนค่าตอนปิด บวก `overscroll-behavior: contain` ที่ body ของกล่อง ([22]) `[แหล่งรอง]` และต้องชดเชยความกว้างของแถบเลื่อนที่หายไปไม่ให้หน้าขยับ (`scrollbar-gutter: stable` หรือ padding-right)
-3. **`::backdrop` กับ CSS variable** MDN เขียนว่า `::backdrop` "neither inherits from nor is inherited by any other elements" ([17]) แต่ CSSWG แก้ spec ให้รับค่าจากองค์ประกอบต้นทาง และ Chrome เปลี่ยนตามใน 122 ([27]) รุ่นของ Safari กับ Firefox ยืนยันไม่ได้ **ทางปลอดภัยคือประกาศค่า token บน `::backdrop` ตรง ๆ** เช่น `dialog::backdrop { background: var(--ntg-modal-color-backdrop) }` ซึ่งอ้าง `:root` และเช็กในเบราว์เซอร์จริง
+3. **`::backdrop` กับ CSS variable** MDN เขียนว่า `::backdrop` "neither inherits from nor is inherited by any other elements" ([17]) แต่ CSSWG แก้ spec ให้รับค่าจากองค์ประกอบต้นทาง และ Chrome เปลี่ยนตามใน 122 ([27]) รุ่นของ Safari กับ Firefox ยืนยันไม่ได้ **ทางปลอดภัยคือประกาศค่า token บน `::backdrop` ตรง ๆ** เช่น `dialog::backdrop { background: var(--otpds-modal-color-backdrop) }` ซึ่งอ้าง `:root` และเช็กในเบราว์เซอร์จริง
 4. **ความสูงบน iOS** ใช้ `dvh` ไม่ใช่ `vh` เพราะแถบเครื่องมือของ Safari ยืดหดได้ Untitled UI ใช้ตัวแปรความสูง visual viewport ด้วยเหตุนี้ ([13]) `[ตีความ]`
 5. **`aria-modal` บนมือถือ** ใน backlog ของ GOV.UK มีรายงานปี 2023 ว่า VoiceOver iOS กับ TalkBack ไม่รองรับ `aria-modal` จึงหลุดไปอ่านหน้าหลังได้ ([26]) `[แหล่งรอง]` `showModal()` แก้ข้อนี้ได้เพราะทำหน้าหลังเป็น inert จริง ไม่ได้พึ่ง `aria-modal` นี่เป็นเหตุผลที่ดีที่สุดที่เลือก `<dialog>` `[ตีความ]` ซึ่งตรงกับที่ Scott O'Hara แนะนำให้ใช้ `<dialog>` แทนกล่องที่เขียนเองในกรณีส่วนใหญ่ ([31])
 
 ### 4.4 ความเสี่ยงกับสิ่งที่ตัดสินแล้ว เรื่องชั้นของ toast `[ตีความ]`
 
-- กล่องที่เปิดด้วย `showModal()` อยู่ใน top layer ซึ่งอยู่ "on top of all other layers" ([28]) `z-index` ของของในหน้าปกติจึงแซงไม่ได้ **toast ที่ใช้ `z-index: 400` แบบ fixed จะอยู่ใต้ฉากหลังของ modal** ค่า `--ntg-layer-overlay` 300 บนตัวกล่องก็ไม่มีผลเช่นกัน
+- กล่องที่เปิดด้วย `showModal()` อยู่ใน top layer ซึ่งอยู่ "on top of all other layers" ([28]) `z-index` ของของในหน้าปกติจึงแซงไม่ได้ **toast ที่ใช้ `z-index: 400` แบบ fixed จะอยู่ใต้ฉากหลังของ modal** ค่า `--otpds-layer-overlay` 300 บนตัวกล่องก็ไม่มีผลเช่นกัน
 - นอกจากมองไม่เห็นแล้ว toast ยังอยู่ในส่วนที่ inert ปุ่มปิดของ toast กดไม่ได้ และประกาศ `aria-live` ในส่วนที่ inert อาจไม่ถูกอ่าน ต้องทดสอบกับโปรแกรมอ่านหน้าจอจริง
 - **ทางแก้ที่เป็นไปได้** (ต้องให้ ui-engineer ทดสอบก่อนเลือก) ก) ให้ toast เปิดเป็น `popover="manual"` และเรียก `showPopover()` ใหม่เมื่อมี modal เปิด เพราะของใน top layer เรียงตามลำดับที่เข้า ข) ให้ region ของ toast ย้ายเข้าไปอยู่ใน `<dialog>` ที่เปิดอยู่ชั่วคราว ค) ยอมรับว่าระหว่างเปิด modal ไม่แสดง toast และเลื่อนไปแสดงหลังปิด
-- token `--ntg-layer-overlay` ยังมีประโยชน์กับ fallback หรือกรณีที่ไม่ใช้ `<dialog>` แต่ควรเขียนใน doc ว่าค่าตัวเลขไม่ได้คุมลำดับเมื่อใช้ `showModal()`
+- token `--otpds-layer-overlay` ยังมีประโยชน์กับ fallback หรือกรณีที่ไม่ใช้ `<dialog>` แต่ควรเขียนใน doc ว่าค่าตัวเลขไม่ได้คุมลำดับเมื่อใช้ `showModal()`
 
 ### 4.5 โปรแกรมอ่านหน้าจอประกาศอะไร
 
@@ -202,10 +202,10 @@ MDN แนะนำให้ใส่ `autofocus` บนของที่ผู
 | 5 | body กับ footer | ช่อง 24 (`s2-lg`) | Material 3 เว้นรวมราว 24 [2] Carbon ใช้ 48 ซึ่งมากไปสำหรับกล่องเล็ก |
 | 6 | ระหว่างปุ่มใน footer | 12 (`s2-xs`) ชิดขวา ปุ่มหลักขวาสุด | Atlassian [6], Primer [11] |
 | 7 | ปุ่มปิดใน header | ชิดขอบบนขวาของ header จัดกลางแนวตั้งกับบรรทัดแรกของชื่อ ข้อความชื่อต้องเว้นที่ให้ปุ่มไม่ทับ | Primer ห่างขอบ 8 [11] Carbon มุมบนขวา [4] |
-| 8 | ชื่อ | `.ntg-typography-title-lg` (20/30) ทุกขนาด, คำอธิบาย `.ntg-typography-body-sm` (14/24) สีระดับ caption, body ใช้ `body-md` | ระดับหัวข้อของกล่องควรเด่นกว่าเนื้อหาสองขั้น `[ตีความ]` ถ้าเห็นว่า sm ดูใหญ่ไป ใช้ `title-md` (18/28) |
+| 8 | ชื่อ | `.otpds-typography-title-lg` (20/30) ทุกขนาด, คำอธิบาย `.otpds-typography-body-sm` (14/24) สีระดับ caption, body ใช้ `body-md` | ระดับหัวข้อของกล่องควรเด่นกว่าเนื้อหาสองขั้น `[ตีความ]` ถ้าเห็นว่า sm ดูใหญ่ไป ใช้ `title-md` (18/28) |
 | 9 | เส้นคั่น | **ไม่มีโดยปริยาย** แสดงเส้นใต้ header และเหนือ footer เฉพาะเมื่อ body เลื่อนได้และไม่ได้อยู่บนสุดหรือล่างสุด ใช้ component `Divider` ที่มีอยู่ | Primer บังคับเมื่อเลื่อน [11], Material 3 ไม่มีเส้น [2] |
 | 10 | มุมโค้ง | ขอ token ใหม่ `modal/radius` เสนอ 12 ให้เท่า info-card | ยังไม่มี token สำหรับกล่องลอย (ข้อ 2.2) |
-| 11 | ขาเข้า | ฉากหลังจางเข้า กล่องจาง+ขยายจาก 0.95 เป็น 1 ด้วย `--ntg-motion-duration-default` (250ms) กับ `easing-enter` | Untitled UI ขยายจาก 95 เปอร์เซ็นต์ [13], token ของเรากำหนดไว้แล้วว่าขาเข้าของลอยใช้ 250 |
+| 11 | ขาเข้า | ฉากหลังจางเข้า กล่องจาง+ขยายจาก 0.95 เป็น 1 ด้วย `--otpds-motion-duration-default` (250ms) กับ `easing-enter` | Untitled UI ขยายจาก 95 เปอร์เซ็นต์ [13], token ของเรากำหนดไว้แล้วว่าขาเข้าของลอยใช้ 250 |
 | 12 | ขาออก | ย้อนกลับด้วย `duration-fast` (150ms) กับ `easing-exit` ต้อง transition `display` และ `overlay` แบบ `allow-discrete` ไม่อย่างนั้นกล่องหลุดจาก top layer ก่อนจางเสร็จ | Chrome for Developers [20], Untitled UI ขาออกสั้นกว่าขาเข้า [13] |
 | 13 | ลดการเคลื่อนไหว | ใต้ `prefers-reduced-motion: reduce` เหลือจางอย่างเดียว ไม่ขยาย | หลักเดียวกับ BarChart |
 | 14 | โฟกัสแรก | ค่าเริ่มต้นคือปุ่มปิด, prop `initialFocus` ให้เลือกช่องกรอกแรก หัวข้อ หรือปุ่มที่ปลอดภัยที่สุด, กล่องยืนยันลบโฟกัสปุ่มยกเลิก | APG [15], MDN [16] |

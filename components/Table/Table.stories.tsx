@@ -132,7 +132,7 @@ export const CellTypes: Story = {
         { id: 'link', header: 'link', variant: 'link', render: () => <LinkButton size="sm">เปิด</LinkButton> },
         { id: 'group', header: 'avatar-group', inline: true, render: (r) => <><span>{r.rating} คน</span><AvatarGroup size="xs" max={5}>{Array.from({ length: r.rating }, (_, i) => <Avatar key={i} src={IMG(20 + i)} alt="" />)}</AvatarGroup></> },
         { id: 'progress', header: 'progress-bar', width: '200px', render: (r) => <ProgressBar label={`ความคืบหน้าของ ${r.name}`} value={r.progress} size="sm" /> },
-        { id: 'star', header: 'star', inline: true, render: (r) => Array.from({ length: 5 }, (_, i) => <Icon key={i} name="star-fill" size="sm" style={{ color: i < r.rating ? 'var(--ntg-color-foreground-system-warning-primary)' : 'var(--ntg-color-foreground-system-disabled)' }} />) },
+        { id: 'star', header: 'star', inline: true, render: (r) => Array.from({ length: 5 }, (_, i) => <Icon key={i} name="star-fill" size="sm" style={{ color: i < r.rating ? 'var(--otpds-color-foreground-system-warning-primary)' : 'var(--otpds-color-foreground-system-disabled)' }} />) },
         { id: 'icon', header: 'icon', variant: 'icon', render: () => <><Icon name="edit" size="sm" title="แก้ไข" /><Icon name="delete" size="sm" title="ลบ" /></> },
         { id: 'action', header: 'action', variant: 'action', render: (r) => <IconButton icon="more-vert" label={`จัดการ ${r.name}`} family="neutral" hierarchy="tertiary" size="sm" /> },
       ]}

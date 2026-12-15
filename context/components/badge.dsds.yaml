@@ -172,47 +172,47 @@ sections:
     items:
       - term: Container
         definition: >-
-          The badge box, a span. Padding is --ntg-<shape>-badge-padding-<side>-<size> (shape semi-rounded or pill),
-          and the gap between text and icon is --ntg-<shape>-badge-gap-<size>. No height is set: the height is the
+          The badge box, a span. Padding is --otpds-<shape>-badge-padding-<side>-<size> (shape semi-rounded or pill),
+          and the gap between text and icon is --otpds-<shape>-badge-gap-<size>. No height is set: the height is the
           top and bottom padding plus the line height of the text style, 18, 22, 26, 30 and 34 for xs to xl, the same
-          as --ntg-<shape>-badge-size-<size> and the same as Tag at every size. Corner radius is
-          --ntg-semi-rounded-badge-radius-<size>-<corner> for semi-rounded (3 to 5 in half-pixel steps)
-          and --ntg-pill-badge-radius-full for pill.
+          as --otpds-<shape>-badge-size-<size> and the same as Tag at every size. Corner radius is
+          --otpds-semi-rounded-badge-radius-<size>-<corner> for semi-rounded (3 to 5 in half-pixel steps)
+          and --otpds-pill-badge-radius-full for pill.
       - term: Border
         definition: >-
           Hierarchy tertiary only, 1px wide, drawn as an inset box-shadow because the Figma stroke is INSIDE and takes
-          no space. Color is --ntg-color-utility-u-<family>-300.
+          no space. Color is --otpds-color-utility-u-<family>-300.
       - term: Title
         definition: >-
-          The children, in a span with left and right padding --ntg-<shape>-badge-title-padding-<side>-<size>.
+          The children, in a span with left and right padding --otpds-<shape>-badge-title-padding-<side>-<size>.
           Text style is label/xs for sizes xs and sm, label/sm for md, label/md for lg and label/lg for xl.
           sm keeps the xs text style on purpose. Figma property badge-title.
       - term: Trailing icon
         definition: >-
-          Optional, set with trailingIcon, drawn after the title with aria-hidden. Size is --ntg-<shape>-badge-icon-<size>
-          (10, 12, 14, 16, 18) and --ntg-link-badge-icon-<size> for link. Figma properties trailing-icon and
+          Optional, set with trailingIcon, drawn after the title with aria-hidden. Size is --otpds-<shape>-badge-icon-<size>
+          (10, 12, 14, 16, 18) and --otpds-link-badge-icon-<size> for link. Figma properties trailing-icon and
           trailing-icon-swap.
       - term: Icon-only badge
         definition: >-
           Drawn when children is undefined and icon is set. One icon with aria-hidden, and label as the aria-label of
-          the box. The box is square: padding on all four sides is --ntg-semi-rounded-badge-icon-badge-padding-<size>
-          for semi-rounded or --ntg-circular-badge-padding-<size> for circular, and the icon is
-          --ntg-semi-rounded-badge-icon-badge-icon-<size> or --ntg-circular-badge-icon-<size>.
-          Radius is --ntg-semi-rounded-badge-radius-<size>-<corner> or --ntg-circular-badge-radius-full.
+          the box. The box is square: padding on all four sides is --otpds-semi-rounded-badge-icon-badge-padding-<size>
+          for semi-rounded or --otpds-circular-badge-padding-<size> for circular, and the icon is
+          --otpds-semi-rounded-badge-icon-badge-icon-<size> or --otpds-circular-badge-icon-<size>.
+          Radius is --otpds-semi-rounded-badge-radius-<size>-<corner> or --otpds-circular-badge-radius-full.
           Figma sets semi-rounded-icon-badge and circular-icon-badge, property leading-icon-swap.
       - term: Link shape
         definition: >-
-          Text with an optional trailing icon, no fill and no border. Padding is --ntg-link-badge-padding-no on every
-          side, the title padding is --ntg-link-badge-title-padding-<side>-<size>, and the height is the text line height,
-          --ntg-link-badge-size-<size> (16, 16, 22, 24, 26). It ignores hierarchy. Figma set link-badge, which has a size
+          Text with an optional trailing icon, no fill and no border. Padding is --otpds-link-badge-padding-no on every
+          side, the title padding is --otpds-link-badge-title-padding-<side>-<size>, and the height is the text line height,
+          --otpds-link-badge-size-<size> (16, 16, 22, 24, 26). It ignores hierarchy. Figma set link-badge, which has a size
           axis only.
       - term: Color
         definition: >-
           Fill, border, text and icon come from family and hierarchy, generated from Figma into Badge.module.css.
-          Primary is a solid fill, --ntg-color-background-brand-solid for brand and --ntg-color-utility-u-<family>-<step>
-          for the others (neutral uses gray), with text --ntg-color-text-general-const-white and icon
-          --ntg-icon-general-const-white. Secondary is the light fill --ntg-color-utility-u-<family>-50 with text in the family step.
-          Tertiary is --ntg-color-background-general-primary with a border and text in the family step.
+          Primary is a solid fill, --otpds-color-background-brand-solid for brand and --otpds-color-utility-u-<family>-<step>
+          for the others (neutral uses gray), with text --otpds-color-text-general-const-white and icon
+          --otpds-icon-general-const-white. Secondary is the light fill --otpds-color-utility-u-<family>-50 with text in the family step.
+          Tertiary is --otpds-color-background-general-primary with a border and text in the family step.
           The step is 600 for brand, neutral, red, green, yellow and purple, and 400 for cyan, blue, pink, bamboo and brown,
           with outliers, so read colors from Figma one set and family at a time, never by formula.
       - term: Hierarchy names

@@ -26,7 +26,7 @@ entries:
               Nation Digital projects use nation-digital. The only allowed mix is v2026 on mobile with v2022 on tablet and desktop.
             checkedBy: manual
           - level: must
-            statement: Use the grid tokens, such as --ntg-grid-v2022-desktop-container, and the breakpoint tokens --ntg-grid-breakpoint-*. Never type values such as 1224px.
+            statement: Use the grid tokens, such as --otpds-grid-v2022-desktop-container, and the breakpoint tokens --otpds-grid-breakpoint-*. Never type values such as 1224px.
             checkedBy: manual
           - level: must
             statement: Column width is computed, not stored. In code use repeat(<columns>, 1fr).
@@ -35,7 +35,7 @@ entries:
             statement: Content sits on the columns. A width of n columns is n × column width + (n - 1) × gutter. If it doesn't add up, the piece is off the grid.
             checkedBy: manual
           - level: must
-            statement: Page and section spacing uses the layout spacing scale --ntg-size-space-*. See size.space in context/tokens/tokens.dsds.yaml.
+            statement: Page and section spacing uses the layout spacing scale --otpds-size-space-*. See size.space in context/tokens/tokens.dsds.yaml.
             checkedBy: manual
           - level: must-not
             statement: Change v2022 mobile values to get a different mobile grid. v2022 is published and old work depends on it. Use v2026.
@@ -48,11 +48,11 @@ entries:
             body: |
               | Screen | Width | Token |
               | --- | --- | --- |
-              | Full HD | 1920 | --ntg-grid-breakpoint-fullhd |
-              | Desktop | 1440 | --ntg-grid-breakpoint-desktop |
-              | Tablet landscape | 1024 | --ntg-grid-breakpoint-tablet-h |
-              | Tablet portrait | 768 | --ntg-grid-breakpoint-tablet-v |
-              | Mobile | 375 | --ntg-grid-breakpoint-mobile |
+              | Full HD | 1920 | --otpds-grid-breakpoint-fullhd |
+              | Desktop | 1440 | --otpds-grid-breakpoint-desktop |
+              | Tablet landscape | 1024 | --otpds-grid-breakpoint-tablet-h |
+              | Tablet portrait | 768 | --otpds-grid-breakpoint-tablet-v |
+              | Mobile | 375 | --otpds-grid-breakpoint-mobile |
           - title: Version 2022 (group news websites)
             body: |
               | Screen | Columns | Gutter | Margin | Container | Column |
@@ -67,7 +67,7 @@ entries:
               | --- | --- | --- | --- |
               | Mobile 360 | 4 | 8 | 24 |
 
-              Tokens: --ntg-grid-v2026-mobile-columns, -gutter, -margin. Container and column width are not tokens.
+              Tokens: --otpds-grid-v2026-mobile-columns, -gutter, -margin. Container and column width are not tokens.
           - title: Nation Digital
             body: |
               | Screen | Columns | Gutter | Margin | Container | Column |
@@ -92,7 +92,7 @@ entries:
         for: all
         items:
           - level: must
-            statement: Set z-index only with the layer tokens --ntg-layer-content, -sticky, -floating, -overlay and -notification. Never a typed number.
+            statement: Set z-index only with the layer tokens --otpds-layer-content, -sticky, -floating, -overlay and -notification. Never a typed number.
             checkedBy: manual
           - level: must
             statement: Notifications sit on the top layer, above dialogs, so the result of an action can still be read while a dialog is open.
@@ -102,15 +102,15 @@ entries:
         context: terms
         items:
           - term: content
-            definition: --ntg-layer-content (0). Normal page content that floats over nothing. No shadow or --ntg-shadows-bottom-xs for cards.
+            definition: --otpds-layer-content (0). Normal page content that floats over nothing. No shadow or --otpds-shadows-bottom-xs for cards.
           - term: sticky
-            definition: --ntg-layer-sticky (100). Bars fixed to an edge of the screen, such as a header that stays while scrolling. Above content, below anything the user just opened. Bars fixed at the bottom use --ntg-shadows-top-*.
+            definition: --otpds-layer-sticky (100). Bars fixed to an edge of the screen, such as a header that stays while scrolling. Above content, below anything the user just opened. Bars fixed at the bottom use --otpds-shadows-top-*.
           - term: floating
-            definition: --ntg-layer-floating (200). Things that open from what the user points at or presses, such as tooltips and dropdown panels. Shadow --ntg-shadows-bottom-md.
+            definition: --otpds-layer-floating (200). Things that open from what the user points at or presses, such as tooltips and dropdown panels. Shadow --otpds-shadows-bottom-md.
           - term: overlay
-            definition: --ntg-layer-overlay (300). Panels that take the whole page's attention, such as dialogs and the dark backdrop. Above all content. Shadow --ntg-shadows-bottom-xl, backdrop blur --ntg-effect-background-blur-md or -lg.
+            definition: --otpds-layer-overlay (300). Panels that take the whole page's attention, such as dialogs and the dark backdrop. Above all content. Shadow --otpds-shadows-bottom-xl, backdrop blur --otpds-effect-background-blur-md or -lg.
           - term: notification
-            definition: --ntg-layer-notification (400). Floating messages such as toasts. The highest layer on purpose.
+            definition: --otpds-layer-notification (400). Floating messages such as toasts. The highest layer on purpose.
 
   - kind: entry
     id: motion
@@ -126,7 +126,7 @@ entries:
         for: all
         items:
           - level: must
-            statement: Use --ntg-motion-duration-* and --ntg-motion-easing-* for transitions and animations. Never typed durations or curves.
+            statement: Use --otpds-motion-duration-* and --otpds-motion-easing-* for transitions and animations. Never typed durations or curves.
             checkedBy: manual
           - level: must
             statement: An exit is faster than or as fast as its entry.
@@ -136,12 +136,12 @@ entries:
         context: terms
         items:
           - term: fast
-            definition: --ntg-motion-duration-fast (150ms). Changes in place, such as color on hover, and the exit of things that float over content.
+            definition: --otpds-motion-duration-fast (150ms). Changes in place, such as color on hover, and the exit of things that float over content.
           - term: default
-            definition: --ntg-motion-duration-default (250ms). The system default. The entry of things that float over content, such as toasts, tooltips and dropdown panels.
+            definition: --otpds-motion-duration-default (250ms). The system default. The entry of things that float over content, such as toasts, tooltips and dropdown panels.
           - term: slow
-            definition: --ntg-motion-duration-slow (400ms). Things that travel far, such as a panel that slides in from the edge of the screen. Feels sluggish on small things.
+            definition: --otpds-motion-duration-slow (400ms). Things that travel far, such as a panel that slides in from the edge of the screen. Feels sluggish on small things.
           - term: enter
-            definition: --ntg-motion-easing-enter. Starts fast and settles, so things that appear seem to stop on their own.
+            definition: --otpds-motion-easing-enter. Starts fast and settles, so things that appear seem to stop on their own.
           - term: exit
-            definition: --ntg-motion-easing-exit. Starts slow and speeds away, so things that leave don't hold the eye.
+            definition: --otpds-motion-easing-exit. Starts slow and speeds away, so things that leave don't hold the eye.

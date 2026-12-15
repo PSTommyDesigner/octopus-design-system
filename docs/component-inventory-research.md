@@ -40,11 +40,11 @@ color.<property>.<component>.<variant?>.<state?>
 ```
 | ตัวอย่าง | CSS variable |
 |---|---|
-| `color.background.button.primary` | `--ntg-color-background-button-primary` |
-| `color.background.button.primary.hover` | `--ntg-color-background-button-primary-hover` |
-| `color.text.button.primary` | `--ntg-color-text-button-primary` |
-| `color.border.input.error` | `--ntg-color-border-input-error` |
-| `color.icon.tag.default` | `--ntg-color-icon-tag-default` |
+| `color.background.button.primary` | `--otpds-color-background-button-primary` |
+| `color.background.button.primary.hover` | `--otpds-color-background-button-primary-hover` |
+| `color.text.button.primary` | `--otpds-color-text-button-primary` |
+| `color.border.input.error` | `--otpds-color-border-input-error` |
+| `color.icon.tag.default` | `--otpds-color-icon-tag-default` |
 
 - `<property>` = `background · text · border · icon · ring`(focus) · `effect`(shadow)
 - `<component>` = `button · input · checkbox · radio · switch · slider · tab · badge · tag · progress · alert · tooltip · modal · avatar · table · …`

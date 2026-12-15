@@ -25,17 +25,17 @@
 .viewport {
   position: fixed;
   /* ยึดล่างขวาบนเดสก์ท็อป ระยะขอบใช้ระยะขอบของขนาดกลาง ซึ่งเป็นขนาดเริ่มต้นของระบบ */
-  inset-block-end: var(--ntg-toast-padding-md);
-  inset-inline-end: var(--ntg-toast-padding-md);
+  inset-block-end: var(--otpds-toast-padding-md);
+  inset-inline-end: var(--otpds-toast-padding-md);
   /*
-   * ชั้นการวางซ้อน อ้าง token --ntg-layer-notification (400) ซึ่งเป็นชั้นสูงสุดของระบบ
+   * ชั้นการวางซ้อน อ้าง token --otpds-layer-notification (400) ซึ่งเป็นชั้นสูงสุดของระบบ
    * เพราะข้อความแจ้งต้องอยู่เหนือทั้งแผงลอยและชั้นฉากทับ
    *
    * ⚠️ --ts-layer ตั้งใจไม่ประกาศค่าไว้ จะได้ตกไปใช้ token เป็นค่าตั้งต้น
    *    ถ้าแอปปลายทางมีชั้นที่สูงกว่านี้ ให้ตั้ง --ts-layer จากข้างนอก
    *    แทนการแก้ไฟล์นี้ ถ้ามาประกาศค่าไว้ที่นี่ ตัวตั้งต้นจะถูกบังจนทับจากข้างนอกไม่ได้ผล
    */
-  z-index: var(--ts-layer, var(--ntg-layer-notification));
+  z-index: var(--ts-layer, var(--otpds-layer-notification));
   /*
    * กล่องนี้เป็น popover="manual" เพื่อให้อยู่เหนือ Modal ใน top layer (ดู ToastStack ใน Toast.tsx)
    * ล้างค่าตั้งต้นของเบราว์เซอร์ที่ใส่ให้ [popover] ไม่งั้นกล่องจะลอยกลางจอ มีกรอบ และมีพื้นขาว
@@ -59,9 +59,9 @@
   flex-direction: column;
   /* ใบใหม่เข้าด้านล่าง จึงเรียงจากเก่าไปใหม่ตามลำดับ DOM ปกติ */
   align-items: flex-end;
-  gap: var(--ntg-size-space-s1-lg);
-  margin: var(--ntg-size-space-none);
-  padding: var(--ntg-size-space-none);
+  gap: var(--otpds-size-space-s1-lg);
+  margin: var(--otpds-size-space-none);
+  padding: var(--otpds-size-space-none);
   list-style: none;
 }
 
@@ -71,12 +71,12 @@
  * ก่อนหน้านี้ไม่มีกฎนี้ ใบ 360 จึงล้นจอ 320 ถึง 375 ทางซ้าย (พบในแอป ATS 2026-12-03)
  *
  * ⚠️ 768 เขียนเป็นเลขเพราะ @media อ่าน custom property ไม่ได้ตามข้อกำหนดของ CSS
- *    ค่านี้ตรงกับ --ntg-grid-breakpoint-tablet-v ถ้าแก้ token ต้องมาแก้บรรทัดนี้ด้วย
+ *    ค่านี้ตรงกับ --otpds-grid-breakpoint-tablet-v ถ้าแก้ token ต้องมาแก้บรรทัดนี้ด้วย
  */
 @media (max-width: 767px) {
   /* ต้องตั้งความกว้างเอง เพราะเบราว์เซอร์ใส่ width: fit-content ให้ [popover] กองจึงไม่ยืดตามขอบสองข้าง
      เขียนเป็น calc จากความกว้างจอ (100% ของกล่อง fixed คือจอ) ลบระยะขอบสองข้าง ชัดกว่าการล้างค่าของเบราว์เซอร์ด้วย auto */
-  .viewport { inset-inline-start: var(--ntg-toast-padding-md); inline-size: calc(100% - 2 * var(--ntg-toast-padding-md)); }
+  .viewport { inset-inline-start: var(--otpds-toast-padding-md); inline-size: calc(100% - 2 * var(--otpds-toast-padding-md)); }
   .list { align-items: stretch; }
   .list .root { inline-size: auto; }
 }
@@ -101,7 +101,7 @@
   inline-size: 1px;
   block-size: 1px;
   margin: -1px;
-  padding: var(--ntg-size-space-none);
+  padding: var(--otpds-size-space-none);
   border: 0;
   overflow: hidden;
   clip-path: inset(50%);
@@ -114,10 +114,10 @@
   /* ── ขนาด md เป็นค่าเริ่มต้น ─────────────────────────────── */
 
   /* เวลาและเส้นโค้งการเคลื่อนไหว อ้าง token ของระบบ ดูคำอธิบายที่หัวไฟล์ */
-  --ts-enter-duration: var(--ntg-motion-duration-default);
-  --ts-leave-duration: var(--ntg-motion-duration-fast);
-  --ts-enter-ease: var(--ntg-motion-easing-enter);
-  --ts-leave-ease: var(--ntg-motion-easing-exit);
+  --ts-enter-duration: var(--otpds-motion-duration-default);
+  --ts-leave-duration: var(--otpds-motion-duration-fast);
+  --ts-enter-ease: var(--otpds-motion-easing-enter);
+  --ts-leave-ease: var(--otpds-motion-easing-exit);
 
   /* ค่าคงที่ของเกณฑ์ WCAG 2.5.5 ไม่ใช่ค่าของระบบออกแบบ */
   --ts-touch-target: 44px;
@@ -182,7 +182,7 @@
 }
 
 .title {
-  margin: var(--ntg-size-space-none);
+  margin: var(--otpds-size-space-none);
   color: var(--ts-fg);
   font-family: var(--ts-title-family);
   font-size: var(--ts-title-size);
@@ -194,7 +194,7 @@
 }
 
 .description {
-  margin: var(--ntg-size-space-none);
+  margin: var(--otpds-size-space-none);
   color: var(--ts-desc-fg);
   font-family: var(--ts-desc-family);
   font-size: var(--ts-desc-size);
@@ -225,7 +225,7 @@
   inline-size: var(--ts-icon);
   /* สูงเท่าบรรทัดหัวข้อ ปุ่มจึงตรงแนวกับไอคอนฝั่งซ้าย */
   block-size: var(--ts-title-line);
-  padding: var(--ntg-size-space-none);
+  padding: var(--otpds-size-space-none);
   border: none;
   /*
    * กลุ่ม toast ไม่มี token มุมโค้งเต็มของตัวเอง จึงหยิบของป้ายกลมมาใช้
@@ -257,29 +257,29 @@
 
 .close:focus-visible {
   outline: none;
-  box-shadow: var(--ntg-focused-ring-default);
+  box-shadow: var(--otpds-focused-ring-default);
 }
 
 /* ═══ ชนิด 5 ค่า ทรงเดียวคือพื้นสีอ่อน ═══════════════════════════ */
 
 /* ═══ ส่วนที่สร้างจากไฟล์ออกแบบ ═══ */
 /* ── ตัวอักษรต่อขนาด จาก text style ของชั้นข้อความในไฟล์ออกแบบ ── */
-.xs { --ts-title-family: var(--ntg-typography-font-family-label-sm); --ts-title-size: var(--ntg-typography-font-size-label-sm); --ts-title-line: var(--ntg-typography-line-height-label-sm); --ts-title-weight: var(--ntg-typography-font-weight-label-sm); --ts-title-space: var(--ntg-typography-letter-space-label-sm); --ts-desc-family: var(--ntg-typography-font-family-body-xs); --ts-desc-size: var(--ntg-typography-font-size-body-xs); --ts-desc-line: var(--ntg-typography-line-height-body-xs); --ts-desc-weight: var(--ntg-typography-font-weight-body-xs); --ts-desc-space: var(--ntg-typography-letter-space-body-xs); }
-.sm { --ts-title-family: var(--ntg-typography-font-family-label-md); --ts-title-size: var(--ntg-typography-font-size-label-md); --ts-title-line: var(--ntg-typography-line-height-label-md); --ts-title-weight: var(--ntg-typography-font-weight-label-md); --ts-title-space: var(--ntg-typography-letter-space-label-md); --ts-desc-family: var(--ntg-typography-font-family-body-xs); --ts-desc-size: var(--ntg-typography-font-size-body-xs); --ts-desc-line: var(--ntg-typography-line-height-body-xs); --ts-desc-weight: var(--ntg-typography-font-weight-body-xs); --ts-desc-space: var(--ntg-typography-letter-space-body-xs); }
-.md { --ts-title-family: var(--ntg-typography-font-family-label-lg); --ts-title-size: var(--ntg-typography-font-size-label-lg); --ts-title-line: var(--ntg-typography-line-height-label-lg); --ts-title-weight: var(--ntg-typography-font-weight-label-lg); --ts-title-space: var(--ntg-typography-letter-space-label-lg); --ts-desc-family: var(--ntg-typography-font-family-body-sm); --ts-desc-size: var(--ntg-typography-font-size-body-sm); --ts-desc-line: var(--ntg-typography-line-height-body-sm); --ts-desc-weight: var(--ntg-typography-font-weight-body-sm); --ts-desc-space: var(--ntg-typography-letter-space-body-sm); }
-.lg { --ts-title-family: var(--ntg-typography-font-family-label-xl); --ts-title-size: var(--ntg-typography-font-size-label-xl); --ts-title-line: var(--ntg-typography-line-height-label-xl); --ts-title-weight: var(--ntg-typography-font-weight-label-xl); --ts-title-space: var(--ntg-typography-letter-space-label-xl); --ts-desc-family: var(--ntg-typography-font-family-body-md); --ts-desc-size: var(--ntg-typography-font-size-body-md); --ts-desc-line: var(--ntg-typography-line-height-body-md); --ts-desc-weight: var(--ntg-typography-font-weight-body-md); --ts-desc-space: var(--ntg-typography-letter-space-body-md); }
-.xl { --ts-title-family: var(--ntg-typography-font-family-title-lg); --ts-title-size: var(--ntg-typography-font-size-title-lg); --ts-title-line: var(--ntg-typography-line-height-title-lg); --ts-title-weight: var(--ntg-typography-font-weight-title-lg); --ts-title-space: var(--ntg-typography-letter-space-title-lg); --ts-desc-family: var(--ntg-typography-font-family-body-lg); --ts-desc-size: var(--ntg-typography-font-size-body-lg); --ts-desc-line: var(--ntg-typography-line-height-body-lg); --ts-desc-weight: var(--ntg-typography-font-weight-body-lg); --ts-desc-space: var(--ntg-typography-letter-space-body-lg); }
+.xs { --ts-title-family: var(--otpds-typography-font-family-label-sm); --ts-title-size: var(--otpds-typography-font-size-label-sm); --ts-title-line: var(--otpds-typography-line-height-label-sm); --ts-title-weight: var(--otpds-typography-font-weight-label-sm); --ts-title-space: var(--otpds-typography-letter-space-label-sm); --ts-desc-family: var(--otpds-typography-font-family-body-xs); --ts-desc-size: var(--otpds-typography-font-size-body-xs); --ts-desc-line: var(--otpds-typography-line-height-body-xs); --ts-desc-weight: var(--otpds-typography-font-weight-body-xs); --ts-desc-space: var(--otpds-typography-letter-space-body-xs); }
+.sm { --ts-title-family: var(--otpds-typography-font-family-label-md); --ts-title-size: var(--otpds-typography-font-size-label-md); --ts-title-line: var(--otpds-typography-line-height-label-md); --ts-title-weight: var(--otpds-typography-font-weight-label-md); --ts-title-space: var(--otpds-typography-letter-space-label-md); --ts-desc-family: var(--otpds-typography-font-family-body-xs); --ts-desc-size: var(--otpds-typography-font-size-body-xs); --ts-desc-line: var(--otpds-typography-line-height-body-xs); --ts-desc-weight: var(--otpds-typography-font-weight-body-xs); --ts-desc-space: var(--otpds-typography-letter-space-body-xs); }
+.md { --ts-title-family: var(--otpds-typography-font-family-label-lg); --ts-title-size: var(--otpds-typography-font-size-label-lg); --ts-title-line: var(--otpds-typography-line-height-label-lg); --ts-title-weight: var(--otpds-typography-font-weight-label-lg); --ts-title-space: var(--otpds-typography-letter-space-label-lg); --ts-desc-family: var(--otpds-typography-font-family-body-sm); --ts-desc-size: var(--otpds-typography-font-size-body-sm); --ts-desc-line: var(--otpds-typography-line-height-body-sm); --ts-desc-weight: var(--otpds-typography-font-weight-body-sm); --ts-desc-space: var(--otpds-typography-letter-space-body-sm); }
+.lg { --ts-title-family: var(--otpds-typography-font-family-label-xl); --ts-title-size: var(--otpds-typography-font-size-label-xl); --ts-title-line: var(--otpds-typography-line-height-label-xl); --ts-title-weight: var(--otpds-typography-font-weight-label-xl); --ts-title-space: var(--otpds-typography-letter-space-label-xl); --ts-desc-family: var(--otpds-typography-font-family-body-md); --ts-desc-size: var(--otpds-typography-font-size-body-md); --ts-desc-line: var(--otpds-typography-line-height-body-md); --ts-desc-weight: var(--otpds-typography-font-weight-body-md); --ts-desc-space: var(--otpds-typography-letter-space-body-md); }
+.xl { --ts-title-family: var(--otpds-typography-font-family-title-lg); --ts-title-size: var(--otpds-typography-font-size-title-lg); --ts-title-line: var(--otpds-typography-line-height-title-lg); --ts-title-weight: var(--otpds-typography-font-weight-title-lg); --ts-title-space: var(--otpds-typography-letter-space-title-lg); --ts-desc-family: var(--otpds-typography-font-family-body-lg); --ts-desc-size: var(--otpds-typography-font-size-body-lg); --ts-desc-line: var(--otpds-typography-line-height-body-lg); --ts-desc-weight: var(--otpds-typography-font-weight-body-lg); --ts-desc-space: var(--otpds-typography-letter-space-body-lg); }
 
 /* ── โครง (ระยะ ขนาด มุมโค้ง เงา) ต่อ ชุด × ขนาด อ่านจากชั้นของตระกูลอ้างอิง ── */
-.root.xs { --ts-w: var(--ntg-toast-width-xs); --ts-pt: var(--ntg-toast-padding-xs); --ts-pr: var(--ntg-toast-padding-xs); --ts-pb: var(--ntg-toast-padding-xs); --ts-pl: var(--ntg-toast-padding-xs); --ts-gap: var(--ntg-toast-gap-xs); --ts-r-tl: var(--ntg-toast-radius-xs); --ts-r-tr: var(--ntg-toast-radius-xs); --ts-r-br: var(--ntg-toast-radius-xs); --ts-r-bl: var(--ntg-toast-radius-xs); --ts-icon: var(--ntg-toast-icon-xs); --ts-action-gap: var(--ntg-toast-action-gap-xs); --ts-stack: var(--ntg-toast-stack-xs); --ts-close: var(--ntg-toast-icon-xs); }
-.root.sm { --ts-w: var(--ntg-toast-width-sm); --ts-pt: var(--ntg-toast-padding-sm); --ts-pr: var(--ntg-toast-padding-sm); --ts-pb: var(--ntg-toast-padding-sm); --ts-pl: var(--ntg-toast-padding-sm); --ts-gap: var(--ntg-toast-gap-sm); --ts-r-tl: var(--ntg-toast-radius-sm); --ts-r-tr: var(--ntg-toast-radius-sm); --ts-r-br: var(--ntg-toast-radius-sm); --ts-r-bl: var(--ntg-toast-radius-sm); --ts-icon: var(--ntg-toast-icon-sm); --ts-action-gap: var(--ntg-toast-action-gap-sm); --ts-stack: var(--ntg-toast-stack-sm); --ts-close: var(--ntg-toast-icon-sm); }
-.root.md { --ts-w: var(--ntg-toast-width-md); --ts-pt: var(--ntg-toast-padding-md); --ts-pr: var(--ntg-toast-padding-md); --ts-pb: var(--ntg-toast-padding-md); --ts-pl: var(--ntg-toast-padding-md); --ts-gap: var(--ntg-toast-gap-md); --ts-r-tl: var(--ntg-toast-radius-md); --ts-r-tr: var(--ntg-toast-radius-md); --ts-r-br: var(--ntg-toast-radius-md); --ts-r-bl: var(--ntg-toast-radius-md); --ts-icon: var(--ntg-toast-icon-md); --ts-action-gap: var(--ntg-toast-action-gap-md); --ts-stack: var(--ntg-toast-stack-md); --ts-close: var(--ntg-toast-icon-md); }
-.root.lg { --ts-w: var(--ntg-toast-width-lg); --ts-pt: var(--ntg-toast-padding-lg); --ts-pr: var(--ntg-toast-padding-lg); --ts-pb: var(--ntg-toast-padding-lg); --ts-pl: var(--ntg-toast-padding-lg); --ts-gap: var(--ntg-toast-gap-lg); --ts-r-tl: var(--ntg-toast-radius-lg); --ts-r-tr: var(--ntg-toast-radius-lg); --ts-r-br: var(--ntg-toast-radius-lg); --ts-r-bl: var(--ntg-toast-radius-lg); --ts-icon: var(--ntg-toast-icon-lg); --ts-action-gap: var(--ntg-toast-action-gap-lg); --ts-stack: var(--ntg-toast-stack-lg); --ts-close: var(--ntg-toast-icon-lg); }
-.root.xl { --ts-w: var(--ntg-toast-width-xl); --ts-pt: var(--ntg-toast-padding-xl); --ts-pr: var(--ntg-toast-padding-xl); --ts-pb: var(--ntg-toast-padding-xl); --ts-pl: var(--ntg-toast-padding-xl); --ts-gap: var(--ntg-toast-gap-xl); --ts-r-tl: var(--ntg-toast-radius-xl); --ts-r-tr: var(--ntg-toast-radius-xl); --ts-r-br: var(--ntg-toast-radius-xl); --ts-r-bl: var(--ntg-toast-radius-xl); --ts-icon: var(--ntg-toast-icon-xl); --ts-action-gap: var(--ntg-toast-action-gap-xl); --ts-stack: var(--ntg-toast-stack-xl); --ts-close: var(--ntg-toast-icon-xl); }
+.root.xs { --ts-w: var(--otpds-toast-width-xs); --ts-pt: var(--otpds-toast-padding-xs); --ts-pr: var(--otpds-toast-padding-xs); --ts-pb: var(--otpds-toast-padding-xs); --ts-pl: var(--otpds-toast-padding-xs); --ts-gap: var(--otpds-toast-gap-xs); --ts-r-tl: var(--otpds-toast-radius-xs); --ts-r-tr: var(--otpds-toast-radius-xs); --ts-r-br: var(--otpds-toast-radius-xs); --ts-r-bl: var(--otpds-toast-radius-xs); --ts-icon: var(--otpds-toast-icon-xs); --ts-action-gap: var(--otpds-toast-action-gap-xs); --ts-stack: var(--otpds-toast-stack-xs); --ts-close: var(--otpds-toast-icon-xs); }
+.root.sm { --ts-w: var(--otpds-toast-width-sm); --ts-pt: var(--otpds-toast-padding-sm); --ts-pr: var(--otpds-toast-padding-sm); --ts-pb: var(--otpds-toast-padding-sm); --ts-pl: var(--otpds-toast-padding-sm); --ts-gap: var(--otpds-toast-gap-sm); --ts-r-tl: var(--otpds-toast-radius-sm); --ts-r-tr: var(--otpds-toast-radius-sm); --ts-r-br: var(--otpds-toast-radius-sm); --ts-r-bl: var(--otpds-toast-radius-sm); --ts-icon: var(--otpds-toast-icon-sm); --ts-action-gap: var(--otpds-toast-action-gap-sm); --ts-stack: var(--otpds-toast-stack-sm); --ts-close: var(--otpds-toast-icon-sm); }
+.root.md { --ts-w: var(--otpds-toast-width-md); --ts-pt: var(--otpds-toast-padding-md); --ts-pr: var(--otpds-toast-padding-md); --ts-pb: var(--otpds-toast-padding-md); --ts-pl: var(--otpds-toast-padding-md); --ts-gap: var(--otpds-toast-gap-md); --ts-r-tl: var(--otpds-toast-radius-md); --ts-r-tr: var(--otpds-toast-radius-md); --ts-r-br: var(--otpds-toast-radius-md); --ts-r-bl: var(--otpds-toast-radius-md); --ts-icon: var(--otpds-toast-icon-md); --ts-action-gap: var(--otpds-toast-action-gap-md); --ts-stack: var(--otpds-toast-stack-md); --ts-close: var(--otpds-toast-icon-md); }
+.root.lg { --ts-w: var(--otpds-toast-width-lg); --ts-pt: var(--otpds-toast-padding-lg); --ts-pr: var(--otpds-toast-padding-lg); --ts-pb: var(--otpds-toast-padding-lg); --ts-pl: var(--otpds-toast-padding-lg); --ts-gap: var(--otpds-toast-gap-lg); --ts-r-tl: var(--otpds-toast-radius-lg); --ts-r-tr: var(--otpds-toast-radius-lg); --ts-r-br: var(--otpds-toast-radius-lg); --ts-r-bl: var(--otpds-toast-radius-lg); --ts-icon: var(--otpds-toast-icon-lg); --ts-action-gap: var(--otpds-toast-action-gap-lg); --ts-stack: var(--otpds-toast-stack-lg); --ts-close: var(--otpds-toast-icon-lg); }
+.root.xl { --ts-w: var(--otpds-toast-width-xl); --ts-pt: var(--otpds-toast-padding-xl); --ts-pr: var(--otpds-toast-padding-xl); --ts-pb: var(--otpds-toast-padding-xl); --ts-pl: var(--otpds-toast-padding-xl); --ts-gap: var(--otpds-toast-gap-xl); --ts-r-tl: var(--otpds-toast-radius-xl); --ts-r-tr: var(--otpds-toast-radius-xl); --ts-r-br: var(--otpds-toast-radius-xl); --ts-r-bl: var(--otpds-toast-radius-xl); --ts-icon: var(--otpds-toast-icon-xl); --ts-action-gap: var(--otpds-toast-action-gap-xl); --ts-stack: var(--otpds-toast-stack-xl); --ts-close: var(--otpds-toast-icon-xl); }
 
 /* ── สี ต่อ ชุด × ตระกูล × แกน × สถานะ อ่านจาก fill/stroke ของทุกชั้น ── */
-.root.typeDefault { --ts-bg: var(--ntg-color-background-general-secondary); --ts-shadow: var(--ntg-shadows-bottom-md); --ts-icon-color: var(--ntg-icon-general-primary); --ts-fg: var(--ntg-color-text-general-heading); --ts-desc-fg: var(--ntg-color-text-general-text); --ts-close-color: var(--ntg-icon-general-quaternary); }
-.root.typeBrand { --ts-bg: var(--ntg-color-background-brand-primary); --ts-shadow: var(--ntg-shadows-bottom-md); --ts-icon-color: var(--ntg-icon-brand-on-subtle); --ts-fg: var(--ntg-color-text-general-heading); --ts-desc-fg: var(--ntg-color-text-general-text); --ts-close-color: var(--ntg-icon-general-quaternary); }
-.root.typeError { --ts-bg: var(--ntg-color-background-system-error-primary); --ts-shadow: var(--ntg-shadows-bottom-md); --ts-icon-color: var(--ntg-icon-system-error-on-subtle); --ts-fg: var(--ntg-color-text-general-heading); --ts-desc-fg: var(--ntg-color-text-general-text); --ts-close-color: var(--ntg-icon-general-quaternary); }
-.root.typeWarning { --ts-bg: var(--ntg-color-background-system-warning-primary); --ts-shadow: var(--ntg-shadows-bottom-md); --ts-icon-color: var(--ntg-icon-system-warning-on-subtle); --ts-fg: var(--ntg-color-text-general-heading); --ts-desc-fg: var(--ntg-color-text-general-text); --ts-close-color: var(--ntg-icon-general-quaternary); }
-.root.typeSuccess { --ts-bg: var(--ntg-color-background-system-success-primary); --ts-shadow: var(--ntg-shadows-bottom-md); --ts-icon-color: var(--ntg-icon-system-success-on-subtle); --ts-fg: var(--ntg-color-text-general-heading); --ts-desc-fg: var(--ntg-color-text-general-text); --ts-close-color: var(--ntg-icon-general-quaternary); }
+.root.typeDefault { --ts-bg: var(--otpds-color-background-general-secondary); --ts-shadow: var(--otpds-shadows-bottom-md); --ts-icon-color: var(--otpds-icon-general-primary); --ts-fg: var(--otpds-color-text-general-heading); --ts-desc-fg: var(--otpds-color-text-general-text); --ts-close-color: var(--otpds-icon-general-quaternary); }
+.root.typeBrand { --ts-bg: var(--otpds-color-background-brand-primary); --ts-shadow: var(--otpds-shadows-bottom-md); --ts-icon-color: var(--otpds-icon-brand-on-subtle); --ts-fg: var(--otpds-color-text-general-heading); --ts-desc-fg: var(--otpds-color-text-general-text); --ts-close-color: var(--otpds-icon-general-quaternary); }
+.root.typeError { --ts-bg: var(--otpds-color-background-system-error-primary); --ts-shadow: var(--otpds-shadows-bottom-md); --ts-icon-color: var(--otpds-icon-system-error-on-subtle); --ts-fg: var(--otpds-color-text-general-heading); --ts-desc-fg: var(--otpds-color-text-general-text); --ts-close-color: var(--otpds-icon-general-quaternary); }
+.root.typeWarning { --ts-bg: var(--otpds-color-background-system-warning-primary); --ts-shadow: var(--otpds-shadows-bottom-md); --ts-icon-color: var(--otpds-icon-system-warning-on-subtle); --ts-fg: var(--otpds-color-text-general-heading); --ts-desc-fg: var(--otpds-color-text-general-text); --ts-close-color: var(--otpds-icon-general-quaternary); }
+.root.typeSuccess { --ts-bg: var(--otpds-color-background-system-success-primary); --ts-shadow: var(--otpds-shadows-bottom-md); --ts-icon-color: var(--otpds-icon-system-success-on-subtle); --ts-fg: var(--otpds-color-text-general-heading); --ts-desc-fg: var(--otpds-color-text-general-text); --ts-close-color: var(--otpds-icon-general-quaternary); }

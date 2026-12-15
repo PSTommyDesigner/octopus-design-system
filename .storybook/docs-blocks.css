@@ -2,80 +2,80 @@
    ใช้คู่กับ docs-blocks.tsx ทุกค่าสี ระยะ มุมโค้ง ตัวอักษร ผูก token ผ่าน CSS variable
    โหลดเป็น global ใน preview.tsx เพราะ story เดี่ยวก็ใช้บล็อกชุดนี้ ไม่ใช่แค่หน้า Docs */
 
-.ntg-docs-preview {
+.otpds-docs-preview {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--ntg-size-space-s2-sm);
+  gap: var(--otpds-size-space-s2-sm);
 }
-.ntg-docs-preview.is-column {
+.otpds-docs-preview.is-column {
   flex-direction: column;
   align-items: flex-start;
 }
 
-.ntg-docs-labeled {
+.otpds-docs-labeled {
   display: inline-flex;
   flex-direction: column;
   align-items: center;
-  gap: var(--ntg-size-space-s1-xs);
+  gap: var(--otpds-size-space-s1-xs);
 }
 /* ป้ายกำกับใต้ตัวอย่าง preset label/xs (หัวหน้าสั่ง 2026-10-20 รอบสอง หลัง micro 8px
    เล็กเกินอ่าน เปลี่ยนเป็น label/xs ซึ่งยังเล็กกว่า label/md เดิมแต่อ่านได้) */
-.ntg-docs-labeled > .ntg-docs-labeled-text {
-  font-family: var(--ntg-typography-font-family-label-xs);
-  font-size: var(--ntg-typography-font-size-label-xs);
-  line-height: var(--ntg-typography-line-height-label-xs);
-  font-weight: var(--ntg-typography-font-weight-label-xs);
-  letter-spacing: var(--ntg-typography-letter-space-label-xs);
-  color: var(--ntg-color-text-general-text);
+.otpds-docs-labeled > .otpds-docs-labeled-text {
+  font-family: var(--otpds-typography-font-family-label-xs);
+  font-size: var(--otpds-typography-font-size-label-xs);
+  line-height: var(--otpds-typography-line-height-label-xs);
+  font-weight: var(--otpds-typography-font-weight-label-xs);
+  letter-spacing: var(--otpds-typography-letter-space-label-xs);
+  color: var(--otpds-color-text-general-text);
 }
 
-.ntg-docs-do-dont {
+.otpds-docs-do-dont {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: var(--ntg-size-space-s2-lg);
+  gap: var(--otpds-size-space-s2-lg);
   width: 100%;
 }
 /* การ์ด ควร/ไม่ควร ยึดตาม do-info-card กับ dont-info-card ของหน้า 25 Card (อ่านค่าจริง 2026-10-20)
    พื้น general/secondary ขอบ 1px general/primary inside มุม 12 padding 16 gap 8
    หัว "Do" / "Don't" ใช้ title/sm สีหัวข้อ + ไอคอน 20px สี icon/system/success หรือ error
    เนื้อหา body/sm สีข้อความ ตัวอย่าง component วางระหว่างหัวกับเนื้อหา (ลำดับเดียวกับ Page Doc หน้า 21) */
-.ntg-docs-card {
+.otpds-docs-card {
   display: flex;
   flex-direction: column;
-  gap: var(--ntg-size-space-s1-lg);
-  padding: var(--ntg-size-space-s2-sm);
-  background: var(--ntg-color-background-general-secondary);
-  border-radius: var(--ntg-info-card-radius-top-left) var(--ntg-info-card-radius-top-right)
-    var(--ntg-info-card-radius-bottom-right) var(--ntg-info-card-radius-bottom-left);
-  box-shadow: inset 0 0 0 1px var(--ntg-color-border-general-primary);
+  gap: var(--otpds-size-space-s1-lg);
+  padding: var(--otpds-size-space-s2-sm);
+  background: var(--otpds-color-background-general-secondary);
+  border-radius: var(--otpds-info-card-radius-top-left) var(--otpds-info-card-radius-top-right)
+    var(--otpds-info-card-radius-bottom-right) var(--otpds-info-card-radius-bottom-left);
+  box-shadow: inset 0 0 0 1px var(--otpds-color-border-general-primary);
 }
-.ntg-docs-card.is-do { --ntg-card-icon: var(--ntg-icon-system-success-primary); }
-.ntg-docs-card.is-dont { --ntg-card-icon: var(--ntg-icon-system-error-primary); }
-.ntg-docs-card-label {
+.otpds-docs-card.is-do { --otpds-card-icon: var(--otpds-icon-system-success-primary); }
+.otpds-docs-card.is-dont { --otpds-card-icon: var(--otpds-icon-system-error-primary); }
+.otpds-docs-card-label {
   display: inline-flex;
   align-items: center;
-  gap: var(--ntg-size-space-s1-sm);
-  font-family: var(--ntg-typography-font-family-title-sm);
-  font-size: var(--ntg-typography-font-size-title-sm);
-  line-height: var(--ntg-typography-line-height-title-sm);
-  font-weight: var(--ntg-typography-font-weight-title-sm);
-  letter-spacing: var(--ntg-typography-letter-space-title-sm);
-  color: var(--ntg-color-text-general-heading);
+  gap: var(--otpds-size-space-s1-sm);
+  font-family: var(--otpds-typography-font-family-title-sm);
+  font-size: var(--otpds-typography-font-size-title-sm);
+  line-height: var(--otpds-typography-line-height-title-sm);
+  font-weight: var(--otpds-typography-font-weight-title-sm);
+  letter-spacing: var(--otpds-typography-letter-space-title-sm);
+  color: var(--otpds-color-text-general-heading);
 }
-.ntg-docs-card-label > svg { width: 20px; height: 20px; color: var(--ntg-card-icon); }
-.ntg-docs-card-body {
+.otpds-docs-card-label > svg { width: 20px; height: 20px; color: var(--otpds-card-icon); }
+.otpds-docs-card-body {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--ntg-size-space-s2-sm);
+  gap: var(--otpds-size-space-s2-sm);
 }
-.ntg-docs-card-text {
+.otpds-docs-card-text {
   margin: 0;
-  font-family: var(--ntg-typography-font-family-body-sm);
-  font-size: var(--ntg-typography-font-size-body-sm);
-  line-height: var(--ntg-typography-line-height-body-sm);
-  font-weight: var(--ntg-typography-font-weight-body-sm);
-  letter-spacing: var(--ntg-typography-letter-space-body-sm);
-  color: var(--ntg-color-text-general-text);
+  font-family: var(--otpds-typography-font-family-body-sm);
+  font-size: var(--otpds-typography-font-size-body-sm);
+  line-height: var(--otpds-typography-line-height-body-sm);
+  font-weight: var(--otpds-typography-font-weight-body-sm);
+  letter-spacing: var(--otpds-typography-letter-space-body-sm);
+  color: var(--otpds-color-text-general-text);
 }

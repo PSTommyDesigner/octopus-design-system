@@ -37,7 +37,7 @@ sources_of_truth:
 3. ดู usage รายตัวได้ที่ช่อง **Description** ของแต่ละ style หรือเอกสาร Text Roles ส่วนตัวอย่างฟอนต์และชุดขนาดพื้นฐานอยู่ที่เอกสาร Type Scale
 
 ### สำหรับ Developer
-1. ใช้ class `.ntg-typography-<family>-<size>` จาก `tokens/output/css/typography.css` (เช่น `.ntg-typography-article-lg`)
+1. ใช้ class `.otpds-typography-<family>-<size>` จาก `tokens/output/css/typography.css` (เช่น `.otpds-typography-article-lg`)
 2. หรืออ้าง token ผ่าน CSS var / `tokens/output/js/tokens.mjs`
 3. แก้ scale → แก้ `tokens/tokens.json/primitive.json` → `npm run tokens:build` (ห้าม hardcode px)
 
@@ -66,7 +66,7 @@ sources_of_truth:
 |---|---|---|
 | **Primitive** | `typography/{font-size\|line-height\|letter-space}/{size-key}` `/font-weight/{regular\|medium\|bold}` `/font-family/{primary\|article}` | ค่าดิบ (ladder) `primary`=Prompt `article`=Sarabun Sarabun size-key = `read-*` |
 | **Semantic (role)** | `typography/{property}/{role}` → alias primitive 5 property/role (48 roles = 240 vars) | บทบาท |
-| **Text Style** | `{family}/{size}` (Figma) = `.ntg-typography-{family}-{size}` (CSS) bind semantic ครบ 5 | preset ใช้จริง |
+| **Text Style** | `{family}/{size}` (Figma) = `.otpds-typography-{family}-{size}` (CSS) bind semantic ครบ 5 | preset ใช้จริง |
 
 > ตัด **component tier** ออก Text Style ผูก semantic ตรง ใช้ครบ 3 น้ำหนัก (regular 400 medium 500 bold 600) ตาม weight scheme ใน §4.1
 
@@ -77,7 +77,7 @@ sources_of_truth:
 | `tokens/tokens.json/primitive.json` | ladder ขนาด/lh/ls + weight + family |
 | `tokens/tokens.json/semantics-light-mode.json` | 240 semantic role vars (typography ไม่แยก light/dark) |
 | `tokens/tokens.json/typography.json` | 48 composite text-style presets |
-| `tokens/output/css/typography.css` | 48 class `.ntg-typography-*` |
+| `tokens/output/css/typography.css` | 48 class `.otpds-typography-*` |
 
 ### 4.4 เอกสารบนหน้า Figma
 

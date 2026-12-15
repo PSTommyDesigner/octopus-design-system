@@ -212,46 +212,46 @@ sections:
       - term: Container
         definition: >-
           A div with role group, aria-labelledby pointing at the title, and tabIndex -1. className and the ref go here.
-          Padding is --ntg-banner-padding-<size> on all four sides (8 to 24). Corner radius is --ntg-banner-radius-page (0)
-          for level page and --ntg-banner-radius-section-<size> (8 to 24) for level section. The two levels differ only in
+          Padding is --otpds-banner-padding-<size> on all four sides (8 to 24). Corner radius is --otpds-banner-radius-page (0)
+          for level page and --otpds-banner-radius-section-<size> (8 to 24) for level section. The two levels differ only in
           radius, not in color. No shadow. Width comes from the parent and height from the content.
       - term: Type colors
         definition: >-
           The same as Toast. One look for every type, a light fill with dark gray text. Fill and icon color per type are
-          default --ntg-color-background-general-secondary and --ntg-icon-general-primary,
-          brand --ntg-color-background-brand-primary and --ntg-icon-brand-on-subtle,
-          error --ntg-color-background-system-error-primary and --ntg-icon-system-error-on-subtle,
-          warning --ntg-color-background-system-warning-primary and --ntg-icon-system-warning-on-subtle,
-          success --ntg-color-background-system-success-primary and --ntg-icon-system-success-on-subtle.
+          default --otpds-color-background-general-secondary and --otpds-icon-general-primary,
+          brand --otpds-color-background-brand-primary and --otpds-icon-brand-on-subtle,
+          error --otpds-color-background-system-error-primary and --otpds-icon-system-error-on-subtle,
+          warning --otpds-color-background-system-warning-primary and --otpds-icon-system-warning-on-subtle,
+          success --otpds-color-background-system-success-primary and --otpds-icon-system-success-on-subtle.
       - term: Row
-        definition: The type icon, the text group and the close button in one row, with --ntg-banner-gap-<size> between them (8 to 24).
+        definition: The type icon, the text group and the close button in one row, with --otpds-banner-gap-<size> between them (8 to 24).
       - term: Type icon
         definition: >-
-          Shown when showIcon is true. Size is --ntg-banner-icon-<size> (20 to 28px), in a box as tall as the title's
+          Shown when showIcon is true. Size is --otpds-banner-icon-<size> (20 to 28px), in a box as tall as the title's
           line, so it lines up with the first line. The default icon is info-circle for default and brand, error-circle
           for error, warning for warning and check-circle for success, the same as Toast. The icon prop swaps it for another
           icon name from the DS icon set and takes no custom element.
       - term: Title
         definition: >-
-          The required title prop, the first line. Color is --ntg-color-text-general-heading, medium weight.
+          The required title prop, the first line. Color is --otpds-color-text-general-heading, medium weight.
           Text style is label/sm for size xs, label/md for sm, label/lg for md, label/xl for lg and title/lg for xl.
       - term: Description
         definition: >-
           Optional text under the title, shown when description is passed and showDescription isn't false. Color is
-          --ntg-color-text-general-text, regular weight. Text style is body/xs for sizes xs and sm, body/sm for md,
-          body/md for lg and body/lg for xl. The gap above it is --ntg-banner-stack-<size> (0 to 4).
+          --otpds-color-text-general-text, regular weight. Text style is body/xs for sizes xs and sm, body/sm for md,
+          body/md for lg and body/lg for xl. The gap above it is --otpds-banner-stack-<size> (0 to 4).
       - term: Action
         definition: >-
           One LinkButton family neutral at the banner size, built from the action prop (label, onClick and an optional icon shown as leftIcon).
           It sits on its own row under the text, never at the end of the row with the icon and close button. The gap above it is
-          --ntg-banner-action-gap-<size> (4 to 12). Shown when action is passed and showAction isn't false.
+          --otpds-banner-action-gap-<size> (4 to 12). Shown when action is passed and showAction isn't false.
       - term: Close button
         definition: >-
           A native button with the close icon, at the same size as the type icon. It comes after the text group as its sibling, not inside it,
           so screen readers read the message before the word close. Its accessible name is closeLabel, default ปิดแถบแจ้ง.
-          Color is --ntg-icon-general-quaternary, and the type icon color on hover. On :focus-visible it shows
-          --ntg-focused-ring-default. Pressing it calls onClose. Shown when showClose is true.
-      # NEEDS CLARIFICATION: is the close icon color --ntg-icon-general-secondary (components/Banner/README.md) or --ntg-icon-general-quaternary (the Figma binding read 2026-10-27, Banner.module.css and docs/19-toasts-banners.md section 4.7)? The same question is open in toast.dsds.yaml
+          Color is --otpds-icon-general-quaternary, and the type icon color on hover. On :focus-visible it shows
+          --otpds-focused-ring-default. Pressing it calls onClose. Shown when showClose is true.
+      # NEEDS CLARIFICATION: is the close icon color --otpds-icon-general-secondary (components/Banner/README.md) or --otpds-icon-general-quaternary (the Figma binding read 2026-10-27, Banner.module.css and docs/19-toasts-banners.md section 4.7)? The same question is open in toast.dsds.yaml
       - term: Live region
         definition: >-
           A hidden span with aria-live set by type and aria-atomic true, outside the visible content, rendered only when announce is true.

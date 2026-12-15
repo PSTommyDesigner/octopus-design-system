@@ -21,21 +21,21 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/md",
-              "cssVar": "--ntg-shadows-bottom-md",
+              "cssVar": "--otpds-shadows-bottom-md",
               "label": "เงา บอกว่าของลอยอยู่เหนือพื้น"
             },
             {
               "type": "effect",
               "kind": "blur",
               "style": "Background Blur/md",
-              "cssVar": "--ntg-effect-background-blur-md",
+              "cssVar": "--otpds-effect-background-blur-md",
               "label": "พื้นหลังเบลอ ใช้กับของที่ทับเนื้อหา"
             },
             {
               "type": "effect",
               "kind": "ring",
               "style": "focused-ring/brand-focused-ring",
-              "cssVar": "--ntg-focused-ring-brand",
+              "cssVar": "--otpds-focused-ring-brand",
               "label": "วงแหวนโฟกัส บอกว่าคีย์บอร์ดอยู่ตรงไหน"
             }
           ]
@@ -53,7 +53,7 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/md",
-              "cssVar": "--ntg-shadows-bottom-md",
+              "cssVar": "--otpds-shadows-bottom-md",
               "label": "เงาขนาด md ทิ้งลงล่าง เห็นทั้งทิศทาง ระยะเบลอ ระยะเลื่อน และความทึบในตัวเดียว"
             }
           ]
@@ -71,35 +71,35 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/md",
-              "cssVar": "--ntg-shadows-bottom-md",
+              "cssVar": "--otpds-shadows-bottom-md",
               "label": "shadow-bottom ทิ้งลงล่าง ใช้กับของเกือบทั้งหมด"
             },
             {
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Top/md",
-              "cssVar": "--ntg-shadows-top-md",
+              "cssVar": "--otpds-shadows-top-md",
               "label": "shadow-top ทิ้งขึ้นบน ใช้กับแถบที่ติดขอบล่างจอ"
             },
             {
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Center/md",
-              "cssVar": "--ntg-shadows-center-md",
+              "cssVar": "--otpds-shadows-center-md",
               "label": "shadow-center ทิ้งรอบทิศ ใช้กับของที่ลอยกลางจอ"
             },
             {
               "type": "effect",
               "kind": "blur",
               "style": "Background Blur/md",
-              "cssVar": "--ntg-effect-background-blur-md",
+              "cssVar": "--otpds-effect-background-blur-md",
               "label": "background-blur เบลอพื้นหลังที่อยู่ข้างหลัง"
             },
             {
               "type": "effect",
               "kind": "ring",
               "style": "focused-ring/brand-focused-ring",
-              "cssVar": "--ntg-focused-ring-brand",
+              "cssVar": "--otpds-focused-ring-brand",
               "label": "focus-ring วงแหวนรอบของที่กำลังโฟกัส"
             }
           ]
@@ -117,35 +117,35 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/xs",
-              "cssVar": "--ntg-shadows-bottom-xs",
+              "cssVar": "--otpds-shadows-bottom-xs",
               "label": "ติดพื้นที่สุด  การ์ดในรายการ แถวตาราง"
             },
             {
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/sm",
-              "cssVar": "--ntg-shadows-bottom-sm",
+              "cssVar": "--otpds-shadows-bottom-sm",
               "label": "ลอยเล็กน้อย  ปุ่ม ช่องกรอก"
             },
             {
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/md",
-              "cssVar": "--ntg-shadows-bottom-md",
+              "cssVar": "--otpds-shadows-bottom-md",
               "label": "ลอยปานกลาง  เมนูที่กางออกมา"
             },
             {
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/lg",
-              "cssVar": "--ntg-shadows-bottom-lg",
+              "cssVar": "--otpds-shadows-bottom-lg",
               "label": "ลอยสูง  กล่องข้อความลอย"
             },
             {
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/xl",
-              "cssVar": "--ntg-shadows-bottom-xl",
+              "cssVar": "--otpds-shadows-bottom-xl",
               "label": "ลอยสูงที่สุด  หน้าต่างที่บังเนื้อหาทั้งหมด"
             }
           ]
@@ -163,35 +163,35 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/xs",
-              "cssVar": "--ntg-shadows-bottom-xs",
+              "cssVar": "--otpds-shadows-bottom-xs",
               "label": "ขนาด xs"
             },
             {
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/sm",
-              "cssVar": "--ntg-shadows-bottom-sm",
+              "cssVar": "--otpds-shadows-bottom-sm",
               "label": "ขนาด sm"
             },
             {
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/md",
-              "cssVar": "--ntg-shadows-bottom-md",
+              "cssVar": "--otpds-shadows-bottom-md",
               "label": "ขนาด md"
             },
             {
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/lg",
-              "cssVar": "--ntg-shadows-bottom-lg",
+              "cssVar": "--otpds-shadows-bottom-lg",
               "label": "ขนาด lg"
             },
             {
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/xl",
-              "cssVar": "--ntg-shadows-bottom-xl",
+              "cssVar": "--otpds-shadows-bottom-xl",
               "label": "ขนาด xl"
             }
           ]
@@ -209,35 +209,35 @@
               "type": "effect",
               "kind": "ring",
               "style": "focused-ring/default-focused-ring",
-              "cssVar": "--ntg-focused-ring-default",
+              "cssVar": "--otpds-focused-ring-default",
               "label": "default  ของทั่วไป"
             },
             {
               "type": "effect",
               "kind": "ring",
               "style": "focused-ring/brand-focused-ring",
-              "cssVar": "--ntg-focused-ring-brand",
+              "cssVar": "--otpds-focused-ring-brand",
               "label": "brand  ปุ่มหลักและของประจำแบรนด์"
             },
             {
               "type": "effect",
               "kind": "ring",
               "style": "focused-ring/error-focused-ring",
-              "cssVar": "--ntg-focused-ring-error",
+              "cssVar": "--otpds-focused-ring-error",
               "label": "error  ช่องที่กรอกผิด"
             },
             {
               "type": "effect",
               "kind": "ring",
               "style": "focused-ring/warning-focused-ring",
-              "cssVar": "--ntg-focused-ring-warning",
+              "cssVar": "--otpds-focused-ring-warning",
               "label": "warning  ของที่ต้องระวัง"
             },
             {
               "type": "effect",
               "kind": "ring",
               "style": "focused-ring/success-focused-ring",
-              "cssVar": "--ntg-focused-ring-success",
+              "cssVar": "--otpds-focused-ring-success",
               "label": "success  ของที่ทำสำเร็จแล้ว"
             }
           ]
@@ -258,14 +258,14 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/xs",
-              "cssVar": "--ntg-shadows-bottom-xs",
+              "cssVar": "--otpds-shadows-bottom-xs",
               "label": ""
             },
             {
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/md",
-              "cssVar": "--ntg-shadows-bottom-md",
+              "cssVar": "--otpds-shadows-bottom-md",
               "label": ""
             }
           ],
@@ -281,14 +281,14 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/md",
-              "cssVar": "--ntg-shadows-bottom-md",
+              "cssVar": "--otpds-shadows-bottom-md",
               "label": ""
             },
             {
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/md",
-              "cssVar": "--ntg-shadows-bottom-md",
+              "cssVar": "--otpds-shadows-bottom-md",
               "label": ""
             }
           ],
@@ -304,7 +304,7 @@
               "type": "effect",
               "kind": "ring",
               "style": "focused-ring/error-focused-ring",
-              "cssVar": "--ntg-focused-ring-error",
+              "cssVar": "--otpds-focused-ring-error",
               "label": ""
             }
           ],
@@ -320,7 +320,7 @@
               "type": "effect",
               "kind": "ring",
               "style": "focused-ring/brand-focused-ring",
-              "cssVar": "--ntg-focused-ring-brand",
+              "cssVar": "--otpds-focused-ring-brand",
               "label": ""
             }
           ],
@@ -367,23 +367,23 @@
         {
           "type": "p",
           "text": "เอฟเฟคในระบบมี 3 กลุ่ม กลุ่มแรกคือเงา ใช้บอกว่าของชิ้นไหนลอยสูงกว่าพื้นแค่ไหน แบ่งตามทิศทางที่เงาทอดออกไป มีทิ้งลงล่าง ทิ้งขึ้นบน และกระจายรอบด้าน กลุ่มที่สองคือพื้นหลังเบลอ ใช้ตอนต้องการให้เนื้อหาด้านหลังจางลงแต่ยังมองเห็นเค้าโครง กลุ่มที่สามคือวงแหวนโฟกัส ใช้บอกตำแหน่งที่ผู้ใช้กำลังโฟกัสอยู่ตอนกดปุ่ม Tab ไล่ไปทีละช่อง",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "9903:5",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ชื่อของเงายึดตามขนาดไม่ใช่ตามหน้าที่ เพราะระบบเราใช้ปนกันทั้งสองแบบ ปุ่มเลือกเงาตามขนาดปุ่ม ส่วนกล่องซ้อนหน้าจอเลือกตามหน้าที่ ถ้าตั้งชื่อตามหน้าที่อย่างเดียวจะได้ชื่อซ้ำค่าเดียวกันหลายตัว หน้าที่ของแต่ละตัวจึงเขียนไว้ในช่องใช้ตรงไหนของตารางข้างล่างแทน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "9903:5",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ค่าทั้งหมดในตารางนี้อ่านจากไฟล์จริงทั้งสองฝั่ง ไม่ได้พิมพ์ตามความจำ ถ้าแก้ค่าที่ Figma แล้วยังไม่ได้ส่งเข้าโค้ด ตัวเลขสองฝั่งจะไม่ตรงกันทันที ให้ยึดขั้นตอนในหัวข้อสุดท้ายของเอกสารนี้",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "9903:5",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -400,7 +400,7 @@
           "type": "card",
           "kind": "how-to-read",
           "title": "💻 ฝั่งพัฒนา Code",
-          "body": "เรียกตัวแปรในคอลัมน์ที่สองได้เลย เช่น box-shadow: var(--ntg-shadows-bottom-xs) ไม่ต้องคัดลอกตัวเลขจากคอลัมน์ค่า เพราะตัวเลขมีไว้ให้ตรวจสอบว่าตรงกันเท่านั้น"
+          "body": "เรียกตัวแปรในคอลัมน์ที่สองได้เลย เช่น box-shadow: var(--otpds-shadows-bottom-xs) ไม่ต้องคัดลอกตัวเลขจากคอลัมน์ค่า เพราะตัวเลขมีไว้ให้ตรวจสอบว่าตรงกันเท่านั้น"
         },
         {
           "type": "h",
@@ -418,127 +418,127 @@
           "rows": [
             [
               "shadows/bottom/xs\nเงาทิ้งลงล่าง",
-              "--ntg-shadows-bottom-xs\nCSS variable",
+              "--otpds-shadows-bottom-xs\nCSS variable",
               "0px 1px 2px 0px rgba(0, 0, 0, 0.05)",
               "ค่าเริ่มต้นของระบบ ใช้กับการ์ด แถบ และของที่ยกจากพื้นเพียงเล็กน้อย เป็นตัวที่ใช้มากที่สุดในไฟล์"
             ],
             [
               "shadows/bottom/sm\nเงาทิ้งลงล่าง",
-              "--ntg-shadows-bottom-sm\nCSS variable",
+              "--otpds-shadows-bottom-sm\nCSS variable",
               "0px 1px 4px 0px rgba(0, 0, 0, 0.1)",
               "ปุ่มในรายการ ปุ่มสลับเปิดปิด ช่องกรอกข้อมูล และปุ่มขนาด sm"
             ],
             [
               "shadows/bottom/md\nเงาทิ้งลงล่าง",
-              "--ntg-shadows-bottom-md\nCSS variable",
+              "--otpds-shadows-bottom-md\nCSS variable",
               "0px 3px 8px -2px rgba(0, 0, 0, 0.1)",
               "คำแนะนำลอย เมนูแบบดึงลง แถบข้าง และปุ่มขนาด md"
             ],
             [
               "shadows/bottom/lg\nเงาทิ้งลงล่าง",
-              "--ntg-shadows-bottom-lg\nCSS variable",
+              "--otpds-shadows-bottom-lg\nCSS variable",
               "0px 12px 16px -4px rgba(0, 0, 0, 0.1)",
               "ปุ่มขนาด lg และการ์ดที่ต้องเด่นกว่าปกติ"
             ],
             [
               "shadows/bottom/xl\nเงาทิ้งลงล่าง",
-              "--ntg-shadows-bottom-xl\nCSS variable",
+              "--otpds-shadows-bottom-xl\nCSS variable",
               "0px 20px 24px -4px rgba(0, 0, 0, 0.1)",
               "กล่องซ้อนหน้าจอ กล่องยืนยัน และปุ่มขนาด xl"
             ],
             [
               "shadows/top/md\nเงาทิ้งขึ้นบน",
-              "--ntg-shadows-top-md\nCSS variable",
+              "--otpds-shadows-top-md\nCSS variable",
               "0px -4px 8px -2px rgba(0, 0, 0, 0.1)",
               "แถบที่ตรึงไว้ขอบล่างของจอ ซึ่งต้องให้เงาทอดขึ้นหาเนื้อหา"
             ],
             [
               "shadows/center/xs\nเงารอบด้าน",
-              "--ntg-shadows-center-xs\nCSS variable",
+              "--otpds-shadows-center-xs\nCSS variable",
               "0px 0px 4px 0px rgba(0, 0, 0, 0.05)",
               "ของชิ้นเล็กที่ต้องมีเงารอบด้าน เช่น หัวลูกศรของคำแนะนำลอย ปุ่มลากของแถบเลื่อน"
             ],
             [
               "shadows/center/sm\nเงารอบด้าน",
-              "--ntg-shadows-center-sm\nCSS variable",
+              "--otpds-shadows-center-sm\nCSS variable",
               "0px 0px 4px 2px rgba(0, 0, 0, 0.05)",
               "ตาราง กริด และการ์ดที่ต้องการเงารอบด้านเท่ากัน"
             ],
             [
               "shadows/center/md\nเงารอบด้าน",
-              "--ntg-shadows-center-md\nCSS variable",
+              "--otpds-shadows-center-md\nCSS variable",
               "0px 0px 8px 2px rgba(0, 0, 0, 0.1)",
               "ของลอยรอบด้านขนาดกลาง ปัจจุบันใช้น้อย"
             ],
             [
               "shadows/center/lg\nเงารอบด้าน",
-              "--ntg-shadows-center-lg\nCSS variable",
+              "--otpds-shadows-center-lg\nCSS variable",
               "0px 0px 16px 4px rgba(0, 0, 0, 0.1)",
               "ของลอยรอบด้านขนาดใหญ่ ปัจจุบันใช้น้อย"
             ],
             [
               "shadows/center/xl\nเงารอบด้าน",
-              "--ntg-shadows-center-xl\nCSS variable",
+              "--otpds-shadows-center-xl\nCSS variable",
               "0px 0px 24px 8px rgba(0, 0, 0, 0.1)",
               "ของลอยรอบด้านขนาดใหญ่มาก ปัจจุบันใช้น้อย"
             ],
             [
               "background-blur/xs\nพื้นหลังเบลอ",
-              "--ntg-effect-background-blur-xs\nCSS variable",
+              "--otpds-effect-background-blur-xs\nCSS variable",
               "4px",
               "เบลอบางที่สุด ใช้กับแถบที่ทับเนื้อหาแต่ยังต้องอ่านของข้างหลังได้"
             ],
             [
               "background-blur/sm\nพื้นหลังเบลอ",
-              "--ntg-effect-background-blur-sm\nCSS variable",
+              "--otpds-effect-background-blur-sm\nCSS variable",
               "8px",
               "แถบนำทางแบบโปร่ง และกล่องเล็กที่ลอยทับเนื้อหา"
             ],
             [
               "background-blur/md\nพื้นหลังเบลอ",
-              "--ntg-effect-background-blur-md\nCSS variable",
+              "--otpds-effect-background-blur-md\nCSS variable",
               "16px",
               "ฉากหลังของกล่องซ้อนหน้าจอขนาดกลาง"
             ],
             [
               "background-blur/lg\nพื้นหลังเบลอ",
-              "--ntg-effect-background-blur-lg\nCSS variable",
+              "--otpds-effect-background-blur-lg\nCSS variable",
               "24px",
               "ฉากหลังของกล่องซ้อนหน้าจอขนาดใหญ่"
             ],
             [
               "background-blur/xl\nพื้นหลังเบลอ",
-              "--ntg-effect-background-blur-xl\nCSS variable",
+              "--otpds-effect-background-blur-xl\nCSS variable",
               "40px",
               "เบลอหนาที่สุด ใช้เมื่อต้องการตัดเนื้อหาด้านหลังออกจากสายตาเกือบทั้งหมด"
             ],
             [
               "effect/brand-focused-ring\nวงแหวนโฟกัส",
-              "--ntg-effect-brand-focused-ring\nCSS variable",
+              "--otpds-effect-brand-focused-ring\nCSS variable",
               "0px 0px 0px 4px rgba(30, 88, 242, 0.2)",
               "ปุ่มหลักและลิงก์ เป็นวงแหวนโฟกัสที่ใช้เป็นค่าเริ่มต้น"
             ],
             [
               "effect/default-focused-ring\nวงแหวนโฟกัส",
-              "--ntg-effect-default-focused-ring\nCSS variable",
+              "--otpds-effect-default-focused-ring\nCSS variable",
               "0px 0px 0px 4px rgba(71, 84, 103, 0.1)",
               "ปุ่มและช่องกรอกโทนกลาง ที่ไม่ต้องการเน้นสีแบรนด์"
             ],
             [
               "effect/error-focused-ring\nวงแหวนโฟกัส",
-              "--ntg-effect-error-focused-ring\nCSS variable",
+              "--otpds-effect-error-focused-ring\nCSS variable",
               "0px 0px 0px 4px rgba(217, 45, 32, 0.2)",
               "ช่องกรอกที่กรอกผิด และปุ่มลบหรือปุ่มที่ทำแล้วย้อนไม่ได้"
             ],
             [
               "effect/warning-focused-ring\nวงแหวนโฟกัส",
-              "--ntg-effect-warning-focused-ring\nCSS variable",
+              "--otpds-effect-warning-focused-ring\nCSS variable",
               "0px 0px 0px 4px rgba(202, 133, 4, 0.2)",
               "ช่องหรือปุ่มที่อยู่ในสถานะเตือนให้ระวัง"
             ],
             [
               "effect/success-focused-ring\nวงแหวนโฟกัส",
-              "--ntg-effect-success-focused-ring\nCSS variable",
+              "--otpds-effect-success-focused-ring\nCSS variable",
               "0px 0px 0px 4px rgba(3, 152, 85, 0.2)",
               "ช่องหรือปุ่มที่อยู่ในสถานะทำสำเร็จ"
             ]
@@ -658,7 +658,7 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/xs",
-              "cssVar": "--ntg-shadows-bottom-xs",
+              "cssVar": "--otpds-shadows-bottom-xs",
               "label": "",
               "panel": true
             },
@@ -666,7 +666,7 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/sm",
-              "cssVar": "--ntg-shadows-bottom-sm",
+              "cssVar": "--otpds-shadows-bottom-sm",
               "label": "",
               "panel": true
             },
@@ -674,7 +674,7 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/md",
-              "cssVar": "--ntg-shadows-bottom-md",
+              "cssVar": "--otpds-shadows-bottom-md",
               "label": "",
               "panel": true
             },
@@ -682,7 +682,7 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/lg",
-              "cssVar": "--ntg-shadows-bottom-lg",
+              "cssVar": "--otpds-shadows-bottom-lg",
               "label": "",
               "panel": true
             },
@@ -690,7 +690,7 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Bottom/xl",
-              "cssVar": "--ntg-shadows-bottom-xl",
+              "cssVar": "--otpds-shadows-bottom-xl",
               "label": "",
               "panel": true
             }
@@ -709,7 +709,7 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Top/xs",
-              "cssVar": "--ntg-shadows-top-xs",
+              "cssVar": "--otpds-shadows-top-xs",
               "label": "",
               "panel": true
             },
@@ -717,7 +717,7 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Top/sm",
-              "cssVar": "--ntg-shadows-top-sm",
+              "cssVar": "--otpds-shadows-top-sm",
               "label": "",
               "panel": true
             },
@@ -725,7 +725,7 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Top/md",
-              "cssVar": "--ntg-shadows-top-md",
+              "cssVar": "--otpds-shadows-top-md",
               "label": "",
               "panel": true
             },
@@ -733,7 +733,7 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Top/lg",
-              "cssVar": "--ntg-shadows-top-lg",
+              "cssVar": "--otpds-shadows-top-lg",
               "label": "",
               "panel": true
             },
@@ -741,7 +741,7 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Top/xl",
-              "cssVar": "--ntg-shadows-top-xl",
+              "cssVar": "--otpds-shadows-top-xl",
               "label": "",
               "panel": true
             }
@@ -760,7 +760,7 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Center/xs",
-              "cssVar": "--ntg-shadows-center-xs",
+              "cssVar": "--otpds-shadows-center-xs",
               "label": "",
               "panel": true
             },
@@ -768,7 +768,7 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Center/sm",
-              "cssVar": "--ntg-shadows-center-sm",
+              "cssVar": "--otpds-shadows-center-sm",
               "label": "",
               "panel": true
             },
@@ -776,7 +776,7 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Center/md",
-              "cssVar": "--ntg-shadows-center-md",
+              "cssVar": "--otpds-shadows-center-md",
               "label": "",
               "panel": true
             },
@@ -784,7 +784,7 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Center/lg",
-              "cssVar": "--ntg-shadows-center-lg",
+              "cssVar": "--otpds-shadows-center-lg",
               "label": "",
               "panel": true
             },
@@ -792,7 +792,7 @@
               "type": "effect",
               "kind": "shadow",
               "style": "Shadows/Center/xl",
-              "cssVar": "--ntg-shadows-center-xl",
+              "cssVar": "--otpds-shadows-center-xl",
               "label": "",
               "panel": true
             }
@@ -819,7 +819,7 @@
               "type": "effect",
               "kind": "blur",
               "style": "Background Blur/xs",
-              "cssVar": "--ntg-effect-background-blur-xs",
+              "cssVar": "--otpds-effect-background-blur-xs",
               "label": "",
               "panel": true
             },
@@ -827,7 +827,7 @@
               "type": "effect",
               "kind": "blur",
               "style": "Background Blur/sm",
-              "cssVar": "--ntg-effect-background-blur-sm",
+              "cssVar": "--otpds-effect-background-blur-sm",
               "label": "",
               "panel": true
             },
@@ -835,7 +835,7 @@
               "type": "effect",
               "kind": "blur",
               "style": "Background Blur/md",
-              "cssVar": "--ntg-effect-background-blur-md",
+              "cssVar": "--otpds-effect-background-blur-md",
               "label": "",
               "panel": true
             },
@@ -843,7 +843,7 @@
               "type": "effect",
               "kind": "blur",
               "style": "Background Blur/lg",
-              "cssVar": "--ntg-effect-background-blur-lg",
+              "cssVar": "--otpds-effect-background-blur-lg",
               "label": "",
               "panel": true
             },
@@ -851,7 +851,7 @@
               "type": "effect",
               "kind": "blur",
               "style": "Background Blur/xl",
-              "cssVar": "--ntg-effect-background-blur-xl",
+              "cssVar": "--otpds-effect-background-blur-xl",
               "label": "",
               "panel": true
             }
@@ -870,7 +870,7 @@
               "type": "effect",
               "kind": "ring",
               "style": "focused-ring/brand-focused-ring",
-              "cssVar": "--ntg-focused-ring-brand",
+              "cssVar": "--otpds-focused-ring-brand",
               "label": "",
               "panel": true
             },
@@ -878,7 +878,7 @@
               "type": "effect",
               "kind": "ring",
               "style": "focused-ring/default-focused-ring",
-              "cssVar": "--ntg-focused-ring-default",
+              "cssVar": "--otpds-focused-ring-default",
               "label": "",
               "panel": true
             },
@@ -886,7 +886,7 @@
               "type": "effect",
               "kind": "ring",
               "style": "focused-ring/error-focused-ring",
-              "cssVar": "--ntg-focused-ring-error",
+              "cssVar": "--otpds-focused-ring-error",
               "label": "",
               "panel": true
             },
@@ -894,7 +894,7 @@
               "type": "effect",
               "kind": "ring",
               "style": "focused-ring/warning-focused-ring",
-              "cssVar": "--ntg-focused-ring-warning",
+              "cssVar": "--otpds-focused-ring-warning",
               "label": "",
               "panel": true
             },
@@ -902,7 +902,7 @@
               "type": "effect",
               "kind": "ring",
               "style": "focused-ring/success-focused-ring",
-              "cssVar": "--ntg-focused-ring-success",
+              "cssVar": "--otpds-focused-ring-success",
               "label": "",
               "panel": true
             }

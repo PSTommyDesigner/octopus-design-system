@@ -2,7 +2,7 @@
  * Typography utility classes auto-generated. Do not edit directly.
  */
 
-.ntg-typography-display-xl {
+.otpds-typography-display-xl {
   font-family: Prompt;
   font-size: 56px;
   font-weight: 600;
@@ -10,7 +10,7 @@
   line-height: 84px;
 }
 
-.ntg-typography-display-lg {
+.otpds-typography-display-lg {
   font-family: Prompt;
   font-size: 48px;
   font-weight: 600;
@@ -18,7 +18,7 @@
   line-height: 72px;
 }
 
-.ntg-typography-display-md {
+.otpds-typography-display-md {
   font-family: Prompt;
   font-size: 40px;
   font-weight: 600;
@@ -26,7 +26,7 @@
   line-height: 58px;
 }
 
-.ntg-typography-display-sm {
+.otpds-typography-display-sm {
   font-family: Prompt;
   font-size: 32px;
   font-weight: 600;
@@ -34,7 +34,7 @@
   line-height: 46px;
 }
 
-.ntg-typography-display-xs {
+.otpds-typography-display-xs {
   font-family: Prompt;
   font-size: 26px;
   font-weight: 600;
@@ -42,7 +42,7 @@
   line-height: 36px;
 }
 
-.ntg-typography-page-heading-xl {
+.otpds-typography-page-heading-xl {
   font-family: Prompt;
   font-size: 40px;
   font-weight: 600;
@@ -50,7 +50,7 @@
   line-height: 58px;
 }
 
-.ntg-typography-page-heading-lg {
+.otpds-typography-page-heading-lg {
   font-family: Prompt;
   font-size: 32px;
   font-weight: 600;
@@ -58,7 +58,7 @@
   line-height: 46px;
 }
 
-.ntg-typography-page-heading-md {
+.otpds-typography-page-heading-md {
   font-family: Prompt;
   font-size: 26px;
   font-weight: 600;
@@ -66,7 +66,7 @@
   line-height: 36px;
 }
 
-.ntg-typography-page-heading-sm {
+.otpds-typography-page-heading-sm {
   font-family: Prompt;
   font-size: 24px;
   font-weight: 600;
@@ -74,7 +74,7 @@
   line-height: 34px;
 }
 
-.ntg-typography-page-heading-xs {
+.otpds-typography-page-heading-xs {
   font-family: Prompt;
   font-size: 22px;
   font-weight: 600;
@@ -82,7 +82,7 @@
   line-height: 34px;
 }
 
-.ntg-typography-section-heading-xl {
+.otpds-typography-section-heading-xl {
   font-family: Prompt;
   font-size: 26px;
   font-weight: 500;
@@ -90,7 +90,7 @@
   line-height: 36px;
 }
 
-.ntg-typography-section-heading-lg {
+.otpds-typography-section-heading-lg {
   font-family: Prompt;
   font-size: 24px;
   font-weight: 500;
@@ -98,7 +98,7 @@
   line-height: 34px;
 }
 
-.ntg-typography-section-heading-md {
+.otpds-typography-section-heading-md {
   font-family: Prompt;
   font-size: 22px;
   font-weight: 500;
@@ -106,7 +106,7 @@
   line-height: 34px;
 }
 
-.ntg-typography-section-heading-sm {
+.otpds-typography-section-heading-sm {
   font-family: Prompt;
   font-size: 20px;
   font-weight: 500;
@@ -114,7 +114,7 @@
   line-height: 30px;
 }
 
-.ntg-typography-section-heading-xs {
+.otpds-typography-section-heading-xs {
   font-family: Prompt;
   font-size: 18px;
   font-weight: 500;
@@ -122,7 +122,7 @@
   line-height: 28px;
 }
 
-.ntg-typography-title-xl {
+.otpds-typography-title-xl {
   font-family: Prompt;
   font-size: 22px;
   font-weight: 500;
@@ -130,7 +130,7 @@
   line-height: 34px;
 }
 
-.ntg-typography-title-lg {
+.otpds-typography-title-lg {
   font-family: Prompt;
   font-size: 20px;
   font-weight: 500;
@@ -138,7 +138,7 @@
   line-height: 30px;
 }
 
-.ntg-typography-title-md {
+.otpds-typography-title-md {
   font-family: Prompt;
   font-size: 18px;
   font-weight: 500;
@@ -146,7 +146,7 @@
   line-height: 28px;
 }
 
-.ntg-typography-title-sm {
+.otpds-typography-title-sm {
   font-family: Prompt;
   font-size: 16px;
   font-weight: 500;
@@ -154,7 +154,7 @@
   line-height: 26px;
 }
 
-.ntg-typography-title-xs {
+.otpds-typography-title-xs {
   font-family: Prompt;
   font-size: 14px;
   font-weight: 500;
@@ -162,7 +162,7 @@
   line-height: 24px;
 }
 
-.ntg-typography-body-xl {
+.otpds-typography-body-xl {
   font-family: Prompt;
   font-size: 20px;
   font-weight: 400;
@@ -170,7 +170,7 @@
   line-height: 30px;
 }
 
-.ntg-typography-body-lg {
+.otpds-typography-body-lg {
   font-family: Prompt;
   font-size: 18px;
   font-weight: 400;
@@ -178,7 +178,7 @@
   line-height: 28px;
 }
 
-.ntg-typography-body-md {
+.otpds-typography-body-md {
   font-family: Prompt;
   font-size: 16px;
   font-weight: 400;
@@ -186,7 +186,7 @@
   line-height: 26px;
 }
 
-.ntg-typography-body-sm {
+.otpds-typography-body-sm {
   font-family: Prompt;
   font-size: 14px;
   font-weight: 400;
@@ -194,7 +194,7 @@
   line-height: 24px;
 }
 
-.ntg-typography-body-xs {
+.otpds-typography-body-xs {
   font-family: Prompt;
   font-size: 12px;
   font-weight: 400;
@@ -202,7 +202,7 @@
   line-height: 22px;
 }
 
-.ntg-typography-article-xl {
+.otpds-typography-article-xl {
   font-family: Sarabun;
   font-size: 20px;
   font-weight: 400;
@@ -210,7 +210,7 @@
   line-height: 36px;
 }
 
-.ntg-typography-article-lg {
+.otpds-typography-article-lg {
   font-family: Sarabun;
   font-size: 18px;
   font-weight: 400;
@@ -218,7 +218,7 @@
   line-height: 34px;
 }
 
-.ntg-typography-article-md {
+.otpds-typography-article-md {
   font-family: Sarabun;
   font-size: 16px;
   font-weight: 400;
@@ -226,7 +226,7 @@
   line-height: 32px;
 }
 
-.ntg-typography-article-sm {
+.otpds-typography-article-sm {
   font-family: Sarabun;
   font-size: 14px;
   font-weight: 400;
@@ -234,7 +234,7 @@
   line-height: 30px;
 }
 
-.ntg-typography-article-xs {
+.otpds-typography-article-xs {
   font-family: Sarabun;
   font-size: 12px;
   font-weight: 400;
@@ -242,7 +242,7 @@
   line-height: 28px;
 }
 
-.ntg-typography-article-pullquote-xl {
+.otpds-typography-article-pullquote-xl {
   font-family: Sarabun;
   font-size: 20px;
   font-weight: 500;
@@ -250,7 +250,7 @@
   line-height: 36px;
 }
 
-.ntg-typography-article-pullquote-lg {
+.otpds-typography-article-pullquote-lg {
   font-family: Sarabun;
   font-size: 18px;
   font-weight: 500;
@@ -258,7 +258,7 @@
   line-height: 34px;
 }
 
-.ntg-typography-article-pullquote-md {
+.otpds-typography-article-pullquote-md {
   font-family: Sarabun;
   font-size: 16px;
   font-weight: 500;
@@ -266,7 +266,7 @@
   line-height: 32px;
 }
 
-.ntg-typography-article-pullquote-sm {
+.otpds-typography-article-pullquote-sm {
   font-family: Sarabun;
   font-size: 14px;
   font-weight: 500;
@@ -274,7 +274,7 @@
   line-height: 30px;
 }
 
-.ntg-typography-article-pullquote-xs {
+.otpds-typography-article-pullquote-xs {
   font-family: Sarabun;
   font-size: 12px;
   font-weight: 500;
@@ -282,7 +282,7 @@
   line-height: 28px;
 }
 
-.ntg-typography-meta-byline {
+.otpds-typography-meta-byline {
   font-family: Prompt;
   font-size: 14px;
   font-weight: 500;
@@ -290,7 +290,7 @@
   line-height: 24px;
 }
 
-.ntg-typography-meta-overline {
+.otpds-typography-meta-overline {
   font-family: Prompt;
   font-size: 12px;
   font-weight: 600;
@@ -298,7 +298,7 @@
   line-height: 22px;
 }
 
-.ntg-typography-meta-timestamp {
+.otpds-typography-meta-timestamp {
   font-family: Prompt;
   font-size: 12px;
   font-weight: 400;
@@ -306,7 +306,7 @@
   line-height: 22px;
 }
 
-.ntg-typography-meta-caption {
+.otpds-typography-meta-caption {
   font-family: Prompt;
   font-size: 12px;
   font-weight: 400;
@@ -314,7 +314,7 @@
   line-height: 22px;
 }
 
-.ntg-typography-meta-read-time {
+.otpds-typography-meta-read-time {
   font-family: Prompt;
   font-size: 12px;
   font-weight: 500;
@@ -322,7 +322,7 @@
   line-height: 22px;
 }
 
-.ntg-typography-meta-helper {
+.otpds-typography-meta-helper {
   font-family: Prompt;
   font-size: 12px;
   font-weight: 400;
@@ -330,7 +330,7 @@
   line-height: 22px;
 }
 
-.ntg-typography-meta-credit {
+.otpds-typography-meta-credit {
   font-family: Prompt;
   font-size: 10px;
   font-weight: 400;
@@ -338,7 +338,7 @@
   line-height: 16px;
 }
 
-.ntg-typography-meta-micro {
+.otpds-typography-meta-micro {
   font-family: Prompt;
   font-size: 8px;
   font-weight: 400;
@@ -346,7 +346,7 @@
   line-height: 12px;
 }
 
-.ntg-typography-label-xl {
+.otpds-typography-label-xl {
   font-family: Prompt;
   font-size: 18px;
   font-weight: 500;
@@ -354,7 +354,7 @@
   line-height: 28px;
 }
 
-.ntg-typography-label-lg {
+.otpds-typography-label-lg {
   font-family: Prompt;
   font-size: 16px;
   font-weight: 500;
@@ -362,7 +362,7 @@
   line-height: 26px;
 }
 
-.ntg-typography-label-md {
+.otpds-typography-label-md {
   font-family: Prompt;
   font-size: 14px;
   font-weight: 500;
@@ -370,7 +370,7 @@
   line-height: 24px;
 }
 
-.ntg-typography-label-sm {
+.otpds-typography-label-sm {
   font-family: Prompt;
   font-size: 12px;
   font-weight: 500;
@@ -378,7 +378,7 @@
   line-height: 22px;
 }
 
-.ntg-typography-label-xs {
+.otpds-typography-label-xs {
   font-family: Prompt;
   font-size: 10px;
   font-weight: 500;

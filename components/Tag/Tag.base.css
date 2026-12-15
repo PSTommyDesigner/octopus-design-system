@@ -54,7 +54,7 @@
 .interactive { cursor: pointer; }
 .interactive:focus-visible {
   outline: none;
-  box-shadow: 0 0 0 4px var(--ntg-color-effect-focused-ring-brand), var(--tag-shadow, 0 0 0 0 transparent);
+  box-shadow: 0 0 0 4px var(--otpds-color-effect-focused-ring-brand), var(--tag-shadow, 0 0 0 0 transparent);
 }
 .root[aria-disabled='true'] { cursor: not-allowed; }
 
@@ -110,7 +110,7 @@
   border: var(--tag-checkbox-border-w, 1px) solid var(--tag-checkbox-border);
   color: var(--tag-fg);
 }
-.checkbox[data-checked='true'] { background: var(--tag-fg); border-color: var(--tag-fg); color: var(--ntg-color-text-general-const-white); }
+.checkbox[data-checked='true'] { background: var(--tag-fg); border-color: var(--tag-fg); color: var(--otpds-color-text-general-const-white); }
 
 /* ข้อความสำหรับโปรแกรมอ่านหน้าจอในโหมดไอคอนล้วน ค่า 1px เป็นสูตรมาตรฐานของการซ่อนแบบเข้าถึงได้ ไม่ใช่ค่าออกแบบ */
 .srOnly {

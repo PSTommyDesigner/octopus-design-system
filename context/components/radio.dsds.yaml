@@ -73,7 +73,7 @@ sections:
         checkedBy: manual
       - level: must
         statement: >-
-          Pass supporting text in the supportingText prop. It lines up under the title at --ntg-radio-indent-<size>
+          Pass supporting text in the supportingText prop. It lines up under the title at --otpds-radio-indent-<size>
           and is tied to the input. Don't set the indent yourself.
         checkedBy: manual
       - level: must
@@ -83,7 +83,7 @@ sections:
         checkedBy: manual
       - level: must-not
         statement: >-
-          Give the circle a radius per size or half its size. The corners use --ntg-radio-radius-full only,
+          Give the circle a radius per size or half its size. The corners use --otpds-radio-radius-full only,
           so the circle stays round at every size.
         checkedBy: manual
       - level: must-not
@@ -91,8 +91,8 @@ sections:
           Change the dot, circle, border or colors with className or style. The dot is 33 to 43 percent of the circle
           on purpose, so a small circle still shows a ring around the dot.
         checkedBy: manual
-      # NEEDS CLARIFICATION: docs/16-radio.md (Developer steps 1 and 2) and the Figma Radio Usage frame say to always wrap the circle in a row as tall as --ntg-radio-row-height-<size> (24 to 56). No radio/row/height variable is bound anywhere on Figma page 16, and Radio.base.css lets the row hug its content, adding only min-height 48px (a typed value, not --ntg-radio-row-height-touch as Radio.tsx says) on a coarse pointer or with touchTarget. Must the row use --ntg-radio-row-height-<size>?
-      # NEEDS CLARIFICATION: Figma text-radio has no space between the row and the supporting text (heights 44, 48, 52, 56, 56, the same as Checkbox), but Radio.base.css puts --ntg-radio-gap (8) there, so code is 8 taller. Which one is right?
+      # NEEDS CLARIFICATION: docs/16-radio.md (Developer steps 1 and 2) and the Figma Radio Usage frame say to always wrap the circle in a row as tall as --otpds-radio-row-height-<size> (24 to 56). No radio/row/height variable is bound anywhere on Figma page 16, and Radio.base.css lets the row hug its content, adding only min-height 48px (a typed value, not --otpds-radio-row-height-touch as Radio.tsx says) on a coarse pointer or with touchTarget. Must the row use --otpds-radio-row-height-<size>?
+      # NEEDS CLARIFICATION: Figma text-radio has no space between the row and the supporting text (heights 44, 48, 52, 56, 56, the same as Checkbox), but Radio.base.css puts --otpds-radio-gap (8) there, so code is 8 taller. Which one is right?
       # NEEDS CLARIFICATION: Figma text-radio has a title boolean (default on), and docs/16-radio.md section 4.2 lists it, but text-checkbox removed its title boolean on 2026-09-14 because the box-only set already covers no title. In code no label means the radio set. May a designer turn title off on text-radio, or must they use the radio set?
 
   - kind: guidelines
@@ -156,7 +156,7 @@ sections:
       - term: Two-layer model
         definition: >-
           The circle has its own scale (12, 16, 20, 24, 28), which is never derived from the control height.
-          The row is the layer meant for touch and alignment, and its tokens --ntg-radio-row-height-<size>
+          The row is the layer meant for touch and alignment, and its tokens --otpds-radio-row-height-<size>
           (24, 32, 40, 48, 56) come from the shared control height scale that Button, TextField and Checkbox use.
       - term: Root
         definition: >-
@@ -165,7 +165,7 @@ sections:
       - term: Row
         definition: >-
           A label element around the hidden input, the circle and the title, so a press anywhere on it picks the option.
-          The gap between circle and title is --ntg-radio-gap (8). Its height follows the content. On a coarse pointer,
+          The gap between circle and title is --otpds-radio-gap (8). Its height follows the content. On a coarse pointer,
           or with touchTarget, it is at least 48 high.
       - term: Input
         definition: >-
@@ -174,30 +174,30 @@ sections:
           that share a name, which is the browser's own behavior.
       - term: Circle
         definition: >-
-          The ring the user sees, hidden from screen readers. Size is --ntg-radio-size-<size>, corner radius is
-          --ntg-radio-radius-full, border width is --ntg-radio-border (1) drawn as an inset box-shadow.
-          Not picked: fill --ntg-color-background-general-primary and border --ntg-color-border-general-primary, hover and
-          focused border --ntg-color-border-brand-solid. Picked: fill --ntg-color-background-brand-solid and border
-          --ntg-color-border-brand-solid, hover and focused --ntg-color-background-brand-solid-hover and
-          --ntg-color-border-brand-solid-hover. Focused adds --ntg-focused-ring-default. Pressed is code only and uses
-          --ntg-color-background-general-primary-pressed and --ntg-color-border-general-primary-pressed, or the
-          brand-solid-pressed pair when picked. Disabled: --ntg-color-background-general-disabled and
-          --ntg-color-border-general-disabled.
+          The ring the user sees, hidden from screen readers. Size is --otpds-radio-size-<size>, corner radius is
+          --otpds-radio-radius-full, border width is --otpds-radio-border (1) drawn as an inset box-shadow.
+          Not picked: fill --otpds-color-background-general-primary and border --otpds-color-border-general-primary, hover and
+          focused border --otpds-color-border-brand-solid. Picked: fill --otpds-color-background-brand-solid and border
+          --otpds-color-border-brand-solid, hover and focused --otpds-color-background-brand-solid-hover and
+          --otpds-color-border-brand-solid-hover. Focused adds --otpds-focused-ring-default. Pressed is code only and uses
+          --otpds-color-background-general-primary-pressed and --otpds-color-border-general-primary-pressed, or the
+          brand-solid-pressed pair when picked. Disabled: --otpds-color-background-general-disabled and
+          --otpds-color-border-general-disabled.
       - term: Dot
         definition: >-
-          The filled center, shown only when picked. Size is --ntg-radio-dot-<size> (4, 6, 8, 10, 12), not half of the circle.
-          Color is --ntg-icon-brand-on-brand-primary, and --ntg-icon-general-disable when disabled.
+          The filled center, shown only when picked. Size is --otpds-radio-dot-<size> (4, 6, 8, 10, 12), not half of the circle.
+          Color is --otpds-icon-brand-on-brand-primary, and --otpds-icon-general-disable when disabled.
       - term: Title
         definition: >-
           The label prop, Figma property title-value. Text style label/sm, label/md, label/lg, label/xl and label/xl for
-          xs, sm, md, lg and xl, the same as Checkbox. Color is --ntg-color-text-general-section-heading, and
-          --ntg-color-text-general-disabled when disabled.
+          xs, sm, md, lg and xl, the same as Checkbox. Color is --otpds-color-text-general-section-heading, and
+          --otpds-color-text-general-disabled when disabled.
       - term: Supporting text
         definition: >-
           The supportingText prop, Figma properties supporting-text and supporting-text-value. Indented by
-          --ntg-radio-indent-<size> (circle plus gap, 20 to 36) so it starts under the title. Text style body/xs, body/sm,
-          body/md, body/lg and body/lg for xs to xl. Color is --ntg-color-text-general-supporting-text, and
-          --ntg-color-text-general-disabled when disabled. In Figma it is on by default, in code it shows only when passed.
+          --otpds-radio-indent-<size> (circle plus gap, 20 to 36) so it starts under the title. Text style body/xs, body/sm,
+          body/md, body/lg and body/lg for xs to xl. Color is --otpds-color-text-general-supporting-text, and
+          --otpds-color-text-general-disabled when disabled. In Figma it is on by default, in code it shows only when passed.
 
 alternatives:
   - to: checkbox

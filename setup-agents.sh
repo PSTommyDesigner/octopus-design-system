@@ -208,9 +208,9 @@ tokens/output/js/tokens.js      → TypeScript imports
 4. ถ้า token มาจาก code → รัน npm run tokens:push
 
 ## Token Naming Convention
-color.brand.primary     → --ntg-color-brand-primary
-typography.fontSize.xl  → --ntg-typography-font-size-xl
-spacing.4               → --ntg-spacing-4
+color.brand.primary     → --otpds-color-brand-primary
+typography.fontSize.xl  → --otpds-typography-font-size-xl
+spacing.4               → --otpds-spacing-4
 EOF
 
 echo "✅ design-system.md"
@@ -240,9 +240,9 @@ cat > .claude/agents/frontend-builder.md << 'EOF'
 
 ## Component Template (.tsx)
 ใช้ CSS variables จาก tokens เสมอ:
-- color: var(--ntg-color-brand-primary)
-- font: var(--ntg-typography-font-family-thai)
-- spacing: var(--ntg-spacing-4)
+- color: var(--otpds-color-brand-primary)
+- font: var(--otpds-typography-font-family-thai)
+- spacing: var(--otpds-spacing-4)
 
 ## HTML Prototype
 สร้างใน prototype/index.html — self-contained ไฟล์เดียว:

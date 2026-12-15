@@ -119,7 +119,7 @@ import { Pagination, focusResultsHeading, pageStatusText } from '@/components/Pa
 
 ## ขนาด 5 ขั้น
 
-ขั้นละเดินตามสูตรใน `tokens/scale/pagination.mjs` ทุกค่าอ้าง `--ntg-pagination-*`
+ขั้นละเดินตามสูตรใน `tokens/scale/pagination.mjs` ทุกค่าอ้าง `--otpds-pagination-*`
 
 | ขั้น | ใช้เมื่อไหร่ | ความสูง | กว้างขั้นต่ำ | ระยะขอบซ้ายขวา | ช่องไฟ | ช่องไฟระหว่างกลุ่ม | มุมโค้ง | เกณฑ์พื้นที่กด |
 |---|---|---:|---:|---:|---:|---:|---:|---|
@@ -141,7 +141,7 @@ import { Pagination, focusResultsHeading, pageStatusText } from '@/components/Pa
 >
 > ตัวแบ่งหน้าต้องเป็นลิงก์จริงที่มีที่อยู่เว็บ เพื่อให้แชร์ได้ กดย้อนกลับได้ และบอตค้นหาตามเข้าไปได้ แต่ `components/Button/Button.tsx` render เป็น `<button>` อย่างเดียว ยังไม่มี prop ให้เปลี่ยนชนิดของ element จึงใช้ที่นี่ไม่ได้
 >
-> **เหตุผลนี้ไม่เกี่ยวกับความสูง** ซึ่งเคยเขียนไว้ผิดแล้วแก้เมื่อ 2026-10-12 ความจริงคือ `--ntg-button-size-*` กับ `--ntg-pagination-height-*` เท่ากันทุกขั้น คือ 24 32 40 48 56 และ `Button.module.css` ก็ตั้ง `height` จากตัวแปรนั้นตรง ๆ อยู่แล้ว
+> **เหตุผลนี้ไม่เกี่ยวกับความสูง** ซึ่งเคยเขียนไว้ผิดแล้วแก้เมื่อ 2026-10-12 ความจริงคือ `--otpds-button-size-*` กับ `--otpds-pagination-height-*` เท่ากันทุกขั้น คือ 24 32 40 48 56 และ `Button.module.css` ก็ตั้ง `height` จากตัวแปรนั้นตรง ๆ อยู่แล้ว
 >
 > ที่นี่จึงใช้สไตล์ชุดเดียวกับปุ่มเลข แล้วยืมสีกับขนาดไอคอนจากชุดปุ่มกลางของระบบ **ถ้าวันหนึ่ง `Button` รองรับการเปลี่ยนชนิด element ได้ ให้กลับมาใช้ของกลางแทน**
 
@@ -167,13 +167,13 @@ import { Pagination, focusResultsHeading, pageStatusText } from '@/components/Pa
 
 | ส่วน | token |
 |---|---|
-| ข้อความ ปกติ | `--ntg-button-color-brand-gray-text-tertiary-default` |
-| พื้นหลัง ตอนชี้และตอนกด | `--ntg-button-color-brand-gray-background-tertiary-hover` |
-| ข้อความ ตอนชี้และตอนกด | `--ntg-button-color-brand-gray-text-tertiary-hover` |
-| ข้อความ ตอนปิดใช้งาน | `--ntg-button-color-brand-gray-text-tertiary-disabled` |
-| พื้นหลัง หน้าปัจจุบัน | `--ntg-color-background-brand-primary-alt` |
-| ข้อความ หน้าปัจจุบัน | `--ntg-color-text-brand-primary` |
-| วงแหวนโฟกัส | `--ntg-focused-ring-default` |
+| ข้อความ ปกติ | `--otpds-button-color-brand-gray-text-tertiary-default` |
+| พื้นหลัง ตอนชี้และตอนกด | `--otpds-button-color-brand-gray-background-tertiary-hover` |
+| ข้อความ ตอนชี้และตอนกด | `--otpds-button-color-brand-gray-text-tertiary-hover` |
+| ข้อความ ตอนปิดใช้งาน | `--otpds-button-color-brand-gray-text-tertiary-disabled` |
+| พื้นหลัง หน้าปัจจุบัน | `--otpds-color-background-brand-primary-alt` |
+| ข้อความ หน้าปัจจุบัน | `--otpds-color-text-brand-primary` |
+| วงแหวนโฟกัส | `--otpds-focused-ring-default` |
 
 ตอนปกติไม่มีพื้นหลัง แถบแบ่งหน้าเป็นของแบนที่ฝังอยู่ในเนื้อหา **ไม่มีเงาโดยตั้งใจ** เหมือนแท็กและแถบความคืบหน้า
 

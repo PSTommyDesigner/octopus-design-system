@@ -18,7 +18,7 @@
  * ⚠️ REST คืนตัวแปรเป็น id สคริปต์แปลงเป็นชื่อด้วย tokens/figma-variable-ids.json แบบเดียวกับ extract-figma-layers.mjs
  *    ถ้าเจอ id ที่ไม่รู้จัก จะเขียนรายการไว้ที่ foundations/<Folder>/missing-ids.json แล้วหยุด
  *    ให้ agent ดึงชื่อผ่าน Figma Plugin API (use_figma) มาเติมในไฟล์ map แล้วรันใหม่
- * ⚠️ ตัวแปร CSS และคลาส .ntg-typography-* ที่อ้างถึงต้องมีอยู่จริงใน tokens/output/css ถ้าไม่มีจะหยุดและบอกชื่อที่หาไม่เจอ
+ * ⚠️ ตัวแปร CSS และคลาส .otpds-typography-* ที่อ้างถึงต้องมีอยู่จริงใน tokens/output/css ถ้าไม่มีจะหยุดและบอกชื่อที่หาไม่เจอ
  */
 import fs from 'node:fs'
 import path from 'node:path'
@@ -91,21 +91,21 @@ const SKIP = new Set(PAGES[KEY].skip)
 const BASE = PAGES[KEY].root ?? 'foundations'
 const OUT = path.join(ROOT, `${BASE}/${PAGES[KEY].folder}/${KEY}-doc.json`)
 const MISSING = path.join(ROOT, `${BASE}/${PAGES[KEY].folder}/missing-ids.json`)
-const TYPO_CLASSES = new Set([...fs.readFileSync(path.join(ROOT, 'tokens/output/css/typography.css'), 'utf8').matchAll(/^\.(ntg-typography-[\w-]+)\s*\{/gm)].map(m => m[1]))
+const TYPO_CLASSES = new Set([...fs.readFileSync(path.join(ROOT, 'tokens/output/css/typography.css'), 'utf8').matchAll(/^\.(otpds-typography-[\w-]+)\s*\{/gm)].map(m => m[1]))
 // ชื่อตระกูลฟอนต์ในไฟล์ออกแบบ เป็นตัวแปรตระกูลฟอนต์ฝั่งโค้ด และน้ำหนักเป็นตัวแปรความหนา
-const FAMILY_VAR = { Prompt: '--ntg-typography-font-family-primary', Sarabun: '--ntg-typography-font-family-article' }
-const WEIGHT_VAR = { 400: '--ntg-typography-font-weight-regular', 500: '--ntg-typography-font-weight-medium', 600: '--ntg-typography-font-weight-bold' }
+const FAMILY_VAR = { Prompt: '--otpds-typography-font-family-primary', Sarabun: '--otpds-typography-font-family-article' }
+const WEIGHT_VAR = { 400: '--otpds-typography-font-weight-regular', 500: '--otpds-typography-font-weight-medium', 600: '--otpds-typography-font-weight-bold' }
 const VAR_NAMES = JSON.parse(fs.readFileSync(path.join(ROOT, 'tokens/figma-variable-ids.json'), 'utf8'))
 const CSS = fs.readFileSync(path.join(ROOT, 'tokens/output/css/variables.css'), 'utf8')
-const CSS_VARS = new Set([...CSS.matchAll(/^\s*(--ntg-[\w-]+):/gm)].map(m => m[1]))
+const CSS_VARS = new Set([...CSS.matchAll(/^\s*(--otpds-[\w-]+):/gm)].map(m => m[1]))
 // ตัวแปรที่บล็อก [data-theme="dark"] ประกาศทับ และค่าที่ :root ชี้ต่อ ใช้หาว่าช่อง "โหมดมืด" ต้องอ่านตัวแปรไหน
 const darkStart = CSS.indexOf('[data-theme="dark"]')
-const DARK_VARS = new Set([...CSS.slice(darkStart).matchAll(/^\s*(--ntg-[\w-]+):/gm)].map(m => m[1]))
-const ROOT_REFS = Object.fromEntries([...CSS.slice(0, darkStart).matchAll(/^\s*(--ntg-[\w-]+):\s*var\((--ntg-[\w-]+)\)/gm)].map(m => [m[1], m[2]]))
-// ตัวแปรของ component (เช่น --ntg-icon-brand-primary) ถูกคำนวณที่ :root ครั้งเดียว ใส่ data-theme="dark" ที่กล่องเล็ก ๆ จึงไม่เปลี่ยนค่า
+const DARK_VARS = new Set([...CSS.slice(darkStart).matchAll(/^\s*(--otpds-[\w-]+):/gm)].map(m => m[1]))
+const ROOT_REFS = Object.fromEntries([...CSS.slice(0, darkStart).matchAll(/^\s*(--otpds-[\w-]+):\s*var\((--otpds-[\w-]+)\)/gm)].map(m => [m[1], m[2]]))
+// ตัวแปรของ component (เช่น --otpds-icon-brand-primary) ถูกคำนวณที่ :root ครั้งเดียว ใส่ data-theme="dark" ที่กล่องเล็ก ๆ จึงไม่เปลี่ยนค่า
 // ช่องโหมดมืดจึงต้องไล่ var() ลงไปจนเจอตัวแปร semantic ที่บล็อก dark ประกาศทับ ถ้าไม่เจอแปลว่าสีไม่เปลี่ยนตามโหมด
-const DARK_REFS = Object.fromEntries([...CSS.slice(darkStart).matchAll(/^\s*(--ntg-[\w-]+):\s*var\((--ntg-[\w-]+)\)/gm)].map(m => [m[1], m[2]]))
-// ชื่อสีดิบปลายทาง เช่น --ntg-color-text-brand-primary ไล่ไปจนเจอ --ntg-color-brand-600 ได้ป้าย brand-600
+const DARK_REFS = Object.fromEntries([...CSS.slice(darkStart).matchAll(/^\s*(--otpds-[\w-]+):\s*var\((--otpds-[\w-]+)\)/gm)].map(m => [m[1], m[2]]))
+// ชื่อสีดิบปลายทาง เช่น --otpds-color-text-brand-primary ไล่ไปจนเจอ --otpds-color-brand-600 ได้ป้าย brand-600
 // ป้ายในตารางของไฟล์ออกแบบเป็นข้อความที่พิมพ์ไว้ บางแถวไม่ตรงกับตัวแปรจริงแล้ว จึงอ่านป้ายจากตัวแปรแทน
 function primitiveOf(cssVar, dark) {
   let v = cssVar
@@ -114,7 +114,7 @@ function primitiveOf(cssVar, dark) {
     if (!next) break
     v = next
   }
-  return v.replace(/^--ntg-color-/, '').replace(/^base-(white|black)$/, 'base-$1-100')
+  return v.replace(/^--otpds-color-/, '').replace(/^base-(white|black)$/, 'base-$1-100')
 }
 function darkVarOf(cssVar) {
   for (let v = cssVar, i = 0; v && i < 10; v = ROOT_REFS[v], i++) if (DARK_VARS.has(v)) return v
@@ -139,7 +139,7 @@ async function api(p) {
 const missing = new Set()
 const stale = []
 const badVars = []
-// ชื่อตัวแปร Figma เป็นตัวแปร CSS เช่น color/text/brand/primary เป็น --ntg-color-text-brand-primary
+// ชื่อตัวแปร Figma เป็นตัวแปร CSS เช่น color/text/brand/primary เป็น --otpds-color-text-brand-primary
 function cssVarOf(node, where) {
   const id = node?.boundVariables?.fills?.[0]?.id
   if (!id) return null
@@ -147,7 +147,7 @@ function cssVarOf(node, where) {
   const full = VAR_NAMES[key]
   if (!full) { missing.add(key); return null }
   const name = full.split('::')[1]
-  const cssVar = '--ntg-' + name.replace(/\//g, '-')
+  const cssVar = '--otpds-' + name.replace(/\//g, '-')
   if (!CSS_VARS.has(cssVar)) badVars.push(`${where}: ${full} เป็น ${cssVar} ไม่มีใน variables.css`)
   return cssVar
 }
@@ -158,15 +158,15 @@ const PLACEHOLDER = new Set(['Supporting text'])
 const texts = (n) => findAll(n, x => x.type === 'TEXT' && !PLACEHOLDER.has(x.characters.trim())).map(x => x.characters)
 const fontSize = (n) => n.style?.fontSize ?? 0
 const isCell = (n) => /-(table|color)-cell$|color-badge$/.test(n.name)
-const rampSteps = (ramp) => [...CSS_VARS].map(v => v.match(new RegExp(`^--ntg-color-${ramp}-(\\d+)$`))?.[1]).filter(Boolean).map(Number).sort((a, b) => a - b)
+const rampSteps = (ramp) => [...CSS_VARS].map(v => v.match(new RegExp(`^--otpds-color-${ramp}-(\\d+)$`))?.[1]).filter(Boolean).map(Number).sort((a, b) => a - b)
 
-const ROOT_VALUES = Object.fromEntries([...CSS.slice(0, darkStart).matchAll(/^\s*(--ntg-[\w-]+):\s*([^;]+);/gm)].map(m => [m[1], m[2].trim()]))
-// ชื่อภาพ grid ใน Figma เป็นชื่อชุด token เช่น nation-platform-2023-full-hd เป็น --ntg-grid-nation-digital-fullhd-*
+const ROOT_VALUES = Object.fromEntries([...CSS.slice(0, darkStart).matchAll(/^\s*(--otpds-[\w-]+):\s*([^;]+);/gm)].map(m => [m[1], m[2].trim()]))
+// ชื่อภาพ grid ใน Figma เป็นชื่อชุด token เช่น nation-platform-2023-full-hd เป็น --otpds-grid-nation-digital-fullhd-*
 const GRID_SYSTEM = { 'nation-group-2022': 'v2022', 'nation-platform-2023': 'nation-digital', 'nation-group-2026': 'v2026' }
 const GRID_DEVICE = { 'full-hd': 'fullhd', desktop: 'desktop', 'tablet-horizontal': 'tablet-h', 'tablet-vertical': 'tablet-v', mobile: 'mobile' }
-// px ในไฟล์ออกแบบ -> ตัวแปรระยะ --ntg-size-space-* ที่ค่าเท่ากัน ไม่เจอให้ลงรายการ badVars
+// px ในไฟล์ออกแบบ -> ตัวแปรระยะ --otpds-size-space-* ที่ค่าเท่ากัน ไม่เจอให้ลงรายการ badVars
 function spaceVar(px, where) {
-  const v = Object.keys(ROOT_VALUES).find(k => k.startsWith('--ntg-size-space-') && ROOT_VALUES[k] === `${px}px`)
+  const v = Object.keys(ROOT_VALUES).find(k => k.startsWith('--otpds-size-space-') && ROOT_VALUES[k] === `${px}px`)
   if (!v) badVars.push(`${where}: ไม่มี token ระยะ ${px}px`)
   return v ?? null
 }
@@ -201,7 +201,7 @@ const isSpaceRow = (n) => n.type === 'FRAME' && n.children?.some(c => c.name ===
 function spaceBlock(n, where) {
   const [nameNode, pxNode, usageNode] = n.children.filter(c => c.type === 'TEXT')
   const name = nameNode.characters.trim()
-  const cssVar = needVar('--ntg-' + name.replace(/\//g, '-'), where)
+  const cssVar = needVar('--otpds-' + name.replace(/\//g, '-'), where)
   const px = parseFloat(ROOT_VALUES[cssVar])
   const bar = findAll(n.children.find(c => c.name === 'track'), x => x.name === 'bar')[0]
   const figPx = parseFloat(pxNode.characters)
@@ -212,9 +212,9 @@ function spaceBlock(n, where) {
 // ชื่อ effect style ในไฟล์ออกแบบ จับคู่กับตัวแปร CSS
 function effectOf(styleName) {
   let m
-  if ((m = styleName.match(/^Shadows\/(Bottom|Top|Center)\/(xs|sm|md|lg|xl)$/))) return { kind: 'shadow', cssVar: `--ntg-shadows-${m[1].toLowerCase()}-${m[2]}` }
-  if ((m = styleName.match(/^Background Blur\/(xs|sm|md|lg|xl)$/))) return { kind: 'blur', cssVar: `--ntg-effect-background-blur-${m[1]}` }
-  if ((m = styleName.match(/^focused-ring\/(\w+)-focused-ring$/))) return { kind: 'ring', cssVar: `--ntg-focused-ring-${m[1]}` }
+  if ((m = styleName.match(/^Shadows\/(Bottom|Top|Center)\/(xs|sm|md|lg|xl)$/))) return { kind: 'shadow', cssVar: `--otpds-shadows-${m[1].toLowerCase()}-${m[2]}` }
+  if ((m = styleName.match(/^Background Blur\/(xs|sm|md|lg|xl)$/))) return { kind: 'blur', cssVar: `--otpds-effect-background-blur-${m[1]}` }
+  if ((m = styleName.match(/^focused-ring\/(\w+)-focused-ring$/))) return { kind: 'ring', cssVar: `--otpds-focused-ring-${m[1]}` }
   return null
 }
 // เทียบค่าเอฟเฟคในไฟล์ออกแบบกับค่าของตัวแปร CSS ถ้าไม่ตรงจดไว้ ไม่หยุด
@@ -247,7 +247,7 @@ function radiusVars(n, where) {
     const full = VAR_NAMES[key]
     if (!full) { missing.add(key); return { figma: radii[i], name: null, cssVar: null } }
     const name = full.split('::')[1]
-    const cssVar = '--ntg-' + name.replace(/\//g, '-')
+    const cssVar = '--otpds-' + name.replace(/\//g, '-')
     if (!CSS_VARS.has(cssVar)) { radiusMismatch.push(`${where}: ตัวแปร ${name} ใน Figma ไม่มีในโค้ด (${cssVar})`); return { figma: radii[i], name, cssVar: null } }
     if (parseFloat(ROOT_VALUES[cssVar]) !== radii[i]) radiusMismatch.push(`${where}: ${name} ไฟล์ออกแบบ ${radii[i]} token ${ROOT_VALUES[cssVar]}`)
     return { figma: radii[i], name, cssVar }
@@ -268,7 +268,7 @@ function radiusBlock(n, where) {
 const strokeVarOf = (n) => {
   const id = n?.boundVariables?.strokes?.[0]?.id
   const full = id && VAR_NAMES[id.replace(/^VariableID:/, '')]
-  return full ? '--ntg-' + full.split('::')[1].replace(/\//g, '-') : null
+  return full ? '--otpds-' + full.split('::')[1].replace(/\//g, '-') : null
 }
 // ภาพหลักการกล่องซ้อน (Nested Radius) มุมโค้งเป็นตัวเลขใหญ่เพื่อให้เห็นความต่าง ไม่ใช่ค่าจริงของระบบ
 // จึงเก็บค่าจากไฟล์ออกแบบตรง ๆ (ผู้ใช้ตัดสิน 2026-11-02) สีพื้นยังอ่านจากตัวแปร
@@ -464,7 +464,7 @@ function extract(doc) {
       // ตัวอย่างของ text style หนึ่งตัว ข้อความตัวอย่าง + ชื่อสไตล์ ค่า และที่ใช้ (หน้า Text Roles)
       const sample = n.children.find(c => c.type === 'TEXT').characters
       const [style, meta = '', usage = ''] = texts(n.children.find(c => c.name === 'info'))
-      const cls = 'ntg-typography-' + style.trim().replace(/\//g, '-')
+      const cls = 'otpds-typography-' + style.trim().replace(/\//g, '-')
       if (!TYPO_CLASSES.has(cls)) badVars.push(`${doc.name}: ${style} เป็นคลาส .${cls} ไม่มีใน typography.css`)
       push({ type: 'specimen', sample, style: style.trim(), className: cls, meta, usage })
       return
@@ -473,7 +473,7 @@ function extract(doc) {
       // ขั้นหนึ่งของชุดขนาดพื้นฐาน เช่น "h1 64/94" ตามด้วยข้อความตัวอย่างขนาดนั้น (หน้า Type Scale)
       const [name, spec] = n.children[0].characters.trim().split(' ')
       const sample = n.children[1]
-      push({ type: 'scale', name, spec, sample: sample.characters, family: needVar(FAMILY_VAR[sample.style.fontFamily], name), size: needVar(`--ntg-typography-font-size-${name}`, name), lineHeight: needVar(`--ntg-typography-line-height-${name}`, name) })
+      push({ type: 'scale', name, spec, sample: sample.characters, family: needVar(FAMILY_VAR[sample.style.fontFamily], name), size: needVar(`--otpds-typography-font-size-${name}`, name), lineHeight: needVar(`--otpds-typography-line-height-${name}`, name) })
       return
     }
     if (n.type === 'FRAME' && findAll(n, x => x.type === 'TEXT' && x.characters === 'Aa').length >= 2 && findAll(n, x => x.type === 'TEXT' && fontSize(x) >= 40 && !x.styles?.text).length === 1) {
@@ -563,7 +563,7 @@ function extract(doc) {
       // ภาพ grid หนึ่งขนาดจอ คอลัมน์ ร่อง และขอบอ่านจาก token ส่วนความกว้างแคนวาสเก็บจากไฟล์ออกแบบ (ผู้ใช้ตัดสิน 2026-11-02
       // เพราะมือถือรุ่น 2026 ออกแบบบนแคนวาส 360 ซึ่งไม่มี token) ตัวเลขกำกับในภาพไม่ใช่เนื้อหา จึงไม่อ่าน
       const m = n.name.match(/^(nation-(?:group|platform)-\d{4})-(.+)$/)
-      const prefix = m && GRID_SYSTEM[m[1]] && GRID_DEVICE[m[2]] ? `--ntg-grid-${GRID_SYSTEM[m[1]]}-${GRID_DEVICE[m[2]]}` : null
+      const prefix = m && GRID_SYSTEM[m[1]] && GRID_DEVICE[m[2]] ? `--otpds-grid-${GRID_SYSTEM[m[1]]}-${GRID_DEVICE[m[2]]}` : null
       if (!prefix) { badVars.push(`${doc.name}: ภาพ grid ${n.name} จับคู่กับชุด token ไม่ได้`); return }
       const col = n.layoutGrids.find(g => g.pattern === 'COLUMNS')
       const canvas = Math.round(n.absoluteBoundingBox.width)
@@ -588,7 +588,7 @@ function extract(doc) {
       const ramp = s.match(/^(.+?) : color\/([\w-]+)$/)
       if (ramp) {
         // แรมป์สีดิบ ใช้ขั้นจากตัวแปร CSS จริง ไม่ใช่ตัวเลขที่พิมพ์ในไฟล์
-        push({ type: 'ramp', label: ramp[1], path: `color/${ramp[2]}`, steps: rampSteps(ramp[2]).map(step => ({ step, cssVar: `--ntg-color-${ramp[2]}-${step}` })) })
+        push({ type: 'ramp', label: ramp[1], path: `color/${ramp[2]}`, steps: rampSteps(ramp[2]).map(step => ({ step, cssVar: `--otpds-color-${ramp[2]}-${step}` })) })
         return
       }
       const fs_ = fontSize(n)
@@ -610,7 +610,7 @@ function extract(doc) {
         // ย่อหน้าหลายชิ้นในเฟรมเดียวกัน (เช่น body ในหน้า 07) ห่างกันตาม itemSpacing ของเฟรม ไม่ใช่ระยะระหว่างบล็อกของหัวข้อ
         const siblings = n.parent?.layoutMode === 'VERTICAL' ? n.parent.children.filter(c => c.type === 'TEXT' && c.visible !== false).length : 0
         const stack = siblings > 1 ? { stack: n.parent.id, stackGap: spaceVar(n.parent.itemSpacing ?? 0, `${doc.name} ${s.slice(0, 20)}`) } : {}
-        push({ type: 'p', text: s, ...(color && color !== '--ntg-color-text-general-text' ? { color } : {}), ...(textStyle && textStyle !== 'body-xl' ? { textStyle } : {}), ...stack })
+        push({ type: 'p', text: s, ...(color && color !== '--otpds-color-text-general-text' ? { color } : {}), ...(textStyle && textStyle !== 'body-xl' ? { textStyle } : {}), ...stack })
       }
       return
     }
@@ -637,7 +637,7 @@ for (const f of frames) {
   const family = PAGES[KEY].families?.[f.name]
   if (family) findAll(res.nodes[f.id].document, x => x.type === 'COMPONENT_SET').forEach(x => { SET_FAMILY[x.id] = family })
 }
-// ชื่อ text style ที่ REST ส่งมาพร้อม nodes ใช้แปลงสไตล์ของย่อหน้าเป็นคลาส .ntg-typography-*
+// ชื่อ text style ที่ REST ส่งมาพร้อม nodes ใช้แปลงสไตล์ของย่อหน้าเป็นคลาส .otpds-typography-*
 const STYLE_META = {}
 for (const f of frames) Object.assign(STYLE_META, res.nodes[f.id].styles ?? {})
 const documents = frames.map(f => extract(res.nodes[f.id].document))

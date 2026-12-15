@@ -78,7 +78,7 @@ sections:
       - refs:
           - to: shared-a11y#focus-visible
             rel: same-as
-      # NEEDS CLARIFICATION: shared-a11y#focus-visible asks for a --ntg-focused-ring-* token on focus, but Figma (link-button and link-icon-button, state focused) and LinkButton.module.css draw a 1px line under the box instead, with no focus ring. Is the underline an accepted exception for LinkButton, or must it get a focus ring?
+      # NEEDS CLARIFICATION: shared-a11y#focus-visible asks for a --otpds-focused-ring-* token on focus, but Figma (link-button and link-icon-button, state focused) and LinkButton.module.css draw a 1px line under the box instead, with no focus ring. Is the underline an accepted exception for LinkButton, or must it get a focus ring?
       - refs:
           - to: shared-a11y#text-contrast
             rel: same-as
@@ -129,20 +129,20 @@ sections:
       - term: Root
         definition: >-
           An a element when href is given, else a button element with type button. No fill and no border.
-          With children, padding is --ntg-link-button-padding-<side>-<size> (0 on every side) and the gap between icon and
-          text is --ntg-link-button-gap-<size> (3, 4, 5, 6, 7). With no children, padding is
-          --ntg-link-icon-button-icon-only-padding-<side>-<size> (3) and the gap is 0.
+          With children, padding is --otpds-link-button-padding-<side>-<size> (0 on every side) and the gap between icon and
+          text is --otpds-link-button-gap-<size> (3, 4, 5, 6, 7). With no children, padding is
+          --otpds-link-icon-button-icon-only-padding-<side>-<size> (3) and the gap is 0.
       - term: Label
         definition: >-
-          The children. Figma property Title. Color is --ntg-button-color-link-<subfamily>-text-<state>, where state is
+          The children. Figma property Title. Color is --otpds-button-color-link-<subfamily>-text-<state>, where state is
           default, hover, pressed or disabled. Text style is label/md for sizes xs and sm, label/lg for md and lg, label/xl
           for xl, and its line height sets the height of the whole button.
-      # NEEDS CLARIFICATION: Figma and LinkButton.module.css use label/md, label/md, label/lg, label/lg, label/xl for xs to xl, but docs/12-buttons.md section 5 item 8, TEXT_PRESET in tokens/scale/link-button.mjs and the descriptions of --ntg-link-button-height-<size> say meta/overline, label/md, label/lg, label/xl, title/lg (heights 22, 24, 26, 28, 30). The icon-only padding of 3 is computed from those heights. Which text styles are right?
+      # NEEDS CLARIFICATION: Figma and LinkButton.module.css use label/md, label/md, label/lg, label/lg, label/xl for xs to xl, but docs/12-buttons.md section 5 item 8, TEXT_PRESET in tokens/scale/link-button.mjs and the descriptions of --otpds-link-button-height-<size> say meta/overline, label/md, label/lg, label/xl, title/lg (heights 22, 24, 26, 28, 30). The icon-only padding of 3 is computed from those heights. Which text styles are right?
       - term: Left and right icon
         definition: >-
           Optional Icon from Nation UI Icons, set with leftIcon and rightIcon. Figma properties L Icon and R Icon with
-          Swap L Icon and Swap R Icon. Size is --ntg-link-button-icon-<size> (16, 18, 20, 22, 24). Color is
-          --ntg-button-color-link-<subfamily>-icon-<state>. Rendered with no title, so it is aria-hidden.
+          Swap L Icon and Swap R Icon. Size is --otpds-link-button-icon-<size> (16, 18, 20, 22, 24). Color is
+          --otpds-button-color-link-<subfamily>-icon-<state>. Rendered with no title, so it is aria-hidden.
       - term: Icon-only mode
         definition: >-
           LinkButton with no children, the Figma set link-icon-button. It shows one icon, passed as leftIcon (Figma property
@@ -150,9 +150,9 @@ sections:
       - term: Focus underline
         definition: >-
           On keyboard focus a 1px line shows under the box, drawn as an inset box-shadow. Its color is
-          --ntg-color-border-brand-solid for brand, --ntg-color-border-system-error-solid for error and
-          --ntg-icon-general-quaternary for neutral and both gray modes. On brand the text turns --ntg-color-text-brand-primary
-          and the icon --ntg-icon-brand-primary. The other families keep their default text and icon colors.
+          --otpds-color-border-brand-solid for brand, --otpds-color-border-system-error-solid for error and
+          --otpds-icon-general-quaternary for neutral and both gray modes. On brand the text turns --otpds-color-text-brand-primary
+          and the icon --otpds-icon-brand-primary. The other families keep their default text and icon colors.
       - term: Color subfamily
         definition: >-
           The <subfamily> part of the link color tokens. family brand uses brand, family error uses error, family neutral
@@ -192,7 +192,7 @@ traits:
       - id: brand
         description: The main brand color. The default.
       - id: neutral
-        description: Gray in every state. Uses the link gray tokens, --ntg-button-color-link-gray-*.
+        description: Gray in every state. Uses the link gray tokens, --otpds-button-color-link-gray-*.
       - id: error
         description: Destructive or dangerous actions.
   - traitType: variant

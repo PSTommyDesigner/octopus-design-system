@@ -95,20 +95,20 @@ sources_of_truth:
 
 | ชื่อใน Figma | ชื่อในโค้ด | ค่า เรียง xs ถึง xl |
 |---|---|---|
-| `{ทรง}-badge/size/{ขนาด}` | `--ntg-space-badge-{ทรง}-size-{ขนาด}` | 18, 22, 26, 30, 34 |
-| `{ทรง}-badge/padding/top` และ `bottom` | `--ntg-space-badge-{ทรง}-padding-top-{ขนาด}` | 1, 3, 2, 3, 4 |
-| `semi-rounded-badge/padding/left` และ `right` | `--ntg-space-badge-semi-rounded-padding-left-{ขนาด}` | 4, 5, 6, 7, 8 |
-| `pill-badge/padding/left` และ `right` | `--ntg-space-badge-pill-padding-left-{ขนาด}` | 6, 7, 8, 9, 10 |
-| `{ทรง}-badge/padding/no` | `--ntg-space-badge-{ทรง}-padding-no` | 0 |
-| `{ทรง}-badge/title-padding/left` และ `right` | `--ntg-space-badge-{ทรง}-title-padding-left-{ขนาด}` | 1, 2, 3, 4, 5 |
-| `{ทรง}-badge/gap/{ขนาด}` | `--ntg-space-badge-{ทรง}-gap-{ขนาด}` | 2 |
-| `{ทรง}-badge/icon/{ขนาด}` | `--ntg-space-badge-{ทรง}-icon-{ขนาด}` | 10, 12, 14, 16, 18 |
-| `semi-rounded-badge/icon-badge/padding/{ขนาด}` | `--ntg-space-badge-semi-rounded-icon-badge-padding-{ขนาด}` | 4, 5, 6, 7, 8 |
-| `circular-badge/padding/{ขนาด}` | `--ntg-space-badge-circular-padding-{ขนาด}` | 4, 5, 6, 7, 8 |
-| `link-badge/size/{ขนาด}` | `--ntg-space-badge-link-size-{ขนาด}` | 16, 16, 22, 24, 26 |
-| `semi-rounded-badge/radius/{ขนาด}/{มุม}` | `--ntg-badge-radius-semi-rounded-{ขนาด}-{มุม}` | 3, 3.5, 4, 4.5, 5 |
-| `pill-badge/radius/full` | `--ntg-badge-radius-pill-full` | 9999 |
-| `circular-badge/radius/full` | `--ntg-badge-radius-circular-full` | 9999 |
+| `{ทรง}-badge/size/{ขนาด}` | `--otpds-space-badge-{ทรง}-size-{ขนาด}` | 18, 22, 26, 30, 34 |
+| `{ทรง}-badge/padding/top` และ `bottom` | `--otpds-space-badge-{ทรง}-padding-top-{ขนาด}` | 1, 3, 2, 3, 4 |
+| `semi-rounded-badge/padding/left` และ `right` | `--otpds-space-badge-semi-rounded-padding-left-{ขนาด}` | 4, 5, 6, 7, 8 |
+| `pill-badge/padding/left` และ `right` | `--otpds-space-badge-pill-padding-left-{ขนาด}` | 6, 7, 8, 9, 10 |
+| `{ทรง}-badge/padding/no` | `--otpds-space-badge-{ทรง}-padding-no` | 0 |
+| `{ทรง}-badge/title-padding/left` และ `right` | `--otpds-space-badge-{ทรง}-title-padding-left-{ขนาด}` | 1, 2, 3, 4, 5 |
+| `{ทรง}-badge/gap/{ขนาด}` | `--otpds-space-badge-{ทรง}-gap-{ขนาด}` | 2 |
+| `{ทรง}-badge/icon/{ขนาด}` | `--otpds-space-badge-{ทรง}-icon-{ขนาด}` | 10, 12, 14, 16, 18 |
+| `semi-rounded-badge/icon-badge/padding/{ขนาด}` | `--otpds-space-badge-semi-rounded-icon-badge-padding-{ขนาด}` | 4, 5, 6, 7, 8 |
+| `circular-badge/padding/{ขนาด}` | `--otpds-space-badge-circular-padding-{ขนาด}` | 4, 5, 6, 7, 8 |
+| `link-badge/size/{ขนาด}` | `--otpds-space-badge-link-size-{ขนาด}` | 16, 16, 22, 24, 26 |
+| `semi-rounded-badge/radius/{ขนาด}/{มุม}` | `--otpds-badge-radius-semi-rounded-{ขนาด}-{มุม}` | 3, 3.5, 4, 4.5, 5 |
+| `pill-badge/radius/full` | `--otpds-badge-radius-pill-full` | 9999 |
+| `circular-badge/radius/full` | `--otpds-badge-radius-circular-full` | 9999 |
 
 ความสูงของชุดข้อความมีทั้งสองฝั่ง แต่กล่องใน Figma หดตามเนื้อหา ความสูงจริงจึงเป็นผลจากระยะขอบบวกความสูงบรรทัด ตัวแปร `size` มีไว้ประกาศบันไดให้ฝั่งโค้ดเรียกใช้ตรง ๆ
 

@@ -35,7 +35,7 @@ export const Default: Story = { name: 'Vertical-news-card', parameters: controls
 export const Anatomy: Story = {
   tags: ['!dev'],
   name: 'ส่วนประกอบทั้งหมด',
-  args: { tag: <span style={{ display: 'inline-block', padding: '2px 8px', borderRadius: 999, background: 'var(--ntg-color-background-general-primary)', color: 'var(--ntg-color-text-brand-primary)', boxShadow: 'inset 0 0 0 1px var(--ntg-color-border-brand-primary)', font: '500 12px/18px Prompt' }}>MD</span> },
+  args: { tag: <span style={{ display: 'inline-block', padding: '2px 8px', borderRadius: 999, background: 'var(--otpds-color-background-general-primary)', color: 'var(--otpds-color-text-brand-primary)', boxShadow: 'inset 0 0 0 1px var(--otpds-color-border-brand-primary)', font: '500 12px/18px Prompt' }}>MD</span> },
   parameters: { docs: { section: 'ส่วนประกอบ', description: { story: 'การ์ดข่าวประกอบด้วย รูป (16 ต่อ 9) กับป้ายบนรูป (tag) ชื่อหมวด (category) พาดหัว (title ต้องมีเสมอ) ความนำ (lead) และบรรทัดเวลา (meta)' } } },
 }
 

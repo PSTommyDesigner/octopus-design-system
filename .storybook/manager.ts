@@ -82,7 +82,7 @@ const fitPanel = (api: API) => {
   if (Math.abs(height - panel.getBoundingClientRect().height) > 1) api.setSizes({ bottomPanelHeight: height })
 }
 
-addons.register('ntg/fit-panel', (api) => {
+addons.register('otpds/fit-panel', (api) => {
   let observer: ResizeObserver | undefined
   let mutations: MutationObserver | undefined
   const timers: number[] = []

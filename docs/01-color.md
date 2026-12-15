@@ -9,7 +9,7 @@ sources_of_truth:
   figma_page: "01 Color (node 1981:15963) ไฟล์ QgmoT5"
   tokens: "tokens/tokens.json/*.json (แยกไฟล์ต่อ collection, W3C DTCG Style Dictionary source)"
   naming: "docs/rules/token-naming-taxonomy.md (semantic token naming)"
-  code: "generated CSS variables (--ntg-color-*)"
+  code: "generated CSS variables (--otpds-color-*)"
 ---
 
 # 01 Color Nation Design System
@@ -40,14 +40,14 @@ sources_of_truth:
 3. ถ้าต้องการสีที่ยังไม่มี token → **แจ้ง Maintainer ก่อนสร้าง** (ไม่สร้าง variable เอง)
 
 ### สำหรับ Developer (โค้ด)
-1. ใช้ CSS variable ที่ gen จาก token เช่น `var(--ntg-color-text-heading)`
+1. ใช้ CSS variable ที่ gen จาก token เช่น `var(--otpds-color-text-heading)`
 2. เลือกระดับ semantic/component ไม่อ้าง primitive ตรงๆ
 3. รองรับ dark mode ผ่าน mode/attribute ที่สลับชุด variable
 
 ### สำหรับการแก้ไข/เพิ่มสี (Sync)
 1. แก้/เพิ่ม Figma Variable ในหน้า `01 Color`
 2. export ด้วย **Token Press plugin** ทับ `tokens/tokens.json/*.json` (แก้เล็ก 2-3 ตัวแก้ไฟล์ตรงๆ ได้) ⚠️ `npm run tokens:pull` (REST) = **Enterprise-only ใช้ไม่ได้บนแพลนนี้**
-3. รัน `npm run tokens:build` (Style Dictionary → CSS `--ntg-color-*`)
+3. รัน `npm run tokens:build` (Style Dictionary → CSS `--otpds-color-*`)
 4. ตรวจ contrast (WCAG) และคู่ light/dark ให้ครบก่อน publish · token ใหม่ต้องผ่าน checklist ใน `docs/rules/token-naming-taxonomy.md`
 
 ## 4. โครงสร้างข้อมูลและ UI (Structure)
@@ -84,7 +84,7 @@ sources_of_truth:
 | Path | หน้าที่ |
 |---|---|
 | `tokens/tokens.json/*.json` | source ของ token แยกต่อ collection (W3C DTCG Style Dictionary) |
-| CSS variables (`--ntg-color-*`) | output ที่ใช้ในโค้ด |
+| CSS variables (`--otpds-color-*`) | output ที่ใช้ในโค้ด |
 | Figma หน้า `01 Color` | source ฝั่งดีไซน์ (Figma Variables) |
 | Figma หน้า `28 Table` | cell ตาราง (ชุดที่ลงท้ายด้วย `-color-cell` และ `-table-cell`) ตารางในหน้า 01 ใช้ instance ดึงจากที่นี่ |
 

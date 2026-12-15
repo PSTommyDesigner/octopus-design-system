@@ -86,7 +86,7 @@ sections:
           - href: https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html
             role: WCAG 2.2 SC 2.1.1 (A)
         checkedBy: manual
-      # NEEDS CLARIFICATION: the Accessibility section of 12 Buttons Documentation in Figma says the tap area must be at least 44 by 44 and recommends size md and up, but md is 40 high (--ntg-button-size-md). Which sizes may be the main tap target on mobile?
+      # NEEDS CLARIFICATION: the Accessibility section of 12 Buttons Documentation in Figma says the tap area must be at least 44 by 44 and recommends size md and up, but md is 40 high (--otpds-button-size-md). Which sizes may be the main tap target on mobile?
 
   - kind: guidelines
     for: agent
@@ -128,38 +128,38 @@ sections:
     items:
       - term: Container
         definition: >-
-          The button box. Fill is --ntg-button-color-<family>-background-<hierarchy>-<state>, where state is default,
+          The button box. Fill is --otpds-button-color-<family>-background-<hierarchy>-<state>, where state is default,
           hover, focused, pressed or disabled. Tertiary has a fill only on hover, focused and pressed. Height is
-          --ntg-button-size-<size> (24, 32, 40, 48, 56), left and right padding is --ntg-button-padding-<side>-<size>
-          (top and bottom are 0), the gap between icon and label is --ntg-button-gap-<size>, and corner radius is
-          --ntg-button-radius-<corner>-<size> (6 to 10), or --ntg-button-radius-full for shape pill.
+          --otpds-button-size-<size> (24, 32, 40, 48, 56), left and right padding is --otpds-button-padding-<side>-<size>
+          (top and bottom are 0), the gap between icon and label is --otpds-button-gap-<size>, and corner radius is
+          --otpds-button-radius-<corner>-<size> (6 to 10), or --otpds-button-radius-full for shape pill.
       - term: Shadow and focus ring
         definition: >-
-          Primary and secondary carry --ntg-shadows-bottom-xs at rest, and every hierarchy carries it on hover. Tertiary
-          has no shadow at rest. Alpha's shadow grows with size, --ntg-shadows-bottom-<size>. On :focus-visible the
-          shadow is replaced by the focus ring of the family, --ntg-focused-ring-brand for brand, --ntg-focused-ring-error
-          for error, and --ntg-focused-ring-default for neutral and alpha.
+          Primary and secondary carry --otpds-shadows-bottom-xs at rest, and every hierarchy carries it on hover. Tertiary
+          has no shadow at rest. Alpha's shadow grows with size, --otpds-shadows-bottom-<size>. On :focus-visible the
+          shadow is replaced by the focus ring of the family, --otpds-focused-ring-brand for brand, --otpds-focused-ring-error
+          for error, and --otpds-focused-ring-default for neutral and alpha.
       - term: Border
         definition: >-
-          Secondary hierarchy only. --ntg-button-color-<family>-border-secondary-<state>, 1 wide, drawn as an inset
+          Secondary hierarchy only. --otpds-button-color-<family>-border-secondary-<state>, 1 wide, drawn as an inset
           box-shadow so it takes no space (an inside stroke in Figma).
       - term: Label
         definition: >-
-          The children, Figma text property Title. Color is --ntg-button-color-<family>-text-<hierarchy>-<state>.
+          The children, Figma text property Title. Color is --otpds-button-color-<family>-text-<hierarchy>-<state>.
           Text style is label/md for sizes xs and sm, label/lg for md and lg, label/xl for xl. The label frame adds
-          --ntg-button-title-padding-<side>-<size> (4 left and right, 0 top and bottom), which keeps the text balanced
+          --otpds-button-title-padding-<side>-<size> (4 left and right, 0 top and bottom), which keeps the text balanced
           when only one icon is turned on.
       - term: Left and right icon
         definition: >-
           Optional Icon from Nation UI Icons, set with leftIcon and rightIcon (Figma L-icon and R-icon with swap-L-icon and
-          swap-R-icon, default status-&-feedback/add). Color is --ntg-button-color-<family>-icon-<hierarchy>-<state>.
-          In Figma the icon frame is --ntg-button-icon-<size> (16, 18, 20, 22, 24). The icon is decorative, rendered with
+          swap-R-icon, default status-&-feedback/add). Color is --otpds-button-color-<family>-icon-<hierarchy>-<state>.
+          In Figma the icon frame is --otpds-button-icon-<size> (16, 18, 20, 22, 24). The icon is decorative, rendered with
           no title, so it is hidden from screen readers.
-        # NEEDS CLARIFICATION: Figma binds the icon frame to button/icon/<size>, but the generated Button.module.css never sets --btn-icon (scripts/generate-component-css.mjs skips the hidden Left Icon and Right Icon layers), so in code the icon box gets no size from --ntg-button-icon-<size>. Is the code meant to size the icon from that token?
+        # NEEDS CLARIFICATION: Figma binds the icon frame to button/icon/<size>, but the generated Button.module.css never sets --btn-icon (scripts/generate-component-css.mjs skips the hidden Left Icon and Right Icon layers), so in code the icon box gets no size from --otpds-button-icon-<size>. Is the code meant to size the icon from that token?
       - term: Alpha colors
         definition: >-
-          Alpha has no hierarchy, so its tokens drop that level: --ntg-button-color-alpha-background-<state>,
-          --ntg-button-color-alpha-text-<state> and --ntg-button-color-alpha-icon-<state>.
+          Alpha has no hierarchy, so its tokens drop that level: --otpds-button-color-alpha-background-<state>,
+          --otpds-button-color-alpha-text-<state> and --otpds-button-color-alpha-icon-<state>.
       - term: Gray and neutral
         definition: >-
           defaultGray means gray at rest and the family color on hover (tokens brand-gray and error-gray in place of
@@ -242,7 +242,7 @@ traits:
       - id: semi-rounded
         description: Corner radius from the size formula, 6 at xs up to 10 at xl. The default.
       - id: pill
-        description: Capsule shape, --ntg-button-radius-full.
+        description: Capsule shape, --otpds-button-radius-full.
   - traitType: variant
     kind: boolean
     id: defaultGray

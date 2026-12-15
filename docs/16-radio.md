@@ -41,11 +41,11 @@ sources_of_truth:
 7. ระยะเยื้องของข้อความช่วยมาจากตัวแปร ห้ามพิมพ์ระยะขอบเอง
 
 ### สำหรับ Developer
-1. ครอบด้วยแถวที่กดได้เสมอ ใช้ `--ntg-space-radio-row-height-{ขนาด}` เป็นความสูงของแถว
-2. บนอุปกรณ์สัมผัสยกความสูงแถวเป็น `--ntg-space-radio-row-height-touch` เท่ากับ 48 ทุกขนาด ผ่านทั้งเกณฑ์ของ Android และ Apple
+1. ครอบด้วยแถวที่กดได้เสมอ ใช้ `--otpds-space-radio-row-height-{ขนาด}` เป็นความสูงของแถว
+2. บนอุปกรณ์สัมผัสยกความสูงแถวเป็น `--otpds-space-radio-row-height-touch` เท่ากับ 48 ทุกขนาด ผ่านทั้งเกณฑ์ของ Android และ Apple
 3. ประกาศกลุ่มด้วย `role="radiogroup"` พร้อมชื่อกำกับกลุ่ม ไม่ใช่ประกาศทีละตัว
 4. กลุ่มหนึ่งรับโฟกัสจุดเดียวแล้วใช้ปุ่มลูกศรเลื่อนระหว่างตัวเลือก ต่างจากช่องติ๊กที่กดแท็บทีละตัว
-5. มุมโค้งใช้ `--ntg-radio-radius-full` เท่านั้น ห้ามคำนวณครึ่งหนึ่งของขนาดเอง
+5. มุมโค้งใช้ `--otpds-radio-radius-full` เท่านั้น ห้ามคำนวณครึ่งหนึ่งของขนาดเอง
 
 ### สำหรับการแก้ค่า
 1. แก้ที่ `tokens/scale/radio.mjs` ที่เดียว แล้วรัน `npm run tokens:build`
@@ -107,18 +107,18 @@ sources_of_truth:
 
 ### 4.4 ตัวแปรและ token
 
-ตัวแปรในไฟล์ออกแบบ **24 ตัว** ขึ้นต้นด้วย `radio` และ token ฝั่งโค้ด **24 ตัว** ขึ้นต้นด้วย `--ntg-space-radio` กับ `--ntg-radio-radius`
+ตัวแปรในไฟล์ออกแบบ **24 ตัว** ขึ้นต้นด้วย `radio` และ token ฝั่งโค้ด **24 ตัว** ขึ้นต้นด้วย `--otpds-space-radio` กับ `--otpds-radio-radius`
 
 | ชื่อใน Figma | ชื่อในโค้ด | จำนวน |
 |---|---|---:|
-| `radio/size/{ขนาด}` | `--ntg-space-radio-size-{ขนาด}` | 5 |
-| `radio/dot/{ขนาด}` | `--ntg-space-radio-dot-{ขนาด}` | 5 |
-| `radio/indent/{ขนาด}` | `--ntg-space-radio-indent-{ขนาด}` | 5 |
-| `radio/row/height/{ขนาด}` | `--ntg-space-radio-row-height-{ขนาด}` | 5 |
-| `radio/border` | `--ntg-space-radio-border` | 1 |
-| `radio/gap` | `--ntg-space-radio-gap` | 1 |
-| `radio/row/height-touch` | `--ntg-space-radio-row-height-touch` | 1 |
-| `radio/radius/full` | `--ntg-radio-radius-full` | 1 |
+| `radio/size/{ขนาด}` | `--otpds-space-radio-size-{ขนาด}` | 5 |
+| `radio/dot/{ขนาด}` | `--otpds-space-radio-dot-{ขนาด}` | 5 |
+| `radio/indent/{ขนาด}` | `--otpds-space-radio-indent-{ขนาด}` | 5 |
+| `radio/row/height/{ขนาด}` | `--otpds-space-radio-row-height-{ขนาด}` | 5 |
+| `radio/border` | `--otpds-space-radio-border` | 1 |
+| `radio/gap` | `--otpds-space-radio-gap` | 1 |
+| `radio/row/height-touch` | `--otpds-space-radio-row-height-touch` | 1 |
+| `radio/radius/full` | `--otpds-radio-radius-full` | 1 |
 
 ### 4.5 ไฟล์ที่เกี่ยวข้อง
 

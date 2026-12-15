@@ -18,7 +18,7 @@ const json = (p) => JSON.parse(read(p));
 const check = process.argv.includes('--check');
 
 const css = read('tokens/output/css/variables.css');
-const cssVars = new Set([...css.matchAll(/(--ntg-[a-z0-9-]+)\s*:/g)].map((m) => m[1]));
+const cssVars = new Set([...css.matchAll(/(--otpds-[a-z0-9-]+)\s*:/g)].map((m) => m[1]));
 
 function flat(obj, prefix = [], out = []) {
   for (const [key, val] of Object.entries(obj)) {
@@ -28,7 +28,7 @@ function flat(obj, prefix = [], out = []) {
   }
   return out;
 }
-const toVar = (path) => `--ntg-${path.join('-')}`;
+const toVar = (path) => `--otpds-${path.join('-')}`;
 // Figma descriptions use the middle dot as a separator. Tables here turn it into a comma (team rule: the dot is for list lines only)
 const clean = (s) =>
   String(s).replace(/\s+/g, ' ').replace(/\s*\u00b7\s*/g, ', ').replace(/\|/g, '/').replace(/\u2014/g, ' ').trim();
@@ -67,12 +67,12 @@ const SCREEN_GROUPS = [
 const SCREEN_TOP = new Set(['color', 'icon', 'size', 'layer', 'motion']);
 
 const typographyCss = read('tokens/output/css/typography.css');
-const presets = [...typographyCss.matchAll(/\.(ntg-typography-[a-z0-9-]+)\s*\{([^}]*)\}/g)].map((m) => {
+const presets = [...typographyCss.matchAll(/\.(otpds-typography-[a-z0-9-]+)\s*\{([^}]*)\}/g)].map((m) => {
   const prop = (name) => (m[2].match(new RegExp(`${name}:\\s*([^;]+);`)) || [])[1] || '';
   return `| \`.${m[1]}\` | ${clean(prop('font-family'))} | ${clean(prop('font-size'))} | ${clean(prop('font-weight'))} | ${clean(prop('line-height'))} |`;
 });
 
-const effectVars = [...css.matchAll(/(--ntg-(?:shadows|focused-ring|effect-background-blur)-[a-z0-9-]+)\s*:\s*([^;]+);(?:\s*\/\*\*\s*(.*?)\s*\*\/)?/g)];
+const effectVars = [...css.matchAll(/(--otpds-(?:shadows|focused-ring|effect-background-blur)-[a-z0-9-]+)\s*:\s*([^;]+);(?:\s*\/\*\*\s*(.*?)\s*\*\/)?/g)];
 const seenEffect = new Set();
 const effectRows = effectVars
   .filter((m) => !seenEffect.has(m[1]) && seenEffect.add(m[1]))
@@ -119,14 +119,14 @@ const tokenList = [
   '',
   '| Prefix | Tokens |',
   '| --- | --- |',
-  ...Object.entries(owned).map(([k, n]) => `| \`--ntg-${k}-*\` | ${n} |`),
+  ...Object.entries(owned).map(([k, n]) => `| \`--otpds-${k}-*\` | ${n} |`),
   '',
   '## Primitives (never use)',
   '',
   'These are raw ramps and values from `primitive.json`. Components and screens MUST NOT use them.',
-  'Some component and semantic tokens start with the same words (for example `--ntg-color-brand-on-brand-primary` is a component token,',
-  '`--ntg-color-brand-500` is a primitive). When in doubt, a token is allowed only if it is listed above or in semantic-tokens.md.',
-  'Exceptions: `--ntg-effect-background-blur-*` for backdrop-filter (listed above), and icon sizes, which you set with the `size` prop of Icon.',
+  'Some component and semantic tokens start with the same words (for example `--otpds-color-brand-on-brand-primary` is a component token,',
+  '`--otpds-color-brand-500` is a primitive). When in doubt, a token is allowed only if it is listed above or in semantic-tokens.md.',
+  'Exceptions: `--otpds-effect-background-blur-*` for backdrop-filter (listed above), and icon sizes, which you set with the `size` prop of Icon.',
   '',
   '| Group | Example names | Tokens |',
   '| --- | --- | --- |',

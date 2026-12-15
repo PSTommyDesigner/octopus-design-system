@@ -101,7 +101,7 @@ import { readFileSync as rf } from 'node:fs'
 const declared = new Set()
 for (const f of ['tokens/output/css/variables.css', 'tokens/output/css/typography.css']) {
   if (!existsSync(f)) continue
-  for (const m of rf(f, 'utf8').matchAll(/^\s*(--ntg-[A-Za-z0-9_-]+)\s*:/gm)) declared.add(m[1])
+  for (const m of rf(f, 'utf8').matchAll(/^\s*(--otpds-[A-Za-z0-9_-]+)\s*:/gm)) declared.add(m[1])
 }
 
 const ghosts = {}
@@ -112,7 +112,7 @@ for (const dir of readdirSync(COMPONENTS)) {
     const src = rf(join(p, file), 'utf8')
     // ตัวแปรที่ไฟล์นั้นประกาศเองไม่นับว่าผี
     const local = new Set([...src.matchAll(/^\s*(--[A-Za-z0-9_-]+)\s*:/gm)].map((m) => m[1]))
-    for (const m of src.matchAll(/var\(\s*(--ntg-[A-Za-z0-9_-]+)/g)) {
+    for (const m of src.matchAll(/var\(\s*(--otpds-[A-Za-z0-9_-]+)/g)) {
       if (!declared.has(m[1]) && !local.has(m[1])) {
         ;(ghosts[`${dir}/${file}`] = ghosts[`${dir}/${file}`] || new Set()).add(m[1])
       }

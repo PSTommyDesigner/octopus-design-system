@@ -115,7 +115,7 @@
 .panel[hidden] { display: none; }
 .panel:focus-visible {
   outline: none;
-  box-shadow: var(--ntg-focused-ring-default);
+  box-shadow: var(--otpds-focused-ring-default);
 }
 
 @media (prefers-reduced-motion: reduce) {

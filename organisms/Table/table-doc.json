@@ -366,43 +366,43 @@
           "rows": [
             [
               "background/general/primary\nVariable",
-              "--ntg-color-background-general-primary\nCSS var",
+              "--otpds-color-background-general-primary\nCSS var",
               "#ffffff",
               "พื้นตาราง / แถว"
             ],
             [
               "border/general/primary\nVariable",
-              "--ntg-color-border-general-primary\nCSS var",
+              "--otpds-color-border-general-primary\nCSS var",
               "#d0d5dd",
               "เส้นขอบตาราง / เส้นคั่นแถว"
             ],
             [
               "text/general/heading\nVariable",
-              "--ntg-color-text-general-heading\nCSS var",
+              "--otpds-color-text-general-heading\nCSS var",
               "#101828",
               "สีหัวคอลัมน์"
             ],
             [
               "text/general/text\nVariable",
-              "--ntg-color-text-general-text\nCSS var",
+              "--otpds-color-text-general-text\nCSS var",
               "#475467",
               "สีข้อความใน cell"
             ],
             [
               "text/general/supporting-text\nVariable",
-              "--ntg-color-text-general-supporting-text\nCSS var",
+              "--otpds-color-text-general-supporting-text\nCSS var",
               "#667085",
               "สีคำอธิบายรองใน cell"
             ],
             [
               "title/xs\nText Style",
-              ".ntg-typography-title-xs\nCSS class",
+              ".otpds-typography-title-xs\nCSS class",
               "Prompt Medium 14/24",
               "ข้อความหลักใน cell + หัวคอลัมน์"
             ],
             [
               "meta/caption\nText Style",
-              ".ntg-typography-meta-caption\nCSS class",
+              ".otpds-typography-meta-caption\nCSS class",
               "Prompt Regular 12/22",
               "คำอธิบายรอง (supporting) ใน cell"
             ]
@@ -760,16 +760,16 @@
         {
           "type": "p",
           "text": "ความสูงของเซลไม่ได้ตั้งตายตัว เนื้อหาข้างในเป็นตัวกำหนด จึงต่างกันตั้งแต่ 40 ถึง 70 พิกเซล ไม่ต้องมีสูตรความสูงเหมือนปุ่ม",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10224:514",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "สถานะ 2026-09-11 ค่าระยะห่างของเซลผูกตัวแปรครบแล้วทั้ง 15 ชนิด ทั้งระยะขอบสี่ด้านและระยะภายใน แก้ที่ไฟล์สูตรแล้วทุกเซลขยับตามเอง ไม่ต้องไล่แก้ทีละตัวอีก",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10224:514",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -845,13 +845,13 @@
           "rows": [
             [
               "table/radius/top-left",
-              "--ntg-table-radius-top-left",
+              "--otpds-table-radius-top-left",
               "8px",
               "มุมโค้งกรอบนอกของตารางข้อมูล ผูกครบทั้งสี่มุม"
             ],
             [
               "doc-table/radius/top-left",
-              "--ntg-doc-table-radius-top-left",
+              "--otpds-doc-table-radius-top-left",
               "8px",
               "มุมโค้งของตารางในเอกสาร แยกเจ้าของกับตารางข้อมูล"
             ],

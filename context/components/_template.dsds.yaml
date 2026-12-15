@@ -10,7 +10,7 @@
 # - components/<Name>/README.md          usage and props table (Thai)
 # - docs/<NN>-<page>.md                  the Thai page doc for the Figma page (sections 3 and 5 hold the rules)
 # - tokens/figma-components.json         Figma set names (aliases) and how Figma axes map to props (traits)
-# - tokens/output/css/variables.css      the real --ntg- token names for the anatomy. Search it, never read it whole
+# - tokens/output/css/variables.css      the real --otpds- token names for the anatomy. Search it, never read it whole
 #
 # How to write it
 # - description is the one place that says what this is and why it exists
@@ -78,7 +78,7 @@ sections:
     context: anatomy
     items:
       - term: <part>
-        definition: <what it does, and which --ntg- token it uses>
+        definition: <what it does, and which --otpds- token it uses>
 
 uses:
   - to: <id of a component it is built from>

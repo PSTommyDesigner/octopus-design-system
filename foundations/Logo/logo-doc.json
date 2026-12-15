@@ -17,26 +17,26 @@
         {
           "type": "p",
           "text": "หน้า 08 Logo เก็บโลโก้ของทุกแบรนด์ในเครือ 13 แบรนด์ รวม 40 ต้นฉบับ แยกเป็น 3 ชนิดตามการใช้งาน อยู่ในเฟรม Nation Brand Logos",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10235:248",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "สิ่งที่หน้านี้ไม่ครอบคลุมคือโลโก้บริษัทนอก ธงประเทศ และช่องทางชำระเงิน 505 ตัว ซึ่งย้ายไปอยู่หน้า 09 Third-party Logos แล้วเมื่อ 2026-08-27 และกลุ่ม Draft ที่เป็นงานร่างอีก 19 ชิ้นที่ยังอยู่ในหน้านี้",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10235:248",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "หน้านี้ได้รับการยกเว้นถาวรเรื่องสีดิบ 5,958 จุด เพราะสีโลโก้เป็นอัตลักษณ์แบรนด์ที่ต้องตายตัว ห้ามผูกตัวแปรสีให้โลโก้",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10235:248",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "logos",
@@ -48,8 +48,8 @@
               "width": 180,
               "height": 40,
               "cell": 300,
-              "gap": "--ntg-size-space-s3-sm",
-              "rowGap": "--ntg-size-space-s3-xs"
+              "gap": "--otpds-size-space-s3-sm",
+              "rowGap": "--otpds-size-space-s3-xs"
             },
             {
               "type": "logo",
@@ -58,8 +58,8 @@
               "width": 176,
               "height": 40,
               "cell": 300,
-              "gap": "--ntg-size-space-s3-sm",
-              "rowGap": "--ntg-size-space-s3-xs"
+              "gap": "--otpds-size-space-s3-sm",
+              "rowGap": "--otpds-size-space-s3-xs"
             },
             {
               "type": "logo",
@@ -68,8 +68,8 @@
               "width": 40,
               "height": 40,
               "cell": 300,
-              "gap": "--ntg-size-space-s3-sm",
-              "rowGap": "--ntg-size-space-s3-xs"
+              "gap": "--otpds-size-space-s3-sm",
+              "rowGap": "--otpds-size-space-s3-xs"
             }
           ]
         },
@@ -82,7 +82,7 @@
         {
           "type": "p",
           "text": "โลโก้แต่ละตัวเป็นภาพเวกเตอร์ชั้นเดียว ไม่มีชิ้นส่วนข้างในให้แยกหรือปิดเปิด สิ่งเดียวที่ต้องคุมคือพื้นที่ว่างรอบโลโก้ ต้องเว้นอย่างน้อยเท่ากับความสูงของตัวอักษรในโลโก้นั้น ห้ามให้ของอื่นล้ำเข้ามาในพื้นที่นี้ เพราะโลโก้จะอ่านยากและดูเหมือนเป็นส่วนหนึ่งของของข้างเคียง",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md"
         },
         {
@@ -95,7 +95,7 @@
               "width": 180,
               "height": 40,
               "cell": 360,
-              "gap": "--ntg-size-space-s3-sm"
+              "gap": "--otpds-size-space-s3-sm"
             }
           ]
         },
@@ -108,34 +108,34 @@
         {
           "type": "p",
           "text": "ชนิดที่ 1 โลโก้ทรงจัตุรัส ชื่อลงท้าย 1:1 ขนาด 40 คูณ 40 ใช้ตอนพื้นที่จำกัด หรือตอนต้องการให้ทุกแบรนด์มีทรงเท่ากัน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10235:252",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ชนิดที่ 2 โลโก้เต็ม ชื่อลงท้าย fixed-height สูง 40 เท่ากันทุกแบรนด์ ความกว้างต่างกันตามรูปโลโก้",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10235:252",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ชนิดที่ 3 favicon ขนาด 48 คูณ 48 ใช้เป็นไอคอนประจำเว็บ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10235:252",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ครบ 13 แบรนด์ทั้งสามชนิด ยกเว้น favicon ที่มีตัวพิเศษเพิ่มคือ ams ขนาด 40 คูณ 40 ซึ่งเป็นระบบภายใน ไม่ใช่แบรนด์ในเครือ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10235:252",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "logos",
@@ -147,8 +147,8 @@
               "width": 40,
               "height": 40,
               "cell": 300,
-              "gap": "--ntg-size-space-s3-sm",
-              "rowGap": "--ntg-size-space-s3-xs"
+              "gap": "--otpds-size-space-s3-sm",
+              "rowGap": "--otpds-size-space-s3-xs"
             },
             {
               "type": "logo",
@@ -157,8 +157,8 @@
               "width": 180,
               "height": 40,
               "cell": 300,
-              "gap": "--ntg-size-space-s3-sm",
-              "rowGap": "--ntg-size-space-s3-xs"
+              "gap": "--otpds-size-space-s3-sm",
+              "rowGap": "--otpds-size-space-s3-xs"
             },
             {
               "type": "logo",
@@ -178,7 +178,7 @@
         {
           "type": "p",
           "text": "ในหน้าที่มีทั้งโลโก้เครือและโลโก้แบรนด์ ให้ตัวที่เป็นเจ้าของเนื้อหานำเสมอ หน้าข่าวของ bangkokbiznews ให้โลโก้ bangkokbiznews นำ ส่วนโลโก้เครือวางเป็นตัวรองที่ท้ายหน้าหรือในส่วนเครดิต ห้ามวางสองตัวขนาดเท่ากันติดกัน เพราะผู้ใช้จะอ่านไม่ออกว่ากำลังอยู่ในเว็บของใคร",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md"
         },
         {
@@ -191,8 +191,8 @@
               "width": 176,
               "height": 40,
               "cell": 420,
-              "gap": "--ntg-size-space-s3-sm",
-              "rowGap": "--ntg-size-space-s3-xs"
+              "gap": "--otpds-size-space-s3-sm",
+              "rowGap": "--otpds-size-space-s3-xs"
             },
             {
               "type": "logo",
@@ -201,8 +201,8 @@
               "width": 40,
               "height": 40,
               "cell": 420,
-              "gap": "--ntg-size-space-s3-sm",
-              "rowGap": "--ntg-size-space-s3-xs"
+              "gap": "--otpds-size-space-s3-sm",
+              "rowGap": "--otpds-size-space-s3-xs"
             }
           ]
         },
@@ -215,26 +215,26 @@
         {
           "type": "p",
           "text": "โลโก้เต็มสูง 40 ทุกแบรนด์ ความกว้างแคบสุดคือ khobsanam ที่ 44 และกว้างสุดคือ the-nation ที่ 208",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10235:257",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ย่อขยายให้คงสัดส่วนเสมอ ถ้าต้องการขนาดอื่นให้ปรับจากความสูงแล้วปล่อยความกว้างตามไป",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10235:257",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ทรงจัตุรัสกับ favicon เป็นขนาดตายตัว ไม่ควรย่อให้เล็กกว่าที่กำหนด เพราะรายละเอียดในโลโก้จะอ่านไม่ออก",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10235:257",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "logos",
@@ -246,8 +246,8 @@
               "width": 44,
               "height": 40,
               "cell": 300,
-              "gap": "--ntg-size-space-s3-sm",
-              "rowGap": "--ntg-size-space-s3-xs"
+              "gap": "--otpds-size-space-s3-sm",
+              "rowGap": "--otpds-size-space-s3-xs"
             },
             {
               "type": "logo",
@@ -256,8 +256,8 @@
               "width": 116,
               "height": 40,
               "cell": 300,
-              "gap": "--ntg-size-space-s3-sm",
-              "rowGap": "--ntg-size-space-s3-xs"
+              "gap": "--otpds-size-space-s3-sm",
+              "rowGap": "--otpds-size-space-s3-xs"
             },
             {
               "type": "logo",
@@ -266,8 +266,8 @@
               "width": 208,
               "height": 40,
               "cell": 300,
-              "gap": "--ntg-size-space-s3-sm",
-              "rowGap": "--ntg-size-space-s3-xs"
+              "gap": "--otpds-size-space-s3-sm",
+              "rowGap": "--otpds-size-space-s3-xs"
             }
           ]
         },
@@ -280,7 +280,7 @@
         {
           "type": "p",
           "text": "section นี้ไม่มีภาพประกอบเรื่องสถานะ เพราะโลโก้ไม่ใช่ตัวควบคุม ไม่มี hover โฟกัส หรือปิดใช้งาน สิ่งที่ต้องระวังแทนคือพื้นหลัง โลโก้ทุกตัวออกแบบมาสำหรับพื้นสว่าง ถ้าต้องวางบนพื้นมืดต้องขอไฟล์รุ่นสำหรับพื้นมืดจากเจ้าของแบรนด์ ห้ามกลับสีเองหรือใส่กรอบขาวรองให้",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md"
         },
         {
@@ -292,26 +292,26 @@
         {
           "type": "p",
           "text": "หยิบไปใช้ด้วยการวางสำเนาของต้นฉบับเสมอ ห้ามคัดลอกภาพออกไปวางเอง เพราะจะไม่ได้อัปเดตตอนโลโก้เปลี่ยน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10235:261",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ห้ามเปลี่ยนสี ห้ามยืดผิดสัดส่วน ห้ามหมุน ห้ามใส่เงา และห้ามวางทับพื้นหลังที่ทำให้อ่านไม่ออก",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10235:261",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ห้ามผูกตัวแปรสีให้โลโก้ เพราะถ้าใครแก้ค่ากลางวันหนึ่ง สีโลโก้จะเพี้ยนทั้งเครือ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10235:261",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "card",
@@ -355,7 +355,7 @@
         {
           "type": "p",
           "text": "โลโก้ที่เป็นลิงก์กลับหน้าแรกต้องมีข้อความแทนภาพที่บอกชื่อแบรนด์ ไม่ใช่คำว่าโลโก้\nโลโก้ที่วางเป็นของประดับซ้ำกับข้อความที่มีอยู่แล้ว ให้ตั้งเป็นของประดับ โปรแกรมอ่านหน้าจอจะได้ไม่อ่านซ้ำ\nต้องมีความต่างจากพื้นหลังพอที่จะอ่านออก ห้ามวางบนภาพที่มีลายจนกลืน\nโลโก้ที่กดได้ต้องมีพื้นที่กดอย่างน้อย 44 ให้ขยายที่กล่องครอบ ไม่ใช่ขยายตัวโลโก้",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md"
         },
         {
@@ -367,7 +367,7 @@
         {
           "type": "p",
           "text": "หน้านี้ไม่มีตัวแปรสีเลย และได้รับการยกเว้นถาวรจากกฎห้ามสีดิบ รวม 5,958 จุด เหตุผลคือสีโลโก้เป็นอัตลักษณ์ของแต่ละแบรนด์ที่ต้องตายตัว ถ้าผูกกับตัวแปรกลางแล้ววันหนึ่งมีคนแก้ค่ากลาง สีโลโก้จะเพี้ยนทั้งเครือพร้อมกันโดยไม่มีใครรู้ตัว สิ่งที่เป็น token ของหน้านี้มีอย่างเดียวคือรหัสแบรนด์ 3 ตัวอักษรที่ docs/brand-codes.md ซึ่งใช้ตอนตั้งชื่อ token และ theme ของแต่ละแบรนด์",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md"
         },
         {
@@ -379,7 +379,7 @@
         {
           "type": "p",
           "text": "ทรงจัตุรัส 40 คูณ 40 ทุกแบรนด์\nโลโก้เต็ม สูง 40 เท่ากันทุกแบรนด์ ความกว้างต่างกันตามรูป แคบสุดคือ khobsanam ที่ 44 กว้างสุดคือ the-nation ที่ 208\nfavicon 48 คูณ 48 ยกเว้น ams ที่ 40 คูณ 40 เพราะเป็นระบบภายในไม่ใช่แบรนด์ข่าว\nย่อขยายให้คงสัดส่วนเสมอ ปรับจากความสูงแล้วปล่อยความกว้างตามไป",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md"
         },
         {
@@ -391,34 +391,34 @@
         {
           "type": "p",
           "text": "02 Icon เก็บชุดไอคอนของระบบ คนละชุดกับโลโก้",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10235:265",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "รหัสแบรนด์ 3 ตัวอักษรอยู่ที่ docs/brand-codes.md ใช้ตอนตั้งชื่อ token และ theme ของแต่ละแบรนด์",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10235:265",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ข้อสังเกต tnews มีโลโก้ครบทั้ง 3 ชนิดในหน้านี้ แต่ยังไม่มีรหัสแบรนด์ในเอกสารรหัส ควรตัดสินว่าจะเพิ่มรหัสให้หรือไม่",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10235:265",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "เอกสารประจำหน้าฝั่งโค้ดอยู่ที่ docs/08-logo.md",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10235:265",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         }
       ]
     },
@@ -514,7 +514,7 @@
         {
           "type": "p",
           "text": "สรุปคือ 12 จาก 19 ชิ้นเป็นโลโก้รุ่นเก่าที่มีตัวจริงแล้ว อีก 7 ชิ้นไม่เกี่ยวกับโลโก้แบรนด์เลย ทั้งหมดไม่ใช่ต้นฉบับจึงไม่มีใครใช้ได้ ถ้าจะเก็บต่อควรย้ายไปหน้า Work in Progress เพื่อไม่ให้ปนกับของที่ใช้งานจริง",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md"
         }
       ]
@@ -542,8 +542,8 @@
               "height": 40,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -554,8 +554,8 @@
               "height": 40,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -566,8 +566,8 @@
               "height": 40,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -578,8 +578,8 @@
               "height": 40,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -590,8 +590,8 @@
               "height": 40,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -602,8 +602,8 @@
               "height": 40,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -614,8 +614,8 @@
               "height": 40,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -626,8 +626,8 @@
               "height": 40,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -638,8 +638,8 @@
               "height": 40,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -650,8 +650,8 @@
               "height": 40,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -662,8 +662,8 @@
               "height": 40,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -674,8 +674,8 @@
               "height": 40,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -686,8 +686,8 @@
               "height": 40,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             }
           ]
@@ -709,8 +709,8 @@
               "height": 40,
               "box": 224,
               "cell": 224,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -721,8 +721,8 @@
               "height": 40,
               "box": 224,
               "cell": 224,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -733,8 +733,8 @@
               "height": 40,
               "box": 224,
               "cell": 224,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -745,8 +745,8 @@
               "height": 40,
               "box": 224,
               "cell": 224,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -757,8 +757,8 @@
               "height": 40,
               "box": 224,
               "cell": 224,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -769,8 +769,8 @@
               "height": 40,
               "box": 224,
               "cell": 224,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -781,8 +781,8 @@
               "height": 40,
               "box": 224,
               "cell": 224,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -793,8 +793,8 @@
               "height": 40,
               "box": 224,
               "cell": 224,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -805,8 +805,8 @@
               "height": 40,
               "box": 224,
               "cell": 224,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -817,8 +817,8 @@
               "height": 40,
               "box": 224,
               "cell": 224,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -829,8 +829,8 @@
               "height": 40,
               "box": 224,
               "cell": 224,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -841,8 +841,8 @@
               "height": 40,
               "box": 224,
               "cell": 224,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -853,8 +853,8 @@
               "height": 40,
               "box": 224,
               "cell": 224,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             }
           ]
@@ -876,8 +876,8 @@
               "height": 48,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -888,8 +888,8 @@
               "height": 48,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -900,8 +900,8 @@
               "height": 48,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -912,8 +912,8 @@
               "height": 48,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -924,8 +924,8 @@
               "height": 48,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -936,8 +936,8 @@
               "height": 48,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -948,8 +948,8 @@
               "height": 48,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -960,8 +960,8 @@
               "height": 48,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -972,8 +972,8 @@
               "height": 48,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -984,8 +984,8 @@
               "height": 48,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -996,8 +996,8 @@
               "height": 48,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -1008,8 +1008,8 @@
               "height": 48,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -1020,8 +1020,8 @@
               "height": 48,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             },
             {
@@ -1032,8 +1032,8 @@
               "height": 40,
               "box": 64,
               "cell": 100,
-              "gap": "--ntg-size-space-s2-sm",
-              "rowGap": "--ntg-size-space-s2-sm",
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
             }
           ]

@@ -116,7 +116,7 @@ sections:
         checkedBy: manual
       - level: must
         statement: >-
-          The focused slot shows the hover band with the focus ring --ntg-focused-ring-brand, so focus is always visible.
+          The focused slot shows the hover band with the focus ring --otpds-focused-ring-brand, so focus is always visible.
         evidence:
           - href: https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html
             role: WCAG 2.2 SC 2.4.7 (AA)
@@ -161,15 +161,15 @@ sections:
       - term: Root
         definition: >-
           A figure that fills the parent width, named by a visually hidden figcaption with summary. Inside, the legend
-          row and the plot (or the visible table) with a gap of --ntg-size-space-s2-sm (16). Beside it is the hidden data
+          row and the plot (or the visible table) with a gap of --otpds-size-space-s2-sm (16). Beside it is the hidden data
           table.
       - term: Legend
         definition: >-
-          A row with a gap of --ntg-size-space-s2-sm (16). Left are the series on the left axis, right are the series on
-          the right axis, then the table toggle at the end. A bar series item is a dot of --ntg-size-space-s2-xs (12);
-          a line series item is a short line, a point and a short line (--ntg-size-space-s1-sm 4, --ntg-chart-point-size 8,
-          4, line --ntg-chart-line-width 2 thick). Label gap --ntg-size-space-s1-lg (8), text preset meta/caption, color
-          --ntg-chart-color-axis-text. Figma property show-legend.
+          A row with a gap of --otpds-size-space-s2-sm (16). Left are the series on the left axis, right are the series on
+          the right axis, then the table toggle at the end. A bar series item is a dot of --otpds-size-space-s2-xs (12);
+          a line series item is a short line, a point and a short line (--otpds-size-space-s1-sm 4, --otpds-chart-point-size 8,
+          4, line --otpds-chart-line-width 2 thick). Label gap --otpds-size-space-s1-lg (8), text preset meta/caption, color
+          --otpds-chart-color-axis-text. Figma property show-legend.
       - term: Table toggle
         definition: >-
           A Button family neutral, hierarchy secondary, size sm, with aria-pressed, labelled ดูเป็นตาราง or ดูเป็นกราฟ. It
@@ -178,39 +178,39 @@ sections:
           brackets, full numbers, aligned to the start per the Table rules. Prop showTableToggle, default true.
       - term: Y axis labels
         definition: >-
-          A column --ntg-size-space-s3-md (48) wide on each side, gap --ntg-size-space-s1-lg (8) to the plot, 5 labels
+          A column --otpds-size-space-s3-md (48) wide on each side, gap --otpds-size-space-s1-lg (8) to the plot, 5 labels
           spaced between top and bottom, right aligned on the left and left aligned on the right. Text preset meta/caption,
-          color --ntg-chart-color-axis-text. Labels use Intl.NumberFormat th-TH compact (240K) unless formatValue is passed.
+          color --otpds-chart-color-axis-text. Labels use Intl.NumberFormat th-TH compact (240K) unless formatValue is passed.
           The right column shows only with showRightAxis (Figma show-right-axis).
       - term: Grid
         definition: >-
-          5 horizontal lines 1px thick in --ntg-chart-color-grid, spaced between top and bottom with an inset of
-          --ntg-size-space-s1-xl (10), so each line sits at the middle of its y label. Ticks are 4 intervals on both axes,
+          5 horizontal lines 1px thick in --otpds-chart-color-grid, spaced between top and bottom with an inset of
+          --otpds-size-space-s1-xl (10), so each line sits at the middle of its y label. Ticks are 4 intervals on both axes,
           step niceCeil(max / 4) from 1, 1.5, 2, 2.5, 3, 4, 5, 6, 8 times a power of ten, starting at 0.
       - term: Bar group
         definition: >-
-          Each category slot is --ntg-size-space-s2-xl (28) wide. Slots are spaced between with padding
-          --ntg-size-space-s1-xl (10) top and bottom and --ntg-size-space-s2-xs (12) left and right, and stand on the
+          Each category slot is --otpds-size-space-s2-xl (28) wide. Slots are spaced between with padding
+          --otpds-size-space-s1-xl (10) top and bottom and --otpds-size-space-s2-xs (12) left and right, and stand on the
           bottom grid line. Bars are centered in the slot: one bar series gives one 12 wide bar, two give two bars
-          --ntg-size-space-s1-sm (4) apart. Only bar series take room in the slot. A slot is never wider than 0.7 of the
+          --otpds-size-space-s1-sm (4) apart. Only bar series take room in the slot. A slot is never wider than 0.7 of the
           space per category, so bars get thinner on narrow screens.
       - term: Bar
         definition: >-
-          --ntg-size-space-s2-xs (12) wide at full size. Top corners --ntg-chart-radius-top-left and
-          --ntg-chart-radius-top-right (2), bottom corners square. Series 1 fill --ntg-chart-color-series-1.
-          Series 2 fill --ntg-chart-color-series-2 with a 1px inside border --ntg-chart-color-series-2-border.
+          --otpds-size-space-s2-xs (12) wide at full size. Top corners --otpds-chart-radius-top-left and
+          --otpds-chart-radius-top-right (2), bottom corners square. Series 1 fill --otpds-chart-color-series-1.
+          Series 2 fill --otpds-chart-color-series-2 with a 1px inside border --otpds-chart-color-series-2-border.
           Height is the value as a percent of the top tick. A value of 0 draws nothing.
       - term: Line and points
         definition: >-
           One point per category at the slot center, at the value's height on the line series' own axis: a circle
-          --ntg-chart-point-size (8), fill --ntg-chart-color-point-fill, border --ntg-chart-line-width in
-          --ntg-chart-color-line. An SVG polyline without viewBox joins the points, stroke --ntg-chart-color-line, width
-          --ntg-chart-line-width, round joins and caps. Layers from the bottom are grid, hover band, bars, line, points.
+          --otpds-chart-point-size (8), fill --otpds-chart-color-point-fill, border --otpds-chart-line-width in
+          --otpds-chart-color-line. An SVG polyline without viewBox joins the points, stroke --otpds-chart-color-line, width
+          --otpds-chart-line-width, round joins and caps. Layers from the bottom are grid, hover band, bars, line, points.
           Points render on the server with CSS; the line appears after mount, once the point positions are measured.
       - term: Hover band and tooltip
         definition: >-
-          Hovering anywhere in a category slot (full plot height) or focusing it shows a band --ntg-size-space-s3-sm (40)
-          wide, full plot height, --ntg-chart-color-hover, centered on the category, behind bars and line, and a Tooltip
+          Hovering anywhere in a category slot (full plot height) or focusing it shows a band --otpds-size-space-s3-sm (40)
+          wide, full plot height, --otpds-chart-color-hover, centered on the category, behind bars and line, and a Tooltip
           size sm above the highest of the bar top and the point. Placement is top, or top-start and top-end for the
           categories so close to an edge that a centered tooltip would leave the chart. Title is categoryLabel and the
           category, such as วันที่ 10; description is one entry per series, label, full number and unit, newline
@@ -221,7 +221,7 @@ sections:
       - term: X axis labels
         definition: >-
           One label per group, as wide as the group and centered under it, text preset meta/caption, color
-          --ntg-chart-color-axis-text. With a slot under 24px only labels 1, 5, 10, 15, 20, 25 and 30 show.
+          --otpds-chart-color-axis-text. With a slot under 24px only labels 1, 5, 10, 15, 20, 25 and 30 show.
           With a slot under 14px the plot and x labels scroll sideways while the y axes stay in place.
       - term: Data table
         definition: >-

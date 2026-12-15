@@ -16,31 +16,31 @@
         {
           "type": "p",
           "text": "หน้านี้เก็บระบบมุมโค้งทั้งหมดของ Nation Design System",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "9991:5",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "มุมโค้งบอกบุคลิกของแบรนด์แบบเงียบ ๆ ยิ่งโค้งมากยิ่งอ่านว่าเป็นมิตร ยิ่งคมยิ่งอ่านว่าจริงจัง",
           "textStyle": "body-md",
           "stack": "10059:35241",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "p",
           "text": "กติกาสั้นที่สุดของหน้านี้คือ ค่าตัวเลขโค้ดเป็นคนตัดสินโดยคำนวณจากสเกลกลาง แล้ว Figma รับค่ามาเป็นตัวแปร",
           "textStyle": "body-md",
           "stack": "10059:35241",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "p",
           "text": "ตัวแปรที่ผูกกับชิ้นงานได้มีชั้นเดียวคือระดับ component ตอนนี้มี 93 ตัว ครอบคลุม 10 component แบ่งเป็นของโปรดักต์ 7 ตัว และของระบบเอกสาร 3 ตัว",
           "textStyle": "body-md",
           "stack": "10059:35241",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "h",
@@ -50,10 +50,10 @@
         {
           "type": "p",
           "text": "มุมโค้งไม่มีชิ้นส่วนให้ผ่า แต่มี 4 มุมที่คุมแยกกันได้",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10580:337",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
@@ -69,10 +69,10 @@
               "label": "input/radius/md",
               "meta": "8px ขั้น md ใช้โดย input",
               "corners": [
-                "--ntg-input-radius-top-left-md",
-                "--ntg-input-radius-top-right-md",
-                "--ntg-input-radius-bottom-right-md",
-                "--ntg-input-radius-bottom-left-md"
+                "--otpds-input-radius-top-left-md",
+                "--otpds-input-radius-top-right-md",
+                "--otpds-input-radius-bottom-right-md",
+                "--otpds-input-radius-bottom-left-md"
               ],
               "figma": [
                 8,
@@ -80,8 +80,8 @@
                 8,
                 8
               ],
-              "fill": "--ntg-color-background-general-primary",
-              "stroke": "--ntg-color-border-general-primary"
+              "fill": "--otpds-color-background-general-primary",
+              "stroke": "--otpds-color-border-general-primary"
             }
           ]
         },
@@ -93,10 +93,10 @@
         {
           "type": "p",
           "text": "ไม่มี variant เพราะมุมโค้งเป็นค่า ไม่ใช่ component",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10580:344",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
@@ -123,8 +123,8 @@
                 0,
                 0
               ],
-              "fill": "--ntg-color-background-general-primary",
-              "stroke": "--ntg-color-border-general-primary"
+              "fill": "--otpds-color-background-general-primary",
+              "stroke": "--otpds-color-border-general-primary"
             },
             {
               "type": "radius",
@@ -132,10 +132,10 @@
               "label": "input/radius/md",
               "meta": "8px ขั้น md ใช้โดย input",
               "corners": [
-                "--ntg-input-radius-top-left-md",
-                "--ntg-input-radius-top-right-md",
-                "--ntg-input-radius-bottom-right-md",
-                "--ntg-input-radius-bottom-left-md"
+                "--otpds-input-radius-top-left-md",
+                "--otpds-input-radius-top-right-md",
+                "--otpds-input-radius-bottom-right-md",
+                "--otpds-input-radius-bottom-left-md"
               ],
               "figma": [
                 8,
@@ -143,8 +143,8 @@
                 8,
                 8
               ],
-              "fill": "--ntg-color-background-general-primary",
-              "stroke": "--ntg-color-border-general-primary"
+              "fill": "--otpds-color-background-general-primary",
+              "stroke": "--otpds-color-border-general-primary"
             },
             {
               "type": "radius",
@@ -152,10 +152,10 @@
               "label": "pill-tag/radius/full",
               "meta": "9999px ขั้น full ใช้โดย tag badge card",
               "corners": [
-                "--ntg-pill-tag-radius-full",
-                "--ntg-pill-tag-radius-full",
-                "--ntg-pill-tag-radius-full",
-                "--ntg-pill-tag-radius-full"
+                "--otpds-pill-tag-radius-full",
+                "--otpds-pill-tag-radius-full",
+                "--otpds-pill-tag-radius-full",
+                "--otpds-pill-tag-radius-full"
               ],
               "figma": [
                 9999,
@@ -163,8 +163,8 @@
                 9999,
                 9999
               ],
-              "fill": "--ntg-color-background-general-primary",
-              "stroke": "--ntg-color-border-general-primary"
+              "fill": "--otpds-color-background-general-primary",
+              "stroke": "--otpds-color-border-general-primary"
             }
           ]
         },
@@ -176,10 +176,10 @@
         {
           "type": "p",
           "text": "มุมโค้งซ้อน กล่องนอกต้องโค้งมากกว่ากล่องใน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10580:351",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
@@ -194,24 +194,24 @@
         {
           "type": "p",
           "text": "ชุดค่าที่ระบบอนุญาต อ่านรายละเอียดที่เอกสาร Radius Scale",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "9991:29",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "• none 0\n• xs 2\n• sm 4\n• md 8\n• lg 12\n• xl 16\n• full 9999",
           "textStyle": "body-md",
           "stack": "10059:35245",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "p",
           "text": "• ค่าทั้งหมดมาจากการสำรวจของจริงในไฟล์ ไม่ใช่ตัวเลขที่ตั้งขึ้นเอง\n• 4 คือค่าที่ใช้มากที่สุดทั้งไฟล์ และ 9999 คือทรงแคปซูล",
           "textStyle": "body-md",
           "stack": "10059:35245",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "radii",
@@ -233,8 +233,8 @@
                 0,
                 0
               ],
-              "fill": "--ntg-color-background-general-primary",
-              "stroke": "--ntg-color-border-general-primary"
+              "fill": "--otpds-color-background-general-primary",
+              "stroke": "--otpds-color-border-general-primary"
             },
             {
               "type": "radius",
@@ -242,10 +242,10 @@
               "label": "card/radius",
               "meta": "4px ขั้น sm ใช้โดย card tag badge",
               "corners": [
-                "--ntg-card-radius-top-left",
-                "--ntg-card-radius-top-right",
-                "--ntg-card-radius-bottom-right",
-                "--ntg-card-radius-bottom-left"
+                "--otpds-card-radius-top-left",
+                "--otpds-card-radius-top-right",
+                "--otpds-card-radius-bottom-right",
+                "--otpds-card-radius-bottom-left"
               ],
               "figma": [
                 4,
@@ -253,8 +253,8 @@
                 4,
                 4
               ],
-              "fill": "--ntg-color-background-general-primary",
-              "stroke": "--ntg-color-border-general-primary"
+              "fill": "--otpds-color-background-general-primary",
+              "stroke": "--otpds-color-border-general-primary"
             },
             {
               "type": "radius",
@@ -262,10 +262,10 @@
               "label": "input/radius/md",
               "meta": "8px ขั้น md ใช้โดย input",
               "corners": [
-                "--ntg-input-radius-top-left-md",
-                "--ntg-input-radius-top-right-md",
-                "--ntg-input-radius-bottom-right-md",
-                "--ntg-input-radius-bottom-left-md"
+                "--otpds-input-radius-top-left-md",
+                "--otpds-input-radius-top-right-md",
+                "--otpds-input-radius-bottom-right-md",
+                "--otpds-input-radius-bottom-left-md"
               ],
               "figma": [
                 8,
@@ -273,8 +273,8 @@
                 8,
                 8
               ],
-              "fill": "--ntg-color-background-general-primary",
-              "stroke": "--ntg-color-border-general-primary"
+              "fill": "--otpds-color-background-general-primary",
+              "stroke": "--otpds-color-border-general-primary"
             },
             {
               "type": "radius",
@@ -282,10 +282,10 @@
               "label": "info-card/radius",
               "meta": "12px ขั้น lg ใช้โดย info-card",
               "corners": [
-                "--ntg-info-card-radius-top-left",
-                "--ntg-info-card-radius-top-right",
-                "--ntg-info-card-radius-bottom-right",
-                "--ntg-info-card-radius-bottom-left"
+                "--otpds-info-card-radius-top-left",
+                "--otpds-info-card-radius-top-right",
+                "--otpds-info-card-radius-bottom-right",
+                "--otpds-info-card-radius-bottom-left"
               ],
               "figma": [
                 12,
@@ -293,8 +293,8 @@
                 12,
                 12
               ],
-              "fill": "--ntg-color-background-general-primary",
-              "stroke": "--ntg-color-border-general-primary"
+              "fill": "--otpds-color-background-general-primary",
+              "stroke": "--otpds-color-border-general-primary"
             },
             {
               "type": "radius",
@@ -302,10 +302,10 @@
               "label": "pill-tag/radius/full",
               "meta": "9999px ขั้น full ใช้โดย tag badge card",
               "corners": [
-                "--ntg-pill-tag-radius-full",
-                "--ntg-pill-tag-radius-full",
-                "--ntg-pill-tag-radius-full",
-                "--ntg-pill-tag-radius-full"
+                "--otpds-pill-tag-radius-full",
+                "--otpds-pill-tag-radius-full",
+                "--otpds-pill-tag-radius-full",
+                "--otpds-pill-tag-radius-full"
               ],
               "figma": [
                 9999,
@@ -313,8 +313,8 @@
                 9999,
                 9999
               ],
-              "fill": "--ntg-color-background-general-primary",
-              "stroke": "--ntg-color-border-general-primary"
+              "fill": "--otpds-color-background-general-primary",
+              "stroke": "--otpds-color-border-general-primary"
             }
           ]
         },
@@ -326,10 +326,10 @@
         {
           "type": "p",
           "text": "มุมโค้งไม่เปลี่ยนตามสถานะ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10580:358",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
@@ -344,24 +344,24 @@
         {
           "type": "p",
           "text": "กติกาที่ต้องถือทุกครั้งที่ใส่มุมโค้ง",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "9991:41",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ควร ผูกตัวแปรของ component ที่ทำอยู่ เช่นการ์ดใช้ card/radius แท็กใช้ tag/radius\nควร ใช้ตัว full ของ component นั้นเมื่อต้องการทรงแคปซูล\nควร ลดมุมโค้งของกล่องที่ซ้อนข้างในตามสูตร ลูกเท่ากับแม่ลบ padding",
           "textStyle": "body-md",
           "stack": "10059:35248",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "p",
           "text": "ไม่ควร พิมพ์ตัวเลขมุมโค้งลงชิ้นงาน\nไม่ควร แก้ค่าที่ Figma เพราะรอบหน้าที่ build จะถูกทับ\nไม่ควร สร้างตัวแปรมุมโค้งชั้นกลางใน Figma เพราะเคยมีมาแล้ว 2 รุ่นและถูกลบทิ้งทั้งคู่\nไม่ควร เปิด corner smoothing ต้องเป็น 0 เสมอ",
           "textStyle": "body-md",
           "stack": "10059:35248",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "card",
@@ -383,24 +383,24 @@
         {
           "type": "p",
           "text": "มุมโค้งไม่ใช่เรื่องความงามอย่างเดียว",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "9991:47",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "มุมโค้งห้ามใช้เป็นสัญญาณเดียวที่บอกสถานะหรือความหมาย ต้องมีสีหรือข้อความประกอบเสมอ เพราะคนที่มองเห็นไม่ชัดแยกความต่างของมุมไม่ออก",
           "textStyle": "body-md",
           "stack": "10059:35251",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "p",
           "text": "ปุ่มและช่องกรอกที่โค้งมาก พื้นที่กดจริงจะเล็กลงที่มุม ให้คุมความสูงขั้นต่ำตามที่หน้า Buttons กำหนดไว้",
           "textStyle": "body-md",
           "stack": "10059:35251",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "h",
@@ -410,24 +410,24 @@
         {
           "type": "p",
           "text": "รายการทั้งหมดอยู่ที่เอกสาร Shape Token",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "9991:53",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
-          "text": "ชื่อในโค้ดขึ้นต้นด้วย --ntg- ตามด้วยชื่อ component เช่น --ntg-card-radius-top-left",
+          "text": "ชื่อในโค้ดขึ้นต้นด้วย --otpds- ตามด้วยชื่อ component เช่น --otpds-card-radius-top-left",
           "textStyle": "body-md",
           "stack": "10059:35254",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "p",
           "text": "อยากเปลี่ยนค่า ให้แก้ที่ tokens/scale แล้วรัน npm run tokens:build ไม่ใช่แก้ที่ Figma",
           "textStyle": "body-md",
           "stack": "10059:35254",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "h",
@@ -437,10 +437,10 @@
         {
           "type": "p",
           "text": "ค่าจริงและที่มาของแต่ละขั้น",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10580:365",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
@@ -455,24 +455,24 @@
         {
           "type": "p",
           "text": "เอกสารลูกของหน้านี้ และหน้าที่ใช้ระบบนี้ต่อ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "9991:65",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "Radius Scale สเกลกลาง 7 ขั้นในโค้ด\nRadius By Component ตารางว่า component ไหนใช้เท่าไหร่\nNested Radius สูตรของกล่องที่ซ้อนกัน\nShape Token ตารางชื่อ Figma คู่กับชื่อในโค้ด",
           "textStyle": "body-md",
           "stack": "10059:35257",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "p",
           "text": "• หน้าที่ผูกตัวแปรของระบบนี้อยู่จริง 12 Buttons\n• 13 Input\n• 21 Tags\n• 22 Badge\n• 25 Card\n• ส่วนกรอบตารางในเอกสาร ผูกอยู่ที่หน้า 00\n• 01\n• 02\n• 03\n• 04\n• 05\n• 06",
           "textStyle": "body-md",
           "stack": "10059:35257",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         }
       ]
     },
@@ -491,16 +491,16 @@
         {
           "type": "p",
           "text": "ค่าตัวเลขทั้งหมดโค้ดเป็นคนตัดสิน โดยคำนวณจากสเกลกลางที่ tokens/scale/global-scale.config.mjs แล้ว Figma รับค่าที่คำนวณเสร็จแล้วมาเป็นตัวแปร แปลว่าถ้าจะเปลี่ยนค่า ต้องแก้ที่โค้ดแล้ว build ใหม่ ไม่ใช่แก้ที่ Figma",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "9991:97",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ตัวแปรที่ผูกกับชิ้นงานได้มีชั้นเดียวคือระดับ component ไม่มีชั้นกลางใน Figma โดยตั้งใจ เพราะไฟล์นี้เคยมีมาแล้ว 2 รุ่นและถูกลบทิ้งทั้งคู่ ทิ้งของค้างไว้ 3,467 จุด (อ่านเหตุผลเต็มที่ docs/06-shape.md ข้อ 6)",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "9991:97",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -517,7 +517,7 @@
           "type": "card",
           "kind": "how-to-read",
           "title": "💻 ฝั่งพัฒนา (Code)",
-          "body": "เรียก CSS variable ชื่อเดียวกัน เช่น var(--ntg-card-radius-top-left)"
+          "body": "เรียก CSS variable ชื่อเดียวกัน เช่น var(--otpds-card-radius-top-left)"
         },
         {
           "type": "h",
@@ -535,61 +535,61 @@
           "rows": [
             [
               "button/radius/<มุม>/<ขนาด>\n21 ตัว",
-              "--ntg-button-radius-top-left-md\n",
+              "--otpds-button-radius-top-left-md\n",
               "6 ถึง 10",
               "ปุ่มทั่วไปทุกตระกูล"
             ],
             [
               "icon-button/radius/<มุม>/<ขนาด>\n21 ตัว",
-              "--ntg-icon-button-radius-top-left-md\n",
+              "--otpds-icon-button-radius-top-left-md\n",
               "6 ถึง 10",
               "ปุ่มไอคอนล้วน"
             ],
             [
               "link-button/radius/<มุม>/<ขนาด>\n20 ตัว",
-              "--ntg-link-button-radius-top-left-md\n",
+              "--otpds-link-button-radius-top-left-md\n",
               "0",
               "ปุ่มลิงก์"
             ],
             [
               "card/radius/<มุม>\n5 ตัว",
-              "--ntg-card-radius-top-left\n",
+              "--otpds-card-radius-top-left\n",
               "4",
               "การ์ดข่าว การ์ดวิดีโอ"
             ],
             [
               "tag/radius/<มุม>\n5 ตัว",
-              "--ntg-tag-radius-top-left\n",
+              "--otpds-tag-radius-top-left\n",
               "4",
               "แท็กหมวดข่าว 2 ทรง"
             ],
             [
               "badge/radius/<มุม>\n5 ตัว",
-              "--ntg-badge-radius-top-left\n",
+              "--otpds-badge-radius-top-left\n",
               "4",
               "ป้ายสถานะ 2 ทรง"
             ],
             [
               "input/radius/<มุม>\n4 ตัว",
-              "--ntg-input-radius-top-left\n",
+              "--otpds-input-radius-top-left\n",
               "8",
               "text field และ text area"
             ],
             [
               "info-card/radius/<มุม>\n4 ตัว",
-              "--ntg-info-card-radius-top-left\n",
+              "--otpds-info-card-radius-top-left\n",
               "12",
               "การ์ดข้อมูลในระบบเอกสาร"
             ],
             [
               "doc-table/radius/<มุม>\n4 ตัว",
-              "--ntg-doc-table-radius-top-left\n",
+              "--otpds-doc-table-radius-top-left\n",
               "8",
               "กรอบตารางในเอกสาร 11 จุด 7 หน้า"
             ],
             [
               "table/radius/<มุม>\n4 ตัว",
-              "--ntg-table-radius-top-left\n",
+              "--otpds-table-radius-top-left\n",
               "8",
               "ตารางข้อมูลของโปรดักต์ หน้า 28"
             ]
@@ -617,10 +617,10 @@
         {
           "type": "p",
           "text": "ชุดค่าที่ระบบอนุญาตให้เลือกใช้ อยู่ที่ tokens/scale/global-scale.config.mjs ตัวสเกลเองไม่ได้เป็นตัวแปรใน Figma กล่องตัวอย่างด้านล่างจึงผูกกับตัวแปรของ component ที่ใช้ขั้นนั้นจริง เพื่อให้เห็นว่าขั้นไหนถูกใช้ที่ไหน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "9991:73",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "radii",
@@ -642,8 +642,8 @@
                 0,
                 0
               ],
-              "fill": "--ntg-color-background-general-primary",
-              "stroke": "--ntg-color-border-general-primary"
+              "fill": "--otpds-color-background-general-primary",
+              "stroke": "--otpds-color-border-general-primary"
             },
             {
               "type": "radius",
@@ -651,10 +651,10 @@
               "label": "card/radius",
               "meta": "4px ขั้น sm ใช้โดย card tag badge",
               "corners": [
-                "--ntg-card-radius-top-left",
-                "--ntg-card-radius-top-right",
-                "--ntg-card-radius-bottom-right",
-                "--ntg-card-radius-bottom-left"
+                "--otpds-card-radius-top-left",
+                "--otpds-card-radius-top-right",
+                "--otpds-card-radius-bottom-right",
+                "--otpds-card-radius-bottom-left"
               ],
               "figma": [
                 4,
@@ -662,8 +662,8 @@
                 4,
                 4
               ],
-              "fill": "--ntg-color-background-general-primary",
-              "stroke": "--ntg-color-border-general-primary"
+              "fill": "--otpds-color-background-general-primary",
+              "stroke": "--otpds-color-border-general-primary"
             },
             {
               "type": "radius",
@@ -671,10 +671,10 @@
               "label": "input/radius/md",
               "meta": "8px ขั้น md ใช้โดย input",
               "corners": [
-                "--ntg-input-radius-top-left-md",
-                "--ntg-input-radius-top-right-md",
-                "--ntg-input-radius-bottom-right-md",
-                "--ntg-input-radius-bottom-left-md"
+                "--otpds-input-radius-top-left-md",
+                "--otpds-input-radius-top-right-md",
+                "--otpds-input-radius-bottom-right-md",
+                "--otpds-input-radius-bottom-left-md"
               ],
               "figma": [
                 8,
@@ -682,8 +682,8 @@
                 8,
                 8
               ],
-              "fill": "--ntg-color-background-general-primary",
-              "stroke": "--ntg-color-border-general-primary"
+              "fill": "--otpds-color-background-general-primary",
+              "stroke": "--otpds-color-border-general-primary"
             },
             {
               "type": "radius",
@@ -691,10 +691,10 @@
               "label": "info-card/radius",
               "meta": "12px ขั้น lg ใช้โดย info-card",
               "corners": [
-                "--ntg-info-card-radius-top-left",
-                "--ntg-info-card-radius-top-right",
-                "--ntg-info-card-radius-bottom-right",
-                "--ntg-info-card-radius-bottom-left"
+                "--otpds-info-card-radius-top-left",
+                "--otpds-info-card-radius-top-right",
+                "--otpds-info-card-radius-bottom-right",
+                "--otpds-info-card-radius-bottom-left"
               ],
               "figma": [
                 12,
@@ -702,8 +702,8 @@
                 12,
                 12
               ],
-              "fill": "--ntg-color-background-general-primary",
-              "stroke": "--ntg-color-border-general-primary"
+              "fill": "--otpds-color-background-general-primary",
+              "stroke": "--otpds-color-border-general-primary"
             },
             {
               "type": "radius",
@@ -711,10 +711,10 @@
               "label": "pill-tag/radius/full",
               "meta": "9999px ขั้น full ใช้โดย tag badge card",
               "corners": [
-                "--ntg-pill-tag-radius-full",
-                "--ntg-pill-tag-radius-full",
-                "--ntg-pill-tag-radius-full",
-                "--ntg-pill-tag-radius-full"
+                "--otpds-pill-tag-radius-full",
+                "--otpds-pill-tag-radius-full",
+                "--otpds-pill-tag-radius-full",
+                "--otpds-pill-tag-radius-full"
               ],
               "figma": [
                 9999,
@@ -722,15 +722,15 @@
                 9999,
                 9999
               ],
-              "fill": "--ntg-color-background-general-primary",
-              "stroke": "--ntg-color-border-general-primary"
+              "fill": "--otpds-color-background-general-primary",
+              "stroke": "--otpds-color-border-general-primary"
             }
           ]
         },
         {
           "type": "p",
           "text": "ขั้นที่ยังไม่มี component ไหนใช้ xs 2px และ xl 16px สองขั้นนี้มีอยู่ในสเกลของโค้ดแต่ยังไม่มีตัวแปรใน Figma เพราะตัวแปรจะถูกสร้างก็ต่อเมื่อมี component มาใช้จริง",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md"
         }
       ]
@@ -749,10 +749,10 @@
         {
           "type": "p",
           "text": "ทุกค่ามาจากสเกลกลางในโค้ด ไม่มีค่าไหนพิมพ์ลง Figma เอง ปุ่มเป็นตัวเดียวที่มุมโค้งขยับตามขนาด",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "9991:81",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "table",
@@ -830,34 +830,34 @@
         {
           "type": "p",
           "text": "กล่องที่ซ้อนอยู่ในกล่องอื่นต้องโค้งน้อยกว่ากรอบนอกเท่ากับระยะขอบ ส่วนโค้งสองชั้นจึงจะขนานกัน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "9991:89",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "กรอบนอก = กล่องใน + 8",
-          "color": "--ntg-color-text-general-heading",
+          "color": "--otpds-color-text-general-heading",
           "textStyle": "label-lg",
           "stack": "9996:158",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ระยะขอบมาตรฐานระหว่างกล่องซ้อนคือ 8 กล่องในจึงเท่ากับกรอบนอกลบ 8 ถ้าติดลบให้ใช้ 0 ยกเว้นกรณีชิดขอบที่ไม่มีระยะขอบ กล่องในต้องเท่ากรอบนอก",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm",
           "stack": "9996:158",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ภาพประกอบหลักการ ใช้ตัวเลขใหญ่เพื่อให้เห็นความต่าง ไม่ใช่ค่าจริงของระบบ ค่าจริงดูที่ตารางด้านล่าง",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "9991:88",
-          "stackGap": "--ntg-size-space-s2-lg"
+          "stackGap": "--otpds-size-space-s2-lg"
         },
         {
           "type": "nestedPair",
@@ -869,8 +869,8 @@
               "caption": "ขนาดกรอบใน (40px) กรอบนอก (48px) หลักการคือ (ขนาด Radius กรอบใน + 8px = ขนาด Radius กรอบนอก) ช่องว่างที่มุมจะขนานใกล้เคียงกันกับด้านตรง",
               "outer": 48,
               "inner": 40,
-              "outerFill": "--ntg-color-background-general-solid",
-              "innerFill": "--ntg-color-background-general-tertiary"
+              "outerFill": "--otpds-color-background-general-solid",
+              "innerFill": "--otpds-color-background-general-tertiary"
             },
             {
               "type": "nested",
@@ -879,18 +879,18 @@
               "caption": "ใช้ค่าเดียวกับกรอบนอก ส่วนโค้งด้านในกว้างเกิน ช่องว่างที่มุมบีบแคบกว่าด้านตรง",
               "outer": 48,
               "inner": 48,
-              "outerFill": "--ntg-color-background-general-solid",
-              "innerFill": "--ntg-color-background-general-tertiary"
+              "outerFill": "--otpds-color-background-general-solid",
+              "innerFill": "--otpds-color-background-general-tertiary"
             }
           ]
         },
         {
           "type": "p",
           "text": "ค่าจริงในระบบ",
-          "color": "--ntg-color-text-general-heading",
+          "color": "--otpds-color-text-general-heading",
           "textStyle": "label-md",
           "stack": "9991:88",
-          "stackGap": "--ntg-size-space-s2-lg"
+          "stackGap": "--otpds-size-space-s2-lg"
         },
         {
           "type": "table",

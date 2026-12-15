@@ -418,16 +418,16 @@
         {
           "type": "p",
           "text": "หน้า 30 มีตัวแปรของตัวเอง 11 ตัว ทุกตัวอยู่ใน collection ชื่อ component ซึ่งเป็นชั้นเดียวที่อนุญาตให้ผูกใช้งานจริง ความกว้าง ระยะขอบ และมุมโค้งมาจากสูตรในไฟล์ tokens scale modal สีฉากหลังชี้ไปที่ color/alpha/constant/black-50 ซึ่งเท่ากันทั้งโหมดสว่างและโหมดมืด",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11827:256",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ตารางด้านล่างแสดงขนาด md ของความกว้างและระยะขอบ เพราะขนาดอื่นมาจากสูตร base บวก step ดูค่าทุกขนาดได้ในเอกสาร Modal Space ของหน้านี้ แถวล่างเป็นของกลางที่กล่องหยิบมาใช้",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11827:256",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -462,67 +462,67 @@
           "rows": [
             [
               "modal/color/backdrop\nVariable",
-              "--ntg-modal-color-backdrop\nตัวแปร CSS",
+              "--otpds-modal-color-backdrop\nตัวแปร CSS",
               "ดำโปร่ง 50%",
               "ฉากหลังมืดนอกกล่อง ในโค้ดคือ ::backdrop"
             ],
             [
               "modal/width/md\nVariable",
-              "--ntg-modal-width-md\nตัวแปร CSS",
+              "--otpds-modal-width-md\nตัวแปร CSS",
               "600",
               "ความกว้างกล่อง"
             ],
             [
               "modal/padding/md\nVariable",
-              "--ntg-modal-padding-md\nตัวแปร CSS",
+              "--otpds-modal-padding-md\nตัวแปร CSS",
               "24",
               "ระยะขอบกล่อง"
             ],
             [
               "modal/radius/top-left\nVariable",
-              "--ntg-modal-radius-top-left\nตัวแปร CSS",
+              "--otpds-modal-radius-top-left\nตัวแปร CSS",
               "12",
               "มุมโค้งกล่อง"
             ],
             [
               "color/background/general/primary\nVariable",
-              "--ntg-color-background-general-primary\nตัวแปร CSS",
+              "--otpds-color-background-general-primary\nตัวแปร CSS",
               "ขาว",
               "พื้นกล่อง"
             ],
             [
               "color/text/general/heading\nVariable",
-              "--ntg-color-text-general-heading\nตัวแปร CSS",
+              "--otpds-color-text-general-heading\nตัวแปร CSS",
               "เทาเข้ม",
               "สีหัวข้อ"
             ],
             [
               "color/text/general/supporting-text\nVariable",
-              "--ntg-color-text-general-supporting-text\nตัวแปร CSS",
+              "--otpds-color-text-general-supporting-text\nตัวแปร CSS",
               "เทากลาง",
               "สีคำอธิบาย"
             ],
             [
               "shadows/bottom/xl\nEffect style",
-              "--ntg-shadows-bottom-xl\nตัวแปร CSS",
+              "--otpds-shadows-bottom-xl\nตัวแปร CSS",
               "0 20 24 -4",
               "เงากล่อง"
             ],
             [
               "background-blur/md\nEffect style",
-              "--ntg-effect-background-blur-md\nตัวแปร CSS",
+              "--otpds-effect-background-blur-md\nตัวแปร CSS",
               "16",
               "ฉากหลังนอกกล่อง"
             ],
             [
               "title/lg\nText style",
-              ".ntg-typography-title-lg\nclass",
+              ".otpds-typography-title-lg\nclass",
               "Prompt 20/30",
               "หัวข้อกล่อง"
             ],
             [
               "body/md\nText style",
-              ".ntg-typography-body-md\nclass",
+              ".otpds-typography-body-md\nclass",
               "Prompt 16/26",
               "คำอธิบายและเนื้อหา"
             ]
@@ -977,16 +977,16 @@
         {
           "type": "p",
           "text": "สูตรอยู่ที่ไฟล์ tokens scale modal ความกว้างคิดจากกริด v2022 เดสก์ท็อป คอลัมน์ 80 ร่อง 24 เพิ่มทีละ 2 คอลัมน์ ด่านตรวจตอน build เช็กว่าทุกขนาดยังตกคอลัมน์พอดี",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11829:256",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ความสูงไม่มีสูตร เพราะหดตามเนื้อหาแล้วชนเพดานที่ความสูงจอลบขอบ มุมโค้งไม่มีสูตร เพราะคงที่ 12 ทุกขนาด และมีแค่ sm md lg ขั้น xs กับ xl ของสูตรไม่ได้ใช้",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11829:256",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",

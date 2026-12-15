@@ -35,7 +35,7 @@ CLAUDE.md เดิมยาว 62KB และถูกโหลดเต็ม�
 - **ขั้นตอนงานเฉพาะทางอยู่ที่ `context/workflows/`** (งานในไฟล์ Figma งาน Asana และ worklog ตัวเลือกไฟล์สำหรับงาน UI) เขียนในรูปแบบ skill ของ Claude และ `CLAUDE.md` บอกให้เปิดตามชนิดงาน จึงใช้ได้ทุกเครื่องมือ ถ้าอยากให้ Claude เลือกเปิดเองจากคำอธิบายด้วย ให้คัดลอกแต่ละโฟลเดอร์ไปไว้ใน `.claude/skills/`
 
 - **ไม่ให้อ่าน `tokens/tokens.json` ทั้งไฟล์ตอนเริ่มงานอีกแล้ว** ไฟล์ `component.json` ยาว 633KB อ่านทั้งไฟล์แล้วกินพื้นที่จนกฎอื่นจางหาย ให้ค้นเฉพาะชื่อที่ต้องการแทน และใช้รายการที่สร้างอัตโนมัติใน `context/tokens/token-list.md`
-- **กฎสีฝั่งโค้ดเขียนให้ชัดขึ้น** ฝั่ง Figma ผูกจาก collection component เท่านั้นเหมือนเดิม ฝั่งโค้ดอนุญาตให้ใช้ semantic ได้เมื่อ component ไม่มีตัวที่ตรงงาน ตามที่ `docs/01-color.md` เขียนไว้ (เช่นขอบปกติ `--ntg-color-border-general-primary` มีแค่ใน semantic)
+- **กฎสีฝั่งโค้ดเขียนให้ชัดขึ้น** ฝั่ง Figma ผูกจาก collection component เท่านั้นเหมือนเดิม ฝั่งโค้ดอนุญาตให้ใช้ semantic ได้เมื่อ component ไม่มีตัวที่ตรงงาน ตามที่ `docs/01-color.md` เขียนไว้ (เช่นขอบปกติ `--otpds-color-border-general-primary` มีแค่ใน semantic)
 - **เอกสารใน Figma มี 5 ชนิด ไม่ใช่ 4** CLAUDE.md เดิมเขียนว่า 4 ชนิด แต่ `docs/rules/component-doc-standard.md` ข้อ 0.5 ซึ่งเป็นฉบับทางการมี Space Document เป็นชนิดที่ 5 แล้ว
 - **ชื่อกลุ่ม preset ตัวอักษรเปลี่ยนเป็นของปัจจุบัน** CLAUDE.md เดิมเขียนหมวด `display headline title editorial meta ui heading text article` ซึ่งเก่าแล้ว ไฟล์ใหม่ใช้ 9 ตระกูลที่ build ออกมาจริงใน `typography.css` (display page-heading section-heading title body article article-pullquote meta label)
 - **กฎใหม่จากคู่มือ Context Layer**

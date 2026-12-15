@@ -163,7 +163,7 @@ sections:
             role: WCAG 2.2 SC 1.4.1 (A)
         checkedBy: manual
       # NEEDS CLARIFICATION: Tabs.tsx, README.md and docs/18-tabs.md say the unread dot always needs text with it, but TabItem has no field for that text. Should it go in label (for example "บันทึกไว้ (ใหม่)") or in hidden text, and who writes it?
-      # NEEDS CLARIFICATION: shared-a11y#focus-visible says keyboard focus shows a focus ring that is never removed. docs/18-tabs.md (decision 2026-10-02), the Figma state=focused variants and Tabs.module.css show focus on a tab with the brand fill --ntg-color-background-brand-primary-hover and brand text instead, with no ring. README.md section "วงแหวนโฟกัสยิงเข้าด้านใน" still says the tab draws an inset focused-ring/default ring. Is the tab an accepted exception to shared-a11y#focus-visible?
+      # NEEDS CLARIFICATION: shared-a11y#focus-visible says keyboard focus shows a focus ring that is never removed. docs/18-tabs.md (decision 2026-10-02), the Figma state=focused variants and Tabs.module.css show focus on a tab with the brand fill --otpds-color-background-brand-primary-hover and brand text instead, with no ring. README.md section "วงแหวนโฟกัสยิงเข้าด้านใน" still says the tab draws an inset focused-ring/default ring. Is the tab an accepted exception to shared-a11y#focus-visible?
 
   - kind: guidelines
     for: agent
@@ -205,63 +205,63 @@ sections:
         definition: >-
           The element with role tablist, named by label or labelledBy. It is as wide as its tabs (Figma HUG), never wider
           than its parent, and scrolls sideways with no visible scrollbar when the tabs don't fit. The focused tab is
-          scrolled into view. For shape segmented it has a border of --ntg-color-border-general-primary (Figma weight
-          tab/divider, --ntg-tab-divider), corner radius --ntg-tab-radius-group-<size> and shadow --ntg-shadows-bottom-xs.
+          scrolled into view. For shape segmented it has a border of --otpds-color-border-general-primary (Figma weight
+          tab/divider, --otpds-tab-divider), corner radius --otpds-tab-radius-group-<size> and shadow --otpds-shadows-bottom-xs.
           The first and last tab take the group's corner radius. For shape underline it has no border, radius or shadow.
       - term: Tab
         definition: >-
-          A native button with role tab and aria-selected. Padding is --ntg-tab-padding-x-<size> left and right and
-          --ntg-tab-padding-y-<size> top and bottom, or --ntg-tab-icon-only-padding-<side>-<size> for an icon-only tab.
-          The gap between parts is --ntg-tab-gap-<size>. Height comes from the content (Figma HUG) and is 24, 32, 40, 48 or
-          56 for xs to xl. --ntg-tab-height-<size> exists but is not used. Text style is label/xs to label/xl, matching the size.
+          A native button with role tab and aria-selected. Padding is --otpds-tab-padding-x-<size> left and right and
+          --otpds-tab-padding-y-<size> top and bottom, or --otpds-tab-icon-only-padding-<side>-<size> for an icon-only tab.
+          The gap between parts is --otpds-tab-gap-<size>. Height comes from the content (Figma HUG) and is 24, 32, 40, 48 or
+          56 for xs to xl. --otpds-tab-height-<size> exists but is not used. Text style is label/xs to label/xl, matching the size.
       - term: Line
         definition: >-
           Drawn as an inset box-shadow so it takes no space and the content doesn't move when the current tab changes.
-          Shape underline draws a line under every tab, 1px (Figma tab/rail, --ntg-tab-rail) under the other tabs and
-          2px (Figma tab/indicator, --ntg-tab-indicator) under the current tab. Shape segmented draws a 1px line on the
-          right of each tab except the last (Figma tab/divider, --ntg-tab-divider).
+          Shape underline draws a line under every tab, 1px (Figma tab/rail, --otpds-tab-rail) under the other tabs and
+          2px (Figma tab/indicator, --otpds-tab-indicator) under the current tab. Shape segmented draws a 1px line on the
+          right of each tab except the last (Figma tab/divider, --otpds-tab-divider).
       # README.md says the lines are drawn with ::after; Tabs.base.css draws them with an inset box-shadow
       # Tabs.module.css (generated) writes the line widths as 1px and 2px, while Figma binds them to tab/rail, tab/indicator and tab/divider
       - term: Underline colors
         definition: >-
-          Fill, line and text by state. Default --ntg-color-background-general-primary, --ntg-color-border-general-primary,
-          --ntg-color-text-general-section-heading. Hover --ntg-color-background-general-primary-hover,
-          --ntg-color-border-general-primary-hover, --ntg-color-text-general-heading. Focused
-          --ntg-color-background-brand-primary-hover, --ntg-color-border-brand-solid, --ntg-color-text-brand-primary.
-          Disabled --ntg-color-background-general-primary, --ntg-color-border-general-disabled,
-          --ntg-color-text-general-disabled-subtle. The current tab uses line --ntg-color-border-brand-solid and text
-          --ntg-color-text-brand-primary at rest, on hover (fill --ntg-color-background-general-primary-hover) and when
+          Fill, line and text by state. Default --otpds-color-background-general-primary, --otpds-color-border-general-primary,
+          --otpds-color-text-general-section-heading. Hover --otpds-color-background-general-primary-hover,
+          --otpds-color-border-general-primary-hover, --otpds-color-text-general-heading. Focused
+          --otpds-color-background-brand-primary-hover, --otpds-color-border-brand-solid, --otpds-color-text-brand-primary.
+          Disabled --otpds-color-background-general-primary, --otpds-color-border-general-disabled,
+          --otpds-color-text-general-disabled-subtle. The current tab uses line --otpds-color-border-brand-solid and text
+          --otpds-color-text-brand-primary at rest, on hover (fill --otpds-color-background-general-primary-hover) and when
           focused, and the disabled colors when disabled.
       - term: Segmented colors
         definition: >-
-          Fill, divider line and text by state. Default --ntg-color-background-general-primary,
-          --ntg-color-border-general-primary, --ntg-color-text-general-section-heading. Hover
-          --ntg-color-background-general-primary-hover, --ntg-color-border-general-primary-hover,
-          --ntg-color-text-general-heading. Focused --ntg-color-background-brand-primary-hover,
-          --ntg-color-border-general-primary, --ntg-color-text-brand-primary. Disabled
-          --ntg-color-background-general-primary, --ntg-color-border-general-disabled,
-          --ntg-color-text-general-disabled-subtle. The current tab has a gray fill instead,
-          --ntg-color-background-general-secondary at rest, --ntg-color-background-general-secondary-hover on hover and
-          --ntg-color-background-general-tertiary when disabled, with the same text colors.
+          Fill, divider line and text by state. Default --otpds-color-background-general-primary,
+          --otpds-color-border-general-primary, --otpds-color-text-general-section-heading. Hover
+          --otpds-color-background-general-primary-hover, --otpds-color-border-general-primary-hover,
+          --otpds-color-text-general-heading. Focused --otpds-color-background-brand-primary-hover,
+          --otpds-color-border-general-primary, --otpds-color-text-brand-primary. Disabled
+          --otpds-color-background-general-primary, --otpds-color-border-general-disabled,
+          --otpds-color-text-general-disabled-subtle. The current tab has a gray fill instead,
+          --otpds-color-background-general-secondary at rest, --otpds-color-background-general-secondary-hover on hover and
+          --otpds-color-background-general-tertiary when disabled, with the same text colors.
       - term: Icon
         definition: >-
-          Optional Icon from the DS icon set, set with icon. Size is --ntg-tab-icon-<size> (16 to 24). Color is
-          --ntg-icon-general-quaternary at rest and on hover, --ntg-icon-brand-primary when focused and on the current
-          underline tab, and --ntg-icon-general-disable-subtle when disabled. Decorative, rendered with aria-hidden.
-      # docs/18-tabs.md section 4.6 (icon table) and README.md ("สีไอคอนคงที่ทุกสถานะ") say the icon is --ntg-icon-general-quaternary when focused and on the current tab. Figma (read 2026-10-27) and Tabs.module.css use --ntg-icon-brand-primary there, after the fix logged in docs/18-tabs.md section 5 on 2026-10-26
+          Optional Icon from the DS icon set, set with icon. Size is --otpds-tab-icon-<size> (16 to 24). Color is
+          --otpds-icon-general-quaternary at rest and on hover, --otpds-icon-brand-primary when focused and on the current
+          underline tab, and --otpds-icon-general-disable-subtle when disabled. Decorative, rendered with aria-hidden.
+      # docs/18-tabs.md section 4.6 (icon table) and README.md ("สีไอคอนคงที่ทุกสถานะ") say the icon is --otpds-icon-general-quaternary when focused and on the current tab. Figma (read 2026-10-27) and Tabs.module.css use --otpds-icon-brand-primary there, after the fix logged in docs/18-tabs.md section 5 on 2026-10-26
       - term: Unread dot
         definition: >-
           Shown when unread is true and the tab is not icon-only, before the label. It takes the icon's place, so an item
-          with both icon and unread shows only the dot. A circle of --ntg-tab-unread-<size>
-          (6 to 10). Color is --ntg-color-foreground-system-success-primary, on hover
-          --ntg-color-foreground-system-success-secondary-hover, and when disabled --ntg-color-foreground-general-disable-subtle.
+          with both icon and unread shows only the dot. A circle of --otpds-tab-unread-<size>
+          (6 to 10). Color is --otpds-color-foreground-system-success-primary, on hover
+          --otpds-color-foreground-system-success-secondary-hover, and when disabled --otpds-color-foreground-general-disable-subtle.
           It means there is something new not yet read, not a status. Rendered with aria-hidden.
       - term: Label
         definition: The item's label, on one line (no wrapping). Not rendered when the tab is icon-only.
       - term: Panel
         definition: >-
           Rendered for each item that has panel. A div with role tabpanel, aria-labelledby pointing at its tab and
-          tabindex 0. Every panel except the current one is hidden. On :focus-visible it shows --ntg-focused-ring-default,
+          tabindex 0. Every panel except the current one is hidden. On :focus-visible it shows --otpds-focused-ring-default,
           because a panel is a large area that doesn't touch its neighbors.
       - term: Touch area
         definition: >-

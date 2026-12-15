@@ -109,7 +109,7 @@ sections:
           When a Toggle is disabled, say why in supportingText, such as บัญชีนี้ไม่มีสิทธิ์เปิดใช้. Off and disabled use the
           same track color, so they can't be told apart by sight.
         checkedBy: manual
-      # NEEDS CLARIFICATION: Figma page 14 (Anatomy, Sizes, Accessibility) and docs/14-toggles.md (developer step 3) say the row is always --ntg-toggle-row-height-<size> high (24, 32, 40, 48, 56), and the Figma variables toggle/row/height/* exist. But the Figma toggle component row hugs its content and binds none of them, and Toggle.base.css gives the row no height per size and uses a typed 48px instead of --ntg-toggle-row-height-touch on touch screens. Must the row take the row height tokens?
+      # NEEDS CLARIFICATION: Figma page 14 (Anatomy, Sizes, Accessibility) and docs/14-toggles.md (developer step 3) say the row is always --otpds-toggle-row-height-<size> high (24, 32, 40, 48, 56), and the Figma variables toggle/row/height/* exist. But the Figma toggle component row hugs its content and binds none of them, and Toggle.base.css gives the row no height per size and uses a typed 48px instead of --otpds-toggle-row-height-touch on touch screens. Must the row take the row height tokens?
       # NEEDS CLARIFICATION: when should touchTarget be set? Toggle.base.css already gives the row a 48px minimum height under pointer coarse, and the prop comment says only "use on touch screens".
 
   - kind: guidelines
@@ -130,11 +130,11 @@ sections:
     items:
       - term: Root
         definition: >-
-          A vertical stack of the row and the supporting text, with --ntg-toggle-gap (8) between them. It carries
+          A vertical stack of the row and the supporting text, with --otpds-toggle-gap (8) between them. It carries
           data-checked and data-disabled, which pick the colors.
       - term: Row
         definition: >-
-          A label element tied to the input, holding the input, the track and the title with --ntg-toggle-gap between them.
+          A label element tied to the input, holding the input, the track and the title with --otpds-toggle-gap between them.
           It is the area that takes the click or tap, and has no fill. Its height follows the content, with a minimum
           of 48 under pointer coarse or when touchTarget is true.
       - term: Input
@@ -144,27 +144,27 @@ sections:
           aria-describedby points at the supporting text when there is one.
       - term: Track
         definition: >-
-          The capsule behind the knob, hidden from screen readers. Width is --ntg-toggle-track-width-<size> (32 to 64),
-          height --ntg-toggle-track-height-<size> (16 to 32), radius --ntg-toggle-radius-full. Fill when on is
-          --ntg-color-background-brand-solid, on hover --ntg-color-background-brand-solid-hover, when pressed
-          --ntg-color-background-brand-solid-pressed. Fill when off, and when disabled on or off, is
-          --ntg-color-background-general-disabled. Keyboard focus adds --ntg-focused-ring-brand when on and
-          --ntg-focused-ring-default when off.
+          The capsule behind the knob, hidden from screen readers. Width is --otpds-toggle-track-width-<size> (32 to 64),
+          height --otpds-toggle-track-height-<size> (16 to 32), radius --otpds-toggle-radius-full. Fill when on is
+          --otpds-color-background-brand-solid, on hover --otpds-color-background-brand-solid-hover, when pressed
+          --otpds-color-background-brand-solid-pressed. Fill when off, and when disabled on or off, is
+          --otpds-color-background-general-disabled. Keyboard focus adds --otpds-focused-ring-brand when on and
+          --otpds-focused-ring-default when off.
       - term: Knob
         definition: >-
-          A circle of --ntg-toggle-knob-size-<size> (12 to 28), --ntg-toggle-inset (2) from the track edge. Fill is
-          --ntg-icon-brand-on-brand-primary, shadow --ntg-shadows-bottom-sm. Left when off, right when on. It moves by track
-          width minus knob minus 2 times the inset, the same value as --ntg-toggle-travel-<size>, and keeps its size in every state.
+          A circle of --otpds-toggle-knob-size-<size> (12 to 28), --otpds-toggle-inset (2) from the track edge. Fill is
+          --otpds-icon-brand-on-brand-primary, shadow --otpds-shadows-bottom-sm. Left when off, right when on. It moves by track
+          width minus knob minus 2 times the inset, the same value as --otpds-toggle-travel-<size>, and keeps its size in every state.
       - term: Title
         definition: >-
           The label prop. Figma properties title and title-value. Text style title/<size> (title/xs to title/xl).
-          Color is --ntg-color-text-general-section-heading, and --ntg-color-text-general-disabled when disabled.
+          Color is --otpds-color-text-general-section-heading, and --otpds-color-text-general-disabled when disabled.
       # NEEDS CLARIFICATION: docs/14-toggles.md section 4.3 and the Figma frame Toggle Anatomy say the title uses label/<size>, but the Figma toggle component, Toggle.module.css and Storybook use title/<size>. Which preset is right?
       - term: Supporting text
         definition: >-
           The supportingText prop. Figma properties supporting-text and supporting-text-value. Text style body/<size>.
-          Color is --ntg-color-text-general-supporting-text, and --ntg-color-text-general-disabled when disabled.
-          Indented by --ntg-toggle-indent-<size> (track width plus gap, 40 to 72) so it lines up with the title.
+          Color is --otpds-color-text-general-supporting-text, and --otpds-color-text-general-disabled when disabled.
+          Indented by --otpds-toggle-indent-<size> (track width plus gap, 40 to 72) so it lines up with the title.
       # NEEDS CLARIFICATION: in Figma the supporting-text property defaults to false, but docs/14-toggles.md section 4.2 says it defaults to true and that the default toggle comes with both title and supporting text. Which default is meant?
 
 alternatives:
@@ -219,8 +219,8 @@ traits:
     kind: boolean
     id: disabled
     description: >-
-      The native disabled attribute. The track turns --ntg-color-background-general-disabled and the text
-      --ntg-color-text-general-disabled, and the Toggle can't be switched.
+      The native disabled attribute. The track turns --otpds-color-background-general-disabled and the text
+      --otpds-color-text-general-disabled, and the Toggle can't be switched.
 
 $extensions:
   com.nationgroup:

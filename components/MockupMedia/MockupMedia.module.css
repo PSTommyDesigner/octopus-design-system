@@ -60,18 +60,18 @@
 
 /* ═══ ส่วนที่สร้างจากไฟล์ออกแบบ ═══ */
 /* ── ตัวอักษรต่อขนาด จาก text style ของชั้นข้อความในไฟล์ออกแบบ ── */
-.xs { --mm-font-family: var(--ntg-typography-font-family-body-sm); --mm-font-size: var(--ntg-typography-font-size-body-sm); --mm-line-height: var(--ntg-typography-line-height-body-sm); --mm-font-weight: var(--ntg-typography-font-weight-body-sm); --mm-letter-space: var(--ntg-typography-letter-space-body-sm); }
-.sm { --mm-font-family: var(--ntg-typography-font-family-body-sm); --mm-font-size: var(--ntg-typography-font-size-body-sm); --mm-line-height: var(--ntg-typography-line-height-body-sm); --mm-font-weight: var(--ntg-typography-font-weight-body-sm); --mm-letter-space: var(--ntg-typography-letter-space-body-sm); }
-.md { --mm-font-family: var(--ntg-typography-font-family-body-sm); --mm-font-size: var(--ntg-typography-font-size-body-sm); --mm-line-height: var(--ntg-typography-line-height-body-sm); --mm-font-weight: var(--ntg-typography-font-weight-body-sm); --mm-letter-space: var(--ntg-typography-letter-space-body-sm); }
-.lg { --mm-font-family: var(--ntg-typography-font-family-body-sm); --mm-font-size: var(--ntg-typography-font-size-body-sm); --mm-line-height: var(--ntg-typography-line-height-body-sm); --mm-font-weight: var(--ntg-typography-font-weight-body-sm); --mm-letter-space: var(--ntg-typography-letter-space-body-sm); }
-.xl { --mm-font-family: var(--ntg-typography-font-family-body-sm); --mm-font-size: var(--ntg-typography-font-size-body-sm); --mm-line-height: var(--ntg-typography-line-height-body-sm); --mm-font-weight: var(--ntg-typography-font-weight-body-sm); --mm-letter-space: var(--ntg-typography-letter-space-body-sm); }
+.xs { --mm-font-family: var(--otpds-typography-font-family-body-sm); --mm-font-size: var(--otpds-typography-font-size-body-sm); --mm-line-height: var(--otpds-typography-line-height-body-sm); --mm-font-weight: var(--otpds-typography-font-weight-body-sm); --mm-letter-space: var(--otpds-typography-letter-space-body-sm); }
+.sm { --mm-font-family: var(--otpds-typography-font-family-body-sm); --mm-font-size: var(--otpds-typography-font-size-body-sm); --mm-line-height: var(--otpds-typography-line-height-body-sm); --mm-font-weight: var(--otpds-typography-font-weight-body-sm); --mm-letter-space: var(--otpds-typography-letter-space-body-sm); }
+.md { --mm-font-family: var(--otpds-typography-font-family-body-sm); --mm-font-size: var(--otpds-typography-font-size-body-sm); --mm-line-height: var(--otpds-typography-line-height-body-sm); --mm-font-weight: var(--otpds-typography-font-weight-body-sm); --mm-letter-space: var(--otpds-typography-letter-space-body-sm); }
+.lg { --mm-font-family: var(--otpds-typography-font-family-body-sm); --mm-font-size: var(--otpds-typography-font-size-body-sm); --mm-line-height: var(--otpds-typography-line-height-body-sm); --mm-font-weight: var(--otpds-typography-font-weight-body-sm); --mm-letter-space: var(--otpds-typography-letter-space-body-sm); }
+.xl { --mm-font-family: var(--otpds-typography-font-family-body-sm); --mm-font-size: var(--otpds-typography-font-size-body-sm); --mm-line-height: var(--otpds-typography-line-height-body-sm); --mm-font-weight: var(--otpds-typography-font-weight-body-sm); --mm-letter-space: var(--otpds-typography-letter-space-body-sm); }
 
 /* ── โครง (ระยะ ขนาด มุมโค้ง เงา) ต่อ ชุด × ขนาด อ่านจากชั้นของตระกูลอ้างอิง ── */
-.root.xs { --mm-gap: var(--ntg-size-space-none); --mm-icon: var(--ntg-mockup-media-icon-size-xs); }
-.root.sm { --mm-gap: var(--ntg-size-space-none); --mm-icon: var(--ntg-mockup-media-icon-size-sm); }
-.root.md { --mm-gap: var(--ntg-size-space-none); --mm-icon: var(--ntg-mockup-media-icon-size-md); }
-.root.lg { --mm-gap: var(--ntg-size-space-none); --mm-icon: var(--ntg-mockup-media-icon-size-lg); --mm-label-display: block; }
-.root.xl { --mm-gap: var(--ntg-size-space-none); --mm-icon: var(--ntg-mockup-media-icon-size-xl); --mm-label-display: block; }
+.root.xs { --mm-gap: var(--otpds-size-space-none); --mm-icon: var(--otpds-mockup-media-icon-size-xs); }
+.root.sm { --mm-gap: var(--otpds-size-space-none); --mm-icon: var(--otpds-mockup-media-icon-size-sm); }
+.root.md { --mm-gap: var(--otpds-size-space-none); --mm-icon: var(--otpds-mockup-media-icon-size-md); }
+.root.lg { --mm-gap: var(--otpds-size-space-none); --mm-icon: var(--otpds-mockup-media-icon-size-lg); --mm-label-display: block; }
+.root.xl { --mm-gap: var(--otpds-size-space-none); --mm-icon: var(--otpds-mockup-media-icon-size-xl); --mm-label-display: block; }
 
 /* ── สี ต่อ ชุด × ตระกูล × แกน × สถานะ อ่านจาก fill/stroke ของทุกชั้น ── */
-.root { --mm-bg: var(--ntg-color-background-general-secondary); --mm-icon-color: var(--ntg-icon-general-disable-subtle); --mm-label-color: var(--ntg-color-text-general-disabled); }
+.root { --mm-bg: var(--otpds-color-background-general-secondary); --mm-icon-color: var(--otpds-icon-general-disable-subtle); --mm-label-color: var(--otpds-color-text-general-disabled); }

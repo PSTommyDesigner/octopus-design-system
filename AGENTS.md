@@ -11,7 +11,7 @@ If you don't follow a SHOULD or SHOULD NOT rule, say why in your task summary.
 ## What this project is
 - The shared design system of Nation Group (Thailand): the Figma file `QgmoT5Uuvv3elB96F4nsTq` (pages 00 to 28), design tokens, React + TypeScript components with CSS Modules in `components/`, and page prototypes built from the system in `prototype/<project>/`, one Storybook story per page (see `prototype/AGENTS.md`)
 - Used by the group's news websites (brand codes in `docs/brand-codes.md`) and internal systems (HRM, Nation News Center, Nation House, AMS). Those projects run Next.js 12 or 14, React, TypeScript and styled-components or Emotion
-- Tokens live in `tokens/tokens.json/*.json` (W3C DTCG, one file per Figma collection) and build with Style Dictionary to CSS variables with the prefix `--ntg-`
+- Tokens live in `tokens/tokens.json/*.json` (W3C DTCG, one file per Figma collection) and build with Style Dictionary to CSS variables with the prefix `--otpds-`
 - Docs for AI follow DSDS 0.23 (`.dsds.yaml` files) in `context/`. The list of everything is `context/design-system.dsds.yaml`
 - Docs for people are in Thai in `docs/`, starting at `docs/README.md`. Official rule files are in `docs/rules/`
 - The Obsidian vaults live outside the repo at `~/Obsidian` (paths in `.env`). Scripts copy into them from the worklog source `~/Obsidian/worklog` (`WORKLOG_ROOT`) and `context/features/` for reading. MUST NOT read them as a source or edit them: use the files they were copied from. `docs/daily-log/` is a generated ntgds-only copy of that source: MUST NOT edit it
@@ -33,8 +33,8 @@ If you don't follow a SHOULD or SHOULD NOT rule, say why in your task summary.
 - MUST NOT use raw values: no hex or rgb colors, no typed shadows, no typed px for spacing, radius or size. Bind a variable or use a token
 - In Figma, MUST bind variables from the `component` collection only (general backgrounds and text are there). You MAY search every collection to understand, but IF you find a match in another collection THEN use its pair in `component`. In code, SHOULD use component tokens and MAY fall back to semantic tokens when the component collection has none for the job
 - IF the variable or token you need isn't found THEN search every collection, then ask before creating one. MUST NOT fall back to a raw value, even when you searched the wrong collection
-- MUST NOT use primitive tokens, such as `--ntg-color-brand-500` or `--ntg-color-gray-light-300`
-- Typography is preset only. MUST use a text style in Figma or a `.ntg-typography-*` class in code. MUST NOT combine font family, size, weight, line height or letter spacing yourself
+- MUST NOT use primitive tokens, such as `--otpds-color-brand-500` or `--otpds-color-gray-light-300`
+- Typography is preset only. MUST use a text style in Figma or a `.otpds-typography-*` class in code. MUST NOT combine font family, size, weight, line height or letter spacing yourself
 - MUST use an existing component, icon or style first. See `context/design-system.dsds.yaml`
 - MUST NOT use anything whose status is `deprecated`. Use what its `replacedBy` names
 - Work page by page (set by the user 2026-09-11, because the same question was asked again and again and the answer never changed). When you work on one Figma page or its doc, check and fix only that page. This covers every whole-file sweep: outdated docs, old page numbers in descriptions, names that break the rules, raw colors, unbound radius or spacing, raw shadows. Things you see on other pages: don't fix them, don't ask for approval, log them as pending work in the daily worklog and fix them when that page is picked up. The one exception is something broken until it can't be used, such as a source component so broken that its instances break across the library: report it at once

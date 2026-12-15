@@ -73,7 +73,7 @@ sections:
         checkedBy: manual
       - level: must
         statement: >-
-          Leave at least --ntg-avatar-ring (2px) of free space around every Avatar. The ring is drawn outside the box,
+          Leave at least --otpds-avatar-ring (2px) of free space around every Avatar. The ring is drawn outside the box,
           so it takes no room inside the stated size and can touch or be cut by a neighbor.
         checkedBy: manual
       - level: must
@@ -161,7 +161,7 @@ sections:
         checkedBy: assisted
       - level: must
         statement: >-
-          IF your own layout needs the size of an avatar THEN use --ntg-avatar-size-<size>, never --ntg-button-size-<size>.
+          IF your own layout needs the size of an avatar THEN use --otpds-avatar-size-<size>, never --otpds-button-size-<size>.
           The values match today, but the two formulas were split on purpose on 2026-08-27.
         checkedBy: assisted
       - level: should
@@ -175,7 +175,7 @@ sections:
     for: all
     context: anatomy
     # docs/11-avatar.md section 4.5 and the Figma Avatar Space frame list the CSS names with a space- prefix
-    # (ntg-space-avatar-size-* and so on). The build emits them without it, as --ntg-avatar-size-<size> and so on
+    # (otpds-space-avatar-size-* and so on). The build emits them without it, as --otpds-avatar-size-<size> and so on
     items:
       - term: Type
         definition: >-
@@ -184,16 +184,16 @@ sections:
           avatar-number, avatar-monogram, avatar-icon), and all four share the same sizes, ring and status dot.
       - term: Box
         definition: >-
-          The circle. Width and height are both --ntg-avatar-size-<size> (24, 32, 40, 48, 56), the size the photo really
-          shows. Corner radius is --ntg-avatar-radius-full at every size. It has no padding. Fill is
-          --ntg-color-background-general-primary for a photo and --ntg-color-background-brand-primary-alt for the icon,
-          initials and count, with --ntg-color-background-brand-primary-alt-hover on hover when interactive is set.
+          The circle. Width and height are both --otpds-avatar-size-<size> (24, 32, 40, 48, 56), the size the photo really
+          shows. Corner radius is --otpds-avatar-radius-full at every size. It has no padding. Fill is
+          --otpds-color-background-general-primary for a photo and --otpds-color-background-brand-primary-alt for the icon,
+          initials and count, with --otpds-color-background-brand-primary-alt-hover on hover when interactive is set.
       - term: Ring
         definition: >-
-          Always drawn, outside the box so it doesn't shrink the photo. Width is --ntg-avatar-ring (2px) in Figma.
-          Color is --ntg-color-border-general-tertiary, and --ntg-color-border-brand-solid on hover when interactive is set.
+          Always drawn, outside the box so it doesn't shrink the photo. Width is --otpds-avatar-ring (2px) in Figma.
+          Color is --otpds-color-border-general-tertiary, and --otpds-color-border-brand-solid on hover when interactive is set.
           In a group, this ring is what separates the overlapping avatars.
-      # NEEDS CLARIFICATION: Figma binds the ring width to avatar/ring and the dot ring to avatar/indicator-ring, but the generated Avatar.module.css writes 2px and 1px instead of var(--ntg-avatar-ring) and var(--ntg-avatar-indicator-ring). Should scripts/generate-component-css.mjs emit the tokens?
+      # NEEDS CLARIFICATION: Figma binds the ring width to avatar/ring and the dot ring to avatar/indicator-ring, but the generated Avatar.module.css writes 2px and 1px instead of var(--otpds-avatar-ring) and var(--otpds-avatar-indicator-ring). Should scripts/generate-component-css.mjs emit the tokens?
       # NEEDS CLARIFICATION: in Figma avatar-image with online-indicator=true and state=hover keeps the ring at color/border/general/tertiary (and the generated CSS copies it), while avatar-icon, avatar-monogram and avatar-number turn the ring to color/border/brand/solid on hover with the dot on. Is the avatar-image variant a mistake?
       - term: Photo
         definition: >-
@@ -201,25 +201,25 @@ sections:
           out.
       - term: Person icon
         definition: >-
-          The icon type. Icon person from Nation UI Icons (Figma account-&-auth/person), size --ntg-avatar-icon-<size>
+          The icon type. Icon person from Nation UI Icons (Figma account-&-auth/person), size --otpds-avatar-icon-<size>
           (16, 20, 24, 28, 32), centered. The space around it (4, 6, 8, 10, 12) is the result of centering, not padding.
-          Color is --ntg-icon-brand-primary, and --ntg-icon-brand-primary-hover on hover when interactive is set.
+          Color is --otpds-icon-brand-primary, and --otpds-icon-brand-primary-hover on hover when interactive is set.
       - term: Initials
         definition: >-
           The monogram type. initials, or the first letter of the first 2 words of name in capitals, hidden from screen
           readers. Text style is title/xs at size xs, section-heading/xs at sm, section-heading/sm at md,
-          section-heading/lg at lg and section-heading/xl at xl. Color is --ntg-color-text-brand-primary, and
-          --ntg-color-text-brand-primary-hover on hover when interactive is set. Figma property text-value.
+          section-heading/lg at lg and section-heading/xl at xl. Color is --otpds-color-text-brand-primary, and
+          --otpds-color-text-brand-primary-hover on hover when interactive is set. Figma property text-value.
       - term: Count
         definition: >-
           The number type. count followed by +. Text style is meta/micro at size xs, title/xs at sm, title/sm at md,
           section-heading/xs at lg and section-heading/sm at xl. Colors are the same as the initials. Figma property text-value.
       - term: Status dot
         definition: >-
-          Shown when status is set. A circle on the bottom right corner, size --ntg-avatar-indicator-<size>
-          (6, 8, 10, 12, 14), with a ring of --ntg-avatar-indicator-ring (1px) in --ntg-color-border-general-tertiary drawn
-          outside it. Fill is --ntg-color-foreground-system-success-primary for online and
-          --ntg-color-foreground-general-disable-subtle for offline. Figma set _avatar-online-indicator. Hidden from screen
+          Shown when status is set. A circle on the bottom right corner, size --otpds-avatar-indicator-<size>
+          (6, 8, 10, 12, 14), with a ring of --otpds-avatar-indicator-ring (1px) in --otpds-color-border-general-tertiary drawn
+          outside it. Fill is --otpds-color-foreground-system-success-primary for online and
+          --otpds-color-foreground-general-disable-subtle for offline. Figma set _avatar-online-indicator. Hidden from screen
           readers, which read the status text instead.
       # NEEDS CLARIFICATION: the Figma avatar sets have only online-indicator true or false, which is the green dot. The gray dot exists only as _avatar-online-indicator online=false, while Avatar.tsx and Avatar.stories.tsx offer status offline. Is offline a supported state, and should the avatar sets get it?
       - term: Screen-reader text

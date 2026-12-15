@@ -14,30 +14,30 @@ import type { ReactNode } from 'react'
 import { Icon } from '../components/Icon'
 
 export const Preview = ({ children, column = false }: { children: ReactNode; column?: boolean }) => (
-  <div className={`ntg-docs-preview${column ? ' is-column' : ''}`}>{children}</div>
+  <div className={`otpds-docs-preview${column ? ' is-column' : ''}`}>{children}</div>
 )
 
 export const Labeled = ({ label, children }: { label: string; children: ReactNode }) => (
-  <div className="ntg-docs-labeled">
+  <div className="otpds-docs-labeled">
     {children}
-    <span className="ntg-docs-labeled-text">{label}</span>
+    <span className="otpds-docs-labeled-text">{label}</span>
   </div>
 )
 
 export const DoDont = ({ children }: { children: ReactNode }) => (
-  <div className="ntg-docs-do-dont">{children}</div>
+  <div className="otpds-docs-do-dont">{children}</div>
 )
 
 type CardProps = { text: string; children?: ReactNode }
 
 const Card = ({ kind, text, children }: CardProps & { kind: 'do' | 'dont' }) => (
-  <div className={`ntg-docs-card is-${kind}`}>
-    <span className="ntg-docs-card-label">
+  <div className={`otpds-docs-card is-${kind}`}>
+    <span className="otpds-docs-card-label">
       {kind === 'do' ? 'Do' : "Don't"}
       <Icon name={kind === 'do' ? 'check' : 'close'} size="100%" />
     </span>
-    {children && <div className="ntg-docs-card-body">{children}</div>}
-    <p className="ntg-docs-card-text">{text}</p>
+    {children && <div className="otpds-docs-card-body">{children}</div>}
+    <p className="otpds-docs-card-text">{text}</p>
   </div>
 )
 

@@ -74,7 +74,7 @@ export const Default: Story = {
 export const Sizes: Story = {
   name: 'ขนาด',
   render: (args) => (
-    <div style={{ display: 'flex', alignItems: 'flex-start', gap: 'var(--ntg-size-space-s3-sm)', flexWrap: 'wrap' }}>
+    <div style={{ display: 'flex', alignItems: 'flex-start', gap: 'var(--otpds-size-space-s3-sm)', flexWrap: 'wrap' }}>
       {(['xs', 'sm', 'md', 'lg', 'xl'] as const).map((size) => (
         <PieChart key={size} {...args} size={size} showTableToggle={false} />
       ))}
@@ -100,7 +100,7 @@ const PAIRED_CATEGORIES = ['เศรษฐกิจ', 'การเมือง
 export const Paired: Story = {
   name: 'สองวงคู่กัน',
   render: (args) => (
-    <div style={{ display: 'flex', alignItems: 'flex-start', gap: 'var(--ntg-size-space-s3-sm)', flexWrap: 'wrap' }}>
+    <div style={{ display: 'flex', alignItems: 'flex-start', gap: 'var(--otpds-size-space-s3-sm)', flexWrap: 'wrap' }}>
       <PieChart
         {...args}
         data={NEWS}

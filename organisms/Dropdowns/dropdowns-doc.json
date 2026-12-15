@@ -435,16 +435,16 @@
         {
           "type": "p",
           "text": "ค่าทุกตัวสร้างจากสูตรในไฟล์ tokens/scale/dropdown.mjs ไฟล์เดียว ไม่มีค่าไหนพิมพ์มือ ห้าค่าแรกยืมจากช่องกรอกหน้า 13 ตรง ๆ จึงไม่มี base หรือ step ของตัวเอง",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11326:974",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ตารางด้านล่างแสดงครบทั้งสามขนาด เรียงตามกลุ่ม สิบสี่ตัวท้ายเพิ่มเมื่อ 2026-10-12 ตอนยกความสามารถของชุด List Item จากหน้า 27 Lists เข้ามา",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11326:974",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -479,283 +479,283 @@
           "rows": [
             [
               "dropdown/height/sm",
-              "--ntg-dropdown-height-sm",
+              "--otpds-dropdown-height-sm",
               "32px",
               "ความสูงช่อง ยืมจากช่องกรอกหน้า 13"
             ],
             [
               "dropdown/height/md",
-              "--ntg-dropdown-height-md",
+              "--otpds-dropdown-height-md",
               "40px",
               "ความสูงช่อง ค่าเริ่มต้นของระบบ"
             ],
             [
               "dropdown/height/lg",
-              "--ntg-dropdown-height-lg",
+              "--otpds-dropdown-height-lg",
               "48px",
               "ความสูงช่อง สำหรับฟอร์มบนมือถือ"
             ],
             [
               "dropdown/padding-x/sm",
-              "--ntg-dropdown-padding-x-sm",
+              "--otpds-dropdown-padding-x-sm",
               "10px",
               "ระยะขอบซ้ายขวาในช่อง ไม่มีระยะขอบบนล่าง"
             ],
             [
               "dropdown/padding-x/md",
-              "--ntg-dropdown-padding-x-md",
+              "--otpds-dropdown-padding-x-md",
               "12px",
               "ระยะขอบซ้ายขวาในช่อง"
             ],
             [
               "dropdown/padding-x/lg",
-              "--ntg-dropdown-padding-x-lg",
+              "--otpds-dropdown-padding-x-lg",
               "14px",
               "ระยะขอบซ้ายขวาในช่อง"
             ],
             [
               "dropdown/gap/sm",
-              "--ntg-dropdown-gap-sm",
+              "--otpds-dropdown-gap-sm",
               "4px",
               "ช่องไฟระหว่างไอคอน ข้อความ และลูกศร"
             ],
             [
               "dropdown/gap/md",
-              "--ntg-dropdown-gap-md",
+              "--otpds-dropdown-gap-md",
               "6px",
               "ช่องไฟระหว่างไอคอน ข้อความ และลูกศร"
             ],
             [
               "dropdown/gap/lg",
-              "--ntg-dropdown-gap-lg",
+              "--otpds-dropdown-gap-lg",
               "8px",
               "ช่องไฟระหว่างไอคอน ข้อความ และลูกศร"
             ],
             [
               "dropdown/icon/sm",
-              "--ntg-dropdown-icon-sm",
+              "--otpds-dropdown-icon-sm",
               "18px",
               "ขนาดไอคอนนำหน้าและลูกศรลง"
             ],
             [
               "dropdown/icon/md",
-              "--ntg-dropdown-icon-md",
+              "--otpds-dropdown-icon-md",
               "20px",
               "ขนาดไอคอนนำหน้าและลูกศรลง"
             ],
             [
               "dropdown/icon/lg",
-              "--ntg-dropdown-icon-lg",
+              "--otpds-dropdown-icon-lg",
               "22px",
               "ขนาดไอคอนนำหน้าและลูกศรลง"
             ],
             [
               "dropdown/panel-offset/sm",
-              "--ntg-dropdown-panel-offset-sm",
+              "--otpds-dropdown-panel-offset-sm",
               "4px",
               "ระยะจากขอบล่างของช่องถึงขอบบนของแผง"
             ],
             [
               "dropdown/panel-offset/md",
-              "--ntg-dropdown-panel-offset-md",
+              "--otpds-dropdown-panel-offset-md",
               "4px",
               "เท่ากันทุกขนาด เพราะเป็นระยะแยกกล่องสองใบ"
             ],
             [
               "dropdown/panel-offset/lg",
-              "--ntg-dropdown-panel-offset-lg",
+              "--otpds-dropdown-panel-offset-lg",
               "4px",
               "ของเดิมคือ 8 ซึ่งทำให้แผงดูเป็นคนละชิ้นกับช่อง"
             ],
             [
               "dropdown/row-height/sm",
-              "--ntg-dropdown-row-height-sm",
+              "--otpds-dropdown-row-height-sm",
               "32px",
               "ความสูงแถวในแผง เท่ากับความสูงช่องเสมอ"
             ],
             [
               "dropdown/row-height/md",
-              "--ntg-dropdown-row-height-md",
+              "--otpds-dropdown-row-height-md",
               "40px",
               "ความสูงแถวในแผง เป็นค่าอนุพันธ์ ห้ามพิมพ์มือ"
             ],
             [
               "dropdown/row-height/lg",
-              "--ntg-dropdown-row-height-lg",
+              "--otpds-dropdown-row-height-lg",
               "48px",
               "ความสูงแถวในแผง"
             ],
             [
               "dropdown/panel-padding-y/sm",
-              "--ntg-dropdown-panel-padding-y-sm",
+              "--otpds-dropdown-panel-padding-y-sm",
               "0px",
               "ระยะขอบบนล่างในแผง เป็น 0 แถวแรกกับแถวสุดท้ายชิดขอบแผง (เดิม 4 6 8 ปรับ 2026-11-11)"
             ],
             [
               "dropdown/panel-padding-y/md",
-              "--ntg-dropdown-panel-padding-y-md",
+              "--otpds-dropdown-panel-padding-y-md",
               "0px",
               "ระยะขอบบนล่างในแผง"
             ],
             [
               "dropdown/panel-padding-y/lg",
-              "--ntg-dropdown-panel-padding-y-lg",
+              "--otpds-dropdown-panel-padding-y-lg",
               "0px",
               "ระยะขอบบนล่างในแผง"
             ],
             [
               "dropdown/panel-padding-x/sm",
-              "--ntg-dropdown-panel-padding-x-sm",
+              "--otpds-dropdown-panel-padding-x-sm",
               "0px",
               "ระยะขอบซ้ายขวาในแผง เป็น 0 แถวกว้างเต็มแผง (เพิ่ม 2026-11-11)"
             ],
             [
               "dropdown/panel-padding-x/md",
-              "--ntg-dropdown-panel-padding-x-md",
+              "--otpds-dropdown-panel-padding-x-md",
               "0px",
               "ระยะขอบซ้ายขวาในแผง"
             ],
             [
               "dropdown/panel-padding-x/lg",
-              "--ntg-dropdown-panel-padding-x-lg",
+              "--otpds-dropdown-panel-padding-x-lg",
               "0px",
               "ระยะขอบซ้ายขวาในแผง"
             ],
             [
               "dropdown/row-padding-x/sm",
-              "--ntg-dropdown-row-padding-x-sm",
+              "--otpds-dropdown-row-padding-x-sm",
               "10px",
               "ระยะซ้ายขวาของข้อความในแถวและหัวกลุ่ม เท่าระยะขอบในช่อง (เพิ่ม 2026-11-11)"
             ],
             [
               "dropdown/row-padding-x/md",
-              "--ntg-dropdown-row-padding-x-md",
+              "--otpds-dropdown-row-padding-x-md",
               "12px",
               "ระยะซ้ายขวาของข้อความในแถวและหัวกลุ่ม"
             ],
             [
               "dropdown/row-padding-x/lg",
-              "--ntg-dropdown-row-padding-x-lg",
+              "--otpds-dropdown-row-padding-x-lg",
               "14px",
               "ระยะซ้ายขวาของข้อความในแถวและหัวกลุ่ม"
             ],
             [
               "dropdown/panel-max-height/sm",
-              "--ntg-dropdown-panel-max-height-sm",
+              "--otpds-dropdown-panel-max-height-sm",
               "176px",
               "ความสูงสูงสุดของแผง จาก 32 คูณ 5.5 ระยะขอบบนล่าง 0"
             ],
             [
               "dropdown/panel-max-height/md",
-              "--ntg-dropdown-panel-max-height-md",
+              "--otpds-dropdown-panel-max-height-md",
               "220px",
               "ความสูงสูงสุดของแผง จาก 40 คูณ 5.5 ระยะขอบบนล่าง 0"
             ],
             [
               "dropdown/panel-max-height/lg",
-              "--ntg-dropdown-panel-max-height-lg",
+              "--otpds-dropdown-panel-max-height-lg",
               "264px",
               "ความสูงสูงสุดของแผง จาก 48 คูณ 5.5 ระยะขอบบนล่าง 0"
             ],
             [
               "dropdown/radius/sm",
-              "--ntg-dropdown-radius-sm",
+              "--otpds-dropdown-radius-sm",
               "7px",
               "มุมโค้งของช่องและของแผง ยืมสูตรช่องกรอก"
             ],
             [
               "dropdown/radius/md",
-              "--ntg-dropdown-radius-md",
+              "--otpds-dropdown-radius-md",
               "8px",
               "มุมโค้งของช่องและของแผง"
             ],
             [
               "dropdown/radius/lg",
-              "--ntg-dropdown-radius-lg",
+              "--otpds-dropdown-radius-lg",
               "9px",
               "มุมโค้งของช่องและของแผง"
             ],
             [
               "dropdown/row-padding-y/sm",
-              "--ntg-dropdown-row-padding-y-sm",
+              "--otpds-dropdown-row-padding-y-sm",
               "4px",
               "ระยะขอบบนล่างของแถว ตัวคุมความสูงจริงในไฟล์ออกแบบ"
             ],
             [
               "dropdown/row-padding-y/md",
-              "--ntg-dropdown-row-padding-y-md",
+              "--otpds-dropdown-row-padding-y-md",
               "7px",
               "ระยะขอบบนล่างของแถว หัวกลุ่มใช้ค่าเดียวกัน"
             ],
             [
               "dropdown/row-padding-y/lg",
-              "--ntg-dropdown-row-padding-y-lg",
+              "--otpds-dropdown-row-padding-y-lg",
               "10px",
               "ระยะขอบบนล่างของแถว คือความสูงแถวลบบรรทัด หารสอง"
             ],
             [
               "dropdown/row-height-supporting/sm",
-              "--ntg-dropdown-row-height-supporting-sm",
+              "--otpds-dropdown-row-height-supporting-sm",
               "54px",
               "ความสูงแถวเมื่อเปิดข้อความรอง จาก 32 บวกบรรทัด 22"
             ],
             [
               "dropdown/row-height-supporting/md",
-              "--ntg-dropdown-row-height-supporting-md",
+              "--otpds-dropdown-row-height-supporting-md",
               "64px",
               "ความสูงแถวเมื่อเปิดข้อความรอง จาก 40 บวกบรรทัด 24"
             ],
             [
               "dropdown/row-height-supporting/lg",
-              "--ntg-dropdown-row-height-supporting-lg",
+              "--otpds-dropdown-row-height-supporting-lg",
               "74px",
               "ความสูงแถวเมื่อเปิดข้อความรอง จาก 48 บวกบรรทัด 26"
             ],
             [
               "dropdown/panel-max-height-supporting/sm",
-              "--ntg-dropdown-panel-max-height-supporting-sm",
+              "--otpds-dropdown-panel-max-height-supporting-sm",
               "297px",
               "ความสูงสูงสุดของแผงเมื่อแถวเปิดข้อความรอง"
             ],
             [
               "dropdown/panel-max-height-supporting/md",
-              "--ntg-dropdown-panel-max-height-supporting-md",
+              "--otpds-dropdown-panel-max-height-supporting-md",
               "352px",
               "ความสูงสูงสุดของแผงเมื่อแถวเปิดข้อความรอง"
             ],
             [
               "dropdown/panel-max-height-supporting/lg",
-              "--ntg-dropdown-panel-max-height-supporting-lg",
+              "--otpds-dropdown-panel-max-height-supporting-lg",
               "407px",
               "ความสูงสูงสุดของแผงเมื่อแถวเปิดข้อความรอง"
             ],
             [
               "dropdown/group-header-height/sm",
-              "--ntg-dropdown-group-header-height-sm",
+              "--otpds-dropdown-group-header-height-sm",
               "30px",
               "ความสูงหัวกลุ่มในแผง เตี้ยกว่าแถว 2px"
             ],
             [
               "dropdown/group-header-height/md",
-              "--ntg-dropdown-group-header-height-md",
+              "--otpds-dropdown-group-header-height-md",
               "38px",
               "ความสูงหัวกลุ่มในแผง ระยะขอบเท่าแถว"
             ],
             [
               "dropdown/group-header-height/lg",
-              "--ntg-dropdown-group-header-height-lg",
+              "--otpds-dropdown-group-header-height-lg",
               "46px",
               "ความสูงหัวกลุ่มในแผง ใช้ preset label ขั้นเดียวกับข้อความรอง"
             ],
             [
               "dropdown/leading-avatar/md",
-              "--ntg-dropdown-leading-avatar-md",
+              "--otpds-dropdown-leading-avatar-md",
               "24px",
               "ขนาดอวาตาร์นำหน้าแถว คือความสูงแถวลบ 16"
             ],
             [
               "dropdown/leading-avatar/lg",
-              "--ntg-dropdown-leading-avatar-lg",
+              "--otpds-dropdown-leading-avatar-lg",
               "32px",
               "ขนาดอวาตาร์นำหน้าแถว ขนาด sm ไม่รองรับ เพราะคำนวณได้ 16 ซึ่งเล็กกว่าอวาตาร์ขั้นเล็กสุด"
             ]

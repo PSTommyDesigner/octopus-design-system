@@ -143,30 +143,30 @@ sections:
     items:
       - term: Panel
         definition: >-
-          The dialog element itself. Width --ntg-modal-width-sm, -md or -lg (392, 600, 808, that is 4, 6 and 8 grid
-          columns). Padding --ntg-modal-padding-sm, -md or -lg (20, 24, 28) on all sides, 16 on screens narrower than
-          768 (--ntg-size-space-s2-sm). Background --ntg-color-background-general-primary, radius --ntg-modal-radius-*,
-          shadow --ntg-shadows-bottom-xl. Max height is the screen height minus --ntg-size-space-s3-xs on each side
-          (--ntg-size-space-s2-sm on narrow screens).
+          The dialog element itself. Width --otpds-modal-width-sm, -md or -lg (392, 600, 808, that is 4, 6 and 8 grid
+          columns). Padding --otpds-modal-padding-sm, -md or -lg (20, 24, 28) on all sides, 16 on screens narrower than
+          768 (--otpds-size-space-s2-sm). Background --otpds-color-background-general-primary, radius --otpds-modal-radius-*,
+          shadow --otpds-shadows-bottom-xl. Max height is the screen height minus --otpds-size-space-s3-xs on each side
+          (--otpds-size-space-s2-sm on narrow screens).
       - term: Backdrop
         definition: >-
-          The dialog ::backdrop. Color --ntg-modal-color-backdrop with a blur of --ntg-effect-background-blur-md.
+          The dialog ::backdrop. Color --otpds-modal-color-backdrop with a blur of --otpds-effect-background-blur-md.
           Clicking it calls onClose unless closeOnBackdrop is false.
       - term: Header
         definition: >-
-          Only when header is true. A row with gap --ntg-size-space-s2-sm and padding-bottom --ntg-size-space-s2-sm.
-          It holds the title (h2, preset title/lg, --ntg-color-text-general-heading), the description (preset body/md,
-          --ntg-color-text-general-supporting-text) with gap --ntg-size-space-s1-sm, and the close button.
+          Only when header is true. A row with gap --otpds-size-space-s2-sm and padding-bottom --otpds-size-space-s2-sm.
+          It holds the title (h2, preset title/lg, --otpds-color-text-general-heading), the description (preset body/md,
+          --otpds-color-text-general-supporting-text) with gap --otpds-size-space-s1-sm, and the close button.
       - term: Close button
         definition: >-
           With a header, IconButton neutral tertiary md semi-rounded with the close icon. With header false, IconButton
-          alpha circular sm, placed --ntg-size-space-s1-lg inside the padding at the top right.
+          alpha circular sm, placed --otpds-size-space-s1-lg inside the padding at the top right.
       - term: Body
         definition: >-
-          The children slot, preset body/md, color --ntg-color-text-general-text. The only part that scrolls.
+          The children slot, preset body/md, color --otpds-color-text-general-text. The only part that scrolls.
       - term: Footer
         definition: >-
-          The footer slot. A row aligned right with gap --ntg-size-space-s2-xs and padding-top --ntg-size-space-s2-lg.
+          The footer slot. A row aligned right with gap --otpds-size-space-s2-xs and padding-top --otpds-size-space-s2-lg.
 
 uses:
   - to: icon-button

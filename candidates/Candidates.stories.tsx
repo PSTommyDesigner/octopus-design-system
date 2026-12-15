@@ -16,7 +16,7 @@ import { Banner } from '../components/Banner'
  *
  * วิธีส่ง candidate โดยย่อ
  * 1. คัดลอก candidates/_template.candidate.yaml ไปเป็น candidates/<ชื่อ>/candidate.yaml แล้วกรอกให้ครบ
- * 2. ตัวอย่างที่กดดูได้ (ถ้ามี) เขียนเป็น story ในโฟลเดอร์เดียวกัน สร้างจาก token --ntg- ล้วน
+ * 2. ตัวอย่างที่กดดูได้ (ถ้ามี) เขียนเป็น story ในโฟลเดอร์เดียวกัน สร้างจาก token --otpds- ล้วน
  *    ห้ามวางใน components/ จนกว่าทีม Design System จะรับและสร้างจริงผ่าน Figma
  * 3. npm run verify:candidates ให้ผ่าน แล้วเปิด Pull Request ที่แตะเฉพาะ candidates/
  */
@@ -106,7 +106,7 @@ export default meta
 export const Registry: StoryObj = {
   name: 'ทะเบียน',
   render: () => (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--ntg-size-space-s2-sm)' }}>
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s2-sm)' }}>
       <Banner
         type="warning"
         title="ของในหมวดนี้ยังไม่ใช่ component ของระบบ"
@@ -142,16 +142,16 @@ export const Registry: StoryObj = {
         ]}
       />
       {CANDIDATES.map((r) => (
-        <section key={r.id} style={{ display: 'flex', flexDirection: 'column', gap: 'var(--ntg-size-space-s1-sm)' }}>
-          <h3 className="ntg-typography-section-heading-sm" style={{ margin: 0, color: 'var(--ntg-color-text-general-heading)' }}>
+        <section key={r.id} style={{ display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s1-sm)' }}>
+          <h3 className="otpds-typography-section-heading-sm" style={{ margin: 0, color: 'var(--otpds-color-text-general-heading)' }}>
             {r.thaiName || r.name} ({r.name})
           </h3>
-          <p className="ntg-typography-body-md" style={{ margin: 0, color: 'var(--ntg-color-text-general-text)' }}>{r.problem}</p>
+          <p className="otpds-typography-body-md" style={{ margin: 0, color: 'var(--otpds-color-text-general-text)' }}>{r.problem}</p>
           {r.triedInstead ? (
-            <p className="ntg-typography-body-sm" style={{ margin: 0, color: 'var(--ntg-color-text-general-text)' }}>ลองแล้วใช้ไม่ได้: {r.triedInstead}</p>
+            <p className="otpds-typography-body-sm" style={{ margin: 0, color: 'var(--otpds-color-text-general-text)' }}>ลองแล้วใช้ไม่ได้: {r.triedInstead}</p>
           ) : null}
           {r.notes ? (
-            <p className="ntg-typography-body-sm" style={{ margin: 0, color: 'var(--ntg-color-text-general-text)' }}>ข้อสังเกต: {r.notes}</p>
+            <p className="otpds-typography-body-sm" style={{ margin: 0, color: 'var(--otpds-color-text-general-text)' }}>ข้อสังเกต: {r.notes}</p>
           ) : null}
         </section>
       ))}

@@ -76,7 +76,7 @@ sections:
         checkedBy: manual
       - level: must
         statement: >-
-          Pass supporting text in the supportingText prop. It lines up under the title at --ntg-checkbox-indent-<size>
+          Pass supporting text in the supportingText prop. It lines up under the title at --otpds-checkbox-indent-<size>
           and is tied to the input. Don't set the indent yourself.
         checkedBy: manual
       - level: must
@@ -95,8 +95,8 @@ sections:
           Make the mark smaller than the box, or change box size, radius, border or colors with className or style.
           The mark fills the box on purpose, and a smaller mark needs a new inset token first.
         checkedBy: manual
-      # NEEDS CLARIFICATION: docs/15-checkbox.md (Developer steps 3 and 4) and the Figma Checkbox Usage frame say to always wrap the box in a row as tall as --ntg-checkbox-row-height-<size> (24 to 56). No checkbox/row/height variable is bound anywhere on Figma page 15, and Checkbox.base.css lets the row hug its content, adding only min-height 48px (a typed value, not --ntg-checkbox-row-height-touch as Checkbox.tsx says) on a coarse pointer or with touchTarget. A box-only xs Checkbox is then 12 by 12 on desktop. Must the row use --ntg-checkbox-row-height-<size>?
-      # NEEDS CLARIFICATION: Figma text-checkbox has no space between the row and the supporting text (heights 44, 48, 52, 56, 56 in docs/15-checkbox.md section 4.3), but Checkbox.base.css puts --ntg-checkbox-gap (8) there, so code is 8 taller. Which one is right?
+      # NEEDS CLARIFICATION: docs/15-checkbox.md (Developer steps 3 and 4) and the Figma Checkbox Usage frame say to always wrap the box in a row as tall as --otpds-checkbox-row-height-<size> (24 to 56). No checkbox/row/height variable is bound anywhere on Figma page 15, and Checkbox.base.css lets the row hug its content, adding only min-height 48px (a typed value, not --otpds-checkbox-row-height-touch as Checkbox.tsx says) on a coarse pointer or with touchTarget. A box-only xs Checkbox is then 12 by 12 on desktop. Must the row use --otpds-checkbox-row-height-<size>?
+      # NEEDS CLARIFICATION: Figma text-checkbox has no space between the row and the supporting text (heights 44, 48, 52, 56, 56 in docs/15-checkbox.md section 4.3), but Checkbox.base.css puts --otpds-checkbox-gap (8) there, so code is 8 taller. Which one is right?
       # NEEDS CLARIFICATION: Checkbox.tsx says it works both controlled and uncontrolled, but the box look comes from data-checked, which it computes from the checked and defaultChecked props only. With defaultChecked the mark and fill don't change when the user presses the box (the Storybook stories use defaultChecked). Must callers always pass checked with onChange, or should Checkbox follow the input's own state?
 
   - kind: guidelines
@@ -166,7 +166,7 @@ sections:
       - term: Two-layer model
         definition: >-
           The box has its own scale (12, 16, 20, 24, 28), which is never derived from the control height.
-          The row is the layer meant for touch and alignment, and its tokens --ntg-checkbox-row-height-<size>
+          The row is the layer meant for touch and alignment, and its tokens --otpds-checkbox-row-height-<size>
           (24, 32, 40, 48, 56) come from the shared control height scale (CONTROL_HEIGHT in
           tokens/scale/global-scale.config.mjs) that Button and TextField use.
       - term: Root
@@ -176,7 +176,7 @@ sections:
       - term: Row
         definition: >-
           A label element around the hidden input, the box and the title, so a press anywhere on it toggles the box.
-          The gap between box and title is --ntg-checkbox-gap (8). Its height follows the content. On a coarse pointer,
+          The gap between box and title is --otpds-checkbox-gap (8). Its height follows the content. On a coarse pointer,
           or with touchTarget, it is at least 48 high.
       - term: Input
         definition: >-
@@ -184,31 +184,31 @@ sections:
           the indeterminate property, aria-checked mixed while indeterminate, and aria-describedby pointing at the supporting text.
       - term: Box
         definition: >-
-          The square the user sees, hidden from screen readers. Size is --ntg-checkbox-size-<size>, corner radius is
-          --ntg-checkbox-radius-<corner>-<size> (2 to 6), border width is --ntg-checkbox-border (1) drawn as an inset box-shadow.
-          Unchecked: fill --ntg-color-background-general-primary and border --ntg-color-border-general-primary, hover and
-          focused border --ntg-color-border-brand-solid. Checked and indeterminate: fill --ntg-color-background-brand-solid and
-          border --ntg-color-border-brand-solid, hover and focused --ntg-color-background-brand-solid-hover and
-          --ntg-color-border-brand-solid-hover. Focused adds --ntg-focused-ring-default. Pressed is code only and uses
-          --ntg-color-background-general-primary-pressed and --ntg-color-border-general-primary-pressed, or the
-          brand-solid-pressed pair when checked. Disabled in every checked value: --ntg-color-background-general-disabled
-          and --ntg-color-border-general-disabled.
+          The square the user sees, hidden from screen readers. Size is --otpds-checkbox-size-<size>, corner radius is
+          --otpds-checkbox-radius-<corner>-<size> (2 to 6), border width is --otpds-checkbox-border (1) drawn as an inset box-shadow.
+          Unchecked: fill --otpds-color-background-general-primary and border --otpds-color-border-general-primary, hover and
+          focused border --otpds-color-border-brand-solid. Checked and indeterminate: fill --otpds-color-background-brand-solid and
+          border --otpds-color-border-brand-solid, hover and focused --otpds-color-background-brand-solid-hover and
+          --otpds-color-border-brand-solid-hover. Focused adds --otpds-focused-ring-default. Pressed is code only and uses
+          --otpds-color-background-general-primary-pressed and --otpds-color-border-general-primary-pressed, or the
+          brand-solid-pressed pair when checked. Disabled in every checked value: --otpds-color-background-general-disabled
+          and --otpds-color-border-general-disabled.
       - term: Mark
         definition: >-
           The Nation UI Icons icon check when checked, and remove when indeterminate (Figma status-&-feedback/check and
-          status-&-feedback/remove). Size is --ntg-checkbox-icon-<size>, the same as the box, with no inset.
-          Color is --ntg-icon-brand-on-brand-primary, and --ntg-icon-general-disable when disabled.
+          status-&-feedback/remove). Size is --otpds-checkbox-icon-<size>, the same as the box, with no inset.
+          Color is --otpds-icon-brand-on-brand-primary, and --otpds-icon-general-disable when disabled.
       - term: Title
         definition: >-
           The label prop, Figma property title-value. Text style label/sm, label/md, label/lg, label/xl and label/xl for
           xs, sm, md, lg and xl. xl shares lg's text because the label presets stop at 18. Color is
-          --ntg-color-text-general-section-heading, and --ntg-color-text-general-disabled when disabled.
+          --otpds-color-text-general-section-heading, and --otpds-color-text-general-disabled when disabled.
       - term: Supporting text
         definition: >-
           The supportingText prop, Figma properties supporting-text and supporting-text-value. Indented by
-          --ntg-checkbox-indent-<size> (box plus gap, 20 to 36) so it starts under the title. Text style body/xs, body/sm,
-          body/md, body/lg and body/lg for xs to xl. Color is --ntg-color-text-general-supporting-text, and
-          --ntg-color-text-general-disabled when disabled. In Figma it is on by default, in code it shows only when passed.
+          --otpds-checkbox-indent-<size> (box plus gap, 20 to 36) so it starts under the title. Text style body/xs, body/sm,
+          body/md, body/lg and body/lg for xs to xl. Color is --otpds-color-text-general-supporting-text, and
+          --otpds-color-text-general-disabled when disabled. In Figma it is on by default, in code it shows only when passed.
 
 uses:
   - to: icon

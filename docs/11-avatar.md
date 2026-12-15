@@ -41,7 +41,7 @@ sources_of_truth:
 ### สำหรับ Developer
 1. ขนาดอวาตาร์เป็นวงกลมด้านเท่า ใช้ค่าเดียวคุมทั้งกว้างและสูง
 2. **ห้ามคำนวณความสูงของ `avatar-label` เอง** ความสูงมาจากความสูงบรรทัดของชุดตัวอักษร
-3. กลุ่มอวาตาร์ซ้อนกันด้วยระยะติดลบ ใช้ `--ntg-space-avatar-group-overlap-*` ได้ตรง เพราะค่าที่เก็บเป็นค่าติดลบอยู่แล้ว
+3. กลุ่มอวาตาร์ซ้อนกันด้วยระยะติดลบ ใช้ `--otpds-space-avatar-group-overlap-*` ได้ตรง เพราะค่าที่เก็บเป็นค่าติดลบอยู่แล้ว
 4. **วงแหวนวาดนอกกล่อง** ใช้ `box-shadow` หรือ `outline` ไม่ใช่ `border` ที่กินที่ข้างใน ไม่งั้นรูปจะเล็กลง
 
 ## 4. โครงสร้างข้อมูลและ UI (Structure)
@@ -101,13 +101,13 @@ sources_of_truth:
 
 | ตัวแปร Figma | CSS | ค่า | ใช้กับส่วนไหน | จุดที่ผูก |
 |---|---|---|---|---:|
-| `avatar/size/xs .. xl` | `--ntg-space-avatar-size-*` | 24, 32, 40, 48, 56 | กล่องอวาตาร์ทั้ง 4 ชนิด | 324 |
-| `avatar/icon/xs .. xl` | `--ntg-space-avatar-icon-*` | 16, 20, 24, 28, 32 | ไอคอนคนใน `avatar-icon` | 192 |
-| `avatar/ring` | `--ntg-space-avatar-ring` | 2 | วงแหวนรอบอวาตาร์ และวงแหวนคั่นในกลุ่ม | 648 |
-| `avatar/indicator/xs .. xl` | `--ntg-space-avatar-indicator-*` | 6, 8, 10, 12, 14 | จุดบอกสถานะออนไลน์ | 116 |
-| `avatar/group/overlap/xs .. md` | `--ntg-space-avatar-group-overlap-*` | -4, -8, -12 | ระยะซ้อนใน `avatar-group` | 12 |
-| `avatar/label/gap/sm .. xl` | `--ntg-space-avatar-label-gap-*` | 8, 12, 16, 20 | ระยะรูปกับข้อความใน `avatar-label` | 16 |
-| `avatar/radius/full` | `--ntg-avatar-radius-full` | 9999 | มุมโค้งวงกลมทุกชนิดทุกขนาด | 1,528 |
+| `avatar/size/xs .. xl` | `--otpds-space-avatar-size-*` | 24, 32, 40, 48, 56 | กล่องอวาตาร์ทั้ง 4 ชนิด | 324 |
+| `avatar/icon/xs .. xl` | `--otpds-space-avatar-icon-*` | 16, 20, 24, 28, 32 | ไอคอนคนใน `avatar-icon` | 192 |
+| `avatar/ring` | `--otpds-space-avatar-ring` | 2 | วงแหวนรอบอวาตาร์ และวงแหวนคั่นในกลุ่ม | 648 |
+| `avatar/indicator/xs .. xl` | `--otpds-space-avatar-indicator-*` | 6, 8, 10, 12, 14 | จุดบอกสถานะออนไลน์ | 116 |
+| `avatar/group/overlap/xs .. md` | `--otpds-space-avatar-group-overlap-*` | -4, -8, -12 | ระยะซ้อนใน `avatar-group` | 12 |
+| `avatar/label/gap/sm .. xl` | `--otpds-space-avatar-label-gap-*` | 8, 12, 16, 20 | ระยะรูปกับข้อความใน `avatar-label` | 16 |
+| `avatar/radius/full` | `--otpds-avatar-radius-full` | 9999 | มุมโค้งวงกลมทุกชนิดทุกขนาด | 1,528 |
 
 รวม **2,836 จุด** นับรวมชั้นที่ซ้อนกัน (อวาตาร์ที่อยู่ในกลุ่มและในป้ายชื่อถูกนับด้วย) นิยามสูตรทั้งหมดอยู่ที่ [tokens/scale/avatar.mjs](../tokens/scale/avatar.mjs)
 

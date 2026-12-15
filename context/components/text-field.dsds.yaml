@@ -79,7 +79,7 @@ sections:
       - level: must-not
         statement: Set a fixed height on a multiline TextField with className or style. Its height is set in lines, not in pixels.
         checkedBy: manual
-      # NEEDS CLARIFICATION: docs/13-input.md section 4.1 says a text-area is at least 3 lines and tokens have --ntg-input-text-area-min-lines (3), and README.md says it grows with the content. But TextField doesn't use that token: the textarea opens at rows lines (default 4), doesn't grow with the content and can be dragged taller (resize vertical), and the Figma text-area box has an unbound minimum height of 90. Must rows be at least 3, and must the box grow with the content?
+      # NEEDS CLARIFICATION: docs/13-input.md section 4.1 says a text-area is at least 3 lines and tokens have --otpds-input-text-area-min-lines (3), and README.md says it grows with the content. But TextField doesn't use that token: the textarea opens at rows lines (default 4), doesn't grow with the content and can be dragged taller (resize vertical), and the Figma text-area box has an unbound minimum height of 90. Must rows be at least 3, and must the box grow with the content?
       - level: must-not
         statement: Pass leadingIcon or trailingIcon to a multiline TextField. The text-area set has no icon slots.
         checkedBy: manual
@@ -186,58 +186,58 @@ sections:
     context: anatomy
     items:
       - term: Stack
-        definition: The root. A vertical stack of label row, box and hint, with --ntg-input-stack-gap (4) between them.
+        definition: The root. A vertical stack of label row, box and hint, with --otpds-input-stack-gap (4) between them.
       - term: Label row
         definition: >-
           Shown when label is set (Figma show-label). A label element tied to the input. Text style body/sm. Color at rest,
-          disabled and read-only is --ntg-color-text-general-section-heading, hover --ntg-color-text-general-label,
-          focused --ntg-color-text-brand-primary, error and error-focused --ntg-color-text-system-error, error-hover
-          --ntg-color-text-system-error-hover. text-field and text-area use the same label colors.
+          disabled and read-only is --otpds-color-text-general-section-heading, hover --otpds-color-text-general-label,
+          focused --otpds-color-text-brand-primary, error and error-focused --otpds-color-text-system-error, error-hover
+          --otpds-color-text-system-error-hover. text-field and text-area use the same label colors.
       - term: Required asterisk
         definition: >-
           The * after the label when required is true, Figma layer required-asterisk. Hidden from screen readers, gap
-          --ntg-input-label-gap from the label, text style body/sm, color --ntg-color-system-error. Only the text-field set
+          --otpds-input-label-gap from the label, text style body/sm, color --otpds-color-system-error. Only the text-field set
           has it. With multiline the code still draws it, in the label color.
       - term: Box
         definition: >-
-          Always present, Figma layer input-box. Height is --ntg-input-height-<size> (32, 40, 48, the same as
-          --ntg-button-size-<size>), left and right padding is --ntg-input-padding-<side>-<size> (top and bottom are 0),
-          the gap between parts is --ntg-input-gap-<size>, corner radius is --ntg-input-radius-<corner>-<size> (7, 8, 9),
-          border width is --ntg-input-border (1). Fill at rest, focused and in error is --ntg-color-background-general-primary,
-          on hover and error-hover --ntg-color-background-general-primary-hover, read-only
-          --ntg-color-background-general-secondary, disabled --ntg-color-background-general-disabled-subtle.
+          Always present, Figma layer input-box. Height is --otpds-input-height-<size> (32, 40, 48, the same as
+          --otpds-button-size-<size>), left and right padding is --otpds-input-padding-<side>-<size> (top and bottom are 0),
+          the gap between parts is --otpds-input-gap-<size>, corner radius is --otpds-input-radius-<corner>-<size> (7, 8, 9),
+          border width is --otpds-input-border (1). Fill at rest, focused and in error is --otpds-color-background-general-primary,
+          on hover and error-hover --otpds-color-background-general-primary-hover, read-only
+          --otpds-color-background-general-secondary, disabled --otpds-color-background-general-disabled-subtle.
       - term: Border and effect
         definition: >-
-          Border color by state: default --ntg-color-border-general-primary, hover --ntg-color-border-general-primary-hover,
-          focused --ntg-color-border-brand-solid, disabled --ntg-color-border-general-disabled-subtle,
-          read-only --ntg-color-border-general-secondary, error --ntg-color-system-error, error-hover --ntg-color-system-error-hover,
-          error-focused --ntg-color-border-system-error-solid. Hover and error-hover add --ntg-shadows-bottom-xs,
-          focused adds --ntg-focused-ring-brand, error-focused adds --ntg-focused-ring-error. Other states have no effect.
+          Border color by state: default --otpds-color-border-general-primary, hover --otpds-color-border-general-primary-hover,
+          focused --otpds-color-border-brand-solid, disabled --otpds-color-border-general-disabled-subtle,
+          read-only --otpds-color-border-general-secondary, error --otpds-color-system-error, error-hover --otpds-color-system-error-hover,
+          error-focused --otpds-color-border-system-error-solid. Hover and error-hover add --otpds-shadows-bottom-xs,
+          focused adds --otpds-focused-ring-brand, error-focused adds --otpds-focused-ring-error. Other states have no effect.
           The border is drawn as an inset box-shadow (an inside stroke in Figma).
       - term: Text
         definition: >-
           The input, or a textarea when multiline is true. Text style body/md at every size. Placeholder color is
-          --ntg-color-text-general-placeholder, and --ntg-color-text-general-placeholder-subtle when disabled (the Figma
-          layer Text shows the placeholder). Typed text is --ntg-color-text-general-heading on hover and focus, and takes
+          --otpds-color-text-general-placeholder, and --otpds-color-text-general-placeholder-subtle when disabled (the Figma
+          layer Text shows the placeholder). Typed text is --otpds-color-text-general-heading on hover and focus, and takes
           the label color of the state otherwise.
       - term: Leading and trailing icon
         definition: >-
           Optional Icon from Nation UI Icons, set with leadingIcon and trailingIcon (Figma leading-icon and trailing-icon,
-          defaults search and chevron-down). Size is --ntg-input-icon-<size> (18, 20, 22). Decorative, rendered with
+          defaults search and chevron-down). Size is --otpds-input-icon-<size> (18, 20, 22). Decorative, rendered with
           aria-hidden. text-field only.
       - term: Leading and trailing divider
         definition: >-
           Optional line between an icon and the text, set with leadingDivider and trailingDivider. In Figma it is the
-          vertical-divider from page 26 Dividers, --ntg-divider-thickness wide and 24 high. In code it takes the border color
+          vertical-divider from page 26 Dividers, --otpds-divider-thickness wide and 24 high. In code it takes the border color
           of the state. Rendered with aria-hidden. text-field only.
       - term: Hint
         definition: >-
           Shown when hint is set (Figma show-hint). Tied to the input with aria-describedby. Text style body/sm. Color is
-          --ntg-color-text-general-text, and --ntg-color-text-system-error when error is true.
+          --otpds-color-text-general-text, and --otpds-color-text-system-error when error is true.
       - term: Multiline box
         definition: >-
-          With multiline the box has no fixed height. Top and bottom padding is --ntg-input-text-area-padding-<side>-<size>
-          (6, 8, 10), left and right padding is --ntg-input-padding-<side>-<size>, the same as a single-line field.
+          With multiline the box has no fixed height. Top and bottom padding is --otpds-input-text-area-padding-<side>-<size>
+          (6, 8, 10), left and right padding is --otpds-input-padding-<side>-<size>, the same as a single-line field.
           rows sets the textarea rows attribute, default 4, and the user can drag the box taller.
 
 uses:
@@ -292,7 +292,7 @@ traits:
     description: >-
       Shows an asterisk after the label, hidden from screen readers. Figma property required, on the text-field set only.
       Default false. It is not passed to the input as the required attribute.
-    # NEEDS CLARIFICATION: may a multiline TextField be required? The Figma text-area set has no required property or asterisk layer, but the Text-area story offers a required control and the code draws the asterisk, in the label color instead of --ntg-color-system-error.
+    # NEEDS CLARIFICATION: may a multiline TextField be required? The Figma text-area set has no required property or asterisk layer, but the Text-area story offers a required control and the code draws the asterisk, in the label color instead of --otpds-color-system-error.
   - traitType: variant
     kind: boolean
     id: leadingDivider

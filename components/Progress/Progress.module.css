@@ -5,22 +5,22 @@
  * ห้าม hard-code สี ขนาด มุมโค้ง หรือเส้นโค้งเวลา เพื่อให้ sync กับไฟล์ออกแบบหน้า 23 Progress Bars ได้
  *
  * โครง token ที่ใช้
- *   แถบแนวนอน  --ntg-progress-bar-height-{size}   ความหนาแถบ
- *              --ntg-progress-bar-hz-gap-{size}   ช่องไฟแถบกับป้าย ตอนป้ายอยู่ขวา
- *              --ntg-progress-bar-vc-gap-{size}   ช่องไฟแถบกับป้าย ตอนป้ายอยู่ล่าง
- *              --ntg-progress-bar-radius-full     ทรงแคปซูล ค่าเดียวทุกขนาด
- *   วงแหวนเต็มวง --ntg-circular-progress-bar-size-{size}      กล่อง เป็นค่าอนุพันธ์
- *              --ntg-circular-progress-bar-diameter-{size}  เส้นผ่านศูนย์กลางแนวกลางเส้น
- *              --ntg-circular-progress-bar-stroke-{size}    ความหนาเส้น
- *   วงแหวนครึ่งวง --ntg-semi-circular-progress-bar-size-{size}     ความกว้างกล่อง
- *              --ntg-semi-circular-progress-bar-height-{size}   ความสูงกล่อง เป็นค่าอนุพันธ์
- *              --ntg-semi-circular-progress-bar-diameter-{size} เส้นผ่านศูนย์กลาง
- *              --ntg-semi-circular-progress-bar-stroke-{size}   ความหนาเส้น
- *   ตัวอักษร    --ntg-typography-*-label-{size} ใช้ preset label เท่านั้น ห้ามประกอบเอง
- *   สี          ราง --ntg-color-background-general-tertiary
- *              ตัวเติม --ntg-color-background-brand-solid
- *              ป้าย --ntg-color-text-general-heading
- *   เคลื่อนไหว   --ntg-motion-duration-default กับ --ntg-motion-easing-enter
+ *   แถบแนวนอน  --otpds-progress-bar-height-{size}   ความหนาแถบ
+ *              --otpds-progress-bar-hz-gap-{size}   ช่องไฟแถบกับป้าย ตอนป้ายอยู่ขวา
+ *              --otpds-progress-bar-vc-gap-{size}   ช่องไฟแถบกับป้าย ตอนป้ายอยู่ล่าง
+ *              --otpds-progress-bar-radius-full     ทรงแคปซูล ค่าเดียวทุกขนาด
+ *   วงแหวนเต็มวง --otpds-circular-progress-bar-size-{size}      กล่อง เป็นค่าอนุพันธ์
+ *              --otpds-circular-progress-bar-diameter-{size}  เส้นผ่านศูนย์กลางแนวกลางเส้น
+ *              --otpds-circular-progress-bar-stroke-{size}    ความหนาเส้น
+ *   วงแหวนครึ่งวง --otpds-semi-circular-progress-bar-size-{size}     ความกว้างกล่อง
+ *              --otpds-semi-circular-progress-bar-height-{size}   ความสูงกล่อง เป็นค่าอนุพันธ์
+ *              --otpds-semi-circular-progress-bar-diameter-{size} เส้นผ่านศูนย์กลาง
+ *              --otpds-semi-circular-progress-bar-stroke-{size}   ความหนาเส้น
+ *   ตัวอักษร    --otpds-typography-*-label-{size} ใช้ preset label เท่านั้น ห้ามประกอบเอง
+ *   สี          ราง --otpds-color-background-general-tertiary
+ *              ตัวเติม --otpds-color-background-brand-solid
+ *              ป้าย --otpds-color-text-general-heading
+ *   เคลื่อนไหว   --otpds-motion-duration-default กับ --otpds-motion-easing-enter
  *
  * ⚠️ วงแหวนเต็มวงกับวงแหวนครึ่งวงอ้าง token คนละชุด ถึงแม้ค่าตอนนี้จะเท่ากัน
  *    tokens/scale/progress.mjs ออก token แยกสองกลุ่มโดยตั้งใจ ถ้าวันหนึ่งสองทรงแยกสเกลกัน
@@ -53,93 +53,93 @@
  * ทำให้กฎที่วาดจริงเขียนครั้งเดียว ไม่ต้องเขียนซ้ำห้ารอบตามขนาด
  */
 .xs {
-  --progress-bar-height: var(--ntg-progress-bar-height-xs);
-  --progress-hz-gap: var(--ntg-progress-bar-hz-gap-xs);
-  --progress-vc-gap: var(--ntg-progress-bar-vc-gap-xs);
-  --progress-box: var(--ntg-circular-progress-bar-size-xs);
-  --progress-diameter: var(--ntg-circular-progress-bar-diameter-xs);
-  --progress-stroke: var(--ntg-circular-progress-bar-stroke-xs);
-  --progress-semi-width: var(--ntg-semi-circular-progress-bar-size-xs);
-  --progress-semi-height: var(--ntg-semi-circular-progress-bar-height-xs);
-  --progress-semi-diameter: var(--ntg-semi-circular-progress-bar-diameter-xs);
-  --progress-semi-stroke: var(--ntg-semi-circular-progress-bar-stroke-xs);
-  --progress-font-family: var(--ntg-typography-font-family-label-xs);
-  --progress-font-size: var(--ntg-typography-font-size-label-xs);
-  --progress-font-weight: var(--ntg-typography-font-weight-label-xs);
-  --progress-line-height: var(--ntg-typography-line-height-label-xs);
-  --progress-letter-space: var(--ntg-typography-letter-space-label-xs);
+  --progress-bar-height: var(--otpds-progress-bar-height-xs);
+  --progress-hz-gap: var(--otpds-progress-bar-hz-gap-xs);
+  --progress-vc-gap: var(--otpds-progress-bar-vc-gap-xs);
+  --progress-box: var(--otpds-circular-progress-bar-size-xs);
+  --progress-diameter: var(--otpds-circular-progress-bar-diameter-xs);
+  --progress-stroke: var(--otpds-circular-progress-bar-stroke-xs);
+  --progress-semi-width: var(--otpds-semi-circular-progress-bar-size-xs);
+  --progress-semi-height: var(--otpds-semi-circular-progress-bar-height-xs);
+  --progress-semi-diameter: var(--otpds-semi-circular-progress-bar-diameter-xs);
+  --progress-semi-stroke: var(--otpds-semi-circular-progress-bar-stroke-xs);
+  --progress-font-family: var(--otpds-typography-font-family-label-xs);
+  --progress-font-size: var(--otpds-typography-font-size-label-xs);
+  --progress-font-weight: var(--otpds-typography-font-weight-label-xs);
+  --progress-line-height: var(--otpds-typography-line-height-label-xs);
+  --progress-letter-space: var(--otpds-typography-letter-space-label-xs);
 }
 
 .sm {
-  --progress-bar-height: var(--ntg-progress-bar-height-sm);
-  --progress-hz-gap: var(--ntg-progress-bar-hz-gap-sm);
-  --progress-vc-gap: var(--ntg-progress-bar-vc-gap-sm);
-  --progress-box: var(--ntg-circular-progress-bar-size-sm);
-  --progress-diameter: var(--ntg-circular-progress-bar-diameter-sm);
-  --progress-stroke: var(--ntg-circular-progress-bar-stroke-sm);
-  --progress-semi-width: var(--ntg-semi-circular-progress-bar-size-sm);
-  --progress-semi-height: var(--ntg-semi-circular-progress-bar-height-sm);
-  --progress-semi-diameter: var(--ntg-semi-circular-progress-bar-diameter-sm);
-  --progress-semi-stroke: var(--ntg-semi-circular-progress-bar-stroke-sm);
-  --progress-font-family: var(--ntg-typography-font-family-label-sm);
-  --progress-font-size: var(--ntg-typography-font-size-label-sm);
-  --progress-font-weight: var(--ntg-typography-font-weight-label-sm);
-  --progress-line-height: var(--ntg-typography-line-height-label-sm);
-  --progress-letter-space: var(--ntg-typography-letter-space-label-sm);
+  --progress-bar-height: var(--otpds-progress-bar-height-sm);
+  --progress-hz-gap: var(--otpds-progress-bar-hz-gap-sm);
+  --progress-vc-gap: var(--otpds-progress-bar-vc-gap-sm);
+  --progress-box: var(--otpds-circular-progress-bar-size-sm);
+  --progress-diameter: var(--otpds-circular-progress-bar-diameter-sm);
+  --progress-stroke: var(--otpds-circular-progress-bar-stroke-sm);
+  --progress-semi-width: var(--otpds-semi-circular-progress-bar-size-sm);
+  --progress-semi-height: var(--otpds-semi-circular-progress-bar-height-sm);
+  --progress-semi-diameter: var(--otpds-semi-circular-progress-bar-diameter-sm);
+  --progress-semi-stroke: var(--otpds-semi-circular-progress-bar-stroke-sm);
+  --progress-font-family: var(--otpds-typography-font-family-label-sm);
+  --progress-font-size: var(--otpds-typography-font-size-label-sm);
+  --progress-font-weight: var(--otpds-typography-font-weight-label-sm);
+  --progress-line-height: var(--otpds-typography-line-height-label-sm);
+  --progress-letter-space: var(--otpds-typography-letter-space-label-sm);
 }
 
 .md {
-  --progress-bar-height: var(--ntg-progress-bar-height-md);
-  --progress-hz-gap: var(--ntg-progress-bar-hz-gap-md);
-  --progress-vc-gap: var(--ntg-progress-bar-vc-gap-md);
-  --progress-box: var(--ntg-circular-progress-bar-size-md);
-  --progress-diameter: var(--ntg-circular-progress-bar-diameter-md);
-  --progress-stroke: var(--ntg-circular-progress-bar-stroke-md);
-  --progress-semi-width: var(--ntg-semi-circular-progress-bar-size-md);
-  --progress-semi-height: var(--ntg-semi-circular-progress-bar-height-md);
-  --progress-semi-diameter: var(--ntg-semi-circular-progress-bar-diameter-md);
-  --progress-semi-stroke: var(--ntg-semi-circular-progress-bar-stroke-md);
-  --progress-font-family: var(--ntg-typography-font-family-label-md);
-  --progress-font-size: var(--ntg-typography-font-size-label-md);
-  --progress-font-weight: var(--ntg-typography-font-weight-label-md);
-  --progress-line-height: var(--ntg-typography-line-height-label-md);
-  --progress-letter-space: var(--ntg-typography-letter-space-label-md);
+  --progress-bar-height: var(--otpds-progress-bar-height-md);
+  --progress-hz-gap: var(--otpds-progress-bar-hz-gap-md);
+  --progress-vc-gap: var(--otpds-progress-bar-vc-gap-md);
+  --progress-box: var(--otpds-circular-progress-bar-size-md);
+  --progress-diameter: var(--otpds-circular-progress-bar-diameter-md);
+  --progress-stroke: var(--otpds-circular-progress-bar-stroke-md);
+  --progress-semi-width: var(--otpds-semi-circular-progress-bar-size-md);
+  --progress-semi-height: var(--otpds-semi-circular-progress-bar-height-md);
+  --progress-semi-diameter: var(--otpds-semi-circular-progress-bar-diameter-md);
+  --progress-semi-stroke: var(--otpds-semi-circular-progress-bar-stroke-md);
+  --progress-font-family: var(--otpds-typography-font-family-label-md);
+  --progress-font-size: var(--otpds-typography-font-size-label-md);
+  --progress-font-weight: var(--otpds-typography-font-weight-label-md);
+  --progress-line-height: var(--otpds-typography-line-height-label-md);
+  --progress-letter-space: var(--otpds-typography-letter-space-label-md);
 }
 
 .lg {
-  --progress-bar-height: var(--ntg-progress-bar-height-lg);
-  --progress-hz-gap: var(--ntg-progress-bar-hz-gap-lg);
-  --progress-vc-gap: var(--ntg-progress-bar-vc-gap-lg);
-  --progress-box: var(--ntg-circular-progress-bar-size-lg);
-  --progress-diameter: var(--ntg-circular-progress-bar-diameter-lg);
-  --progress-stroke: var(--ntg-circular-progress-bar-stroke-lg);
-  --progress-semi-width: var(--ntg-semi-circular-progress-bar-size-lg);
-  --progress-semi-height: var(--ntg-semi-circular-progress-bar-height-lg);
-  --progress-semi-diameter: var(--ntg-semi-circular-progress-bar-diameter-lg);
-  --progress-semi-stroke: var(--ntg-semi-circular-progress-bar-stroke-lg);
-  --progress-font-family: var(--ntg-typography-font-family-label-lg);
-  --progress-font-size: var(--ntg-typography-font-size-label-lg);
-  --progress-font-weight: var(--ntg-typography-font-weight-label-lg);
-  --progress-line-height: var(--ntg-typography-line-height-label-lg);
-  --progress-letter-space: var(--ntg-typography-letter-space-label-lg);
+  --progress-bar-height: var(--otpds-progress-bar-height-lg);
+  --progress-hz-gap: var(--otpds-progress-bar-hz-gap-lg);
+  --progress-vc-gap: var(--otpds-progress-bar-vc-gap-lg);
+  --progress-box: var(--otpds-circular-progress-bar-size-lg);
+  --progress-diameter: var(--otpds-circular-progress-bar-diameter-lg);
+  --progress-stroke: var(--otpds-circular-progress-bar-stroke-lg);
+  --progress-semi-width: var(--otpds-semi-circular-progress-bar-size-lg);
+  --progress-semi-height: var(--otpds-semi-circular-progress-bar-height-lg);
+  --progress-semi-diameter: var(--otpds-semi-circular-progress-bar-diameter-lg);
+  --progress-semi-stroke: var(--otpds-semi-circular-progress-bar-stroke-lg);
+  --progress-font-family: var(--otpds-typography-font-family-label-lg);
+  --progress-font-size: var(--otpds-typography-font-size-label-lg);
+  --progress-font-weight: var(--otpds-typography-font-weight-label-lg);
+  --progress-line-height: var(--otpds-typography-line-height-label-lg);
+  --progress-letter-space: var(--otpds-typography-letter-space-label-lg);
 }
 
 .xl {
-  --progress-bar-height: var(--ntg-progress-bar-height-xl);
-  --progress-hz-gap: var(--ntg-progress-bar-hz-gap-xl);
-  --progress-vc-gap: var(--ntg-progress-bar-vc-gap-xl);
-  --progress-box: var(--ntg-circular-progress-bar-size-xl);
-  --progress-diameter: var(--ntg-circular-progress-bar-diameter-xl);
-  --progress-stroke: var(--ntg-circular-progress-bar-stroke-xl);
-  --progress-semi-width: var(--ntg-semi-circular-progress-bar-size-xl);
-  --progress-semi-height: var(--ntg-semi-circular-progress-bar-height-xl);
-  --progress-semi-diameter: var(--ntg-semi-circular-progress-bar-diameter-xl);
-  --progress-semi-stroke: var(--ntg-semi-circular-progress-bar-stroke-xl);
-  --progress-font-family: var(--ntg-typography-font-family-label-xl);
-  --progress-font-size: var(--ntg-typography-font-size-label-xl);
-  --progress-font-weight: var(--ntg-typography-font-weight-label-xl);
-  --progress-line-height: var(--ntg-typography-line-height-label-xl);
-  --progress-letter-space: var(--ntg-typography-letter-space-label-xl);
+  --progress-bar-height: var(--otpds-progress-bar-height-xl);
+  --progress-hz-gap: var(--otpds-progress-bar-hz-gap-xl);
+  --progress-vc-gap: var(--otpds-progress-bar-vc-gap-xl);
+  --progress-box: var(--otpds-circular-progress-bar-size-xl);
+  --progress-diameter: var(--otpds-circular-progress-bar-diameter-xl);
+  --progress-stroke: var(--otpds-circular-progress-bar-stroke-xl);
+  --progress-semi-width: var(--otpds-semi-circular-progress-bar-size-xl);
+  --progress-semi-height: var(--otpds-semi-circular-progress-bar-height-xl);
+  --progress-semi-diameter: var(--otpds-semi-circular-progress-bar-diameter-xl);
+  --progress-semi-stroke: var(--otpds-semi-circular-progress-bar-stroke-xl);
+  --progress-font-family: var(--otpds-typography-font-family-label-xl);
+  --progress-font-size: var(--otpds-typography-font-size-label-xl);
+  --progress-font-weight: var(--otpds-typography-font-weight-label-xl);
+  --progress-line-height: var(--otpds-typography-line-height-label-xl);
+  --progress-letter-space: var(--otpds-typography-letter-space-label-xl);
 }
 
 /* ═══ ค่าร่วมของทั้งสามทรง ═══════════════════════════════════════ */
@@ -149,11 +149,11 @@
 .semi {
   /* สำเนาของ PROGRESS_MOTION.indeterminateLoopMs ดูคำอธิบายที่หัวไฟล์ */
   --progress-loop: 2000ms;
-  --progress-track-color: var(--ntg-color-background-general-tertiary);
-  --progress-fill-color: var(--ntg-color-background-brand-solid);
-  --progress-label-color: var(--ntg-color-text-general-heading);
-  --progress-change-duration: var(--ntg-motion-duration-default);
-  --progress-change-ease: var(--ntg-motion-easing-enter);
+  --progress-track-color: var(--otpds-color-background-general-tertiary);
+  --progress-fill-color: var(--otpds-color-background-brand-solid);
+  --progress-label-color: var(--otpds-color-text-general-heading);
+  --progress-change-duration: var(--otpds-motion-duration-default);
+  --progress-change-ease: var(--otpds-motion-easing-enter);
 }
 
 /*
@@ -224,7 +224,7 @@
   position: relative;
   overflow: hidden;
   height: var(--progress-bar-height);
-  border-radius: var(--ntg-progress-bar-radius-full);
+  border-radius: var(--otpds-progress-bar-radius-full);
   background-color: var(--progress-track-color);
 }
 

@@ -33,25 +33,25 @@
           "type": "p",
           "text": "• เว็บทั่วไป (Version 2022): ใช้กับเว็บในเครือทั่วไป (bangkokbiznews · nationtv · komchadluek …) · เดสก์ท็อป 12 คอลัมน์",
           "stack": "9728:57",
-          "stackGap": "--ntg-size-space-s2-lg"
+          "stackGap": "--otpds-size-space-s2-lg"
         },
         {
           "type": "p",
           "text": "• Nation Digital: ใช้เฉพาะโปรเจกต์ Nation Digital · เดสก์ท็อป 8 คอลัมน์ · มีขนาด Full HD (1920) เพิ่ม",
           "stack": "9728:57",
-          "stackGap": "--ntg-size-space-s2-lg"
+          "stackGap": "--otpds-size-space-s2-lg"
         },
         {
           "type": "p",
           "text": "• มือถือรุ่น 2026 (v2026): งานมือถือใหม่ทุกชิ้นใช้ชุดนี้ ฐาน 8 · 4 คอลัมน์ · gutter 8 · margin 16 · จอ desktop และ tablet ยังใช้ Version 2022",
           "stack": "9728:57",
-          "stackGap": "--ntg-size-space-s2-lg"
+          "stackGap": "--otpds-size-space-s2-lg"
         },
         {
           "type": "p",
           "text": "เลือกระบบให้ตรงกับโปรเจกต์ที่ทำ แล้วใช้ค่าคอลัมน์ gutter margin ตามตารางด้านล่าง · งานเดิมที่ทำไปแล้วไม่ต้องตามแก้",
           "stack": "9728:57",
-          "stackGap": "--ntg-size-space-s2-lg"
+          "stackGap": "--otpds-size-space-s2-lg"
         },
         {
           "type": "h",
@@ -242,7 +242,7 @@
           "type": "card",
           "kind": "how-to-read",
           "title": "💻 ฝั่งพัฒนา (Code)",
-          "body": "ชื่อตัวแปร CSS เช่น --ntg-grid-v2022-desktop-columns อยู่ในไฟล์ tokens/output/css/variables.css เรียกใช้ได้เลย"
+          "body": "ชื่อตัวแปร CSS เช่น --otpds-grid-v2022-desktop-columns อยู่ในไฟล์ tokens/output/css/variables.css เรียกใช้ได้เลย"
         },
         {
           "type": "h",
@@ -260,319 +260,319 @@
           "rows": [
             [
               "grid/breakpoint/fullhd\nVariable",
-              "--ntg-grid-breakpoint-fullhd\nCSS var",
+              "--otpds-grid-breakpoint-fullhd\nCSS var",
               "1920px",
               "ความกว้างจอ Full HD 1920"
             ],
             [
               "grid/breakpoint/desktop\nVariable",
-              "--ntg-grid-breakpoint-desktop\nCSS var",
+              "--otpds-grid-breakpoint-desktop\nCSS var",
               "1440px",
               "ความกว้างจอ Desktop 1440"
             ],
             [
               "grid/breakpoint/tablet-h\nVariable",
-              "--ntg-grid-breakpoint-tablet-h\nCSS var",
+              "--otpds-grid-breakpoint-tablet-h\nCSS var",
               "1024px",
               "ความกว้างจอ Tablet แนวนอน 1024"
             ],
             [
               "grid/breakpoint/tablet-v\nVariable",
-              "--ntg-grid-breakpoint-tablet-v\nCSS var",
+              "--otpds-grid-breakpoint-tablet-v\nCSS var",
               "768px",
               "ความกว้างจอ Tablet แนวตั้ง 768"
             ],
             [
               "grid/breakpoint/mobile\nVariable",
-              "--ntg-grid-breakpoint-mobile\nCSS var",
+              "--otpds-grid-breakpoint-mobile\nCSS var",
               "375px",
               "ความกว้างจอ Mobile 375"
             ],
             [
               "grid/v2022/desktop/columns\nVariable",
-              "--ntg-grid-v2022-desktop-columns\nCSS var",
+              "--otpds-grid-v2022-desktop-columns\nCSS var",
               "12",
               "จำนวนคอลัมน์ · Desktop 1440 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/desktop/gutter\nVariable",
-              "--ntg-grid-v2022-desktop-gutter\nCSS var",
+              "--otpds-grid-v2022-desktop-gutter\nCSS var",
               "24px",
               "ช่องว่างระหว่างคอลัมน์ · Desktop 1440 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/desktop/margin\nVariable",
-              "--ntg-grid-v2022-desktop-margin\nCSS var",
+              "--otpds-grid-v2022-desktop-margin\nCSS var",
               "108px",
               "ขอบซ้ายขวานอกพื้นที่เนื้อหา · Desktop 1440 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/desktop/container\nVariable",
-              "--ntg-grid-v2022-desktop-container\nCSS var",
+              "--otpds-grid-v2022-desktop-container\nCSS var",
               "1224px",
               "ความกว้างพื้นที่เนื้อหา · Desktop 1440 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/desktop/column-width\nVariable",
-              "--ntg-grid-v2022-desktop-column-width\nCSS var",
+              "--otpds-grid-v2022-desktop-column-width\nCSS var",
               "80px",
               "ความกว้างคอลัมน์เดี่ยว · Desktop 1440 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/tablet-h/columns\nVariable",
-              "--ntg-grid-v2022-tablet-h-columns\nCSS var",
+              "--otpds-grid-v2022-tablet-h-columns\nCSS var",
               "10",
               "จำนวนคอลัมน์ · Tablet แนวนอน 1024 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/tablet-h/gutter\nVariable",
-              "--ntg-grid-v2022-tablet-h-gutter\nCSS var",
+              "--otpds-grid-v2022-tablet-h-gutter\nCSS var",
               "16px",
               "ช่องว่างระหว่างคอลัมน์ · Tablet แนวนอน 1024 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/tablet-h/margin\nVariable",
-              "--ntg-grid-v2022-tablet-h-margin\nCSS var",
+              "--otpds-grid-v2022-tablet-h-margin\nCSS var",
               "80px",
               "ขอบซ้ายขวานอกพื้นที่เนื้อหา · Tablet แนวนอน 1024 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/tablet-h/container\nVariable",
-              "--ntg-grid-v2022-tablet-h-container\nCSS var",
+              "--otpds-grid-v2022-tablet-h-container\nCSS var",
               "864px",
               "ความกว้างพื้นที่เนื้อหา · Tablet แนวนอน 1024 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/tablet-h/column-width\nVariable",
-              "--ntg-grid-v2022-tablet-h-column-width\nCSS var",
+              "--otpds-grid-v2022-tablet-h-column-width\nCSS var",
               "72px",
               "ความกว้างคอลัมน์เดี่ยว · Tablet แนวนอน 1024 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/tablet-v/columns\nVariable",
-              "--ntg-grid-v2022-tablet-v-columns\nCSS var",
+              "--otpds-grid-v2022-tablet-v-columns\nCSS var",
               "8",
               "จำนวนคอลัมน์ · Tablet แนวตั้ง 768 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/tablet-v/gutter\nVariable",
-              "--ntg-grid-v2022-tablet-v-gutter\nCSS var",
+              "--otpds-grid-v2022-tablet-v-gutter\nCSS var",
               "16px",
               "ช่องว่างระหว่างคอลัมน์ · Tablet แนวตั้ง 768 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/tablet-v/margin\nVariable",
-              "--ntg-grid-v2022-tablet-v-margin\nCSS var",
+              "--otpds-grid-v2022-tablet-v-margin\nCSS var",
               "40px",
               "ขอบซ้ายขวานอกพื้นที่เนื้อหา · Tablet แนวตั้ง 768 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/tablet-v/container\nVariable",
-              "--ntg-grid-v2022-tablet-v-container\nCSS var",
+              "--otpds-grid-v2022-tablet-v-container\nCSS var",
               "688px",
               "ความกว้างพื้นที่เนื้อหา · Tablet แนวตั้ง 768 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/tablet-v/column-width\nVariable",
-              "--ntg-grid-v2022-tablet-v-column-width\nCSS var",
+              "--otpds-grid-v2022-tablet-v-column-width\nCSS var",
               "72px",
               "ความกว้างคอลัมน์เดี่ยว · Tablet แนวตั้ง 768 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/mobile/columns\nVariable",
-              "--ntg-grid-v2022-mobile-columns\nCSS var",
+              "--otpds-grid-v2022-mobile-columns\nCSS var",
               "4",
               "จำนวนคอลัมน์ · Mobile 375 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/mobile/gutter\nVariable",
-              "--ntg-grid-v2022-mobile-gutter\nCSS var",
+              "--otpds-grid-v2022-mobile-gutter\nCSS var",
               "5px",
               "ช่องว่างระหว่างคอลัมน์ · Mobile 375 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/mobile/margin\nVariable",
-              "--ntg-grid-v2022-mobile-margin\nCSS var",
+              "--otpds-grid-v2022-mobile-margin\nCSS var",
               "20px",
               "ขอบซ้ายขวานอกพื้นที่เนื้อหา · Mobile 375 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/mobile/container\nVariable",
-              "--ntg-grid-v2022-mobile-container\nCSS var",
+              "--otpds-grid-v2022-mobile-container\nCSS var",
               "335px",
               "ความกว้างพื้นที่เนื้อหา · Mobile 375 (เว็บทั่วไป)"
             ],
             [
               "grid/v2022/mobile/column-width\nVariable",
-              "--ntg-grid-v2022-mobile-column-width\nCSS var",
+              "--otpds-grid-v2022-mobile-column-width\nCSS var",
               "80px",
               "ความกว้างคอลัมน์เดี่ยว · Mobile 375 (เว็บทั่วไป)"
             ],
             [
               "grid/v2026/mobile/columns\nVariable",
-              "--ntg-grid-v2026-mobile-columns\nCSS var",
+              "--otpds-grid-v2026-mobile-columns\nCSS var",
               "4",
               "จำนวนคอลัมน์ · Mobile 360 (เว็บทั่วไป รุ่น 2026)"
             ],
             [
               "grid/v2026/mobile/gutter\nVariable",
-              "--ntg-grid-v2026-mobile-gutter\nCSS var",
+              "--otpds-grid-v2026-mobile-gutter\nCSS var",
               "8px",
               "ช่องว่างระหว่างคอลัมน์ · Mobile 360 (เว็บทั่วไป รุ่น 2026)"
             ],
             [
               "grid/v2026/mobile/margin\nVariable",
-              "--ntg-grid-v2026-mobile-margin\nCSS var",
+              "--otpds-grid-v2026-mobile-margin\nCSS var",
               "24px",
               "ขอบซ้ายขวานอกพื้นที่เนื้อหา · Mobile 360 (เว็บทั่วไป รุ่น 2026)"
             ],
             [
               "grid/nation-digital/fullhd/columns\nVariable",
-              "--ntg-grid-nation-digital-fullhd-columns\nCSS var",
+              "--otpds-grid-nation-digital-fullhd-columns\nCSS var",
               "10",
               "จำนวนคอลัมน์ · Full HD 1920 (Nation Digital)"
             ],
             [
               "grid/nation-digital/fullhd/gutter\nVariable",
-              "--ntg-grid-nation-digital-fullhd-gutter\nCSS var",
+              "--otpds-grid-nation-digital-fullhd-gutter\nCSS var",
               "12px",
               "ช่องว่างระหว่างคอลัมน์ · Full HD 1920 (Nation Digital)"
             ],
             [
               "grid/nation-digital/fullhd/margin\nVariable",
-              "--ntg-grid-nation-digital-fullhd-margin\nCSS var",
+              "--otpds-grid-nation-digital-fullhd-margin\nCSS var",
               "186px",
               "ขอบซ้ายขวานอกพื้นที่เนื้อหา · Full HD 1920 (Nation Digital)"
             ],
             [
               "grid/nation-digital/fullhd/container\nVariable",
-              "--ntg-grid-nation-digital-fullhd-container\nCSS var",
+              "--otpds-grid-nation-digital-fullhd-container\nCSS var",
               "1548px",
               "ความกว้างพื้นที่เนื้อหา · Full HD 1920 (Nation Digital)"
             ],
             [
               "grid/nation-digital/fullhd/column-width\nVariable",
-              "--ntg-grid-nation-digital-fullhd-column-width\nCSS var",
+              "--otpds-grid-nation-digital-fullhd-column-width\nCSS var",
               "144px",
               "ความกว้างคอลัมน์เดี่ยว · Full HD 1920 (Nation Digital)"
             ],
             [
               "grid/nation-digital/desktop/columns\nVariable",
-              "--ntg-grid-nation-digital-desktop-columns\nCSS var",
+              "--otpds-grid-nation-digital-desktop-columns\nCSS var",
               "8",
               "จำนวนคอลัมน์ · Desktop 1440 (Nation Digital)"
             ],
             [
               "grid/nation-digital/desktop/gutter\nVariable",
-              "--ntg-grid-nation-digital-desktop-gutter\nCSS var",
+              "--otpds-grid-nation-digital-desktop-gutter\nCSS var",
               "12px",
               "ช่องว่างระหว่างคอลัมน์ · Desktop 1440 (Nation Digital)"
             ],
             [
               "grid/nation-digital/desktop/margin\nVariable",
-              "--ntg-grid-nation-digital-desktop-margin\nCSS var",
+              "--otpds-grid-nation-digital-desktop-margin\nCSS var",
               "102px",
               "ขอบซ้ายขวานอกพื้นที่เนื้อหา · Desktop 1440 (Nation Digital)"
             ],
             [
               "grid/nation-digital/desktop/container\nVariable",
-              "--ntg-grid-nation-digital-desktop-container\nCSS var",
+              "--otpds-grid-nation-digital-desktop-container\nCSS var",
               "1236px",
               "ความกว้างพื้นที่เนื้อหา · Desktop 1440 (Nation Digital)"
             ],
             [
               "grid/nation-digital/desktop/column-width\nVariable",
-              "--ntg-grid-nation-digital-desktop-column-width\nCSS var",
+              "--otpds-grid-nation-digital-desktop-column-width\nCSS var",
               "144px",
               "ความกว้างคอลัมน์เดี่ยว · Desktop 1440 (Nation Digital)"
             ],
             [
               "grid/nation-digital/tablet-h/columns\nVariable",
-              "--ntg-grid-nation-digital-tablet-h-columns\nCSS var",
+              "--otpds-grid-nation-digital-tablet-h-columns\nCSS var",
               "6",
               "จำนวนคอลัมน์ · Tablet แนวนอน 1024 (Nation Digital)"
             ],
             [
               "grid/nation-digital/tablet-h/gutter\nVariable",
-              "--ntg-grid-nation-digital-tablet-h-gutter\nCSS var",
+              "--otpds-grid-nation-digital-tablet-h-gutter\nCSS var",
               "12px",
               "ช่องว่างระหว่างคอลัมน์ · Tablet แนวนอน 1024 (Nation Digital)"
             ],
             [
               "grid/nation-digital/tablet-h/margin\nVariable",
-              "--ntg-grid-nation-digital-tablet-h-margin\nCSS var",
+              "--otpds-grid-nation-digital-tablet-h-margin\nCSS var",
               "50px",
               "ขอบซ้ายขวานอกพื้นที่เนื้อหา · Tablet แนวนอน 1024 (Nation Digital)"
             ],
             [
               "grid/nation-digital/tablet-h/container\nVariable",
-              "--ntg-grid-nation-digital-tablet-h-container\nCSS var",
+              "--otpds-grid-nation-digital-tablet-h-container\nCSS var",
               "924px",
               "ความกว้างพื้นที่เนื้อหา · Tablet แนวนอน 1024 (Nation Digital)"
             ],
             [
               "grid/nation-digital/tablet-h/column-width\nVariable",
-              "--ntg-grid-nation-digital-tablet-h-column-width\nCSS var",
+              "--otpds-grid-nation-digital-tablet-h-column-width\nCSS var",
               "144px",
               "ความกว้างคอลัมน์เดี่ยว · Tablet แนวนอน 1024 (Nation Digital)"
             ],
             [
               "grid/nation-digital/tablet-v/columns\nVariable",
-              "--ntg-grid-nation-digital-tablet-v-columns\nCSS var",
+              "--otpds-grid-nation-digital-tablet-v-columns\nCSS var",
               "4",
               "จำนวนคอลัมน์ · Tablet แนวตั้ง 768 (Nation Digital)"
             ],
             [
               "grid/nation-digital/tablet-v/gutter\nVariable",
-              "--ntg-grid-nation-digital-tablet-v-gutter\nCSS var",
+              "--otpds-grid-nation-digital-tablet-v-gutter\nCSS var",
               "12px",
               "ช่องว่างระหว่างคอลัมน์ · Tablet แนวตั้ง 768 (Nation Digital)"
             ],
             [
               "grid/nation-digital/tablet-v/margin\nVariable",
-              "--ntg-grid-nation-digital-tablet-v-margin\nCSS var",
+              "--otpds-grid-nation-digital-tablet-v-margin\nCSS var",
               "78px",
               "ขอบซ้ายขวานอกพื้นที่เนื้อหา · Tablet แนวตั้ง 768 (Nation Digital)"
             ],
             [
               "grid/nation-digital/tablet-v/container\nVariable",
-              "--ntg-grid-nation-digital-tablet-v-container\nCSS var",
+              "--otpds-grid-nation-digital-tablet-v-container\nCSS var",
               "612px",
               "ความกว้างพื้นที่เนื้อหา · Tablet แนวตั้ง 768 (Nation Digital)"
             ],
             [
               "grid/nation-digital/tablet-v/column-width\nVariable",
-              "--ntg-grid-nation-digital-tablet-v-column-width\nCSS var",
+              "--otpds-grid-nation-digital-tablet-v-column-width\nCSS var",
               "144px",
               "ความกว้างคอลัมน์เดี่ยว · Tablet แนวตั้ง 768 (Nation Digital)"
             ],
             [
               "grid/nation-digital/mobile/columns\nVariable",
-              "--ntg-grid-nation-digital-mobile-columns\nCSS var",
+              "--otpds-grid-nation-digital-mobile-columns\nCSS var",
               "2",
               "จำนวนคอลัมน์ · Mobile 375 (Nation Digital)"
             ],
             [
               "grid/nation-digital/mobile/gutter\nVariable",
-              "--ntg-grid-nation-digital-mobile-gutter\nCSS var",
+              "--otpds-grid-nation-digital-mobile-gutter\nCSS var",
               "15px",
               "ช่องว่างระหว่างคอลัมน์ · Mobile 375 (Nation Digital)"
             ],
             [
               "grid/nation-digital/mobile/margin\nVariable",
-              "--ntg-grid-nation-digital-mobile-margin\nCSS var",
+              "--otpds-grid-nation-digital-mobile-margin\nCSS var",
               "15px",
               "ขอบซ้ายขวานอกพื้นที่เนื้อหา · Mobile 375 (Nation Digital)"
             ],
             [
               "grid/nation-digital/mobile/container\nVariable",
-              "--ntg-grid-nation-digital-mobile-container\nCSS var",
+              "--otpds-grid-nation-digital-mobile-container\nCSS var",
               "345px",
               "ความกว้างพื้นที่เนื้อหา · Mobile 375 (Nation Digital)"
             ],
             [
               "grid/nation-digital/mobile/column-width\nVariable",
-              "--ntg-grid-nation-digital-mobile-column-width\nCSS var",
+              "--otpds-grid-nation-digital-mobile-column-width\nCSS var",
               "165px",
               "ความกว้างคอลัมน์เดี่ยว · Mobile 375 (Nation Digital)"
             ]
@@ -604,16 +604,16 @@
           "canvas": 1440,
           "height": 810,
           "stretch": false,
-          "columns": "--ntg-grid-v2022-desktop-columns",
-          "gutter": "--ntg-grid-v2022-desktop-gutter",
-          "margin": "--ntg-grid-v2022-desktop-margin",
-          "container": "--ntg-grid-v2022-desktop-container",
-          "columnWidth": "--ntg-grid-v2022-desktop-column-width"
+          "columns": "--otpds-grid-v2022-desktop-columns",
+          "gutter": "--otpds-grid-v2022-desktop-gutter",
+          "margin": "--otpds-grid-v2022-desktop-margin",
+          "container": "--otpds-grid-v2022-desktop-container",
+          "columnWidth": "--otpds-grid-v2022-desktop-column-width"
         },
         {
           "type": "p",
           "text": "Desktop 1440 · 12 คอลัมน์ · gutter 24 px · margin 108 px · container 1224 px",
-          "color": "--ntg-color-text-general-label",
+          "color": "--otpds-color-text-general-label",
           "textStyle": "label-md"
         },
         {
@@ -622,16 +622,16 @@
           "canvas": 1024,
           "height": 768,
           "stretch": false,
-          "columns": "--ntg-grid-v2022-tablet-h-columns",
-          "gutter": "--ntg-grid-v2022-tablet-h-gutter",
-          "margin": "--ntg-grid-v2022-tablet-h-margin",
-          "container": "--ntg-grid-v2022-tablet-h-container",
-          "columnWidth": "--ntg-grid-v2022-tablet-h-column-width"
+          "columns": "--otpds-grid-v2022-tablet-h-columns",
+          "gutter": "--otpds-grid-v2022-tablet-h-gutter",
+          "margin": "--otpds-grid-v2022-tablet-h-margin",
+          "container": "--otpds-grid-v2022-tablet-h-container",
+          "columnWidth": "--otpds-grid-v2022-tablet-h-column-width"
         },
         {
           "type": "p",
           "text": "Tablet แนวนอน 1024 · 10 คอลัมน์ · gutter 16 px · margin 80 px · container 864 px",
-          "color": "--ntg-color-text-general-label",
+          "color": "--otpds-color-text-general-label",
           "textStyle": "label-md"
         },
         {
@@ -640,16 +640,16 @@
           "canvas": 768,
           "height": 1024,
           "stretch": false,
-          "columns": "--ntg-grid-v2022-tablet-v-columns",
-          "gutter": "--ntg-grid-v2022-tablet-v-gutter",
-          "margin": "--ntg-grid-v2022-tablet-v-margin",
-          "container": "--ntg-grid-v2022-tablet-v-container",
-          "columnWidth": "--ntg-grid-v2022-tablet-v-column-width"
+          "columns": "--otpds-grid-v2022-tablet-v-columns",
+          "gutter": "--otpds-grid-v2022-tablet-v-gutter",
+          "margin": "--otpds-grid-v2022-tablet-v-margin",
+          "container": "--otpds-grid-v2022-tablet-v-container",
+          "columnWidth": "--otpds-grid-v2022-tablet-v-column-width"
         },
         {
           "type": "p",
           "text": "Tablet แนวตั้ง 768 · 8 คอลัมน์ · gutter 16 px · margin 40 px · container 688 px",
-          "color": "--ntg-color-text-general-label",
+          "color": "--otpds-color-text-general-label",
           "textStyle": "label-md"
         },
         {
@@ -658,16 +658,16 @@
           "canvas": 375,
           "height": 812,
           "stretch": false,
-          "columns": "--ntg-grid-v2022-mobile-columns",
-          "gutter": "--ntg-grid-v2022-mobile-gutter",
-          "margin": "--ntg-grid-v2022-mobile-margin",
-          "container": "--ntg-grid-v2022-mobile-container",
-          "columnWidth": "--ntg-grid-v2022-mobile-column-width"
+          "columns": "--otpds-grid-v2022-mobile-columns",
+          "gutter": "--otpds-grid-v2022-mobile-gutter",
+          "margin": "--otpds-grid-v2022-mobile-margin",
+          "container": "--otpds-grid-v2022-mobile-container",
+          "columnWidth": "--otpds-grid-v2022-mobile-column-width"
         },
         {
           "type": "p",
           "text": "Mobile 375 · 4 คอลัมน์ · gutter 5 px · margin 20 px · container 335 px",
-          "color": "--ntg-color-text-general-label",
+          "color": "--otpds-color-text-general-label",
           "textStyle": "label-md"
         }
       ]
@@ -690,16 +690,16 @@
           "canvas": 1920,
           "height": 1080,
           "stretch": false,
-          "columns": "--ntg-grid-nation-digital-fullhd-columns",
-          "gutter": "--ntg-grid-nation-digital-fullhd-gutter",
-          "margin": "--ntg-grid-nation-digital-fullhd-margin",
-          "container": "--ntg-grid-nation-digital-fullhd-container",
-          "columnWidth": "--ntg-grid-nation-digital-fullhd-column-width"
+          "columns": "--otpds-grid-nation-digital-fullhd-columns",
+          "gutter": "--otpds-grid-nation-digital-fullhd-gutter",
+          "margin": "--otpds-grid-nation-digital-fullhd-margin",
+          "container": "--otpds-grid-nation-digital-fullhd-container",
+          "columnWidth": "--otpds-grid-nation-digital-fullhd-column-width"
         },
         {
           "type": "p",
           "text": "Full HD 1920 · 10 คอลัมน์ · gutter 12 px · margin 186 px · container 1548 px",
-          "color": "--ntg-color-text-general-label",
+          "color": "--otpds-color-text-general-label",
           "textStyle": "label-md"
         },
         {
@@ -709,16 +709,16 @@
           "height": 810,
           "columnFirst": true,
           "stretch": false,
-          "columns": "--ntg-grid-nation-digital-desktop-columns",
-          "gutter": "--ntg-grid-nation-digital-desktop-gutter",
-          "margin": "--ntg-grid-nation-digital-desktop-margin",
-          "container": "--ntg-grid-nation-digital-desktop-container",
-          "columnWidth": "--ntg-grid-nation-digital-desktop-column-width"
+          "columns": "--otpds-grid-nation-digital-desktop-columns",
+          "gutter": "--otpds-grid-nation-digital-desktop-gutter",
+          "margin": "--otpds-grid-nation-digital-desktop-margin",
+          "container": "--otpds-grid-nation-digital-desktop-container",
+          "columnWidth": "--otpds-grid-nation-digital-desktop-column-width"
         },
         {
           "type": "p",
           "text": "Desktop 1440 · 8 คอลัมน์ · gutter 12 px · margin 102 px · container 1236 px",
-          "color": "--ntg-color-text-general-label",
+          "color": "--otpds-color-text-general-label",
           "textStyle": "label-md"
         },
         {
@@ -728,16 +728,16 @@
           "height": 768,
           "columnFirst": true,
           "stretch": false,
-          "columns": "--ntg-grid-nation-digital-tablet-h-columns",
-          "gutter": "--ntg-grid-nation-digital-tablet-h-gutter",
-          "margin": "--ntg-grid-nation-digital-tablet-h-margin",
-          "container": "--ntg-grid-nation-digital-tablet-h-container",
-          "columnWidth": "--ntg-grid-nation-digital-tablet-h-column-width"
+          "columns": "--otpds-grid-nation-digital-tablet-h-columns",
+          "gutter": "--otpds-grid-nation-digital-tablet-h-gutter",
+          "margin": "--otpds-grid-nation-digital-tablet-h-margin",
+          "container": "--otpds-grid-nation-digital-tablet-h-container",
+          "columnWidth": "--otpds-grid-nation-digital-tablet-h-column-width"
         },
         {
           "type": "p",
           "text": "Tablet แนวนอน 1024 · 6 คอลัมน์ · gutter 12 px · margin 50 px · container 924 px",
-          "color": "--ntg-color-text-general-label",
+          "color": "--otpds-color-text-general-label",
           "textStyle": "label-md"
         },
         {
@@ -747,16 +747,16 @@
           "height": 1024,
           "columnFirst": true,
           "stretch": false,
-          "columns": "--ntg-grid-nation-digital-tablet-v-columns",
-          "gutter": "--ntg-grid-nation-digital-tablet-v-gutter",
-          "margin": "--ntg-grid-nation-digital-tablet-v-margin",
-          "container": "--ntg-grid-nation-digital-tablet-v-container",
-          "columnWidth": "--ntg-grid-nation-digital-tablet-v-column-width"
+          "columns": "--otpds-grid-nation-digital-tablet-v-columns",
+          "gutter": "--otpds-grid-nation-digital-tablet-v-gutter",
+          "margin": "--otpds-grid-nation-digital-tablet-v-margin",
+          "container": "--otpds-grid-nation-digital-tablet-v-container",
+          "columnWidth": "--otpds-grid-nation-digital-tablet-v-column-width"
         },
         {
           "type": "p",
           "text": "Tablet แนวตั้ง 768 · 4 คอลัมน์ · gutter 12 px · margin 78 px · container 612 px",
-          "color": "--ntg-color-text-general-label",
+          "color": "--otpds-color-text-general-label",
           "textStyle": "label-md"
         },
         {
@@ -766,16 +766,16 @@
           "height": 812,
           "columnFirst": true,
           "stretch": false,
-          "columns": "--ntg-grid-nation-digital-mobile-columns",
-          "gutter": "--ntg-grid-nation-digital-mobile-gutter",
-          "margin": "--ntg-grid-nation-digital-mobile-margin",
-          "container": "--ntg-grid-nation-digital-mobile-container",
-          "columnWidth": "--ntg-grid-nation-digital-mobile-column-width"
+          "columns": "--otpds-grid-nation-digital-mobile-columns",
+          "gutter": "--otpds-grid-nation-digital-mobile-gutter",
+          "margin": "--otpds-grid-nation-digital-mobile-margin",
+          "container": "--otpds-grid-nation-digital-mobile-container",
+          "columnWidth": "--otpds-grid-nation-digital-mobile-column-width"
         },
         {
           "type": "p",
           "text": "Mobile 375 · 2 คอลัมน์ · gutter 15 px · margin 15 px · container 345 px",
-          "color": "--ntg-color-text-general-label",
+          "color": "--otpds-color-text-general-label",
           "textStyle": "label-md"
         }
       ]
@@ -798,16 +798,16 @@
           "canvas": 360,
           "height": 810,
           "stretch": true,
-          "columns": "--ntg-grid-v2026-mobile-columns",
-          "gutter": "--ntg-grid-v2026-mobile-gutter",
-          "margin": "--ntg-grid-v2026-mobile-margin",
+          "columns": "--otpds-grid-v2026-mobile-columns",
+          "gutter": "--otpds-grid-v2026-mobile-gutter",
+          "margin": "--otpds-grid-v2026-mobile-margin",
           "container": null,
           "columnWidth": null
         },
         {
           "type": "p",
           "text": "Mobile 360 · 4 คอลัมน์ · gutter 8 px · margin 24 px · container 312 px · column 72 px",
-          "color": "--ntg-color-text-general-label",
+          "color": "--otpds-color-text-general-label",
           "textStyle": "label-md"
         },
         {
@@ -818,34 +818,34 @@
         {
           "type": "p",
           "text": "ระบบเดิมใช้ฐาน 5 เฉพาะมือถือ (gutter 5 · margin 20) ทำให้คอลัมน์ลงตัวเป็น 80 พอดี แต่แลกมาด้วยการที่ทุกคนต้องจำตลอดว่าจอไหนใช้ฐานอะไร และเวลาเพิ่มชิ้นงานใหม่ต้องตัดสินค่าสองชุด",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10100:670",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "p",
           "text": "ตัวเลขที่ลงตัวเป๊ะเป็นเรื่องของแคนวาสตอนออกแบบ ไม่ใช่ของจริงบนเครื่อง เพราะเครื่องจริงกว้าง 360 · 390 · 393 · 412 ปะปนกัน และ layout มือถือจริงยืดตามสัดส่วน ที่เลือก 360 เพราะเป็นความกว้างมาตรฐานฝั่ง Android และเป็น breakpoint มือถือที่ Material ใช้ ไม่ใช่เพราะเป็นความกว้างเดียวของตลาด",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10100:670",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "p",
           "text": "ที่แคนวาส 360 ขอบ 24 ร่อง 8 ได้คอลัมน์ 72 เท่ากันครบทั้ง 4 และขอบคอลัมน์ทุกเส้น (24 · 104 · 184 · 264 · 336) เป็นพหุคูณของ 8 ทั้งหมด ความกว้างคอลัมน์ไม่ได้เก็บเป็นตัวแปร Figma คำนวณเองแบบ Stretch",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10100:670",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "p",
           "text": "ทางที่พิจารณาแล้วไม่เอา คือคงแคนวาสไว้ที่ 375 ซึ่งพิสูจน์แล้วว่าร่องฐาน 8 กับคอลัมน์เท่ากันเกิดพร้อมกันไม่ได้ ไม่ว่าตั้งขอบเท่าไหร่ · ทำขอบซ้ายขวาไม่เท่ากันเพื่อไล่ให้ลงตัว · และกลับไปใช้ร่อง 5 ซึ่งเท่ากับยกเลิกเหตุผลของรุ่นนี้ทั้งหมด",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10100:670",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "h",
@@ -855,34 +855,34 @@
         {
           "type": "p",
           "text": "งานใหม่ทุกชิ้น มือถือใช้ v2026 ส่วน desktop กับ tablet ใช้ v2022 ตามเดิม เพราะสามจอนั้นไม่มีค่าไหนเปลี่ยน จึงไม่ทำค่าซ้ำไว้สองที่",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10100:760",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "p",
           "text": "งานที่ประกาศไปแล้ว คงใช้ v2022 ทั้งชุดต่อไป ไม่ต้องตามแก้ย้อนหลัง",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10100:760",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "p",
           "text": "โปรเจกต์ Nation Digital ใช้ชุด nation-digital ทั้งชุดตามเดิม ไม่เกี่ยวกับ v2026",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10100:760",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         },
         {
           "type": "p",
-          "text": "ในไฟล์ออกแบบให้ตั้ง layout grid ด้วย style nation-group-2026/mobile(360px) ฝั่งโค้ดใช้ตัวแปร ntg-grid-v2026-mobile",
-          "color": "--ntg-color-text-general-supporting-text",
+          "text": "ในไฟล์ออกแบบให้ตั้ง layout grid ด้วย style nation-group-2026/mobile(360px) ฝั่งโค้ดใช้ตัวแปร otpds-grid-v2026-mobile",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "10100:760",
-          "stackGap": "--ntg-size-space-s2-xs"
+          "stackGap": "--otpds-size-space-s2-xs"
         }
       ]
     },
@@ -905,14 +905,14 @@
           "height": 810,
           "wrap": {
             "width": 4240,
-            "gap": "--ntg-size-space-s3-sm"
+            "gap": "--otpds-size-space-s3-sm"
           },
           "stretch": false,
-          "columns": "--ntg-grid-v2022-desktop-columns",
-          "gutter": "--ntg-grid-v2022-desktop-gutter",
-          "margin": "--ntg-grid-v2022-desktop-margin",
-          "container": "--ntg-grid-v2022-desktop-container",
-          "columnWidth": "--ntg-grid-v2022-desktop-column-width"
+          "columns": "--otpds-grid-v2022-desktop-columns",
+          "gutter": "--otpds-grid-v2022-desktop-gutter",
+          "margin": "--otpds-grid-v2022-desktop-margin",
+          "container": "--otpds-grid-v2022-desktop-container",
+          "columnWidth": "--otpds-grid-v2022-desktop-column-width"
         },
         {
           "type": "grid",
@@ -921,14 +921,14 @@
           "height": 768,
           "wrap": {
             "width": 4240,
-            "gap": "--ntg-size-space-s3-sm"
+            "gap": "--otpds-size-space-s3-sm"
           },
           "stretch": false,
-          "columns": "--ntg-grid-v2022-tablet-h-columns",
-          "gutter": "--ntg-grid-v2022-tablet-h-gutter",
-          "margin": "--ntg-grid-v2022-tablet-h-margin",
-          "container": "--ntg-grid-v2022-tablet-h-container",
-          "columnWidth": "--ntg-grid-v2022-tablet-h-column-width"
+          "columns": "--otpds-grid-v2022-tablet-h-columns",
+          "gutter": "--otpds-grid-v2022-tablet-h-gutter",
+          "margin": "--otpds-grid-v2022-tablet-h-margin",
+          "container": "--otpds-grid-v2022-tablet-h-container",
+          "columnWidth": "--otpds-grid-v2022-tablet-h-column-width"
         },
         {
           "type": "grid",
@@ -937,14 +937,14 @@
           "height": 1024,
           "wrap": {
             "width": 4240,
-            "gap": "--ntg-size-space-s3-sm"
+            "gap": "--otpds-size-space-s3-sm"
           },
           "stretch": false,
-          "columns": "--ntg-grid-v2022-tablet-v-columns",
-          "gutter": "--ntg-grid-v2022-tablet-v-gutter",
-          "margin": "--ntg-grid-v2022-tablet-v-margin",
-          "container": "--ntg-grid-v2022-tablet-v-container",
-          "columnWidth": "--ntg-grid-v2022-tablet-v-column-width"
+          "columns": "--otpds-grid-v2022-tablet-v-columns",
+          "gutter": "--otpds-grid-v2022-tablet-v-gutter",
+          "margin": "--otpds-grid-v2022-tablet-v-margin",
+          "container": "--otpds-grid-v2022-tablet-v-container",
+          "columnWidth": "--otpds-grid-v2022-tablet-v-column-width"
         },
         {
           "type": "grid",
@@ -953,14 +953,14 @@
           "height": 812,
           "wrap": {
             "width": 4240,
-            "gap": "--ntg-size-space-s3-sm"
+            "gap": "--otpds-size-space-s3-sm"
           },
           "stretch": false,
-          "columns": "--ntg-grid-v2022-mobile-columns",
-          "gutter": "--ntg-grid-v2022-mobile-gutter",
-          "margin": "--ntg-grid-v2022-mobile-margin",
-          "container": "--ntg-grid-v2022-mobile-container",
-          "columnWidth": "--ntg-grid-v2022-mobile-column-width"
+          "columns": "--otpds-grid-v2022-mobile-columns",
+          "gutter": "--otpds-grid-v2022-mobile-gutter",
+          "margin": "--otpds-grid-v2022-mobile-margin",
+          "container": "--otpds-grid-v2022-mobile-container",
+          "columnWidth": "--otpds-grid-v2022-mobile-column-width"
         },
         {
           "type": "grid",
@@ -969,14 +969,14 @@
           "height": 1080,
           "wrap": {
             "width": 4240,
-            "gap": "--ntg-size-space-s3-sm"
+            "gap": "--otpds-size-space-s3-sm"
           },
           "stretch": false,
-          "columns": "--ntg-grid-nation-digital-fullhd-columns",
-          "gutter": "--ntg-grid-nation-digital-fullhd-gutter",
-          "margin": "--ntg-grid-nation-digital-fullhd-margin",
-          "container": "--ntg-grid-nation-digital-fullhd-container",
-          "columnWidth": "--ntg-grid-nation-digital-fullhd-column-width"
+          "columns": "--otpds-grid-nation-digital-fullhd-columns",
+          "gutter": "--otpds-grid-nation-digital-fullhd-gutter",
+          "margin": "--otpds-grid-nation-digital-fullhd-margin",
+          "container": "--otpds-grid-nation-digital-fullhd-container",
+          "columnWidth": "--otpds-grid-nation-digital-fullhd-column-width"
         },
         {
           "type": "grid",
@@ -985,15 +985,15 @@
           "height": 810,
           "wrap": {
             "width": 4240,
-            "gap": "--ntg-size-space-s3-sm"
+            "gap": "--otpds-size-space-s3-sm"
           },
           "columnFirst": true,
           "stretch": false,
-          "columns": "--ntg-grid-nation-digital-desktop-columns",
-          "gutter": "--ntg-grid-nation-digital-desktop-gutter",
-          "margin": "--ntg-grid-nation-digital-desktop-margin",
-          "container": "--ntg-grid-nation-digital-desktop-container",
-          "columnWidth": "--ntg-grid-nation-digital-desktop-column-width"
+          "columns": "--otpds-grid-nation-digital-desktop-columns",
+          "gutter": "--otpds-grid-nation-digital-desktop-gutter",
+          "margin": "--otpds-grid-nation-digital-desktop-margin",
+          "container": "--otpds-grid-nation-digital-desktop-container",
+          "columnWidth": "--otpds-grid-nation-digital-desktop-column-width"
         },
         {
           "type": "grid",
@@ -1002,15 +1002,15 @@
           "height": 768,
           "wrap": {
             "width": 4240,
-            "gap": "--ntg-size-space-s3-sm"
+            "gap": "--otpds-size-space-s3-sm"
           },
           "columnFirst": true,
           "stretch": false,
-          "columns": "--ntg-grid-nation-digital-tablet-h-columns",
-          "gutter": "--ntg-grid-nation-digital-tablet-h-gutter",
-          "margin": "--ntg-grid-nation-digital-tablet-h-margin",
-          "container": "--ntg-grid-nation-digital-tablet-h-container",
-          "columnWidth": "--ntg-grid-nation-digital-tablet-h-column-width"
+          "columns": "--otpds-grid-nation-digital-tablet-h-columns",
+          "gutter": "--otpds-grid-nation-digital-tablet-h-gutter",
+          "margin": "--otpds-grid-nation-digital-tablet-h-margin",
+          "container": "--otpds-grid-nation-digital-tablet-h-container",
+          "columnWidth": "--otpds-grid-nation-digital-tablet-h-column-width"
         },
         {
           "type": "grid",
@@ -1019,15 +1019,15 @@
           "height": 1024,
           "wrap": {
             "width": 4240,
-            "gap": "--ntg-size-space-s3-sm"
+            "gap": "--otpds-size-space-s3-sm"
           },
           "columnFirst": true,
           "stretch": false,
-          "columns": "--ntg-grid-nation-digital-tablet-v-columns",
-          "gutter": "--ntg-grid-nation-digital-tablet-v-gutter",
-          "margin": "--ntg-grid-nation-digital-tablet-v-margin",
-          "container": "--ntg-grid-nation-digital-tablet-v-container",
-          "columnWidth": "--ntg-grid-nation-digital-tablet-v-column-width"
+          "columns": "--otpds-grid-nation-digital-tablet-v-columns",
+          "gutter": "--otpds-grid-nation-digital-tablet-v-gutter",
+          "margin": "--otpds-grid-nation-digital-tablet-v-margin",
+          "container": "--otpds-grid-nation-digital-tablet-v-container",
+          "columnWidth": "--otpds-grid-nation-digital-tablet-v-column-width"
         },
         {
           "type": "grid",
@@ -1036,15 +1036,15 @@
           "height": 812,
           "wrap": {
             "width": 4240,
-            "gap": "--ntg-size-space-s3-sm"
+            "gap": "--otpds-size-space-s3-sm"
           },
           "columnFirst": true,
           "stretch": false,
-          "columns": "--ntg-grid-nation-digital-mobile-columns",
-          "gutter": "--ntg-grid-nation-digital-mobile-gutter",
-          "margin": "--ntg-grid-nation-digital-mobile-margin",
-          "container": "--ntg-grid-nation-digital-mobile-container",
-          "columnWidth": "--ntg-grid-nation-digital-mobile-column-width"
+          "columns": "--otpds-grid-nation-digital-mobile-columns",
+          "gutter": "--otpds-grid-nation-digital-mobile-gutter",
+          "margin": "--otpds-grid-nation-digital-mobile-margin",
+          "container": "--otpds-grid-nation-digital-mobile-container",
+          "columnWidth": "--otpds-grid-nation-digital-mobile-column-width"
         },
         {
           "type": "grid",
@@ -1053,12 +1053,12 @@
           "height": 810,
           "wrap": {
             "width": 4240,
-            "gap": "--ntg-size-space-s3-sm"
+            "gap": "--otpds-size-space-s3-sm"
           },
           "stretch": true,
-          "columns": "--ntg-grid-v2026-mobile-columns",
-          "gutter": "--ntg-grid-v2026-mobile-gutter",
-          "margin": "--ntg-grid-v2026-mobile-margin",
+          "columns": "--otpds-grid-v2026-mobile-columns",
+          "gutter": "--otpds-grid-v2026-mobile-gutter",
+          "margin": "--otpds-grid-v2026-mobile-margin",
           "container": null,
           "columnWidth": null
         }

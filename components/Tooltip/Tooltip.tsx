@@ -111,18 +111,18 @@ export const TOOLTIP_TIMING = {
 /**
  * เวลาของการเคลื่อนไหวหน่วยมิลลิวินาที
  *
- * ค่าจริงเป็นของ token `--ntg-motion-duration-fast` ซึ่ง Tooltip.module.css อ้างไปใช้โดยตรง
+ * ค่าจริงเป็นของ token `--otpds-motion-duration-fast` ซึ่ง Tooltip.module.css อ้างไปใช้โดยตรง
  *
  * ⚠️ ที่นี่เป็นสำเนาของตัวเลขเดียวกัน ไม่ใช่แหล่งความจริง
  *    JavaScript อ่าน custom property ของ CSS ตอน render ไม่ได้ แต่ต้องรู้เวลาขาออก
  *    เพื่อรอภาพเล่นจบก่อนซ่อนกล่อง
- *    **ถ้าแก้ `--ntg-motion-duration-fast` ต้องมาแก้ตรงนี้ด้วย**
+ *    **ถ้าแก้ `--otpds-motion-duration-fast` ต้องมาแก้ตรงนี้ด้วย**
  *    เป็นกรณีเดียวกับจุดตัดหน้าจอ 768 ที่ `@media` อ่าน custom property ไม่ได้
  */
 export const TOOLTIP_MOTION = {
-  /** ตรงกับ --ntg-motion-duration-fast */
+  /** ตรงกับ --otpds-motion-duration-fast */
   enterMs: 150,
-  /** ตรงกับ --ntg-motion-duration-fast ขาออกใช้ชั้นเวลาเดียวกับขาเข้า */
+  /** ตรงกับ --otpds-motion-duration-fast ขาออกใช้ชั้นเวลาเดียวกับขาเข้า */
   exitMs: 150,
 } as const;
 

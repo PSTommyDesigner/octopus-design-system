@@ -158,20 +158,20 @@ sections:
       - term: Root
         definition: >-
           A div that is always 100% of the parent width. With labelPosition right it is a row, the track takes the rest of
-          the width, and the gap to the number is --ntg-progress-bar-hz-gap-<size> (8 to 12). With labelPosition bottom it
-          is a column, the number sits under the track at the left end, and the gap is --ntg-progress-bar-vc-gap-<size>
+          the width, and the gap to the number is --otpds-progress-bar-hz-gap-<size> (8 to 12). With labelPosition bottom it
+          is a column, the number sits under the track at the left end, and the gap is --otpds-progress-bar-vc-gap-<size>
           (2 to 6). The vertical gap is smaller because the line height of the number already holds space.
       - term: Track
         definition: >-
           The box with role progressbar, aria-label, aria-valuemin, aria-valuemax, aria-valuenow and aria-valuetext.
-          Height is --ntg-progress-bar-height-<size> (4, 6, 8, 10, 12, the same formula as the Slider track),
-          corner radius --ntg-progress-bar-radius-full, color --ntg-color-background-general-tertiary.
+          Height is --otpds-progress-bar-height-<size> (4, 6, 8, 10, 12, the same formula as the Slider track),
+          corner radius --otpds-progress-bar-radius-full, color --otpds-color-background-general-tertiary.
           It clips the fill. No shadow on purpose.
       - term: Fill
         definition: >-
           Starts at the left edge. Its width is the percentage, set as an inline style because it is data, not a design value.
-          Color --ntg-color-background-brand-solid. A change of value slides with --ntg-motion-duration-default and
-          --ntg-motion-easing-enter, and jumps at once when the user asks for reduced motion. At 0 nothing shows.
+          Color --otpds-color-background-brand-solid. A change of value slides with --otpds-motion-duration-default and
+          --otpds-motion-easing-enter, and jumps at once when the user asks for reduced motion. At 0 nothing shows.
       - term: Indeterminate fill
         definition: >-
           When value is left out, a fill 40% of the track wide slides across it in a loop of 2000ms, and the number is hidden.
@@ -182,7 +182,7 @@ sections:
         definition: >-
           Shown when showLabel is true and value is set. The percentage rounded to a whole number, such as 62%, with
           aria-hidden. Text style label/xs, label/sm, label/md, label/lg or label/xl for sizes xs to xl, color
-          --ntg-color-text-general-heading, tabular digits so the bar doesn't jump between values with the same number of digits.
+          --otpds-color-text-general-heading, tabular digits so the bar doesn't jump between values with the same number of digits.
           It sits outside the track, and its width still changes when the number of digits changes, such as from 9% to 10%.
       - term: Rounding and limits
         definition: >-

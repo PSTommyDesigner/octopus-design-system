@@ -86,7 +86,7 @@ const SIZE_CLASS: Record<DropdownSize, string> = {
 };
 
 /**
- * ขนาดอวาตาร์ที่หยิบจากหน้า 11 Avatar ให้ได้ค่าตรงกับ `--ntg-dropdown-leading-avatar-*` พอดี
+ * ขนาดอวาตาร์ที่หยิบจากหน้า 11 Avatar ให้ได้ค่าตรงกับ `--otpds-dropdown-leading-avatar-*` พอดี
  * dropdown md ต้องการ 24 ซึ่งคือ avatar ขั้น xs ส่วน lg ต้องการ 32 ซึ่งคือ avatar ขั้น sm
  *
  * ⚠️ ขนาด sm ไม่รองรับอวาตาร์ เพราะความสูงแถว 32 ลบระยะขอบ 16 เหลือ 16
@@ -441,7 +441,7 @@ export function Dropdown({
         {showAvatar && avatarSize ? (
           <span className={styles.optionAvatar}>
             {/* อวาตาร์มาจากหน้า 11 Avatar ห้ามวาดวงกลมเอง
-                ขนาดที่หยิบต้องเท่ากับ --ntg-dropdown-leading-avatar-* เสมอ ดูตาราง AVATAR_FOR_SIZE */}
+                ขนาดที่หยิบต้องเท่ากับ --otpds-dropdown-leading-avatar-* เสมอ ดูตาราง AVATAR_FOR_SIZE */}
             <Avatar size={avatarSize} src={option.avatarSrc} name={option.avatarName} />
           </span>
         ) : null}

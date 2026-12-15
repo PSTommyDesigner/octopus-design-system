@@ -163,12 +163,12 @@ export const ICON_VIEWBOX = '0 0 24 24';
 
 /** Size tokens → CSS var (with px fallback) mirroring tokens/output/css/variables.css */
 export const ICON_SIZE_TOKENS: Record<IconSize, string> = {
-  xs: 'var(--ntg-size-icon-xs, 12px)',
-  sm: 'var(--ntg-size-icon-sm, 16px)',
-  md: 'var(--ntg-size-icon-md, 20px)',
-  lg: 'var(--ntg-size-icon-lg, 24px)',
-  xl: 'var(--ntg-size-icon-xl, 32px)',
-  '2xl': 'var(--ntg-size-icon-2xl, 40px)',
+  xs: 'var(--otpds-size-icon-xs, 12px)',
+  sm: 'var(--otpds-size-icon-sm, 16px)',
+  md: 'var(--otpds-size-icon-md, 20px)',
+  lg: 'var(--otpds-size-icon-lg, 24px)',
+  xl: 'var(--otpds-size-icon-xl, 32px)',
+  '2xl': 'var(--otpds-size-icon-2xl, 40px)',
 };
 
 /** name → inner SVG markup (filled paths, fill="currentColor"). */

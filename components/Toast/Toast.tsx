@@ -67,19 +67,19 @@ export const TOAST_DURATION = {
 /**
  * เวลาของการเคลื่อนไหวหน่วยมิลลิวินาที
  *
- * ค่าจริงเป็นของ token `--ntg-motion-duration-default` (ขาเข้า) และ
- * `--ntg-motion-duration-fast` (ขาออก) ซึ่ง Toast.module.css อ้างไปใช้โดยตรง
+ * ค่าจริงเป็นของ token `--otpds-motion-duration-default` (ขาเข้า) และ
+ * `--otpds-motion-duration-fast` (ขาออก) ซึ่ง Toast.module.css อ้างไปใช้โดยตรง
  *
  * ⚠️ ที่นี่เป็นสำเนาของตัวเลขเดียวกัน ไม่ใช่แหล่งความจริง
  *    JavaScript อ่าน custom property ของ CSS ตอน render ไม่ได้ แต่ต้องรู้เวลาขาออก
  *    เพื่อรอภาพเล่นจบก่อนถอดใบออกจากรายการ จึงต้องมีค่าคู่กันสองที่
- *    **ถ้าแก้ `--ntg-motion-duration-fast` หรือ `--ntg-motion-duration-default` ต้องมาแก้ตรงนี้ด้วย**
+ *    **ถ้าแก้ `--otpds-motion-duration-fast` หรือ `--otpds-motion-duration-default` ต้องมาแก้ตรงนี้ด้วย**
  *    เป็นกรณีเดียวกับจุดตัดหน้าจอ 768 ที่ `@media` อ่าน custom property ไม่ได้
  */
 export const TOAST_MOTION = {
-  /** ตรงกับ --ntg-motion-duration-default */
+  /** ตรงกับ --otpds-motion-duration-default */
   enterMs: 250,
-  /** ตรงกับ --ntg-motion-duration-fast ขาออกเร็วกว่าขาเข้าโดยตั้งใจ */
+  /** ตรงกับ --otpds-motion-duration-fast ขาออกเร็วกว่าขาเข้าโดยตั้งใจ */
   leaveMs: 150,
 } as const;
 

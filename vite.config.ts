@@ -31,7 +31,7 @@ for (const name of COMPONENTS) entry[`components/${name}/index`] = resolve('comp
 // คัดลอก CSS ของ token ที่ Style Dictionary สร้างไว้เข้า dist ให้ครบในที่เดียว
 // ไม่ import เข้า bundle เพราะ token เป็นตัวแปรส่วนกลาง โปรเจกต์ควรโหลดครั้งเดียว ไม่ใช่ติดมากับทุก component
 const copyTokens = {
-  name: 'ntg-copy-tokens',
+  name: 'otpds-copy-tokens',
   closeBundle() {
     mkdirSync('dist', { recursive: true })
     copyFileSync('tokens/output/css/variables.css', 'dist/tokens.css')

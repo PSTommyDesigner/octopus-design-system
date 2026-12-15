@@ -41,7 +41,7 @@ sources_of_truth:
 
 ### สำหรับ Developer
 1. อ่าน `components/Progress/README.md` ก่อน
-2. ค่าทุกค่าอ้าง CSS variable `--ntg-progress-bar-*`, `--ntg-circular-progress-bar-*`, `--ntg-semi-circular-progress-bar-*` ห้ามพิมพ์ตัวเลขเอง
+2. ค่าทุกค่าอ้าง CSS variable `--otpds-progress-bar-*`, `--otpds-circular-progress-bar-*`, `--otpds-semi-circular-progress-bar-*` ห้ามพิมพ์ตัวเลขเอง
 3. **ต้องส่งชื่อทุกครั้ง** เพราะมาตรฐานระบุ `Accessible Name Required: True`
 4. **ตอนไม่รู้ค่าให้ตัด `aria-valuenow` ทิ้ง ห้ามใส่ศูนย์**
 5. อย่าวางตัวเลขไว้ข้างในกล่อง `progressbar` เพราะ `Children Presentational: True` ทำให้โปรแกรมอ่านหน้าจอข้ามไป
@@ -188,9 +188,9 @@ sources_of_truth:
 
 | กลุ่ม | จำนวน | ตัวอย่างชื่อฝั่งโค้ด |
 |---|---:|---|
-| `progress-bar` | 16 | `--ntg-progress-bar-height-md` `--ntg-progress-bar-hz-gap-md` `--ntg-progress-bar-vc-gap-md` `--ntg-progress-bar-radius-full` |
-| `circular-progress-bar` | 15 | `--ntg-circular-progress-bar-size-md` `--ntg-circular-progress-bar-diameter-md` `--ntg-circular-progress-bar-stroke-md` |
-| `semi-circular-progress-bar` | 20 | `--ntg-semi-circular-progress-bar-height-md` `--ntg-semi-circular-progress-bar-size-md` |
+| `progress-bar` | 16 | `--otpds-progress-bar-height-md` `--otpds-progress-bar-hz-gap-md` `--otpds-progress-bar-vc-gap-md` `--otpds-progress-bar-radius-full` |
+| `circular-progress-bar` | 15 | `--otpds-circular-progress-bar-size-md` `--otpds-circular-progress-bar-diameter-md` `--otpds-circular-progress-bar-stroke-md` |
+| `semi-circular-progress-bar` | 20 | `--otpds-semi-circular-progress-bar-height-md` `--otpds-semi-circular-progress-bar-size-md` |
 
 ### 4.13 ไฟล์ที่เกี่ยวข้อง
 

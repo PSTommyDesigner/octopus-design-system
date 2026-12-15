@@ -155,289 +155,289 @@
           "rows": [
             [
               "display/xl\nText Style",
-              ".ntg-typography-display-xl\nCSS class",
+              ".otpds-typography-display-xl\nCSS class",
               "Prompt SemiBold\n56 / 84",
               "หัวใหญ่พิเศษ hero/ปก"
             ],
             [
               "display/lg\nText Style",
-              ".ntg-typography-display-lg\nCSS class",
+              ".otpds-typography-display-lg\nCSS class",
               "Prompt SemiBold\n48 / 72",
               "hero รอง/เปิดหมวด"
             ],
             [
               "display/md\nText Style",
-              ".ntg-typography-display-md\nCSS class",
+              ".otpds-typography-display-md\nCSS class",
               "Prompt SemiBold\n40 / 58",
               "feature banner/โปรโมชัน"
             ],
             [
               "display/sm\nText Style",
-              ".ntg-typography-display-sm\nCSS class",
+              ".otpds-typography-display-sm\nCSS class",
               "Prompt SemiBold\n32 / 46",
               "จุดเด่นรองในหน้า"
             ],
             [
               "display/xs\nText Style",
-              ".ntg-typography-display-xs\nCSS class",
+              ".otpds-typography-display-xs\nCSS class",
               "Prompt SemiBold\n26 / 36",
               "จุดเน้นขนาดย่อม"
             ],
             [
               "page-heading/xl\nText Style",
-              ".ntg-typography-page-heading-xl\nCSS class",
+              ".otpds-typography-page-heading-xl\nCSS class",
               "Prompt SemiBold\n40 / 58",
               "พาดหัวข่าวหลัก (H1) ใหญ่"
             ],
             [
               "page-heading/lg\nText Style",
-              ".ntg-typography-page-heading-lg\nCSS class",
+              ".otpds-typography-page-heading-lg\nCSS class",
               "Prompt SemiBold\n32 / 46",
               "พาดหัวข่าว (H1) มาตรฐาน"
             ],
             [
               "page-heading/md\nText Style",
-              ".ntg-typography-page-heading-md\nCSS class",
+              ".otpds-typography-page-heading-md\nCSS class",
               "Prompt SemiBold\n26 / 36",
               "พาดหัว (H1) กะทัดรัด"
             ],
             [
               "page-heading/sm\nText Style",
-              ".ntg-typography-page-heading-sm\nCSS class",
+              ".otpds-typography-page-heading-sm\nCSS class",
               "Prompt SemiBold\n24 / 34",
               "ชื่อหน้าบนมือถือ"
             ],
             [
               "page-heading/xs\nText Style",
-              ".ntg-typography-page-heading-xs\nCSS class",
+              ".otpds-typography-page-heading-xs\nCSS class",
               "Prompt SemiBold\n22 / 34",
               "หัวในพื้นที่จำกัด"
             ],
             [
               "section-heading/xl\nText Style",
-              ".ntg-typography-section-heading-xl\nCSS class",
+              ".otpds-typography-section-heading-xl\nCSS class",
               "Prompt Medium\n26 / 36",
               "หัว section ใหญ่ (H2)"
             ],
             [
               "section-heading/lg\nText Style",
-              ".ntg-typography-section-heading-lg\nCSS class",
+              ".otpds-typography-section-heading-lg\nCSS class",
               "Prompt Medium\n24 / 34",
               "หัว section (H2)"
             ],
             [
               "section-heading/md\nText Style",
-              ".ntg-typography-section-heading-md\nCSS class",
+              ".otpds-typography-section-heading-md\nCSS class",
               "Prompt Medium\n22 / 34",
               "หัวข้อย่อย (H3)"
             ],
             [
               "section-heading/sm\nText Style",
-              ".ntg-typography-section-heading-sm\nCSS class",
+              ".otpds-typography-section-heading-sm\nCSS class",
               "Prompt Medium\n20 / 30",
               "หัวย่อยรอง"
             ],
             [
               "section-heading/xs\nText Style",
-              ".ntg-typography-section-heading-xs\nCSS class",
+              ".otpds-typography-section-heading-xs\nCSS class",
               "Prompt Medium\n18 / 28",
               "หัวย่อยสุด (H4)"
             ],
             [
               "title/xl\nText Style",
-              ".ntg-typography-title-xl\nCSS class",
+              ".otpds-typography-title-xl\nCSS class",
               "Prompt Medium\n22 / 34",
               "หัว card/module ใหญ่"
             ],
             [
               "title/lg\nText Style",
-              ".ntg-typography-title-lg\nCSS class",
+              ".otpds-typography-title-lg\nCSS class",
               "Prompt Medium\n20 / 30",
               "หัว card ทั่วไป"
             ],
             [
               "title/md\nText Style",
-              ".ntg-typography-title-md\nCSS class",
+              ".otpds-typography-title-md\nCSS class",
               "Prompt Medium\n18 / 28",
               "หัว card/กล่องเนื้อหา"
             ],
             [
               "title/sm\nText Style",
-              ".ntg-typography-title-sm\nCSS class",
+              ".otpds-typography-title-sm\nCSS class",
               "Prompt Medium\n16 / 26",
               "หัว card เล็ก/list"
             ],
             [
               "title/xs\nText Style",
-              ".ntg-typography-title-xs\nCSS class",
+              ".otpds-typography-title-xs\nCSS class",
               "Prompt Medium\n14 / 24",
               "หัว card เล็กสุด"
             ],
             [
               "body/xl\nText Style",
-              ".ntg-typography-body-xl\nCSS class",
+              ".otpds-typography-body-xl\nCSS class",
               "Prompt Regular\n20 / 30",
               "intro/นำ UI ตัวใหญ่"
             ],
             [
               "body/lg\nText Style",
-              ".ntg-typography-body-lg\nCSS class",
+              ".otpds-typography-body-lg\nCSS class",
               "Prompt Regular\n18 / 28",
               "description เด่น"
             ],
             [
               "body/md\nText Style",
-              ".ntg-typography-body-md\nCSS class",
+              ".otpds-typography-body-md\nCSS class",
               "Prompt Regular\n16 / 26",
               "เนื้อความทั่วไป (default)"
             ],
             [
               "body/sm\nText Style",
-              ".ntg-typography-body-sm\nCSS class",
+              ".otpds-typography-body-sm\nCSS class",
               "Prompt Regular\n14 / 24",
               "เนื้อความรอง/tooltip"
             ],
             [
               "body/xs\nText Style",
-              ".ntg-typography-body-xs\nCSS class",
+              ".otpds-typography-body-xs\nCSS class",
               "Prompt Regular\n12 / 22",
               "เนื้อความเล็ก/หมายเหตุ"
             ],
             [
               "article/xl\nText Style",
-              ".ntg-typography-article-xl\nCSS class",
+              ".otpds-typography-article-xl\nCSS class",
               "Sarabun Regular\n20 / 36",
               "นำบทความ/lead"
             ],
             [
               "article/lg\nText Style",
-              ".ntg-typography-article-lg\nCSS class",
+              ".otpds-typography-article-lg\nCSS class",
               "Sarabun Regular\n18 / 34",
               "เนื้อบทความหลัก"
             ],
             [
               "article/md\nText Style",
-              ".ntg-typography-article-md\nCSS class",
+              ".otpds-typography-article-md\nCSS class",
               "Sarabun Regular\n16 / 32",
               "เนื้อบทความ default"
             ],
             [
               "article/sm\nText Style",
-              ".ntg-typography-article-sm\nCSS class",
+              ".otpds-typography-article-sm\nCSS class",
               "Sarabun Regular\n14 / 30",
               "เนื้อบทความรอง"
             ],
             [
               "article/xs\nText Style",
-              ".ntg-typography-article-xs\nCSS class",
+              ".otpds-typography-article-xs\nCSS class",
               "Sarabun Regular\n12 / 28",
               "หมายเหตุในบทความ"
             ],
             [
               "article/pullquote/xl\nText Style",
-              ".ntg-typography-article-pullquote-xl\nCSS class",
+              ".otpds-typography-article-pullquote-xl\nCSS class",
               "Sarabun Medium\n20 / 36",
               "ยกคำพูดเด่น ใหญ่สุด"
             ],
             [
               "article/pullquote/lg\nText Style",
-              ".ntg-typography-article-pullquote-lg\nCSS class",
+              ".otpds-typography-article-pullquote-lg\nCSS class",
               "Sarabun Medium\n18 / 34",
               "ประโยคเด่นในบทความ"
             ],
             [
               "article/pullquote/md\nText Style",
-              ".ntg-typography-article-pullquote-md\nCSS class",
+              ".otpds-typography-article-pullquote-md\nCSS class",
               "Sarabun Medium\n16 / 32",
               "ยกข้อความเน้น"
             ],
             [
               "article/pullquote/sm\nText Style",
-              ".ntg-typography-article-pullquote-sm\nCSS class",
+              ".otpds-typography-article-pullquote-sm\nCSS class",
               "Sarabun Medium\n14 / 30",
               "เน้นข้อความสั้น"
             ],
             [
               "article/pullquote/xs\nText Style",
-              ".ntg-typography-article-pullquote-xs\nCSS class",
+              ".otpds-typography-article-pullquote-xs\nCSS class",
               "Sarabun Medium\n12 / 28",
               "เน้นในพื้นที่แคบ"
             ],
             [
               "meta/byline\nText Style",
-              ".ntg-typography-meta-byline\nCSS class",
+              ".otpds-typography-meta-byline\nCSS class",
               "Prompt Medium\n14 / 24",
               "ชื่อผู้เขียน"
             ],
             [
               "meta/overline\nText Style",
-              ".ntg-typography-meta-overline\nCSS class",
+              ".otpds-typography-meta-overline\nCSS class",
               "Prompt SemiBold\n12 / 22",
               "kicker/หมวด"
             ],
             [
               "meta/timestamp\nText Style",
-              ".ntg-typography-meta-timestamp\nCSS class",
+              ".otpds-typography-meta-timestamp\nCSS class",
               "Prompt Regular\n12 / 22",
               "วันเวลา"
             ],
             [
               "meta/caption\nText Style",
-              ".ntg-typography-meta-caption\nCSS class",
+              ".otpds-typography-meta-caption\nCSS class",
               "Prompt Regular\n12 / 22",
               "คำบรรยายภาพ"
             ],
             [
               "meta/read-time\nText Style",
-              ".ntg-typography-meta-read-time\nCSS class",
+              ".otpds-typography-meta-read-time\nCSS class",
               "Prompt Medium\n12 / 22",
               "เวลาอ่าน"
             ],
             [
               "meta/helper\nText Style",
-              ".ntg-typography-meta-helper\nCSS class",
+              ".otpds-typography-meta-helper\nCSS class",
               "Prompt Regular\n12 / 22",
               "hint ฟอร์ม"
             ],
             [
               "meta/credit\nText Style",
-              ".ntg-typography-meta-credit\nCSS class",
+              ".otpds-typography-meta-credit\nCSS class",
               "Prompt Regular\n10 / 16",
               "เครดิตภาพ"
             ],
             [
               "meta/micro\nText Style",
-              ".ntg-typography-meta-micro\nCSS class",
+              ".otpds-typography-meta-micro\nCSS class",
               "Prompt Regular\n8 / 12",
               "เล็กสุด/legal"
             ],
             [
               "label/xl\nText Style",
-              ".ntg-typography-label-xl\nCSS class",
+              ".otpds-typography-label-xl\nCSS class",
               "Prompt Medium\n18 / 28",
               "ปุ่มใหญ่/tab"
             ],
             [
               "label/lg\nText Style",
-              ".ntg-typography-label-lg\nCSS class",
+              ".otpds-typography-label-lg\nCSS class",
               "Prompt Medium\n16 / 26",
               "ปุ่มหลัก/เมนู"
             ],
             [
               "label/md\nText Style",
-              ".ntg-typography-label-md\nCSS class",
+              ".otpds-typography-label-md\nCSS class",
               "Prompt Medium\n14 / 24",
               "ปุ่ม default/chip"
             ],
             [
               "label/sm\nText Style",
-              ".ntg-typography-label-sm\nCSS class",
+              ".otpds-typography-label-sm\nCSS class",
               "Prompt Medium\n12 / 22",
               "badge/tag"
             ],
             [
               "label/xs\nText Style",
-              ".ntg-typography-label-xs\nCSS class",
+              ".otpds-typography-label-xs\nCSS class",
               "Prompt Medium\n10 / 16",
               "tag จิ๋ว"
             ]
@@ -469,49 +469,49 @@
         {
           "type": "fontFamily",
           "sample": "Prompt สวัสดี กขคง",
-          "family": "--ntg-typography-font-family-primary",
+          "family": "--otpds-typography-font-family-primary",
           "title": "ฟอนต์หลัก งานหน้าจอ / UI",
           "usage": "ใช้กับ: หัวข้อ ป้าย ข้อมูลข่าว เนื้อความทั่วไป",
           "weights": [
             {
               "label": "Regular 400",
-              "weight": "--ntg-typography-font-weight-regular"
+              "weight": "--otpds-typography-font-weight-regular"
             },
             {
               "label": "Medium 500",
-              "weight": "--ntg-typography-font-weight-medium"
+              "weight": "--otpds-typography-font-weight-medium"
             },
             {
               "label": "SemiBold 600",
-              "weight": "--ntg-typography-font-weight-bold"
+              "weight": "--otpds-typography-font-weight-bold"
             }
           ]
         },
         {
           "type": "fontFamily",
           "sample": "Sarabun สวัสดี กขคง",
-          "family": "--ntg-typography-font-family-article",
+          "family": "--otpds-typography-font-family-article",
           "title": "ฟอนต์บทความ editorial",
           "usage": "ใช้กับ: เนื้อบทความ (เฉพาะหน้าอ่าน)",
           "weights": [
             {
               "label": "Regular 400",
-              "weight": "--ntg-typography-font-weight-regular"
+              "weight": "--otpds-typography-font-weight-regular"
             },
             {
               "label": "Medium 500",
-              "weight": "--ntg-typography-font-weight-medium"
+              "weight": "--otpds-typography-font-weight-medium"
             },
             {
               "label": "SemiBold 600",
-              "weight": "--ntg-typography-font-weight-bold"
+              "weight": "--otpds-typography-font-weight-bold"
             }
           ]
         },
         {
           "type": "p",
           "text": "ความหนาตามหน้าที่ หนา: หัวหลัก (display page-heading overline) กลาง: หัวรอง/ป้าย/ปุ่ม (section-heading title label pullquote byline read-time) บาง: เนื้อความและข้อมูลประกอบ (body article meta ที่เหลือ)",
-          "color": "--ntg-color-text-general-label",
+          "color": "--otpds-color-text-general-label",
           "textStyle": "body-sm"
         },
         {
@@ -525,162 +525,162 @@
           "name": "h1",
           "spec": "64/94",
           "sample": "Nation สวัสดี Ag",
-          "family": "--ntg-typography-font-family-primary",
-          "size": "--ntg-typography-font-size-h1",
-          "lineHeight": "--ntg-typography-line-height-h1"
+          "family": "--otpds-typography-font-family-primary",
+          "size": "--otpds-typography-font-size-h1",
+          "lineHeight": "--otpds-typography-line-height-h1"
         },
         {
           "type": "scale",
           "name": "h2",
           "spec": "56/84",
           "sample": "Nation สวัสดี Ag",
-          "family": "--ntg-typography-font-family-primary",
-          "size": "--ntg-typography-font-size-h2",
-          "lineHeight": "--ntg-typography-line-height-h2"
+          "family": "--otpds-typography-font-family-primary",
+          "size": "--otpds-typography-font-size-h2",
+          "lineHeight": "--otpds-typography-line-height-h2"
         },
         {
           "type": "scale",
           "name": "h3",
           "spec": "48/72",
           "sample": "Nation สวัสดี Ag",
-          "family": "--ntg-typography-font-family-primary",
-          "size": "--ntg-typography-font-size-h3",
-          "lineHeight": "--ntg-typography-line-height-h3"
+          "family": "--otpds-typography-font-family-primary",
+          "size": "--otpds-typography-font-size-h3",
+          "lineHeight": "--otpds-typography-line-height-h3"
         },
         {
           "type": "scale",
           "name": "h4",
           "spec": "40/58",
           "sample": "Nation สวัสดี Ag",
-          "family": "--ntg-typography-font-family-primary",
-          "size": "--ntg-typography-font-size-h4",
-          "lineHeight": "--ntg-typography-line-height-h4"
+          "family": "--otpds-typography-font-family-primary",
+          "size": "--otpds-typography-font-size-h4",
+          "lineHeight": "--otpds-typography-line-height-h4"
         },
         {
           "type": "scale",
           "name": "h5",
           "spec": "32/46",
           "sample": "Nation สวัสดี Ag",
-          "family": "--ntg-typography-font-family-primary",
-          "size": "--ntg-typography-font-size-h5",
-          "lineHeight": "--ntg-typography-line-height-h5"
+          "family": "--otpds-typography-font-family-primary",
+          "size": "--otpds-typography-font-size-h5",
+          "lineHeight": "--otpds-typography-line-height-h5"
         },
         {
           "type": "scale",
           "name": "h6",
           "spec": "26/36",
           "sample": "Nation สวัสดี Ag",
-          "family": "--ntg-typography-font-family-primary",
-          "size": "--ntg-typography-font-size-h6",
-          "lineHeight": "--ntg-typography-line-height-h6"
+          "family": "--otpds-typography-font-family-primary",
+          "size": "--otpds-typography-font-size-h6",
+          "lineHeight": "--otpds-typography-line-height-h6"
         },
         {
           "type": "scale",
           "name": "text-3xl",
           "spec": "24/34",
           "sample": "Nation สวัสดี Ag",
-          "family": "--ntg-typography-font-family-primary",
-          "size": "--ntg-typography-font-size-text-3xl",
-          "lineHeight": "--ntg-typography-line-height-text-3xl"
+          "family": "--otpds-typography-font-family-primary",
+          "size": "--otpds-typography-font-size-text-3xl",
+          "lineHeight": "--otpds-typography-line-height-text-3xl"
         },
         {
           "type": "scale",
           "name": "text-2xl",
           "spec": "22/34",
           "sample": "Nation สวัสดี Ag",
-          "family": "--ntg-typography-font-family-primary",
-          "size": "--ntg-typography-font-size-text-2xl",
-          "lineHeight": "--ntg-typography-line-height-text-2xl"
+          "family": "--otpds-typography-font-family-primary",
+          "size": "--otpds-typography-font-size-text-2xl",
+          "lineHeight": "--otpds-typography-line-height-text-2xl"
         },
         {
           "type": "scale",
           "name": "text-xl",
           "spec": "20/30",
           "sample": "Nation สวัสดี Ag",
-          "family": "--ntg-typography-font-family-primary",
-          "size": "--ntg-typography-font-size-text-xl",
-          "lineHeight": "--ntg-typography-line-height-text-xl"
+          "family": "--otpds-typography-font-family-primary",
+          "size": "--otpds-typography-font-size-text-xl",
+          "lineHeight": "--otpds-typography-line-height-text-xl"
         },
         {
           "type": "scale",
           "name": "text-lg",
           "spec": "18/28",
           "sample": "Nation สวัสดี Ag",
-          "family": "--ntg-typography-font-family-primary",
-          "size": "--ntg-typography-font-size-text-lg",
-          "lineHeight": "--ntg-typography-line-height-text-lg"
+          "family": "--otpds-typography-font-family-primary",
+          "size": "--otpds-typography-font-size-text-lg",
+          "lineHeight": "--otpds-typography-line-height-text-lg"
         },
         {
           "type": "scale",
           "name": "text-md",
           "spec": "16/26",
           "sample": "Nation สวัสดี Ag",
-          "family": "--ntg-typography-font-family-primary",
-          "size": "--ntg-typography-font-size-text-md",
-          "lineHeight": "--ntg-typography-line-height-text-md"
+          "family": "--otpds-typography-font-family-primary",
+          "size": "--otpds-typography-font-size-text-md",
+          "lineHeight": "--otpds-typography-line-height-text-md"
         },
         {
           "type": "scale",
           "name": "text-sm",
           "spec": "14/24",
           "sample": "Nation สวัสดี Ag",
-          "family": "--ntg-typography-font-family-primary",
-          "size": "--ntg-typography-font-size-text-sm",
-          "lineHeight": "--ntg-typography-line-height-text-sm"
+          "family": "--otpds-typography-font-family-primary",
+          "size": "--otpds-typography-font-size-text-sm",
+          "lineHeight": "--otpds-typography-line-height-text-sm"
         },
         {
           "type": "scale",
           "name": "text-xs",
           "spec": "12/22",
           "sample": "Nation สวัสดี Ag",
-          "family": "--ntg-typography-font-family-primary",
-          "size": "--ntg-typography-font-size-text-xs",
-          "lineHeight": "--ntg-typography-line-height-text-xs"
+          "family": "--otpds-typography-font-family-primary",
+          "size": "--otpds-typography-font-size-text-xs",
+          "lineHeight": "--otpds-typography-line-height-text-xs"
         },
         {
           "type": "scale",
           "name": "text-2xs",
           "spec": "10/16",
           "sample": "Nation สวัสดี Ag",
-          "family": "--ntg-typography-font-family-primary",
-          "size": "--ntg-typography-font-size-text-2xs",
-          "lineHeight": "--ntg-typography-line-height-text-2xs"
+          "family": "--otpds-typography-font-family-primary",
+          "size": "--otpds-typography-font-size-text-2xs",
+          "lineHeight": "--otpds-typography-line-height-text-2xs"
         },
         {
           "type": "scale",
           "name": "text-3xs",
           "spec": "8/12",
           "sample": "Nation สวัสดี Ag",
-          "family": "--ntg-typography-font-family-primary",
-          "size": "--ntg-typography-font-size-text-3xs",
-          "lineHeight": "--ntg-typography-line-height-text-3xs"
+          "family": "--otpds-typography-font-family-primary",
+          "size": "--otpds-typography-font-size-text-3xs",
+          "lineHeight": "--otpds-typography-line-height-text-3xs"
         },
         {
           "type": "scale",
           "name": "read-lg",
           "spec": "18/34",
           "sample": "Nation สวัสดี Ag",
-          "family": "--ntg-typography-font-family-article",
-          "size": "--ntg-typography-font-size-read-lg",
-          "lineHeight": "--ntg-typography-line-height-read-lg"
+          "family": "--otpds-typography-font-family-article",
+          "size": "--otpds-typography-font-size-read-lg",
+          "lineHeight": "--otpds-typography-line-height-read-lg"
         },
         {
           "type": "scale",
           "name": "read-md",
           "spec": "16/32",
           "sample": "Nation สวัสดี Ag",
-          "family": "--ntg-typography-font-family-article",
-          "size": "--ntg-typography-font-size-read-md",
-          "lineHeight": "--ntg-typography-line-height-read-md"
+          "family": "--otpds-typography-font-family-article",
+          "size": "--otpds-typography-font-size-read-md",
+          "lineHeight": "--otpds-typography-line-height-read-md"
         },
         {
           "type": "scale",
           "name": "read-sm",
           "spec": "14/30",
           "sample": "Nation สวัสดี Ag",
-          "family": "--ntg-typography-font-family-article",
-          "size": "--ntg-typography-font-size-read-sm",
-          "lineHeight": "--ntg-typography-line-height-read-sm"
+          "family": "--otpds-typography-font-family-article",
+          "size": "--otpds-typography-font-size-read-sm",
+          "lineHeight": "--otpds-typography-line-height-read-sm"
         }
       ]
     },
@@ -700,7 +700,7 @@
           "type": "specimen",
           "sample": "ข่าวเด่นวันนี้ Nation",
           "style": "display/xl",
-          "className": "ntg-typography-display-xl",
+          "className": "otpds-typography-display-xl",
           "meta": "56/84 Bold",
           "usage": "หัวใหญ่พิเศษสุด hero/ปกเต็มจอหน้าแรก เช่น พาดหัวปกสกู๊ปพิเศษ"
         },
@@ -708,7 +708,7 @@
           "type": "specimen",
           "sample": "ข่าวเด่นวันนี้ Nation",
           "style": "display/lg",
-          "className": "ntg-typography-display-lg",
+          "className": "otpds-typography-display-lg",
           "meta": "48/72 Bold",
           "usage": "hero รอง/หน้า landing เปิดหมวด เช่น หัวหน้าหมวดเศรษฐกิจ"
         },
@@ -716,7 +716,7 @@
           "type": "specimen",
           "sample": "ข่าวเด่นวันนี้ Nation",
           "style": "display/md",
-          "className": "ntg-typography-display-md",
+          "className": "otpds-typography-display-md",
           "meta": "40/58 Bold",
           "usage": "feature banner/โปรโมชัน เช่น แบนเนอร์แคมเปญ"
         },
@@ -724,7 +724,7 @@
           "type": "specimen",
           "sample": "ข่าวเด่นวันนี้ Nation",
           "style": "display/sm",
-          "className": "ntg-typography-display-sm",
+          "className": "otpds-typography-display-sm",
           "meta": "32/46 Bold",
           "usage": "จุดเด่นรองในหน้า เช่น หัวบล็อกไฮไลต์"
         },
@@ -732,7 +732,7 @@
           "type": "specimen",
           "sample": "ข่าวเด่นวันนี้ Nation",
           "style": "display/xs",
-          "className": "ntg-typography-display-xs",
+          "className": "otpds-typography-display-xs",
           "meta": "26/36 Bold",
           "usage": "จุดเน้นขนาดย่อม เช่น ตัวเลขสถิติเด่น"
         },
@@ -746,7 +746,7 @@
           "type": "specimen",
           "sample": "ข่าวเด่นวันนี้ Nation",
           "style": "page-heading/xl",
-          "className": "ntg-typography-page-heading-xl",
+          "className": "otpds-typography-page-heading-xl",
           "meta": "40/58 Bold",
           "usage": "พาดหัวข่าวหลัก (H1) ใหญ่ เช่น พาดหัวข่าวใหญ่หน้าใน"
         },
@@ -754,7 +754,7 @@
           "type": "specimen",
           "sample": "ข่าวเด่นวันนี้ Nation",
           "style": "page-heading/lg",
-          "className": "ntg-typography-page-heading-lg",
+          "className": "otpds-typography-page-heading-lg",
           "meta": "32/46 Bold",
           "usage": "พาดหัวข่าว (H1) มาตรฐาน เช่น พาดหัวข่าวรายวัน"
         },
@@ -762,7 +762,7 @@
           "type": "specimen",
           "sample": "ข่าวเด่นวันนี้ Nation",
           "style": "page-heading/md",
-          "className": "ntg-typography-page-heading-md",
+          "className": "otpds-typography-page-heading-md",
           "meta": "26/36 Bold",
           "usage": "พาดหัว (H1) กะทัดรัด เช่น หัวข่าวในลิสต์เด่น"
         },
@@ -770,7 +770,7 @@
           "type": "specimen",
           "sample": "ข่าวเด่นวันนี้ Nation",
           "style": "page-heading/sm",
-          "className": "ntg-typography-page-heading-sm",
+          "className": "otpds-typography-page-heading-sm",
           "meta": "24/34 Bold",
           "usage": "หัวบทความบนมือถือ เช่น พาดหัวข่าวจอเล็ก"
         },
@@ -778,7 +778,7 @@
           "type": "specimen",
           "sample": "ข่าวเด่นวันนี้ Nation",
           "style": "page-heading/xs",
-          "className": "ntg-typography-page-heading-xs",
+          "className": "otpds-typography-page-heading-xs",
           "meta": "22/34 Bold",
           "usage": "หัวในพื้นที่จำกัด เช่น หัวข่าวใน widget"
         },
@@ -792,7 +792,7 @@
           "type": "specimen",
           "sample": "หัวข้อในหน้า Section",
           "style": "section-heading/xl",
-          "className": "ntg-typography-section-heading-xl",
+          "className": "otpds-typography-section-heading-xl",
           "meta": "26/36 Medium",
           "usage": "แบ่งส่วนหลักในหน้า (H2) เช่น \"ข่าวที่เกี่ยวข้อง\""
         },
@@ -800,7 +800,7 @@
           "type": "specimen",
           "sample": "หัวข้อในหน้า Section",
           "style": "section-heading/lg",
-          "className": "ntg-typography-section-heading-lg",
+          "className": "otpds-typography-section-heading-lg",
           "meta": "24/34 Medium",
           "usage": "หัวกลุ่มเนื้อหา (H2) เช่น \"อ่านต่อ\""
         },
@@ -808,7 +808,7 @@
           "type": "specimen",
           "sample": "หัวข้อในหน้า Section",
           "style": "section-heading/md",
-          "className": "ntg-typography-section-heading-md",
+          "className": "otpds-typography-section-heading-md",
           "meta": "22/34 Medium",
           "usage": "หัวหัวข้อในบทความ (H3) เช่น หัวย่อหน้าในสกู๊ป"
         },
@@ -816,7 +816,7 @@
           "type": "specimen",
           "sample": "หัวข้อในหน้า Section",
           "style": "section-heading/sm",
-          "className": "ntg-typography-section-heading-sm",
+          "className": "otpds-typography-section-heading-sm",
           "meta": "20/30 Medium",
           "usage": "หัวย่อยรอง เช่น หัวรายการย่อย"
         },
@@ -824,7 +824,7 @@
           "type": "specimen",
           "sample": "หัวข้อในหน้า Section",
           "style": "section-heading/xs",
-          "className": "ntg-typography-section-heading-xs",
+          "className": "otpds-typography-section-heading-xs",
           "meta": "18/28 Medium",
           "usage": "หัวเล็กในเนื้อหา (H4) เช่น หัวกล่องข้อมูล"
         },
@@ -838,7 +838,7 @@
           "type": "specimen",
           "sample": "หัวการ์ดตัวอย่าง Card",
           "style": "title/xl",
-          "className": "ntg-typography-title-xl",
+          "className": "otpds-typography-title-xl",
           "meta": "22/34 Medium",
           "usage": "หัวกล่องเนื้อหาเด่น เช่น หัวการ์ดข่าวแนะนำ"
         },
@@ -846,7 +846,7 @@
           "type": "specimen",
           "sample": "หัวการ์ดตัวอย่าง Card",
           "style": "title/lg",
-          "className": "ntg-typography-title-lg",
+          "className": "otpds-typography-title-lg",
           "meta": "20/30 Medium",
           "usage": "หัวกล่อง/widget เช่น หัวการ์ดในกริดข่าว"
         },
@@ -854,7 +854,7 @@
           "type": "specimen",
           "sample": "หัวการ์ดตัวอย่าง Card",
           "style": "title/md",
-          "className": "ntg-typography-title-md",
+          "className": "otpds-typography-title-md",
           "meta": "18/28 Medium",
           "usage": "หัวโมดูลมาตรฐาน เช่น หัวกล่อง \"ข่าวยอดนิยม\""
         },
@@ -862,7 +862,7 @@
           "type": "specimen",
           "sample": "หัวการ์ดตัวอย่าง Card",
           "style": "title/sm",
-          "className": "ntg-typography-title-sm",
+          "className": "otpds-typography-title-sm",
           "meta": "16/26 Medium",
           "usage": "หัวรายการ/list เช่น หัวไอเทมในลิสต์"
         },
@@ -870,7 +870,7 @@
           "type": "specimen",
           "sample": "หัวการ์ดตัวอย่าง Card",
           "style": "title/xs",
-          "className": "ntg-typography-title-xs",
+          "className": "otpds-typography-title-xs",
           "meta": "14/24 Medium",
           "usage": "หัวในพื้นที่แคบ เช่น หัวแท็บย่อย"
         },
@@ -884,7 +884,7 @@
           "type": "specimen",
           "sample": "เนื้อความส่วนติดต่อผู้ใช้ด้วยฟอนต์ Prompt",
           "style": "body/xl",
-          "className": "ntg-typography-body-xl",
+          "className": "otpds-typography-body-xl",
           "meta": "20/30 Regular",
           "usage": "intro/lead ในหน้า UI เช่น คำโปรยใต้หัวหน้า"
         },
@@ -892,7 +892,7 @@
           "type": "specimen",
           "sample": "เนื้อความส่วนติดต่อผู้ใช้ด้วยฟอนต์ Prompt",
           "style": "body/lg",
-          "className": "ntg-typography-body-lg",
+          "className": "otpds-typography-body-lg",
           "meta": "18/28 Regular",
           "usage": "description นำ section เช่น คำอธิบายฟีเจอร์"
         },
@@ -900,7 +900,7 @@
           "type": "specimen",
           "sample": "เนื้อความส่วนติดต่อผู้ใช้ด้วยฟอนต์ Prompt",
           "style": "body/md",
-          "className": "ntg-typography-body-md",
+          "className": "otpds-typography-body-md",
           "meta": "16/26 Regular",
           "usage": "ข้อความใน dialog/panel/Description เช่น รายละเอียดในกล่อง"
         },
@@ -908,7 +908,7 @@
           "type": "specimen",
           "sample": "เนื้อความส่วนติดต่อผู้ใช้ด้วยฟอนต์ Prompt",
           "style": "body/sm",
-          "className": "ntg-typography-body-sm",
+          "className": "otpds-typography-body-sm",
           "meta": "14/24 Regular",
           "usage": "tooltip/คำอธิบายย่อย เช่น ข้อความช่วยเหลือสั้น"
         },
@@ -916,7 +916,7 @@
           "type": "specimen",
           "sample": "เนื้อความส่วนติดต่อผู้ใช้ด้วยฟอนต์ Prompt",
           "style": "body/xs",
-          "className": "ntg-typography-body-xs",
+          "className": "otpds-typography-body-xs",
           "meta": "12/22 Regular",
           "usage": "หมายเหตุ UI เช่น note ใต้การ์ด"
         },
@@ -930,7 +930,7 @@
           "type": "specimen",
           "sample": "เนื้อหาบทความอ่านสบายตาด้วยฟอนต์ Sarabun",
           "style": "article/xl",
-          "className": "ntg-typography-article-xl",
+          "className": "otpds-typography-article-xl",
           "meta": "20/36 Regular",
           "usage": "ย่อหน้านำบทความ/lead เช่น ย่อหน้าเปิดสกู๊ป"
         },
@@ -938,7 +938,7 @@
           "type": "specimen",
           "sample": "เนื้อหาบทความอ่านสบายตาด้วยฟอนต์ Sarabun",
           "style": "article/lg",
-          "className": "ntg-typography-article-lg",
+          "className": "otpds-typography-article-lg",
           "meta": "18/34 Regular",
           "usage": "ย่อหน้าเนื้อข่าว อ่านสบายตา เช่น เนื้อหาข่าวใต้พาดหัว"
         },
@@ -946,7 +946,7 @@
           "type": "specimen",
           "sample": "เนื้อหาบทความอ่านสบายตาด้วยฟอนต์ Sarabun",
           "style": "article/md",
-          "className": "ntg-typography-article-md",
+          "className": "otpds-typography-article-md",
           "meta": "16/32 Regular",
           "usage": "เนื้อหาบทความทั่วไป เช่น ย่อหน้าในบทความ"
         },
@@ -954,7 +954,7 @@
           "type": "specimen",
           "sample": "เนื้อหาบทความอ่านสบายตาด้วยฟอนต์ Sarabun",
           "style": "article/sm",
-          "className": "ntg-typography-article-sm",
+          "className": "otpds-typography-article-sm",
           "meta": "14/30 Regular",
           "usage": "เนื้อหาเสริม/คำอธิบายยาว เช่น คำบรรยายใต้กราฟิก"
         },
@@ -962,7 +962,7 @@
           "type": "specimen",
           "sample": "เนื้อหาบทความอ่านสบายตาด้วยฟอนต์ Sarabun",
           "style": "article/xs",
-          "className": "ntg-typography-article-xs",
+          "className": "otpds-typography-article-xs",
           "meta": "12/28 Regular",
           "usage": "หมายเหตุในบทความ เช่น เชิงอรรถ"
         },
@@ -976,7 +976,7 @@
           "type": "specimen",
           "sample": "ปุ่มกดตัวอย่าง",
           "style": "label/xl",
-          "className": "ntg-typography-label-xl",
+          "className": "otpds-typography-label-xl",
           "meta": "18/28 Medium",
           "usage": "ปุ่มใหญ่/tab เด่น เช่น ปุ่ม CTA หลัก"
         },
@@ -984,7 +984,7 @@
           "type": "specimen",
           "sample": "ปุ่มกดตัวอย่าง",
           "style": "label/lg",
-          "className": "ntg-typography-label-lg",
+          "className": "otpds-typography-label-lg",
           "meta": "16/26 Medium",
           "usage": "ปุ่มหลัก/เมนู เช่น \"สมัครสมาชิก\""
         },
@@ -992,7 +992,7 @@
           "type": "specimen",
           "sample": "ปุ่มกดตัวอย่าง",
           "style": "label/md",
-          "className": "ntg-typography-label-md",
+          "className": "otpds-typography-label-md",
           "meta": "14/24 Medium",
           "usage": "ปุ่มทั่วไป/label ช่องกรอก เช่น \"บันทึก\" บนปุ่ม"
         },
@@ -1000,7 +1000,7 @@
           "type": "specimen",
           "sample": "ปุ่มกดตัวอย่าง",
           "style": "label/sm",
-          "className": "ntg-typography-label-sm",
+          "className": "otpds-typography-label-sm",
           "meta": "12/22 Medium",
           "usage": "แท็ก/ป้ายสถานะ เช่น \"ใหม่\" บน badge"
         },
@@ -1008,7 +1008,7 @@
           "type": "specimen",
           "sample": "ปุ่มกดตัวอย่าง",
           "style": "label/xs",
-          "className": "ntg-typography-label-xs",
+          "className": "otpds-typography-label-xs",
           "meta": "10/16 Medium",
           "usage": "แท็กในพื้นที่แคบ เช่น จำนวนแจ้งเตือน"
         },
@@ -1022,7 +1022,7 @@
           "type": "specimen",
           "sample": "ข้อความดึงเด่นกลางบทความด้วย Sarabun",
           "style": "article/pullquote/xl",
-          "className": "ntg-typography-article-pullquote-xl",
+          "className": "otpds-typography-article-pullquote-xl",
           "meta": "20/36 Medium",
           "usage": "ยกคำพูด/ประโยคเด่นกลางบทความ เช่น วรรคทองขนาดใหญ่"
         },
@@ -1030,7 +1030,7 @@
           "type": "specimen",
           "sample": "ข้อความดึงเด่นกลางบทความด้วย Sarabun",
           "style": "article/pullquote/lg",
-          "className": "ntg-typography-article-pullquote-lg",
+          "className": "otpds-typography-article-pullquote-lg",
           "meta": "18/34 Medium",
           "usage": "ประโยคเด่นในบทความ เช่น คำพูดสำคัญของแหล่งข่าว"
         },
@@ -1038,7 +1038,7 @@
           "type": "specimen",
           "sample": "ข้อความดึงเด่นกลางบทความด้วย Sarabun",
           "style": "article/pullquote/md",
-          "className": "ntg-typography-article-pullquote-md",
+          "className": "otpds-typography-article-pullquote-md",
           "meta": "16/32 Medium",
           "usage": "ยกข้อความเน้น เช่น ประโยคสรุปเด่น"
         },
@@ -1046,7 +1046,7 @@
           "type": "specimen",
           "sample": "ข้อความดึงเด่นกลางบทความด้วย Sarabun",
           "style": "article/pullquote/sm",
-          "className": "ntg-typography-article-pullquote-sm",
+          "className": "otpds-typography-article-pullquote-sm",
           "meta": "14/30 Medium",
           "usage": "เน้นข้อความสั้น เช่น คำคมสั้นในคอลัมน์"
         },
@@ -1054,7 +1054,7 @@
           "type": "specimen",
           "sample": "ข้อความดึงเด่นกลางบทความด้วย Sarabun",
           "style": "article/pullquote/xs",
-          "className": "ntg-typography-article-pullquote-xs",
+          "className": "otpds-typography-article-pullquote-xs",
           "meta": "12/28 Medium",
           "usage": "เน้นในพื้นที่แคบ เช่น ยกคำในการ์ด"
         },
@@ -1068,7 +1068,7 @@
           "type": "specimen",
           "sample": "โดย กองบรรณาธิการเนชั่น",
           "style": "meta/byline",
-          "className": "ntg-typography-meta-byline",
+          "className": "otpds-typography-meta-byline",
           "meta": "14/24 Medium",
           "usage": "ชื่อผู้เขียน/นักข่าว เช่น \"โดย กองบรรณาธิการ\""
         },
@@ -1076,7 +1076,7 @@
           "type": "specimen",
           "sample": "การเมือง",
           "style": "meta/overline",
-          "className": "ntg-typography-meta-overline",
+          "className": "otpds-typography-meta-overline",
           "meta": "12/22 Bold",
           "usage": "kicker/หมวดเหนือพาดหัว เช่น \"การเมือง\" เหนือพาดหัว"
         },
@@ -1084,7 +1084,7 @@
           "type": "specimen",
           "sample": "24 ก.ค. 2569 09:30 น.",
           "style": "meta/timestamp",
-          "className": "ntg-typography-meta-timestamp",
+          "className": "otpds-typography-meta-timestamp",
           "meta": "12/22 Regular",
           "usage": "วันเวลาเผยแพร่/อัปเดต เช่น \"24 ก.ค. 2569\""
         },
@@ -1092,7 +1092,7 @@
           "type": "specimen",
           "sample": "ภาพ: ทำเนียบรัฐบาล",
           "style": "meta/caption",
-          "className": "ntg-typography-meta-caption",
+          "className": "otpds-typography-meta-caption",
           "meta": "12/22 Regular",
           "usage": "คำบรรยายใต้ภาพ/สื่อ เช่น \"ภาพ: ทำเนียบรัฐบาล\""
         },
@@ -1100,7 +1100,7 @@
           "type": "specimen",
           "sample": "อ่าน 5 นาที",
           "style": "meta/read-time",
-          "className": "ntg-typography-meta-read-time",
+          "className": "otpds-typography-meta-read-time",
           "meta": "12/22 Medium",
           "usage": "เน้นระยะเวลาอ่าน เช่น \"อ่าน 5 นาที\""
         },
@@ -1108,7 +1108,7 @@
           "type": "specimen",
           "sample": "กรอกอีเมลให้ถูกต้อง",
           "style": "meta/helper",
-          "className": "ntg-typography-meta-helper",
+          "className": "otpds-typography-meta-helper",
           "meta": "12/22 Regular",
           "usage": "hint ใต้ช่องกรอกฟอร์ม เช่น \"กรอกอีเมลให้ถูกต้อง\""
         },
@@ -1116,7 +1116,7 @@
           "type": "specimen",
           "sample": "เครดิต: Reuters",
           "style": "meta/credit",
-          "className": "ntg-typography-meta-credit",
+          "className": "otpds-typography-meta-credit",
           "meta": "10/16 Regular",
           "usage": "เครดิตภาพ/แหล่งที่มา เช่น \"เครดิต: Reuters\""
         },
@@ -1124,7 +1124,7 @@
           "type": "specimen",
           "sample": "*เงื่อนไขเป็นไปตามที่กำหนด",
           "style": "meta/micro",
-          "className": "ntg-typography-meta-micro",
+          "className": "otpds-typography-meta-micro",
           "meta": "8/12 Regular",
           "usage": "superscript/legal/watermark เช่น \"*เงื่อนไข...\""
         }

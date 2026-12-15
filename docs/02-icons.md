@@ -75,12 +75,12 @@ sources_of_truth:
 
 | Token | px | CSS variable |
 |---|---|---|
-| `xs` | 12 | `--ntg-size-icon-xs` |
-| `sm` | 16 | `--ntg-size-icon-sm` |
-| `md` | 20 | `--ntg-size-icon-md` |
-| `lg` (default) | 24 | `--ntg-size-icon-lg` |
-| `xl` | 32 | `--ntg-size-icon-xl` |
-| `2xl` | 40 | `--ntg-size-icon-2xl` |
+| `xs` | 12 | `--otpds-size-icon-xs` |
+| `sm` | 16 | `--otpds-size-icon-sm` |
+| `md` | 20 | `--otpds-size-icon-md` |
+| `lg` (default) | 24 | `--otpds-size-icon-lg` |
+| `xl` | 32 | `--otpds-size-icon-xl` |
+| `2xl` | 40 | `--otpds-size-icon-2xl` |
 
 ### 4.4 ไฟล์ในโค้ด
 

@@ -42,8 +42,8 @@ sources_of_truth:
 ### สำหรับ Developer
 1. อ่านค่าจาก `tokens/output/css/variables.css` อย่าพิมพ์ตัวเลขเอง
 2. ระยะเยื้องข้อความช่วยเป็นผลลัพธ์ของสูตร ห้ามตั้งเป็นค่าอิสระ ให้อ้าง token
-3. ครอบช่องติ๊กด้วยแถวที่สูงเท่า `--ntg-space-checkbox-row-height-*` เสมอ แม้จะมองไม่เห็นก็ตาม เพราะแถวคือพื้นที่แตะ
-4. บนอุปกรณ์สัมผัสให้ยกความสูงแถวเป็น `--ntg-space-checkbox-row-height-touch` ผ่าน `@media (pointer: coarse)`
+3. ครอบช่องติ๊กด้วยแถวที่สูงเท่า `--otpds-space-checkbox-row-height-*` เสมอ แม้จะมองไม่เห็นก็ตาม เพราะแถวคือพื้นที่แตะ
+4. บนอุปกรณ์สัมผัสให้ยกความสูงแถวเป็น `--otpds-space-checkbox-row-height-touch` ผ่าน `@media (pointer: coarse)`
 5. สถานะกึ่งเลือกต้องตั้งด้วย `element.indeterminate = true` ในจาวาสคริปต์ ไม่มีแอตทริบิวต์ในเอชทีเอ็มแอล และต้องคู่กับ `aria-checked="mixed"`
 6. ใส่ `transition: none` ใน `@media (prefers-reduced-motion: reduce)`
 
@@ -104,9 +104,9 @@ sources_of_truth:
 | ที่อยู่ | จำนวน | หมายเหตุ |
 |---|---|---|
 | ตัวแปรใน Figma คอลเลกชัน `component` | 42 | ชื่อขึ้นต้นด้วย `checkbox/` |
-| token ฝั่งโค้ด | 43 | ชื่อขึ้นต้นด้วย `--ntg-space-checkbox-` และ `--ntg-checkbox-radius-` |
+| token ฝั่งโค้ด | 43 | ชื่อขึ้นต้นด้วย `--otpds-space-checkbox-` และ `--otpds-checkbox-radius-` |
 
-ตัวที่มีเฉพาะฝั่งโค้ดคือ `--ntg-space-checkbox-row-height-touch` เพราะยังไม่มีแบบสำหรับอุปกรณ์สัมผัสในไฟล์ออกแบบ
+ตัวที่มีเฉพาะฝั่งโค้ดคือ `--otpds-space-checkbox-row-height-touch` เพราะยังไม่มีแบบสำหรับอุปกรณ์สัมผัสในไฟล์ออกแบบ
 
 ### 4.5 ไฟล์ที่เกี่ยวข้อง
 

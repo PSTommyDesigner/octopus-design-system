@@ -93,7 +93,7 @@ sections:
       - term: Root
         definition: >-
           A row with the Avatar first and the text after it, centered on the vertical axis. The gap is
-          --ntg-avatar-label-gap-<size> (8, 12, 16, 20 for sm, md, lg, xl). No height is set, so the height follows the
+          --otpds-avatar-label-gap-<size> (8, 12, 16, 20 for sm, md, lg, xl). No height is set, so the height follows the
           text styles.
       - term: Avatar
         definition: >-
@@ -102,11 +102,11 @@ sections:
       - term: Name
         definition: >-
           The title prop. Text style title/xs at sizes sm and md, and title/md at lg and xl.
-          Color is --ntg-color-text-general-section-heading. Figma property name.
+          Color is --otpds-color-text-general-section-heading. Figma property name.
       - term: Supporting text
         definition: >-
           The supportingText prop, under the name with no gap. In code the text style is body/xs at size sm, body/sm at
-          md and body/md at lg and xl. Color is --ntg-color-text-general-supporting-text. Figma properties email and
+          md and body/md at lg and xl. Color is --otpds-color-text-general-supporting-text. Figma properties email and
           show-email.
       # NEEDS CLARIFICATION: the Figma file read on 2026-10-27 has body/md for the supporting text at all 4 sizes (label heights 50, 50, 54, 56), while Avatar.module.css, the snapshot tokens/figma-layers/avatar.json of 2026-10-26 and docs/11-avatar.md section 5 (a lead decision) give body/xs, body/sm, body/md and body/md for sm, md, lg and xl. docs/11-avatar.md section 4.3 also lists the heights as 40, 44, 52, 56. Which is right?
 

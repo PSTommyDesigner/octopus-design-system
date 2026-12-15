@@ -262,16 +262,16 @@
         {
           "type": "p",
           "text": "หน้า 23 มีตัวแปร 51 ตัว ทุกตัวอยู่ใน collection ชื่อ component ซึ่งเป็น collection เดียวที่อนุญาตให้ผูกค่าได้ แยกเป็นของแถบแนวนอน 16 ตัว วงแหวนเต็มวง 15 ตัว และวงแหวนครึ่งวง 20 ตัว",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11254:1159",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ตารางด้านล่างแสดงเฉพาะขนาด md ของแต่ละกลุ่ม เพราะขนาดอื่นมาจากสูตร base บวก step คูณลำดับขั้น ค่าครบทุกขนาดดูได้ในเอกสาร Progress Space",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11254:1159",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -306,67 +306,67 @@
           "rows": [
             [
               "progress-bar/height/md",
-              "--ntg-progress-bar-height-md",
+              "--otpds-progress-bar-height-md",
               "8px",
               "ความหนาของแถบแนวนอน ใช้สูตรเดียวกับ slider/track เพราะเป็นของชนิดเดียวกัน"
             ],
             [
               "progress-bar/hz-gap/md",
-              "--ntg-progress-bar-hz-gap-md",
+              "--otpds-progress-bar-hz-gap-md",
               "10px",
               "ช่องไฟระหว่างแถบกับป้าย ตอนป้ายอยู่ขวา"
             ],
             [
               "progress-bar/vc-gap/md",
-              "--ntg-progress-bar-vc-gap-md",
+              "--otpds-progress-bar-vc-gap-md",
               "4px",
               "ช่องไฟระหว่างแถบกับป้าย ตอนป้ายอยู่ล่าง แคบกว่าเพราะกองซ้อนกัน"
             ],
             [
               "progress-bar/radius/full",
-              "--ntg-progress-bar-radius-full",
+              "--otpds-progress-bar-radius-full",
               "9999px",
               "มุมโค้งของรางและตัวเติม เป็นทรงแคปซูลทุกขนาด"
             ],
             [
               "circular-progress-bar/size/md",
-              "--ntg-circular-progress-bar-size-md",
+              "--otpds-circular-progress-bar-size-md",
               "80px",
               "ขนาดกล่องของวงแหวนเต็มวง เป็นค่าอนุพันธ์ ห้ามพิมพ์มือ"
             ],
             [
               "circular-progress-bar/diameter/md",
-              "--ntg-circular-progress-bar-diameter-md",
+              "--otpds-circular-progress-bar-diameter-md",
               "72px",
               "เส้นผ่านศูนย์กลางของวงแหวนเต็มวง"
             ],
             [
               "circular-progress-bar/stroke/md",
-              "--ntg-circular-progress-bar-stroke-md",
+              "--otpds-circular-progress-bar-stroke-md",
               "8px",
               "ความหนาของวงแหวน คิดเป็น 11.1 เปอร์เซ็นต์ของเส้นผ่านศูนย์กลาง"
             ],
             [
               "semi-circular-progress-bar/size/md",
-              "--ntg-semi-circular-progress-bar-size-md",
+              "--otpds-semi-circular-progress-bar-size-md",
               "80px",
               "ความกว้างกล่องของครึ่งวง เท่ากับของวงเต็ม"
             ],
             [
               "semi-circular-progress-bar/height/md",
-              "--ntg-semi-circular-progress-bar-height-md",
+              "--otpds-semi-circular-progress-bar-height-md",
               "44px",
               "ความสูงกล่องของครึ่งวง เป็นค่าอนุพันธ์ ห้ามพิมพ์มือ"
             ],
             [
               "semi-circular-progress-bar/diameter/md",
-              "--ntg-semi-circular-progress-bar-diameter-md",
+              "--otpds-semi-circular-progress-bar-diameter-md",
               "72px",
               "เส้นผ่านศูนย์กลางของครึ่งวง ชุดเดียวกับวงเต็ม"
             ],
             [
               "semi-circular-progress-bar/stroke/md",
-              "--ntg-semi-circular-progress-bar-stroke-md",
+              "--otpds-semi-circular-progress-bar-stroke-md",
               "8px",
               "ความหนาของครึ่งวง ชุดเดียวกับวงเต็ม"
             ]

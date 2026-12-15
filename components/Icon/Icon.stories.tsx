@@ -44,7 +44,7 @@ export const Gallery: Story = {
 export const Sizes: Story = {
   tags: ['!dev'],
   name: 'ขนาด 6 ขั้น',
-  parameters: { docs: { section: 'ขนาด', description: { story: 'xs 16, sm 20, md 24, lg 32, xl 40, 2xl 48 จาก token --ntg-size-icon-* ค่าเริ่มต้นคือ lg ส่งตัวเลขหรือหน่วย CSS แทนได้เมื่อต้องพอดีกับช่องที่ component กำหนด' } } },
+  parameters: { docs: { section: 'ขนาด', description: { story: 'xs 16, sm 20, md 24, lg 32, xl 40, 2xl 48 จาก token --otpds-size-icon-* ค่าเริ่มต้นคือ lg ส่งตัวเลขหรือหน่วย CSS แทนได้เมื่อต้องพอดีกับช่องที่ component กำหนด' } } },
   render: () => (
     <Preview>
       {SIZES.map((size) => <Labeled key={size} label={size}><Icon name="star" size={size} /></Labeled>)}
@@ -66,7 +66,7 @@ export const GoodAndBad: Story = {
         <Preview><Icon name="close" size="md" title="ลบ" /><Icon name="cancel-circle" size="md" title="ปิด" /></Preview>
       </Dont>
       <Do text="ไอคอนรับสีจากข้อความรอบตัว (currentColor) จึงตั้งสีที่ตัวครอบหรือผ่าน token เท่านั้น">
-        <span style={{ color: 'var(--ntg-color-foreground-system-error-primary)' }}><Icon name="favorite-fill" size="md" title="ชอบ" /></span>
+        <span style={{ color: 'var(--otpds-color-foreground-system-error-primary)' }}><Icon name="favorite-fill" size="md" title="ชอบ" /></span>
       </Do>
       <Dont text="ใส่ไอคอนตัวใหญ่ข้างข้อความตัวเล็กจนบรรทัดโดด ขนาดไอคอนต้องใกล้เคียงความสูงบรรทัด">
         <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}><Icon name="info" size="2xl" /> <span>ข้อความช่วยเหลือ</span></span>

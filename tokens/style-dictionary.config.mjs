@@ -38,8 +38,8 @@ StyleDictionary.registerFormat({
       .filter((t) => (t.$type ?? t.type) === 'typography')
       .map((t) => {
         const v = t.$value ?? t.value
-        // path: ['typography','text','xl-bold'] → ntg-typography-text-xl-bold
-        const className = ['ntg', ...t.path].join('-')
+        // path: ['typography','text','xl-bold'] → otpds-typography-text-xl-bold
+        const className = ['otpds', ...t.path].join('-')
         return [
           `.${className} {`,
           `  font-family: ${v.fontFamily};`,
@@ -99,7 +99,7 @@ const sdLight = new StyleDictionary({
   platforms: {
     css: {
       transforms: cssTransforms,
-      prefix: 'ntg',
+      prefix: 'otpds',
       buildPath: 'tokens/output/css/',
       files: [
         {
@@ -128,7 +128,7 @@ const sdDark = new StyleDictionary({
   platforms: {
     css: {
       transforms: cssTransforms,
-      prefix: 'ntg',
+      prefix: 'otpds',
       buildPath: 'tokens/output/css/',
       files: [
         {

@@ -5,17 +5,17 @@
  *   ตัวสร้างต้องมี spec ชั้นจากไฟล์ออกแบบที่ tokens/figma-layers/<id>.json ซึ่งกราฟยังไม่มี
  *
  * ที่มาของค่า ไฟล์ออกแบบหน้า 29 Chart (pie-chart 12008:1686, _pie-chart-legend-item 12007:1482)
- *   ขนาดวง       --ntg-chart-pie-diameter-<size> กับ --ntg-chart-pie-thickness-<size>
- *   ช่องคั่นชิ้น   --ntg-chart-slice-gap (2) สี --ntg-color-background-general-primary
- *   สีชิ้น        --ntg-chart-color-category-1 ถึง 8 กับ --ntg-chart-color-category-other
- *   ชั้นทับชิ้นจาง --ntg-chart-color-dim
- *   ระยะห่าง     --ntg-size-space-* (16 ระหว่างวงกับคำอธิบายสี, 8 ระหว่างแถว และระหว่างจุดกับข้อความ,
+ *   ขนาดวง       --otpds-chart-pie-diameter-<size> กับ --otpds-chart-pie-thickness-<size>
+ *   ช่องคั่นชิ้น   --otpds-chart-slice-gap (2) สี --otpds-color-background-general-primary
+ *   สีชิ้น        --otpds-chart-color-category-1 ถึง 8 กับ --otpds-chart-color-category-other
+ *   ชั้นทับชิ้นจาง --otpds-chart-color-dim
+ *   ระยะห่าง     --otpds-size-space-* (16 ระหว่างวงกับคำอธิบายสี, 8 ระหว่างแถว และระหว่างจุดกับข้อความ,
  *                12 ขนาดจุดสี)
- *   ตัวอักษร     ยอดรวม preset title/<size> สี --ntg-color-text-general-heading
- *                ป้ายยอดรวมและคำอธิบายสี preset meta/caption ชื่อหมวดสี --ntg-chart-color-axis-text ค่า % สี heading
- *                เขียนผ่านตัวแปรของ preset แทนคลาส .ntg-typography-* เหมือน BarChart
+ *   ตัวอักษร     ยอดรวม preset title/<size> สี --otpds-color-text-general-heading
+ *                ป้ายยอดรวมและคำอธิบายสี preset meta/caption ชื่อหมวดสี --otpds-chart-color-axis-text ค่า % สี heading
+ *                เขียนผ่านตัวแปรของ preset แทนคลาส .otpds-typography-* เหมือน BarChart
  *                เพราะไลบรารีไม่บังคับให้โปรเจกต์โหลด typography.css ค่าทั้งสองทางเท่ากัน
- *   วงแหวนโฟกัส   effect style --ntg-focused-ring-brand รอบวงโดนัทเมื่อชิ้นได้โฟกัสจากคีย์บอร์ด
+ *   วงแหวนโฟกัส   effect style --otpds-focused-ring-brand รอบวงโดนัทเมื่อชิ้นได้โฟกัสจากคีย์บอร์ด
  *
  * ค่าที่ไม่ใช่ token โดยตั้งใจ
  *   50%          ทำวงกลม (มุมโค้งของวง รู และจุดสี) และหาจุดกลาง เป็นสัดส่วน ไม่ใช่ขนาด
@@ -46,56 +46,56 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: var(--ntg-size-space-s2-sm);
+  gap: var(--otpds-size-space-s2-sm);
   margin: 0;
   min-width: 0;
 }
 
 /* ── ขนาด: เส้นผ่านศูนย์กลาง ความหนาวง และ preset ตัวเลขกลางวง ── */
 .xs {
-  --pc-d: var(--ntg-chart-pie-diameter-xs);
-  --pc-t: var(--ntg-chart-pie-thickness-xs);
-  --pc-font-family: var(--ntg-typography-font-family-title-xs);
-  --pc-font-size: var(--ntg-typography-font-size-title-xs);
-  --pc-font-weight: var(--ntg-typography-font-weight-title-xs);
-  --pc-line-height: var(--ntg-typography-line-height-title-xs);
-  --pc-letter-space: var(--ntg-typography-letter-space-title-xs);
+  --pc-d: var(--otpds-chart-pie-diameter-xs);
+  --pc-t: var(--otpds-chart-pie-thickness-xs);
+  --pc-font-family: var(--otpds-typography-font-family-title-xs);
+  --pc-font-size: var(--otpds-typography-font-size-title-xs);
+  --pc-font-weight: var(--otpds-typography-font-weight-title-xs);
+  --pc-line-height: var(--otpds-typography-line-height-title-xs);
+  --pc-letter-space: var(--otpds-typography-letter-space-title-xs);
 }
 .sm {
-  --pc-d: var(--ntg-chart-pie-diameter-sm);
-  --pc-t: var(--ntg-chart-pie-thickness-sm);
-  --pc-font-family: var(--ntg-typography-font-family-title-sm);
-  --pc-font-size: var(--ntg-typography-font-size-title-sm);
-  --pc-font-weight: var(--ntg-typography-font-weight-title-sm);
-  --pc-line-height: var(--ntg-typography-line-height-title-sm);
-  --pc-letter-space: var(--ntg-typography-letter-space-title-sm);
+  --pc-d: var(--otpds-chart-pie-diameter-sm);
+  --pc-t: var(--otpds-chart-pie-thickness-sm);
+  --pc-font-family: var(--otpds-typography-font-family-title-sm);
+  --pc-font-size: var(--otpds-typography-font-size-title-sm);
+  --pc-font-weight: var(--otpds-typography-font-weight-title-sm);
+  --pc-line-height: var(--otpds-typography-line-height-title-sm);
+  --pc-letter-space: var(--otpds-typography-letter-space-title-sm);
 }
 .md {
-  --pc-d: var(--ntg-chart-pie-diameter-md);
-  --pc-t: var(--ntg-chart-pie-thickness-md);
-  --pc-font-family: var(--ntg-typography-font-family-title-md);
-  --pc-font-size: var(--ntg-typography-font-size-title-md);
-  --pc-font-weight: var(--ntg-typography-font-weight-title-md);
-  --pc-line-height: var(--ntg-typography-line-height-title-md);
-  --pc-letter-space: var(--ntg-typography-letter-space-title-md);
+  --pc-d: var(--otpds-chart-pie-diameter-md);
+  --pc-t: var(--otpds-chart-pie-thickness-md);
+  --pc-font-family: var(--otpds-typography-font-family-title-md);
+  --pc-font-size: var(--otpds-typography-font-size-title-md);
+  --pc-font-weight: var(--otpds-typography-font-weight-title-md);
+  --pc-line-height: var(--otpds-typography-line-height-title-md);
+  --pc-letter-space: var(--otpds-typography-letter-space-title-md);
 }
 .lg {
-  --pc-d: var(--ntg-chart-pie-diameter-lg);
-  --pc-t: var(--ntg-chart-pie-thickness-lg);
-  --pc-font-family: var(--ntg-typography-font-family-title-lg);
-  --pc-font-size: var(--ntg-typography-font-size-title-lg);
-  --pc-font-weight: var(--ntg-typography-font-weight-title-lg);
-  --pc-line-height: var(--ntg-typography-line-height-title-lg);
-  --pc-letter-space: var(--ntg-typography-letter-space-title-lg);
+  --pc-d: var(--otpds-chart-pie-diameter-lg);
+  --pc-t: var(--otpds-chart-pie-thickness-lg);
+  --pc-font-family: var(--otpds-typography-font-family-title-lg);
+  --pc-font-size: var(--otpds-typography-font-size-title-lg);
+  --pc-font-weight: var(--otpds-typography-font-weight-title-lg);
+  --pc-line-height: var(--otpds-typography-line-height-title-lg);
+  --pc-letter-space: var(--otpds-typography-letter-space-title-lg);
 }
 .xl {
-  --pc-d: var(--ntg-chart-pie-diameter-xl);
-  --pc-t: var(--ntg-chart-pie-thickness-xl);
-  --pc-font-family: var(--ntg-typography-font-family-title-xl);
-  --pc-font-size: var(--ntg-typography-font-size-title-xl);
-  --pc-font-weight: var(--ntg-typography-font-weight-title-xl);
-  --pc-line-height: var(--ntg-typography-line-height-title-xl);
-  --pc-letter-space: var(--ntg-typography-letter-space-title-xl);
+  --pc-d: var(--otpds-chart-pie-diameter-xl);
+  --pc-t: var(--otpds-chart-pie-thickness-xl);
+  --pc-font-family: var(--otpds-typography-font-family-title-xl);
+  --pc-font-size: var(--otpds-typography-font-size-title-xl);
+  --pc-font-weight: var(--otpds-typography-font-weight-title-xl);
+  --pc-line-height: var(--otpds-typography-line-height-title-xl);
+  --pc-letter-space: var(--otpds-typography-letter-space-title-xl);
 }
 
 /* ── กล่องวงกับ legend: ปกติ legend ใต้วง โหมด .end วงซ้าย legend ขวา ── */
@@ -103,7 +103,7 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: var(--ntg-size-space-s2-sm);
+  gap: var(--otpds-size-space-s2-sm);
 }
 /* วงสูงเท่า legend จัดกลางจึงเท่ากับชิดบน legend เตี้ยกว่าวงขนาดต่ำสุด legend จึงอยู่กลางแนวตั้ง */
 .end .chart {
@@ -114,8 +114,8 @@
 /* ── วงยืดตาม legend (เฉพาะโหมด .end ที่เปิด legend) ── */
 .fit {
   --pc-legend-est: calc(
-    var(--pc-rows) * max(var(--ntg-typography-line-height-body-sm), var(--ntg-size-space-s2-xs))
-      + (var(--pc-rows) - 1) * var(--ntg-size-space-s1-lg)
+    var(--pc-rows) * max(var(--otpds-typography-line-height-body-sm), var(--otpds-size-space-s2-xs))
+      + (var(--pc-rows) - 1) * var(--otpds-size-space-s1-lg)
   );
   --pc-dd: max(var(--pc-d), var(--pc-legend-h, var(--pc-legend-est)));
 }
@@ -124,15 +124,15 @@
 }
 
 /* ── สีหมวด ตั้งที่ g ของชิ้นและที่แถวคำอธิบายสี ── */
-.c1 { --pc-color: var(--ntg-chart-color-category-1); }
-.c2 { --pc-color: var(--ntg-chart-color-category-2); }
-.c3 { --pc-color: var(--ntg-chart-color-category-3); }
-.c4 { --pc-color: var(--ntg-chart-color-category-4); }
-.c5 { --pc-color: var(--ntg-chart-color-category-5); }
-.c6 { --pc-color: var(--ntg-chart-color-category-6); }
-.c7 { --pc-color: var(--ntg-chart-color-category-7); }
-.c8 { --pc-color: var(--ntg-chart-color-category-8); }
-.cOther { --pc-color: var(--ntg-chart-color-category-other); }
+.c1 { --pc-color: var(--otpds-chart-color-category-1); }
+.c2 { --pc-color: var(--otpds-chart-color-category-2); }
+.c3 { --pc-color: var(--otpds-chart-color-category-3); }
+.c4 { --pc-color: var(--otpds-chart-color-category-4); }
+.c5 { --pc-color: var(--otpds-chart-color-category-5); }
+.c6 { --pc-color: var(--otpds-chart-color-category-6); }
+.c7 { --pc-color: var(--otpds-chart-color-category-7); }
+.c8 { --pc-color: var(--otpds-chart-color-category-8); }
+.cOther { --pc-color: var(--otpds-chart-color-category-other); }
 
 /* ── วงโดนัท ── */
 .donut {
@@ -143,7 +143,7 @@
   border-radius: 50%;
 }
 /* ชิ้นได้โฟกัสจากคีย์บอร์ด วงแหวนโฟกัสรอบวง ชิ้นที่โฟกัสสีเต็ม ชิ้นอื่นจาง */
-.donut.focused { box-shadow: var(--ntg-focused-ring-brand); }
+.donut.focused { box-shadow: var(--otpds-focused-ring-brand); }
 
 .svg {
   display: block;
@@ -155,8 +155,8 @@
 /* ลิ่มของชิ้น ขอบกลางเส้นสีพื้นคือช่องคั่น ความหนาเป็นพิกเซลจริงด้วย non-scaling-stroke */
 .slice,
 .dim {
-  stroke: var(--ntg-color-background-general-primary);
-  stroke-width: var(--ntg-chart-slice-gap);
+  stroke: var(--otpds-color-background-general-primary);
+  stroke-width: var(--otpds-chart-slice-gap);
   stroke-linejoin: miter;
   vector-effect: non-scaling-stroke;
 }
@@ -166,11 +166,11 @@
 }
 /* ชั้นทับของชิ้นที่ไม่ได้เน้น วาดขอบสีพื้นซ้ำ ช่องคั่นจึงไม่ถูกสีจางทับ */
 .dim {
-  fill: var(--ntg-chart-color-dim);
+  fill: var(--otpds-chart-color-dim);
   pointer-events: none;
 }
 /* ไม่มีข้อมูล (ผลรวม 0) วาดวงว่างสีเส้นกริดของกราฟ */
-.empty { fill: var(--ntg-chart-color-grid); }
+.empty { fill: var(--otpds-chart-color-grid); }
 
 /*
  * รูกลางวง กว้างเท่าเส้นผ่านศูนย์กลางลบความหนาวงสองข้าง บวกช่องคั่นอีกหนึ่ง
@@ -180,11 +180,11 @@
   position: absolute;
   left: 50%;
   top: 50%;
-  width: calc(var(--pc-dd) - 2 * var(--pc-tt) + var(--ntg-chart-slice-gap));
-  height: calc(var(--pc-dd) - 2 * var(--pc-tt) + var(--ntg-chart-slice-gap));
+  width: calc(var(--pc-dd) - 2 * var(--pc-tt) + var(--otpds-chart-slice-gap));
+  height: calc(var(--pc-dd) - 2 * var(--pc-tt) + var(--otpds-chart-slice-gap));
   transform: translate(-50%, -50%);
   border-radius: 50%;
-  background-color: var(--ntg-color-background-general-primary);
+  background-color: var(--otpds-color-background-general-primary);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -197,7 +197,7 @@
   font-weight: var(--pc-font-weight);
   line-height: var(--pc-line-height);
   letter-spacing: var(--pc-letter-space);
-  color: var(--ntg-color-text-general-heading);
+  color: var(--otpds-color-text-general-heading);
 }
 
 /* ป้ายยอดรวมกับคำอธิบายสีใช้ preset meta/caption */
@@ -206,12 +206,12 @@
   /* เดิมใช้ preset caption (12) สีระดับป้ายแกน อ่านยากเมื่อ legend เป็นข้อมูลหลักของกราฟ
      เปลี่ยนเป็น body-sm (14) สี text general text (เจอบน ATS ผู้ใช้ขอ 2026-11-27)
      ⚠️ ชุด _pie-chart-legend-item ใน Figma ยังเป็นแบบเดิม ต้องตามไปแก้ให้ตรง */
-  font-family: var(--ntg-typography-font-family-body-sm);
-  font-size: var(--ntg-typography-font-size-body-sm);
-  font-weight: var(--ntg-typography-font-weight-body-sm);
-  line-height: var(--ntg-typography-line-height-body-sm);
-  letter-spacing: var(--ntg-typography-letter-space-body-sm);
-  color: var(--ntg-color-text-general-text);
+  font-family: var(--otpds-typography-font-family-body-sm);
+  font-size: var(--otpds-typography-font-size-body-sm);
+  font-weight: var(--otpds-typography-font-weight-body-sm);
+  line-height: var(--otpds-typography-line-height-body-sm);
+  letter-spacing: var(--otpds-typography-letter-space-body-sm);
+  color: var(--otpds-color-text-general-text);
 }
 
 /* จุดวางคำใบ้ที่ขอบนอกตรงมุมกลางของชิ้น ไม่รับตัวชี้ จึงไม่แย่ง hover ของชิ้น */
@@ -234,7 +234,7 @@
 .legend {
   display: flex;
   flex-direction: column;
-  gap: var(--ntg-size-space-s1-lg);
+  gap: var(--otpds-size-space-s1-lg);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -242,16 +242,16 @@
 .legendItem {
   display: flex;
   align-items: center;
-  gap: var(--ntg-size-space-s1-lg);
+  gap: var(--otpds-size-space-s1-lg);
 }
 .dot {
   flex: none;
-  width: var(--ntg-size-space-s2-xs);
-  height: var(--ntg-size-space-s2-xs);
+  width: var(--otpds-size-space-s2-xs);
+  height: var(--otpds-size-space-s2-xs);
   border-radius: 50%;
   background-color: var(--pc-color);
 }
-.legendValue { color: var(--ntg-color-text-general-heading); white-space: nowrap; }
+.legendValue { color: var(--otpds-color-text-general-heading); white-space: nowrap; }
 
 /* legend ใต้วง (ทุกโหมดที่ไม่ใช่ .end): วงอยู่กลางกล่อง แถวคำอธิบายสีกว้างเต็มกล่อง ชื่อหมวดชิดซ้าย ค่าชิดขวา
    (ผู้ใช้ตั้ง 2026-12-02 จากหน้าภาพรวมของ ATS บนจอมือถือ ซึ่งวงชิดซ้ายในกล่องกว้างดูไม่สมดุล)

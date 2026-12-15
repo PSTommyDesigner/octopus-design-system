@@ -17,7 +17,7 @@
         {
           "type": "p",
           "text": "แถบเลื่อนใช้เลือกค่าตัวเลขในช่วงที่กำหนด โดยลากปุ่มจับไปตามราง เหมาะเมื่อผู้ใช้สนใจความสัมพันธ์ของค่ามากกว่าตัวเลขที่เป๊ะ\nหน้านี้มีสามชุด คือ slider แบบค่าเดียว range-slider แบบช่วง และ slider-handle ที่เป็นปุ่มจับใช้ร่วมกันทั้งสองชุด\nรายละเอียดเชิงลึกแยกเป็นเอกสารลูกสี่ฉบับ คือ Slider Anatomy, Slider Two Layer Model, Slider Position Method และ Slider Usage",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -51,7 +51,7 @@
         {
           "type": "p",
           "text": "ราง คือแถบยาวบอกช่วงทั้งหมด แถบเติม คือส่วนที่บอกค่าปัจจุบัน ปุ่มจับ คือวงกลมที่ลากได้ และแถวที่กดได้ คือกล่องใสที่ครอบทั้งหมดไว้\nแถวที่กดได้มองไม่เห็นแต่เป็นตัวกำหนดความสูงจริงและพื้นที่รับการแตะ\nอ่านฉบับเต็มที่เอกสาร Slider Anatomy",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -63,7 +63,7 @@
         {
           "type": "p",
           "text": "slider มี 10 แบบ จากขนาด 5 คูณสถานะปิดใช้งาน 2\nrange-slider มี 10 แบบ ด้วยสูตรเดียวกัน\nslider-handle มี 25 แบบ จากขนาด 5 คูณสถานะ 5\nป้ายค่าและป้ายต่ำสุดสูงสุดเป็นคุณสมบัติแบบเปิดปิด จึงไม่คูณจำนวนแบบ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -135,7 +135,7 @@
         {
           "type": "p",
           "text": "ค่าเดียวและความแม่นยำไม่สำคัญ ใช้ slider\nช่วงค่าต่ำสุดถึงสูงสุด ใช้ range-slider และต้องมีช่องกรอกตัวเลขคู่เสมอ\nต้องการค่าที่แม่นยำหรือช่วงกว้างมาก ใช้ช่องกรอกตัวเลขอย่างเดียว",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -147,7 +147,7 @@
         {
           "type": "p",
           "text": "ปุ่มจับ 16, 20, 24, 28, 32 และราง 4, 6, 8, 10, 12\nขนาด md คงค่าเดิมของไฟล์ทั้งคู่ จึงไม่กระทบงานที่ทำไว้ก่อนหน้า\nความสูงแถวอ้างสเกลเดียวกับปุ่มและช่องกรอก จึงวางเรียงแถวเดียวกันได้พอดี",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -255,7 +255,7 @@
         {
           "type": "p",
           "text": "ปุ่มจับมี ปกติ ชี้ กด โฟกัส และปิดใช้งาน เลือกได้จากแผงขวาผ่าน nested instance\nปิดใช้งานเป็นแกนของตัวแถบเลื่อนเอง เพราะต้องเปลี่ยนสีรางและแถบเติมพร้อมกัน ไม่ใช่แค่ปุ่มจับ\nสถานะกดบอกด้วยสีอย่างเดียว ไม่เปลี่ยนขนาดหรือทรงปุ่มจับ ให้ตรงกับที่ตัดสินไว้กับสวิตช์",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -338,7 +338,7 @@
         {
           "type": "p",
           "text": "ควร ใช้กับตัวกรองช่วงราคาหรือช่วงตัวเลข และวางช่องกรอกตัวเลขคู่เสมอเมื่อเป็นแบบช่วง\nไม่ควร ใช้กับช่วงวันที่ ขนาดตัวอักษรที่มีไม่กี่ระดับ และความคืบหน้าที่ผู้ใช้ปรับไม่ได้\nอ่านเหตุผลและหลักฐานที่เอกสาร Slider Usage",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -350,7 +350,7 @@
         {
           "type": "p",
           "text": "เกณฑ์ WCAG ข้อ 2.5.8 นับแถบเลื่อนทั้งตัวเป็นเป้าเดียว และข้อ 2.5.7 ต้องแตะที่รางได้ แถวจึงสูง 24 ถึง 56 และยกเป็น 48 บนอุปกรณ์สัมผัส\nวงแหวนโฟกัสอยู่ที่ปุ่มจับ ไม่ใช่ทั้งราง เพราะแบบช่วงมีสองจุดโฟกัส ใช้ effect style focused-ring/brand และแสดงเฉพาะตอนเลือกด้วยคีย์บอร์ด\nคีย์บอร์ดตามมาตรฐาน APG ลูกศรเลื่อนทีละขั้น Home End ไปต้นและปลาย ปุ่มจับแต่ละอันเป็นจุดโฟกัสของตัวเอง\nต้องมี role slider พร้อม aria-valuenow aria-valuemin aria-valuemax และชื่อที่อ่านได้ ถ้าตัวเลขเปล่าไม่สื่อความหมายให้ใส่ aria-valuetext",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -362,7 +362,7 @@
         {
           "type": "p",
           "text": "ตัวแปรขนาด 36 ตัวในกลุ่ม slider ครอบคลุมปุ่มจับ ราง แถว ส่วนยื่น ช่องบนล่าง และมุมโค้ง\nตัวแปรสีหยิบจากระบบกลาง ไม่มีสีเฉพาะของแถบเลื่อน\nตารางจับคู่ชื่อฝั่งออกแบบกับฝั่งโค้ดอยู่ที่เอกสาร Slider Token",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -374,7 +374,7 @@
         {
           "type": "p",
           "text": "มีสูตรสามมิติ คือ ปุ่มจับ base 16 step 4 ราง base 4 step 2 และแถวที่อ้างสเกลความสูงตัวควบคุมกลาง\nส่วนยื่นพ้นราง 6, 7, 8, 9, 10 และช่องบนล่าง 4, 6, 8, 10, 12 เป็นผลลัพธ์ล้วน ห้ามตั้งแยก\nความยาวไม่มีสูตรและไม่มีตัวแปร เพราะยืดตามกรอบแม่ รายละเอียดเต็มที่เอกสาร Slider Space",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -386,7 +386,7 @@
         {
           "type": "p",
           "text": "13 Input สำหรับช่องกรอกตัวเลขที่ต้องวางคู่กับแบบช่วง\n14 Toggles และ 15 Checkbox ที่ใช้โครงสองชั้นแบบเดียวกัน\n05 Effect สำหรับวงแหวนโฟกัส และ 07 Space สำหรับสเกลระยะห่างกลาง",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         }
       ]
@@ -406,23 +406,23 @@
         {
           "type": "p",
           "text": "ย่อหน้า 1 ดีพาร์ตเมนท์สะบึมส์ควีน เทรดคำสาปแยมโรลคอร์ปบริกร เพนกวินเอาท์โอเปอเรเตอร์เฉิ่ม ปิกอัพรูบิคฟลุคโปรโมทเทค เซ็นเซอร์คูลเลอร์น็อก ฉลุย เรตฮ็อต ผิดพลาดฟอยล์พะเรอ คาแรคเตอร์จิ๊กซอว์ เดี้ยงซิมโฟนี คูลเลอร์ซิมโหงวเฮ้งแฟ็กซ์ งี้แดนซ์แรลลี่ยูโร กาญจนาภิเษกตื้บกุมภาพันธ์ฟาสต์ฟู้ด สต๊อก ปาสกาลโฟมเอ๋ รูบิคสมาพันธ์เพลซดีพาร์ทเมนต์ดิกชันนารี ฮันนีมูน ดัมพ์พฤหัสคอร์ส เอ็นจีโอซาร์ดีน เนิร์สเซอรี่ธุรกรรมเมาท์คอนแท็คแฟรี่ เทวาธิราชวืดโลโก้ออสซี่คอมเพล็กซ์ คอลัมนิสต์ เทรดคันธาระมหาอุปราชาตู้เซฟ ครัวซองต์ไดเอ็ตไตรมาสอันตรกิริยา ตอกย้ำไดเอ็ตเยอร์บีร่าแอ็กชั่น ไทม์บ็อกซ์โดนัทห่วย แชเชือนเมคอัพ กลาสแอพพริคอท อัลไซเมอร์ โบกี้ตัวตนเก๊ะพุทโธ ฮอตดอกม็อบฮาลาล แมกกาซีน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11041:188",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ย่อหน้า 2 แบดเฮียออเดอร์ตรวจทานน้องใหม่ บูติคเฉิ่มสมาพันธ์ อพาร์ทเมนต์ เฉิ่มเดโมพิซซ่าออโต้ศึกษาศาสตร์ มาม่าแฟ็กซ์โต๊ะจีนเบนโล ตื้บตู้เซฟโดนัทดาวน์แคมปัส โก๊ะป๋อหลอคันยิ คาร์โก้ยอมรับ โพลารอยด์ ไบเบิลซิมโฟนีมาเฟียแชมเปญ โง่เขลาป๋อหลอ บัสเยอร์บีราโปร เวเฟอร์รันเวย์ เซ็นเตอร์ไรเฟิลสัมนา ซาตานเมจิก วอล์คคอรัปชั่นบร็อคโคลีท็อปบู๊ทรุสโซ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11041:188",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ย่อหน้า 3 โต๊ะจีนซาบะเนิร์สเซอรี่แคร์ เอาท์ชาร์ป เจ๊าะแจ๊ะสต็อกบลอนด์เต๊ะแพทยสภา ตอกย้ำอยุติธรรม ว้อยอ่วม นพมาศโลชั่นบัส ซิมรีดไถ แซวม้านั่งคอรัปชันทัวร์โบกี้ ถูกต้องอาว์ ห่วยจอหงวนอยุติธรรม คาร์โก้บุ๋นจึ๊ก นอร์ทแบนเนอร์ มลภาวะ ซี้คอมเพล็กซ์ไนน์แพตเทิร์นสไตรค์ ไอซียูวาไรตี้มลภาวะรีโมทจังโก้ พาสปอร์ตชาร์ต",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11041:188",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -457,103 +457,103 @@
           "rows": [
             [
               "slider/handle/{ขนาด}\nขนาด",
-              "--ntg-slider-handle-{ขนาด}\n",
+              "--otpds-slider-handle-{ขนาด}\n",
               "16, 20, 24, 28, 32",
               "เส้นผ่านศูนย์กลางปุ่มจับ"
             ],
             [
               "slider/track/{ขนาด}\nขนาด",
-              "--ntg-slider-track-{ขนาด}\n",
+              "--otpds-slider-track-{ขนาด}\n",
               "4, 6, 8, 10, 12",
               "ความหนาราง และแถบเติม"
             ],
             [
               "slider/row/height/{ขนาด}\nขนาด",
-              "--ntg-slider-row-height-{ขนาด}\n",
+              "--otpds-slider-row-height-{ขนาด}\n",
               "24, 32, 40, 48, 56",
               "ความสูงแถวที่กดได้"
             ],
             [
               "slider/row/height-touch/{ขนาด}\nขนาด",
-              "--ntg-slider-row-height-touch-{ขนาด}\n",
+              "--otpds-slider-row-height-touch-{ขนาด}\n",
               "48, 48, 48, 48, 56",
               "ความสูงแถวบนอุปกรณ์สัมผัส"
             ],
             [
               "slider/row/handle-target/{ขนาด}\nขนาด",
-              "--ntg-slider-row-handle-target-{ขนาด}\n",
+              "--otpds-slider-row-handle-target-{ขนาด}\n",
               "24, 32, 40, 48, 56",
               "พื้นที่แตะของปุ่มจับแต่ละอัน"
             ],
             [
               "slider/overhang/{ขนาด}\nขนาด ผลลัพธ์",
-              "--ntg-slider-overhang-{ขนาด}\n",
+              "--otpds-slider-overhang-{ขนาด}\n",
               "6, 7, 8, 9, 10",
               "ส่วนที่ปุ่มจับยื่นพ้นรางข้างละ"
             ],
             [
               "slider/inset/{ขนาด}\nขนาด ผลลัพธ์",
-              "--ntg-slider-inset-{ขนาด}\n",
+              "--otpds-slider-inset-{ขนาด}\n",
               "4, 6, 8, 10, 12",
               "ช่องบนล่างระหว่างแถวกับปุ่มจับ"
             ],
             [
               "slider/radius/full\nขนาด",
-              "--ntg-slider-radius-full\n",
+              "--otpds-slider-radius-full\n",
               "9999",
               "มุมโค้งเต็มของรางและปุ่มจับ"
             ],
             [
               "color/background/general/quaternary\nสี",
-              "--ntg-color-background-general-quaternary\n",
+              "--otpds-color-background-general-quaternary\n",
               "เทาอ่อน",
               "พื้นราง สถานะปกติ"
             ],
             [
               "color/background/general/disabled-subtle\nสี",
-              "--ntg-color-background-general-disabled-subtle\n",
+              "--otpds-color-background-general-disabled-subtle\n",
               "เทาจาง",
               "พื้นราง ตอนปิดใช้งาน"
             ],
             [
               "color/foreground/brand/primary\nสี",
-              "--ntg-color-foreground-brand-primary\n",
+              "--otpds-color-foreground-brand-primary\n",
               "น้ำเงินแบรนด์",
               "แถบเติม สถานะปกติ"
             ],
             [
               "color/background/general/disabled\nสี",
-              "--ntg-color-background-general-disabled\n",
+              "--otpds-color-background-general-disabled\n",
               "เทา",
               "แถบเติม ตอนปิดใช้งาน"
             ],
             [
               "color/background/general/primary\nสี",
-              "--ntg-color-background-general-primary\n",
+              "--otpds-color-background-general-primary\n",
               "ขาว",
               "พื้นปุ่มจับ ทุกสถานะ"
             ],
             [
               "color/background/brand/solid\nสี",
-              "--ntg-color-background-brand-solid\n",
+              "--otpds-color-background-brand-solid\n",
               "น้ำเงินแบรนด์",
               "เส้นขอบปุ่มจับ ปกติและโฟกัส"
             ],
             [
               "color/background/brand/solid-hover\nสี",
-              "--ntg-color-background-brand-solid-hover\n",
+              "--otpds-color-background-brand-solid-hover\n",
               "น้ำเงินเข้มขึ้น",
               "เส้นขอบปุ่มจับ ตอนชี้"
             ],
             [
               "color/background/brand/solid-pressed\nสี",
-              "--ntg-color-background-brand-solid-pressed\n",
+              "--otpds-color-background-brand-solid-pressed\n",
               "น้ำเงินเข้มสุด",
               "เส้นขอบปุ่มจับ ตอนกด"
             ],
             [
               "color/text/general/supporting-text\nสี",
-              "--ntg-color-text-general-supporting-text\n",
+              "--otpds-color-text-general-supporting-text\n",
               "เทาเข้ม",
               "ป้ายค่าต่ำสุดและสูงสุด"
             ]
@@ -607,7 +607,7 @@
         {
           "type": "p",
           "text": "เกณฑ์ WCAG ข้อ 2.5.8 นับแถบเลื่อนทั้งตัวเป็นเป้าหมายเดียว และข้อ 2.5.7 กำหนดว่าต้องแตะที่รางได้ ไม่ใช่ต้องจิ้มโดนปุ่มจับเท่านั้น\nถ้าวัดจากปุ่มจับอย่างเดียว ขนาดเล็กสุดจะได้แค่ 16px ซึ่งไม่ผ่านเกณฑ์ใด ๆ\nแถวจึงถูกตั้งให้สูงเท่าปุ่มและช่องกรอก คือ 24 32 40 48 56 และยกเป็น 48 บนอุปกรณ์สัมผัส",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -619,7 +619,7 @@
         {
           "type": "p",
           "text": "ปุ่มจับใหญ่กว่ารางทุกขนาด ส่วนที่ยื่นพ้นข้างละเท่ากับ (ปุ่มจับ ลบ ราง) หารสอง ได้ 6 7 8 9 10\nด้วยเหตุนี้กรอบที่ครอบแถบเลื่อนจึงต้องไม่ตัดขอบ ไม่งั้นปุ่มจับจะโดนเฉือนบนล่าง",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         }
       ]
@@ -639,7 +639,7 @@
         {
           "type": "p",
           "text": "ชั้นที่หนึ่งคือภาพ ได้แก่รางกับปุ่มจับ มีสเกลของตัวเอง ปุ่มจับ base 16 step 4 และราง base 4 step 2\nชั้นที่สองคือแถวที่กดได้ อ้างสเกลความสูงตัวควบคุมกลางร่วมกับปุ่มและช่องกรอก คือ 24 32 40 48 56\nชั้นที่สองแก้สองปัญหาพร้อมกัน คือพื้นที่แตะผ่านเกณฑ์โดยไม่ต้องทำให้ปุ่มจับที่ตาเห็นอ้วนขึ้น และวางแถบเลื่อนคู่ช่องกรอกตัวเลขในแถวเดียวกันได้พอดี",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -651,7 +651,7 @@
         {
           "type": "p",
           "text": "ช่องว่างระหว่างแถวกับปุ่มจับไม่คงที่เลย คือ 4 6 8 10 12 เพราะสองสเกลใช้ step ต่างกัน คือ 4 กับ 8\nถ้าเขียนขนาดปุ่มจับเป็นสูตรอนุพันธ์ของความสูงแถว จะได้ตัวเลขที่ถูกแค่บางขนาดแล้วเพี้ยนที่เหลือ\nสัดส่วนรางต่อปุ่มจับอยู่ที่ 0.25 ถึง 0.38 ห่างกัน 12.5 จุด ถือว่านิ่งพอที่ทุกขนาดยังดูเป็นตระกูลเดียวกัน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -663,7 +663,7 @@
         {
           "type": "p",
           "text": "ความสูงแถวต้องอ้างสเกลความสูงตัวควบคุมกลาง ไม่ใช่พิมพ์ 24 32 40 48 56 ซ้ำลงไป\nถ้าวันหนึ่งความสูงปุ่มขยับ แถวของแถบเลื่อนต้องขยับตามเอง ถ้าพิมพ์ค่าตายไว้ สองฝั่งจะหลุดจากกันเงียบ ๆ\nบนอุปกรณ์สัมผัสใช้ค่าที่มากกว่าระหว่าง 48 กับแถวปกติ จึงได้ 48 48 48 48 56 ผ่านทั้งเกณฑ์ของ Android และ Apple",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         }
       ]
@@ -683,7 +683,7 @@
         {
           "type": "p",
           "text": "ชุดนี้มีตัวเลือกแค่ขนาดกับสถานะปิดใช้งาน ไม่มีตัวเลือกตำแหน่ง\nวิธีเลื่อนคือคลิกเข้าไปเลือกชั้นชื่อ fill แล้วลากขอบขวาของมัน ปุ่มจับจะตามไปเอง\nแบบช่วงมีสองจุดให้ปรับ คือ space-before สำหรับปุ่มจับซ้าย และ fill สำหรับระยะระหว่างปุ่มจับสองอัน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -733,7 +733,7 @@
         {
           "type": "p",
           "text": "แบบค่าเดียวเรียงสามกล่อง คือ fill ที่ปรับได้ จุดยึดกว้างศูนย์ที่ปุ่มจับเกาะอยู่ และ rest ที่ยืดกินที่เหลือ\nแบบช่วงเรียงสามกล่องเหมือนกัน คือ space-before fill และ rest โดยปุ่มจับสองอันอยู่ในชั้น fill เกาะขอบซ้ายและขอบขวาของมันไว้\nที่แบบช่วงไม่ใช้จุดยึด เพราะ Figma วาดชั้นที่อยู่ถัดไปทับชั้นก่อนหน้า จุดยึดของปุ่มจับซ้ายอยู่ก่อน fill จึงโดน fill ทับจนปุ่มจับหาย",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -745,7 +745,7 @@
         {
           "type": "p",
           "text": "ของเดิมทำตำแหน่งเป็นตัวเลือกทีละ 25 เปอร์เซ็นต์ ได้ 40 แบบที่มีขนาดเดียว\nถ้าคูณ 5 ขนาดจะกลายเป็น 200 แบบ และถ้าเอาสถานะเข้ามาด้วยจะเกิน 1,000 แบบ\nวิธีปัจจุบันใช้ 45 แบบ และเลือกตำแหน่งได้ทุกค่า ไม่ใช่แค่ทีละ 25 เปอร์เซ็นต์",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -757,7 +757,7 @@
         {
           "type": "p",
           "text": "วางแถบเลื่อนในกรอบไหนก็ยืดเต็มกรอบนั้น ไม่ต้องตั้งความกว้างเอง\nของเดิมตรึงไว้ที่ 320 ทุกที่ ซึ่งขัดกับการใช้งานจริงที่แถบเลื่อนมักยืดเต็มความกว้างของฟอร์ม\nกรอบที่ครอบต้องไม่ตัดขอบ เพราะปุ่มจับล้นพ้นรางขึ้นลงข้างละ 4 ถึง 12 แล้วแต่ขนาด",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         }
       ]
@@ -777,7 +777,7 @@
         {
           "type": "p",
           "text": "เหมาะกับตัวกรองช่วงราคาหรือช่วงตัวเลขในเครื่องมือค้นหา และเครื่องคำนวณในเว็บธุรกิจ\nเหมาะเมื่อผู้ใช้สนใจความสัมพันธ์มากกว่าตัวเลขเป๊ะ เช่น ถูกหน่อยหรือแพงหน่อย\nถ้าต้องการค่าที่แม่นยำ ให้ใช้ช่องกรอกตัวเลขแทน หรือใช้คู่กัน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -789,7 +789,7 @@
         {
           "type": "p",
           "text": "ผลทดสอบผู้ใช้พบว่าแถบเลื่อนแบบช่วงถูกตีความผิดเกิน 50 เปอร์เซ็นต์ และผู้ทดสอบหลายคนยอมแพ้แล้วหันไปพิมพ์ในช่องกรอกแทน\nจึงต้องวางช่องกรอกตัวเลขคู่กันเสมอ ให้ผู้ใช้เลือกได้ว่าจะลากหรือจะพิมพ์\nแถวของแถบเลื่อนสูงเท่าช่องกรอกอยู่แล้ว จึงวางเรียงแถวเดียวกันได้พอดีทุกขนาด",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -801,7 +801,7 @@
         {
           "type": "p",
           "text": "ช่วงวันที่ ให้ใช้ตัวเลือกวันที่แทน เพราะวันที่เป็นทั้งช่วงกว้างมากและไม่ใช่ตัวเลขธรรมดา\nขนาดตัวอักษรที่มีสามถึงห้าระดับ ให้ใช้ปุ่มย่อขยายหรือตัวเลือกแบบกลุ่ม เพราะช่วงแคบเกินกว่าจะลากได้แม่น\nความคืบหน้าการอ่านหรือการโหลด ไม่ใช่แถบเลื่อน เพราะผู้ใช้ปรับค่าไม่ได้ ให้ใช้แถบความคืบหน้า",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -813,7 +813,7 @@
         {
           "type": "p",
           "text": "แถบเลื่อนตำแหน่งของเครื่องเล่นเสียงและวิดีโอมีค่าที่เปลี่ยนเองตลอดเวลา และมีชั้นข้อมูลเพิ่มคือส่วนที่โหลดไว้แล้ว\nจึงควรเป็น component แยกในตระกูลเครื่องเล่นสื่อ แต่หยิบ token ของรางและปุ่มจับชุดนี้ไปใช้ร่วมกันได้\nถ้ายัดรวมเป็นชุดเดียวกันจะได้ตัวเลือกที่ใช้ได้แค่ครึ่งเดียวในแต่ละบริบท",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         }
       ]
@@ -1436,16 +1436,16 @@
         {
           "type": "p",
           "text": "มีสูตรสามมิติ คือ ขนาดปุ่มจับ ความหนาราง และความสูงแถวที่กดได้ ส่วนความสูงแถวอ้างสเกลความสูงตัวควบคุมกลางร่วมกับปุ่มและช่องกรอก ไม่ได้ตั้งค่าเอง",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11039:188",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ความยาวไม่มีสูตรและไม่มีตัวแปร เพราะยืดตามกรอบแม่เสมอ ถ้าตั้งเป็นตัวแปรจะมีคนเอาไปตรึงความกว้าง ซึ่งเป็นปัญหาเดิมของหน้านี้ที่เคยตรึงไว้ที่ 320 ทุกที่",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11039:188",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -1543,49 +1543,49 @@
           "rows": [
             [
               "slider/handle/{ขนาด}",
-              "--ntg-slider-handle-{ขนาด}",
+              "--otpds-slider-handle-{ขนาด}",
               "16, 20, 24, 28, 32",
               "เส้นผ่านศูนย์กลางปุ่มจับ"
             ],
             [
               "slider/track/{ขนาด}",
-              "--ntg-slider-track-{ขนาด}",
+              "--otpds-slider-track-{ขนาด}",
               "4, 6, 8, 10, 12",
               "ความหนาราง แถบเติมใช้ค่าเดียวกัน"
             ],
             [
               "slider/row/height/{ขนาด}",
-              "--ntg-slider-row-height-{ขนาด}",
+              "--otpds-slider-row-height-{ขนาด}",
               "24, 32, 40, 48, 56",
               "ความสูงแถวที่กดได้"
             ],
             [
               "slider/row/height-touch/{ขนาด}",
-              "--ntg-slider-row-height-touch-{ขนาด}",
+              "--otpds-slider-row-height-touch-{ขนาด}",
               "48, 48, 48, 48, 56",
               "ความสูงแถวบนอุปกรณ์สัมผัส"
             ],
             [
               "slider/row/handle-target/{ขนาด}",
-              "--ntg-slider-row-handle-target-{ขนาด}",
+              "--otpds-slider-row-handle-target-{ขนาด}",
               "24, 32, 40, 48, 56",
               "พื้นที่แตะของปุ่มจับแต่ละอัน"
             ],
             [
               "slider/overhang/{ขนาด}",
-              "--ntg-slider-overhang-{ขนาด}",
+              "--otpds-slider-overhang-{ขนาด}",
               "6, 7, 8, 9, 10",
               "ส่วนที่ปุ่มจับยื่นพ้นรางข้างละ"
             ],
             [
               "slider/inset/{ขนาด}",
-              "--ntg-slider-inset-{ขนาด}",
+              "--otpds-slider-inset-{ขนาด}",
               "4, 6, 8, 10, 12",
               "ช่องบนล่างระหว่างแถวกับปุ่มจับ"
             ],
             [
               "slider/radius/full",
-              "--ntg-slider-radius-full",
+              "--otpds-slider-radius-full",
               "9999",
               "มุมโค้งเต็มของรางและปุ่มจับ"
             ]

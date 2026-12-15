@@ -62,12 +62,12 @@
 ตัวแปรระยะของแท็ก **แยกตามทรงและตามชนิดหมดแล้ว** ไม่มีชื่อกลางที่ใช้ได้ทุกทรง
 
 ```
---ntg-{ทรง}-tag-{ชนิด}-{มิติ}-{ขนาด}
+--otpds-{ทรง}-tag-{ชนิด}-{มิติ}-{ขนาด}
   ทรง   semi-rounded · pill · link
   ชนิด  เว้นว่างคือชุดฐาน · number-tag · image-tag · checkbox-tag · indicator-tag
 ```
 
-ชื่อชุดเก่าอย่าง `--ntg-space-tag-padding-l-md` ถูกลบไปแล้ว (ชื่อปัจจุบันคือ `--ntg-semi-rounded-tag-padding-left-md` ตามไฟล์ออกแบบ) ถ้าเขียนชื่อที่ไม่มีอยู่จริง `var()`
+ชื่อชุดเก่าอย่าง `--otpds-space-tag-padding-l-md` ถูกลบไปแล้ว (ชื่อปัจจุบันคือ `--otpds-semi-rounded-tag-padding-left-md` ตามไฟล์ออกแบบ) ถ้าเขียนชื่อที่ไม่มีอยู่จริง `var()`
 จะคืนค่าว่างแล้ว property ตกไปใช้ค่า default ของเบราว์เซอร์เงียบ ๆ ไม่มี error
 
 **ขั้นสีของแต่ละตระกูลไม่เท่ากัน** พื้นทึบใช้ขั้น 600 ที่ red green yellow purple

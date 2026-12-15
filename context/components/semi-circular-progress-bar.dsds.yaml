@@ -129,23 +129,23 @@ sections:
       - term: Box
         definition: >-
           The div with role progressbar, aria-label, aria-valuemin 0, aria-valuemax, aria-valuenow and aria-valuetext.
-          Width is --ntg-semi-circular-progress-bar-size-<size> (44, 62, 80, 98, 116), height
-          --ntg-semi-circular-progress-bar-height-<size> (24, 34, 44, 54, 64), derived as half the diameter plus the full stroke.
+          Width is --otpds-semi-circular-progress-bar-size-<size> (44, 62, 80, 98, 116), height
+          --otpds-semi-circular-progress-bar-height-<size> (24, 34, 44, 54, 64), derived as half the diameter plus the full stroke.
       - term: Arc
         definition: >-
           An svg with aria-hidden and focusable false that holds two circles, the track and the fill, with only the top half
-          drawn as a dash. Diameter is --ntg-semi-circular-progress-bar-diameter-<size> (40 to 104), stroke
-          --ntg-semi-circular-progress-bar-stroke-<size> (4 to 12), with round ends. Track color
-          --ntg-color-background-general-tertiary, fill color --ntg-color-background-brand-solid.
+          drawn as a dash. Diameter is --otpds-semi-circular-progress-bar-diameter-<size> (40 to 104), stroke
+          --otpds-semi-circular-progress-bar-stroke-<size> (4 to 12), with round ends. Track color
+          --otpds-color-background-general-tertiary, fill color --otpds-color-background-brand-solid.
       - term: Fill
         definition: >-
           Starts at 9 o'clock and sweeps clockwise over the top to 3 o'clock, 180 degrees for 100 percent, from the same
-          point as the track. A change of value moves with --ntg-motion-duration-default and --ntg-motion-easing-enter, and
+          point as the track. A change of value moves with --otpds-motion-duration-default and --otpds-motion-easing-enter, and
           jumps at once with reduced motion. At 0 the fill is hidden with visibility.
       - term: Number
         definition: >-
           Shown when showLabel is true, at the bottom center of the box under the arc. The percentage rounded to a whole
-          number, with aria-hidden. Text style label/<size>, color --ntg-color-text-general-heading, tabular digits.
+          number, with aria-hidden. Text style label/<size>, color --otpds-color-text-general-heading, tabular digits.
 
 alternatives:
   - to: progress-bar

@@ -39,9 +39,9 @@ sources_of_truth:
 
 ### สำหรับ Developer
 1. อ่านชื่อตัวแปรจากเอกสาร Tags Token บนหน้า Figma หรือจากตารางข้อ 4.3 ของไฟล์นี้
-2. ใช้ตัวแปร CSS จาก `tokens/output/css/variables.css` ที่ขึ้นต้นด้วย `--ntg-space-tag-` และ `--ntg-tag-radius-`
+2. ใช้ตัวแปร CSS จาก `tokens/output/css/variables.css` ที่ขึ้นต้นด้วย `--otpds-space-tag-` และ `--otpds-tag-radius-`
 3. **ชื่อตัวแปรแยกตามทรงเสมอ** ไม่มีชื่อกลางที่ใช้ได้ทุกทรงแล้ว เลือก `semi-rounded` `pill` หรือ `link` ให้ตรงกับทรงที่กำลังเขียน
-4. ความสูงแท็กใช้ `--ntg-space-tag-{ทรง}-size-{ขนาด}` ได้เลย ไม่ต้องคำนวณจากระยะขอบเอง
+4. ความสูงแท็กใช้ `--otpds-space-tag-{ทรง}-size-{ขนาด}` ได้เลย ไม่ต้องคำนวณจากระยะขอบเอง
 
 ### สำหรับการ Sync
 1. แก้ตัวเลขที่ `tokens/scale/tag.mjs` ที่เดียว
@@ -97,29 +97,29 @@ sources_of_truth:
 
 | ชื่อใน Figma | ชื่อในโค้ด | ค่า เรียง xs ถึง xl |
 |---|---|---|
-| `{ทรง}-tag/padding/top` และ `bottom` | `--ntg-space-tag-{ทรง}-padding-top-{ขนาด}` | 1, 3, 2, 3, 4 |
-| `semi-rounded-tag/padding/left` และ `right` | `--ntg-space-tag-semi-rounded-padding-left-{ขนาด}` | 4, 5, 6, 7, 8 |
-| `pill-tag/padding/left` และ `right` | `--ntg-space-tag-pill-padding-left-{ขนาด}` | 6, 7, 8, 9, 10 |
-| `{ทรง}-tag/{ชนิดที่มีของนำหน้า}/padding/left` | `--ntg-space-tag-{ทรง}-{ชนิด}-padding-left-{ขนาด}` | 5, 7, 9, 11, 13 |
-| `{ทรง}-tag/padding/no` | `--ntg-space-tag-{ทรง}-padding-no` | 0 |
-| `{ทรง}-tag/title-padding/left` และ `right` | `--ntg-space-tag-{ทรง}-title-padding-left-{ขนาด}` | 1, 2, 3, 4, 5 |
-| `pill-tag/{number หรือ image}-tag/title-padding/left` | `--ntg-space-tag-pill-{ชนิด}-title-padding-left-{ขนาด}` | 7, 9, 11, 13, 15 |
-| `pill-tag/{number หรือ image}-tag/title-padding/right` | `--ntg-space-tag-pill-{ชนิด}-title-padding-right-{ขนาด}` | 5, 7, 9, 11, 13 |
-| `{ทรง}-tag/gap` | `--ntg-space-tag-{ทรง}-gap-{ขนาด}` | 2 ทุกขนาด |
-| `{ทรง}-tag/{number หรือ image}-tag/gap` | `--ntg-space-tag-{ทรง}-{ชนิด}-gap-{ขนาด}` | 0 ทุกขนาด |
-| `{ทรง}-tag/icon` | `--ntg-space-tag-{ทรง}-icon-{ขนาด}` | 10, 12, 14, 16, 18 |
-| `{ทรง}-tag/{checkbox หรือ indicator}-tag/icon` | `--ntg-space-tag-{ทรง}-{ชนิด}-icon-{ขนาด}` | 12, 14, 16, 18, 20 |
-| `{ทรง}-tag/checkbox-tag/checkbox` | `--ntg-space-tag-{ทรง}-checkbox-tag-checkbox-{ขนาด}` | 10, 12, 14, 16, 18 |
-| `{ทรง}-tag/checkbox-tag/radius` | `--ntg-{ทรง}-tag-checkbox-tag-radius-{ขนาด}` | 2, 2, 3, 3, 3 (ตาราง ไม่ใช่สูตร ตาม Brand checkbox-tag เพิ่ม 2026-10-26) |
-| `{ทรง}-tag/indicator-tag/dot` | `--ntg-space-tag-{ทรง}-indicator-tag-dot-{ขนาด}` | 6, 6, 8, 10, 12 |
-| `{ทรง}-tag/{number หรือ image}-tag/{number หรือ image}` | `--ntg-space-tag-{ทรง}-{ชนิด}-{ของนำหน้า}-{ขนาด}` | 18, 22, 26, 30, 34 |
-| `{ทรง}-tag/{number หรือ image}-tag/{ของนำหน้า}-padding/left` | `--ntg-space-tag-{ทรง}-{ชนิด}-{ของนำหน้า}-padding-left-{ขนาด}` | 7, 8, 9, 10, 10 |
-| `{ทรง}-tag/indicator-tag/indicator-padding/left` และ `right` | `--ntg-space-tag-{ทรง}-indicator-tag-indicator-padding-left-{ขนาด}` | 2 ทุกขนาด |
-| `link-tag/size` | `--ntg-space-tag-link-size-{ขนาด}` | 16, 16, 22, 24, 26 |
-| `link-tag/icon` | `--ntg-space-tag-link-icon-{ขนาด}` | 10, 12, 14, 16, 18 |
-| `semi-rounded-tag/radius/{ขนาด}/{มุม}` | `--ntg-tag-radius-semi-rounded-{ขนาด}-{มุม}` | 3, 3.5, 4, 4.5, 5 |
-| `pill-tag/radius/full` | `--ntg-tag-radius-pill-full` | 9999 |
-| ไม่มีในฝั่ง Figma | `--ntg-space-tag-{semi-rounded หรือ pill}-size-{ขนาด}` | 18, 22, 26, 30, 34 |
+| `{ทรง}-tag/padding/top` และ `bottom` | `--otpds-space-tag-{ทรง}-padding-top-{ขนาด}` | 1, 3, 2, 3, 4 |
+| `semi-rounded-tag/padding/left` และ `right` | `--otpds-space-tag-semi-rounded-padding-left-{ขนาด}` | 4, 5, 6, 7, 8 |
+| `pill-tag/padding/left` และ `right` | `--otpds-space-tag-pill-padding-left-{ขนาด}` | 6, 7, 8, 9, 10 |
+| `{ทรง}-tag/{ชนิดที่มีของนำหน้า}/padding/left` | `--otpds-space-tag-{ทรง}-{ชนิด}-padding-left-{ขนาด}` | 5, 7, 9, 11, 13 |
+| `{ทรง}-tag/padding/no` | `--otpds-space-tag-{ทรง}-padding-no` | 0 |
+| `{ทรง}-tag/title-padding/left` และ `right` | `--otpds-space-tag-{ทรง}-title-padding-left-{ขนาด}` | 1, 2, 3, 4, 5 |
+| `pill-tag/{number หรือ image}-tag/title-padding/left` | `--otpds-space-tag-pill-{ชนิด}-title-padding-left-{ขนาด}` | 7, 9, 11, 13, 15 |
+| `pill-tag/{number หรือ image}-tag/title-padding/right` | `--otpds-space-tag-pill-{ชนิด}-title-padding-right-{ขนาด}` | 5, 7, 9, 11, 13 |
+| `{ทรง}-tag/gap` | `--otpds-space-tag-{ทรง}-gap-{ขนาด}` | 2 ทุกขนาด |
+| `{ทรง}-tag/{number หรือ image}-tag/gap` | `--otpds-space-tag-{ทรง}-{ชนิด}-gap-{ขนาด}` | 0 ทุกขนาด |
+| `{ทรง}-tag/icon` | `--otpds-space-tag-{ทรง}-icon-{ขนาด}` | 10, 12, 14, 16, 18 |
+| `{ทรง}-tag/{checkbox หรือ indicator}-tag/icon` | `--otpds-space-tag-{ทรง}-{ชนิด}-icon-{ขนาด}` | 12, 14, 16, 18, 20 |
+| `{ทรง}-tag/checkbox-tag/checkbox` | `--otpds-space-tag-{ทรง}-checkbox-tag-checkbox-{ขนาด}` | 10, 12, 14, 16, 18 |
+| `{ทรง}-tag/checkbox-tag/radius` | `--otpds-{ทรง}-tag-checkbox-tag-radius-{ขนาด}` | 2, 2, 3, 3, 3 (ตาราง ไม่ใช่สูตร ตาม Brand checkbox-tag เพิ่ม 2026-10-26) |
+| `{ทรง}-tag/indicator-tag/dot` | `--otpds-space-tag-{ทรง}-indicator-tag-dot-{ขนาด}` | 6, 6, 8, 10, 12 |
+| `{ทรง}-tag/{number หรือ image}-tag/{number หรือ image}` | `--otpds-space-tag-{ทรง}-{ชนิด}-{ของนำหน้า}-{ขนาด}` | 18, 22, 26, 30, 34 |
+| `{ทรง}-tag/{number หรือ image}-tag/{ของนำหน้า}-padding/left` | `--otpds-space-tag-{ทรง}-{ชนิด}-{ของนำหน้า}-padding-left-{ขนาด}` | 7, 8, 9, 10, 10 |
+| `{ทรง}-tag/indicator-tag/indicator-padding/left` และ `right` | `--otpds-space-tag-{ทรง}-indicator-tag-indicator-padding-left-{ขนาด}` | 2 ทุกขนาด |
+| `link-tag/size` | `--otpds-space-tag-link-size-{ขนาด}` | 16, 16, 22, 24, 26 |
+| `link-tag/icon` | `--otpds-space-tag-link-icon-{ขนาด}` | 10, 12, 14, 16, 18 |
+| `semi-rounded-tag/radius/{ขนาด}/{มุม}` | `--otpds-tag-radius-semi-rounded-{ขนาด}-{มุม}` | 3, 3.5, 4, 4.5, 5 |
+| `pill-tag/radius/full` | `--otpds-tag-radius-pill-full` | 9999 |
+| ไม่มีในฝั่ง Figma | `--otpds-space-tag-{semi-rounded หรือ pill}-size-{ขนาด}` | 18, 22, 26, 30, 34 |
 
 **ความสูงมีเฉพาะฝั่งโค้ด** เพราะแท็กใน Figma ใช้ความสูงแบบ hug ความสูงจึงงอกจากระยะขอบบนบวกความสูงบรรทัดบวกระยะขอบล่าง ฝั่งโค้ดจึงประกาศตัวเลขสำเร็จไว้ให้เรียกใช้ตรง ๆ ยกเว้น `link-tag/size` ที่มีทั้งสองฝั่ง
 

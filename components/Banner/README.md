@@ -77,8 +77,8 @@ bannerRef.current?.focus();
 
 | ระดับ | มุมโค้ง | ใช้ที่ไหน |
 |---|---|---|
-| `page` | `--ntg-banner-radius-page` คือ 0 | บนสุดของหน้า ยืนเต็มความกว้างจนชนขอบจอทั้งสองข้าง ถ้าใส่มุมโค้งจะเห็นสีพื้นหลังโผล่ที่มุมแล้วดูเหมือนวางผิดที่ |
-| `section` | `--ntg-banner-radius-section-{size}` คือ 8 ถึง 24 | ในกล่องเนื้อหา กว้างเท่าคอลัมน์ที่มันอยู่ |
+| `page` | `--otpds-banner-radius-page` คือ 0 | บนสุดของหน้า ยืนเต็มความกว้างจนชนขอบจอทั้งสองข้าง ถ้าใส่มุมโค้งจะเห็นสีพื้นหลังโผล่ที่มุมแล้วดูเหมือนวางผิดที่ |
+| `section` | `--otpds-banner-radius-section-{size}` คือ 8 ถึง 24 | ในกล่องเนื้อหา กว้างเท่าคอลัมน์ที่มันอยู่ |
 
 ## สี 5 ชนิด
 
@@ -86,13 +86,13 @@ bannerRef.current?.focus();
 
 | ชนิด | พื้นหลัง | ไอคอน |
 |---|---|---|
-| `default` | `--ntg-color-background-general-secondary` | `--ntg-icon-general-primary` |
-| `brand` | `--ntg-color-background-brand-primary` | `--ntg-icon-brand-on-subtle` |
-| `error` | `--ntg-color-background-system-error-primary` | `--ntg-icon-system-error-on-subtle` |
-| `warning` | `--ntg-color-background-system-warning-primary` | `--ntg-icon-system-warning-on-subtle` |
-| `success` | `--ntg-color-background-system-success-primary` | `--ntg-icon-system-success-on-subtle` |
+| `default` | `--otpds-color-background-general-secondary` | `--otpds-icon-general-primary` |
+| `brand` | `--otpds-color-background-brand-primary` | `--otpds-icon-brand-on-subtle` |
+| `error` | `--otpds-color-background-system-error-primary` | `--otpds-icon-system-error-on-subtle` |
+| `warning` | `--otpds-color-background-system-warning-primary` | `--otpds-icon-system-warning-on-subtle` |
+| `success` | `--otpds-color-background-system-success-primary` | `--otpds-icon-system-success-on-subtle` |
 
-หัวข้อใช้ `--ntg-color-text-general-heading` ข้อความรองใช้ `--ntg-color-text-general-text` ปุ่มปิดใช้ `--ntg-icon-general-secondary`
+หัวข้อใช้ `--otpds-color-text-general-heading` ข้อความรองใช้ `--otpds-color-text-general-text` ปุ่มปิดใช้ `--otpds-icon-general-secondary`
 
 ไม่มีชนิด `info` ผู้ใช้ตัดสินแล้วว่าไม่เอา
 

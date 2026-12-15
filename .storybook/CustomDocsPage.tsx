@@ -58,13 +58,13 @@ const LAYOUT_CSS = `
   .docs-section {
     display: flex;
     flex-direction: column;
-    gap: var(--ntg-size-space-s3-sm);
-    margin-top: var(--ntg-size-space-s3-sm);
-    padding: var(--ntg-size-space-s3-sm);
-    background: var(--ntg-color-background-general-primary);
-    border-radius: var(--ntg-info-card-radius-top-left) var(--ntg-info-card-radius-top-right)
-      var(--ntg-info-card-radius-bottom-right) var(--ntg-info-card-radius-bottom-left);
-    box-shadow: inset 0 0 0 1px var(--ntg-color-border-general-primary);
+    gap: var(--otpds-size-space-s3-sm);
+    margin-top: var(--otpds-size-space-s3-sm);
+    padding: var(--otpds-size-space-s3-sm);
+    background: var(--otpds-color-background-general-primary);
+    border-radius: var(--otpds-info-card-radius-top-left) var(--otpds-info-card-radius-top-right)
+      var(--otpds-info-card-radius-bottom-right) var(--otpds-info-card-radius-bottom-left);
+    box-shadow: inset 0 0 0 1px var(--otpds-color-border-general-primary);
   }
   /* จังหวะระยะ (หัวหน้าทัก 2026-10-20 หลายรอบ) หลักคือไม่ใช้ margin เลย ทุกระยะมาจาก gap ของ flex
      ชั้นเดียวกัน ลูกทุกตัวของบล็อกถูกตั้ง margin 0 ทับค่าของ Storybook (h3 20/8 p 16 กรอบ 25/40
@@ -72,24 +72,24 @@ const LAYOUT_CSS = `
        .docs-hero      gap 16  ส่วนบนสุด ชื่อ component คำโปรย คำอธิบาย ตัวอย่างหลัก กล่องโค้ด
        .docs-section   gap 24  ระหว่างหัวข้อกับเนื้อหา และระหว่าง story
        .docs-story     gap 16  ชื่อ story คำอธิบาย ตัวอย่าง กล่องโค้ด */
-  .docs-hero, .docs-story-block { display: flex; flex-direction: column; gap: var(--ntg-size-space-s2-sm); }
+  .docs-hero, .docs-story-block { display: flex; flex-direction: column; gap: var(--otpds-size-space-s2-sm); }
   .docs-hero > *, .docs-story-block > * { margin: 0; }
   .docs-hero p, .docs-story-block p { margin: 0; }
   /* ชื่อ story กับคำอธิบาย รวมเป็น container เดียว gap none (หัวหน้าสั่ง 2026-10-20) แยกจาก
      gap s2-sm ที่คุมระยะ header ไปหาตัวอย่างกับกล่องโค้ดด้านล่าง */
-  .docs-story-header { display: flex; flex-direction: column; gap: var(--ntg-size-space-none); }
+  .docs-story-header { display: flex; flex-direction: column; gap: var(--otpds-size-space-none); }
   .docs-story-header > * { margin: 0; }
   .docs-section div.sbdocs.sbdocs-preview, .docs-hero div.sbdocs.sbdocs-preview { margin: 0; }
   .docs-section table.docblock-argstable { margin: 0; }
   /* ชื่อ story ลดขนาดจาก h3 ของ Storybook (24px) เป็น preset title/md (หัวหน้าสั่ง 2026-10-20) */
   .docs-story-title {
     margin: 0;
-    font-family: var(--ntg-typography-font-family-title-md);
-    font-size: var(--ntg-typography-font-size-title-md);
-    line-height: var(--ntg-typography-line-height-title-md);
-    font-weight: var(--ntg-typography-font-weight-title-md);
-    letter-spacing: var(--ntg-typography-letter-space-title-md);
-    color: var(--ntg-color-text-general-heading);
+    font-family: var(--otpds-typography-font-family-title-md);
+    font-size: var(--otpds-typography-font-size-title-md);
+    line-height: var(--otpds-typography-line-height-title-md);
+    font-weight: var(--otpds-typography-font-weight-title-md);
+    letter-spacing: var(--otpds-typography-letter-space-title-md);
+    color: var(--otpds-color-text-general-heading);
   }
   /* กล่องโค้ด (หัวหน้าสั่ง 2026-10-20) แสดงตลอด ไม่มีปุ่ม Show/Hide code และเป็นโทนสว่าง
      ทำโดยปิด source ของ Canvas (sourceState none ทำให้แถวปุ่มหายทั้งแถว) แล้ววางบล็อก Source
@@ -101,14 +101,14 @@ const LAYOUT_CSS = `
   .docs-code > * {
     margin: 0;
     box-shadow: none;
-    border: 1px solid var(--ntg-color-border-general-primary);
-    border-radius: var(--ntg-button-radius-top-left-md);
+    border: 1px solid var(--otpds-color-border-general-primary);
+    border-radius: var(--otpds-button-radius-top-left-md);
   }
   .docs-hero .docs-code > * {
-    background: var(--ntg-color-background-general-primary);
+    background: var(--otpds-color-background-general-primary);
   }
   .docs-story-block .docs-code > * {
-    background: var(--ntg-color-background-general-secondary);
+    background: var(--otpds-color-background-general-secondary);
   }
   /* Storybook ใส่ border 8px โปร่งใส !important รอบชิ้นงานใน .innerZoomElementWrapper (layout padded)
      ทำให้ชิ้นงานมีขอบล่องหน 8px ทุกด้าน หัวหน้าสั่งเอาออก 2026-10-20 ต้องใช้ !important ตอบ */
@@ -117,23 +117,23 @@ const LAYOUT_CSS = `
      ใน blocks.js) หัวหน้าสั่ง 2026-10-20 ให้ padding เป็น none ทุกด้านและถอดเส้นใต้หัวออก */
   .docs-section-heading {
     margin: 0;
-    padding: var(--ntg-size-space-none);
+    padding: var(--otpds-size-space-none);
     border-bottom: 0;
-    font-family: var(--ntg-typography-font-family-section-heading-xl);
-    font-size: var(--ntg-typography-font-size-section-heading-xl);
-    line-height: var(--ntg-typography-line-height-section-heading-xl);
-    font-weight: var(--ntg-typography-font-weight-section-heading-xl);
-    letter-spacing: var(--ntg-typography-letter-space-section-heading-xl);
-    color: var(--ntg-color-text-general-heading);
+    font-family: var(--otpds-typography-font-family-section-heading-xl);
+    font-size: var(--otpds-typography-font-size-section-heading-xl);
+    line-height: var(--otpds-typography-line-height-section-heading-xl);
+    font-weight: var(--otpds-typography-font-weight-section-heading-xl);
+    letter-spacing: var(--otpds-typography-letter-space-section-heading-xl);
+    color: var(--otpds-color-text-general-heading);
   }
   .docs-section-note {
     margin: 0;
-    font-family: var(--ntg-typography-font-family-body-xl);
-    font-size: var(--ntg-typography-font-size-body-xl);
-    line-height: var(--ntg-typography-line-height-body-xl);
-    font-weight: var(--ntg-typography-font-weight-body-xl);
-    letter-spacing: var(--ntg-typography-letter-space-body-xl);
-    color: var(--ntg-color-text-general-text);
+    font-family: var(--otpds-typography-font-family-body-xl);
+    font-size: var(--otpds-typography-font-size-body-xl);
+    line-height: var(--otpds-typography-line-height-body-xl);
+    font-weight: var(--otpds-typography-font-weight-body-xl);
+    letter-spacing: var(--otpds-typography-letter-space-body-xl);
+    color: var(--otpds-color-text-general-text);
   }
 `
 

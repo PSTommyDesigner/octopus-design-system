@@ -83,15 +83,15 @@ sections:
     items:
       - term: Box
         definition: >-
-          A flex column that centers its children and stretches to its parent. Fill --ntg-color-background-general-secondary.
+          A flex column that centers its children and stretches to its parent. Fill --otpds-color-background-general-secondary.
           No padding, no radius. Figma variants have default sizes 96x54, 160x90, 224x126, 320x180 and 448x252 only so they can be seen in the file.
       - term: Icon
         definition: >-
-          Nation UI image or videocam, --ntg-mockup-media-icon-size-<size> (16, 20, 24, 32, 40, borrowed from the icon
-          scale size/icon sm to 2xl), color --ntg-icon-general-disable-subtle.
+          Nation UI image or videocam, --otpds-mockup-media-icon-size-<size> (16, 20, 24, 32, 40, borrowed from the icon
+          scale size/icon sm to 2xl), color --otpds-icon-general-disable-subtle.
       - term: Label
         definition: >-
-          รูปภาพ or วีดีโอ in .ntg-typography-body-sm, color --ntg-color-text-general-disabled, right under the icon with
+          รูปภาพ or วีดีโอ in .otpds-typography-body-sm, color --otpds-color-text-general-disabled, right under the icon with
           no gap. Shown at lg and xl only.
 
 refs:

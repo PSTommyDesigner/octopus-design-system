@@ -1177,7 +1177,7 @@
         {
           "type": "p",
           "text": "• สีตัดกับพื้น: ข้อความ/ไอคอน ≥ 4.5:1\n• โฟกัส: มีขอบไฮไลต์ชัดทุกแบบ ตอนเลือกด้วยคีย์บอร์ด\n• พื้นที่กด: ≥ 44×44px (แนะนำขนาด md ขึ้นไป)\n• คีย์บอร์ด: กด Tab เข้าถึง · Enter/Space สั่งงาน · ปุ่มปิดใช้งานข้ามโฟกัส\n• ปุ่มไอคอนเดี่ยว: ต้องมีคำกำกับ (aria-label) เสมอ",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         },
         {
           "type": "h",
@@ -1187,8 +1187,8 @@
         },
         {
           "type": "p",
-          "text": "Pattern: button.color.<family>.<property>.<hierarchy>.<state>\nFamilies (7): brand · error · alpha · brand-gray · error-gray · neutral · link\nProperties: background · text · icon · border\nStates: default · hover · focused · pressed · disabled\nรวม 295 tokens · CSS var เช่น --ntg-button-color-brand-background-primary-hover\npressed เพิ่มเมื่อ 23 กันยายน 2569 มี token ครบทุกตระกูลแล้ว แต่ยังไม่มี variant ในไฟล์นี้\nรายละเอียดเต็ม → docs/12-buttons.md",
-          "color": "--ntg-color-text-general-supporting-text"
+          "text": "Pattern: button.color.<family>.<property>.<hierarchy>.<state>\nFamilies (7): brand · error · alpha · brand-gray · error-gray · neutral · link\nProperties: background · text · icon · border\nStates: default · hover · focused · pressed · disabled\nรวม 295 tokens · CSS var เช่น --otpds-button-color-brand-background-primary-hover\npressed เพิ่มเมื่อ 23 กันยายน 2569 มี token ครบทุกตระกูลแล้ว แต่ยังไม่มี variant ในไฟล์นี้\nรายละเอียดเต็ม → docs/12-buttons.md",
+          "color": "--otpds-color-text-general-supporting-text"
         },
         {
           "type": "h",
@@ -1199,7 +1199,7 @@
         {
           "type": "p",
           "text": "ค่าจริงจากปุ่ม (Brand Primary · ฐาน md 40px):\nxs · สูง 24 · มุมโค้ง 6\nsm · สูง 32 · มุมโค้ง 7\nmd · สูง 40 · มุมโค้ง 8\nlg · สูง 48 · มุมโค้ง 9\nxl · สูง 56 · มุมโค้ง 10\nความสูงมาจาก button/size มุมโค้งมาจาก button/radius ผูกตัวแปรครบทุกขนาด",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         },
         {
           "type": "h",
@@ -1210,7 +1210,7 @@
         {
           "type": "p",
           "text": "Input (ปุ่มใน form) · Tag / Chip · Modal (action buttons) · Dropdown (menu trigger) · Toast & Banner (action link)",
-          "color": "--ntg-color-text-general-supporting-text"
+          "color": "--otpds-color-text-general-supporting-text"
         }
       ]
     },
@@ -1259,211 +1259,211 @@
           "rows": [
             [
               "brand/background/primary/default\nVariable",
-              "--ntg-button-color-brand-background-primary-default\nCSS var",
+              "--otpds-button-color-brand-background-primary-default\nCSS var",
               "#1e58f2",
               "พื้นปุ่ม ปุ่มเด่น · ปกติ"
             ],
             [
               "brand/background/primary/hover\nVariable",
-              "--ntg-button-color-brand-background-primary-hover\nCSS var",
+              "--otpds-button-color-brand-background-primary-hover\nCSS var",
               "#1640d6",
               "พื้นปุ่ม ปุ่มเด่น · ชี้"
             ],
             [
               "brand/background/primary/focused\nVariable",
-              "--ntg-button-color-brand-background-primary-focused\nCSS var",
+              "--otpds-button-color-brand-background-primary-focused\nCSS var",
               "#1e58f2",
               "พื้นปุ่ม ปุ่มเด่น · โฟกัส"
             ],
             [
               "brand/background/primary/disabled\nVariable",
-              "--ntg-button-color-brand-background-primary-disabled\nCSS var",
+              "--otpds-button-color-brand-background-primary-disabled\nCSS var",
               "#f2f4f7",
               "พื้นปุ่ม ปุ่มเด่น · ปิดใช้งาน"
             ],
             [
               "brand/background/secondary/default\nVariable",
-              "--ntg-button-color-brand-background-secondary-default\nCSS var",
+              "--otpds-button-color-brand-background-secondary-default\nCSS var",
               "#ffffff",
               "พื้นปุ่ม ปุ่มรอง · ปกติ"
             ],
             [
               "brand/background/secondary/hover\nVariable",
-              "--ntg-button-color-brand-background-secondary-hover\nCSS var",
+              "--otpds-button-color-brand-background-secondary-hover\nCSS var",
               "#fafcff",
               "พื้นปุ่ม ปุ่มรอง · ชี้"
             ],
             [
               "brand/background/secondary/focused\nVariable",
-              "--ntg-button-color-brand-background-secondary-focused\nCSS var",
+              "--otpds-button-color-brand-background-secondary-focused\nCSS var",
               "#ffffff",
               "พื้นปุ่ม ปุ่มรอง · โฟกัส"
             ],
             [
               "brand/background/secondary/disabled\nVariable",
-              "--ntg-button-color-brand-background-secondary-disabled\nCSS var",
+              "--otpds-button-color-brand-background-secondary-disabled\nCSS var",
               "#f9fafb",
               "พื้นปุ่ม ปุ่มรอง · ปิดใช้งาน"
             ],
             [
               "brand/background/tertiary/hover\nVariable",
-              "--ntg-button-color-brand-background-tertiary-hover\nCSS var",
+              "--otpds-button-color-brand-background-tertiary-hover\nCSS var",
               "#fafcff",
               "พื้นปุ่ม ปุ่มย่อย · ชี้"
             ],
             [
               "brand/border/secondary/default\nVariable",
-              "--ntg-button-color-brand-border-secondary-default\nCSS var",
+              "--otpds-button-color-brand-border-secondary-default\nCSS var",
               "#90c0ff",
               "เส้นขอบ ปุ่มรอง · ปกติ"
             ],
             [
               "brand/border/secondary/hover\nVariable",
-              "--ntg-button-color-brand-border-secondary-hover\nCSS var",
+              "--otpds-button-color-brand-border-secondary-hover\nCSS var",
               "#5b9dff",
               "เส้นขอบ ปุ่มรอง · ชี้"
             ],
             [
               "brand/border/secondary/focused\nVariable",
-              "--ntg-button-color-brand-border-secondary-focused\nCSS var",
+              "--otpds-button-color-brand-border-secondary-focused\nCSS var",
               "#90c0ff",
               "เส้นขอบ ปุ่มรอง · โฟกัส"
             ],
             [
               "brand/border/secondary/disabled\nVariable",
-              "--ntg-button-color-brand-border-secondary-disabled\nCSS var",
+              "--otpds-button-color-brand-border-secondary-disabled\nCSS var",
               "#d0d5dd",
               "เส้นขอบ ปุ่มรอง · ปิดใช้งาน"
             ],
             [
               "brand/icon/primary/default\nVariable",
-              "--ntg-button-color-brand-icon-primary-default\nCSS var",
+              "--otpds-button-color-brand-icon-primary-default\nCSS var",
               "#ffffff",
               "ไอคอน ปุ่มเด่น · ปกติ"
             ],
             [
               "brand/icon/primary/hover\nVariable",
-              "--ntg-button-color-brand-icon-primary-hover\nCSS var",
+              "--otpds-button-color-brand-icon-primary-hover\nCSS var",
               "#ffffff",
               "ไอคอน ปุ่มเด่น · ชี้"
             ],
             [
               "brand/icon/primary/focused\nVariable",
-              "--ntg-button-color-brand-icon-primary-focused\nCSS var",
+              "--otpds-button-color-brand-icon-primary-focused\nCSS var",
               "#ffffff",
               "ไอคอน ปุ่มเด่น · โฟกัส"
             ],
             [
               "brand/icon/primary/disabled\nVariable",
-              "--ntg-button-color-brand-icon-primary-disabled\nCSS var",
+              "--otpds-button-color-brand-icon-primary-disabled\nCSS var",
               "#98a2b3",
               "ไอคอน ปุ่มเด่น · ปิดใช้งาน"
             ],
             [
               "brand/icon/secondary/default\nVariable",
-              "--ntg-button-color-brand-icon-secondary-default\nCSS var",
+              "--otpds-button-color-brand-icon-secondary-default\nCSS var",
               "#3578fc",
               "ไอคอน ปุ่มรอง · ปกติ"
             ],
             [
               "brand/icon/secondary/hover\nVariable",
-              "--ntg-button-color-brand-icon-secondary-hover\nCSS var",
+              "--otpds-button-color-brand-icon-secondary-hover\nCSS var",
               "#1e58f2",
               "ไอคอน ปุ่มรอง · ชี้"
             ],
             [
               "brand/icon/secondary/focused\nVariable",
-              "--ntg-button-color-brand-icon-secondary-focused\nCSS var",
+              "--otpds-button-color-brand-icon-secondary-focused\nCSS var",
               "#3578fc",
               "ไอคอน ปุ่มรอง · โฟกัส"
             ],
             [
               "brand/icon/secondary/disabled\nVariable",
-              "--ntg-button-color-brand-icon-secondary-disabled\nCSS var",
+              "--otpds-button-color-brand-icon-secondary-disabled\nCSS var",
               "#d0d5dd",
               "ไอคอน ปุ่มรอง · ปิดใช้งาน"
             ],
             [
               "brand/icon/tertiary/default\nVariable",
-              "--ntg-button-color-brand-icon-tertiary-default\nCSS var",
+              "--otpds-button-color-brand-icon-tertiary-default\nCSS var",
               "#3578fc",
               "ไอคอน ปุ่มย่อย · ปกติ"
             ],
             [
               "brand/icon/tertiary/hover\nVariable",
-              "--ntg-button-color-brand-icon-tertiary-hover\nCSS var",
+              "--otpds-button-color-brand-icon-tertiary-hover\nCSS var",
               "#1e58f2",
               "ไอคอน ปุ่มย่อย · ชี้"
             ],
             [
               "brand/icon/tertiary/disabled\nVariable",
-              "--ntg-button-color-brand-icon-tertiary-disabled\nCSS var",
+              "--otpds-button-color-brand-icon-tertiary-disabled\nCSS var",
               "#d0d5dd",
               "ไอคอน ปุ่มย่อย · ปิดใช้งาน"
             ],
             [
               "brand/text/primary/default\nVariable",
-              "--ntg-button-color-brand-text-primary-default\nCSS var",
+              "--otpds-button-color-brand-text-primary-default\nCSS var",
               "#ffffff",
               "ตัวอักษร ปุ่มเด่น · ปกติ"
             ],
             [
               "brand/text/primary/hover\nVariable",
-              "--ntg-button-color-brand-text-primary-hover\nCSS var",
+              "--otpds-button-color-brand-text-primary-hover\nCSS var",
               "#ffffff",
               "ตัวอักษร ปุ่มเด่น · ชี้"
             ],
             [
               "brand/text/primary/focused\nVariable",
-              "--ntg-button-color-brand-text-primary-focused\nCSS var",
+              "--otpds-button-color-brand-text-primary-focused\nCSS var",
               "#ffffff",
               "ตัวอักษร ปุ่มเด่น · โฟกัส"
             ],
             [
               "brand/text/primary/disabled\nVariable",
-              "--ntg-button-color-brand-text-primary-disabled\nCSS var",
+              "--otpds-button-color-brand-text-primary-disabled\nCSS var",
               "#98a2b3",
               "ตัวอักษร ปุ่มเด่น · ปิดใช้งาน"
             ],
             [
               "brand/text/secondary/default\nVariable",
-              "--ntg-button-color-brand-text-secondary-default\nCSS var",
+              "--otpds-button-color-brand-text-secondary-default\nCSS var",
               "#3578fc",
               "ตัวอักษร ปุ่มรอง · ปกติ"
             ],
             [
               "brand/text/secondary/hover\nVariable",
-              "--ntg-button-color-brand-text-secondary-hover\nCSS var",
+              "--otpds-button-color-brand-text-secondary-hover\nCSS var",
               "#1e58f2",
               "ตัวอักษร ปุ่มรอง · ชี้"
             ],
             [
               "brand/text/secondary/focused\nVariable",
-              "--ntg-button-color-brand-text-secondary-focused\nCSS var",
+              "--otpds-button-color-brand-text-secondary-focused\nCSS var",
               "#3578fc",
               "ตัวอักษร ปุ่มรอง · โฟกัส"
             ],
             [
               "brand/text/secondary/disabled\nVariable",
-              "--ntg-button-color-brand-text-secondary-disabled\nCSS var",
+              "--otpds-button-color-brand-text-secondary-disabled\nCSS var",
               "#d0d5dd",
               "ตัวอักษร ปุ่มรอง · ปิดใช้งาน"
             ],
             [
               "brand/text/tertiary/default\nVariable",
-              "--ntg-button-color-brand-text-tertiary-default\nCSS var",
+              "--otpds-button-color-brand-text-tertiary-default\nCSS var",
               "#3578fc",
               "ตัวอักษร ปุ่มย่อย · ปกติ"
             ],
             [
               "brand/text/tertiary/hover\nVariable",
-              "--ntg-button-color-brand-text-tertiary-hover\nCSS var",
+              "--otpds-button-color-brand-text-tertiary-hover\nCSS var",
               "#1e58f2",
               "ตัวอักษร ปุ่มย่อย · ชี้"
             ],
             [
               "brand/text/tertiary/disabled\nVariable",
-              "--ntg-button-color-brand-text-tertiary-disabled\nCSS var",
+              "--otpds-button-color-brand-text-tertiary-disabled\nCSS var",
               "#d0d5dd",
               "ตัวอักษร ปุ่มย่อย · ปิดใช้งาน"
             ]
@@ -1495,7 +1495,7 @@
         {
           "type": "p",
           "text": "ตระกูลคือชุดสีทั้งชุดของปุ่มหนึ่งแบบ ครอบคลุมพื้นหลัง ข้อความ ไอคอน และเส้นขอบ ครบทุกระดับความเด่นและทุกสถานะ\nเกณฑ์การแบ่งคือบทบาทของงานที่ปุ่มนั้นทำ ไม่ใช่สีที่ตาเห็น ปุ่มสีแดงจึงไม่ได้แปลว่าอยู่ตระกูลเดียวกันเสมอไป\nผลคือเปลี่ยนสีของงานชนิดหนึ่งทั้งระบบได้จากจุดเดียว และเพิ่มธีมของแบรนด์ในเครือได้โดยไม่ต้องแก้ที่ตัวปุ่ม",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -1560,7 +1560,7 @@
         {
           "type": "p",
           "text": "รวมทั้งหมด 232 ตัวแปร ตระกูลที่มีระดับความเด่นครบจะมีจำนวนเท่ากันที่ 38 ตัว\nตัวเลขไม่ลงตัวที่สี่สถานะคูณกัน เพราะระดับ tertiary มีพื้นหลังเฉพาะตอนชี้และตอนโฟกัส ส่วนเส้นขอบมีเฉพาะระดับ secondary\nตระกูลย่อยของปุ่มลิงก์มีห้าชุด คือ brand brand-gray error error-gray gray ชุดละหกตัว",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -1572,10 +1572,10 @@
         {
           "type": "p",
           "text": "ทั้งสองตระกูลเริ่มที่เทาเหมือนกัน จุดต่างอยู่ที่ตอนผู้ใช้เอาเมาส์ไปชี้\nตระกูลเทาจะเผยสีของแบรนด์หรือสีเตือนออกมา แปลว่าปุ่มนั้นยังเป็นงานของตระกูลนั้นอยู่ แค่พักไว้ให้เงียบตอนยังไม่ถูกสนใจ\nตระกูลกลางเป็นเทาตลอดทุกสถานะ ใช้กับงานที่ไม่ควรมีอารมณ์ของแบรนด์ติดมาเลย เช่น ปิดหน้าต่าง หรือย้อนกลับ\nเลือกผิดแล้วผู้ใช้อ่านความหมายผิด ปุ่มปิดที่เป็นเทาแล้วกลายเป็นสีแบรนด์ตอนชี้ จะดูเหมือนเป็นปุ่มยืนยัน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm",
           "stack": "10972:1975",
-          "stackGap": "--ntg-size-space-s2-lg"
+          "stackGap": "--otpds-size-space-s2-lg"
         },
         {
           "type": "components",
@@ -1742,10 +1742,10 @@
         {
           "type": "p",
           "text": "ในแต่ละชุด ปุ่มซ้ายคือตอนพัก ปุ่มขวาคือตอนเอาเมาส์ไปชี้",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm",
           "stack": "10972:1975",
-          "stackGap": "--ntg-size-space-s2-lg"
+          "stackGap": "--otpds-size-space-s2-lg"
         },
         {
           "type": "h",
@@ -1756,7 +1756,7 @@
         {
           "type": "p",
           "text": "ระดับความเด่นทำงานด้วยการไล่ความหนักของพื้นหลัง จากทึบ ไปมีเส้นขอบ ไปโปร่งใส\nปุ่มโปร่งแสงถูกกำหนดให้พื้นหลังโปร่งอยู่แล้วตั้งแต่ต้น เพราะต้องวางทับรูป ถ้าไล่ระดับอีกชั้นจะเหลือแบบเดียวที่ใช้ได้จริง\nปุ่มลิงก์ไม่มีพื้นหลังและไม่มีเส้นขอบเลย ตัวที่คุมน้ำหนักคือสีข้อความ จึงแยกเป็นห้าตระกูลย่อยตามสีข้อความแทนการไล่ระดับ\nทั้งสองตระกูลจึงตั้งชื่อตัวแปรสั้นกว่าตระกูลอื่นหนึ่งชั้น คือไม่มีชื่อระดับคั่นระหว่างคุณสมบัติกับสถานะ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -1768,7 +1768,7 @@
         {
           "type": "p",
           "text": "เดิมเคยมีตระกูล warning และ success แล้วตัดออกเมื่อทบทวนระบบ\nเหตุผลคือสีเตือนและสีสำเร็จเป็นสีของการแจ้งผล ไม่ใช่สีของการสั่งงาน ผู้ใช้ไม่ได้กดปุ่มเพื่อให้เกิดความสำเร็จ แต่กดเพื่อทำงานแล้วระบบค่อยแจ้งผลกลับมา\nระบบใหญ่ที่สำรวจมาก็ไม่มีปุ่มสองชนิดนี้เหมือนกัน ทั้ง Material 3 Ant Design และ Carbon\nตัวแปรระดับ semantic ของสองสีนี้ยังอยู่ครบ ใช้กับแถบแจ้งเตือน ป้ายสถานะ และข้อความช่วยในฟอร์ม",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         }
       ]
@@ -1788,7 +1788,7 @@
         {
           "type": "p",
           "text": "ระดับความเด่นคือน้ำหนักทางสายตาของปุ่ม ใช้บอกผู้ใช้ว่าในกลุ่มปุ่มที่วางอยู่ด้วยกัน ปุ่มไหนคืองานที่ระบบอยากให้ทำ\nตัวที่ไล่ระดับคือพื้นหลัง จากทึบเต็มสี ไปพื้นอ่อนที่มีเส้นขอบ ไปจนไม่มีพื้นหลังเลย สีข้อความและไอคอนไล่ตามไปด้วย\nระดับความเด่นไม่ใช่ขนาด ปุ่มสามระดับที่ขนาดเท่ากันยังต่างกันชัดเจน และปุ่มระดับล่างที่ตัวใหญ่ก็ไม่ได้เด่นขึ้น",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -1892,7 +1892,7 @@
         {
           "type": "p",
           "text": "เรียงจากซ้ายไปขวาคือ primary secondary tertiary ทั้งสามตัวเป็นตระกูล brand ขนาด md สถานะปกติ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -1904,7 +1904,7 @@
         {
           "type": "p",
           "text": "กลุ่มงานหมายถึงปุ่มที่วางอยู่ด้วยกันและผู้ใช้ต้องเลือกในคราวเดียว เช่น ปุ่มท้ายกล่องข้อความ หรือปุ่มท้ายฟอร์ม\nในหนึ่งกลุ่มให้มีปุ่มระดับ primary ได้ตัวเดียว ที่เหลือเป็น secondary หรือ tertiary\nถ้ามีสองตัวเด่นเท่ากัน สายตาไม่รู้จะลงที่ไหน ความเร็วในการตัดสินใจลดลง และปุ่มที่อันตรายกว่าจะถูกกดโดยไม่ตั้งใจง่ายขึ้น\nตัวอย่างการจัดที่ถูก มีปุ่มยืนยันเป็น primary ปุ่มบันทึกร่างเป็น secondary และปุ่มยกเลิกเป็น tertiary",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -1979,7 +1979,7 @@
         {
           "type": "p",
           "text": "ตระกูลที่มีครบสามระดับคือ brand error brand-gray error-gray และ neutral ทั้งห้าตระกูลมีตัวแปรเท่ากันที่ 38 ตัว\nตระกูล alpha และ link ไม่มีระดับความเด่น เพราะพื้นหลังถูกกำหนดไว้แล้วตั้งแต่ต้น เหตุผลเต็มอยู่ในเอกสาร Buttons Families\nปุ่มไอคอนเดี่ยวใช้ระดับความเด่นชุดเดียวกับปุ่มที่มีข้อความ ไม่มีชุดแยกของตัวเอง",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -1990,8 +1990,8 @@
         },
         {
           "type": "p",
-          "text": "ชื่อฝั่งออกแบบเรียงเป็น button color ตระกูล คุณสมบัติ ระดับ สถานะ เช่น button/color/brand/background/primary/hover\nชื่อฝั่งโค้ดเรียงเหมือนกันทุกชั้น เช่น --ntg-button-color-brand-background-primary-hover\nตระกูลที่ไม่มีระดับความเด่นจะหายไปหนึ่งชั้น เช่น --ntg-button-color-alpha-background-hover\nสองที่ที่ไม่มีครบสี่สถานะคือ พื้นหลังของระดับ tertiary ซึ่งมีเฉพาะ hover กับ focused และเส้นขอบซึ่งมีเฉพาะระดับ secondary",
-          "color": "--ntg-color-text-general-supporting-text",
+          "text": "ชื่อฝั่งออกแบบเรียงเป็น button color ตระกูล คุณสมบัติ ระดับ สถานะ เช่น button/color/brand/background/primary/hover\nชื่อฝั่งโค้ดเรียงเหมือนกันทุกชั้น เช่น --otpds-button-color-brand-background-primary-hover\nตระกูลที่ไม่มีระดับความเด่นจะหายไปหนึ่งชั้น เช่น --otpds-button-color-alpha-background-hover\nสองที่ที่ไม่มีครบสี่สถานะคือ พื้นหลังของระดับ tertiary ซึ่งมีเฉพาะ hover กับ focused และเส้นขอบซึ่งมีเฉพาะระดับ secondary",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         }
       ]
@@ -25947,16 +25947,16 @@
         {
           "type": "p",
           "text": "สูตรอยู่ที่ tokens/scale/button.mjs ทุกมิติใช้รูปแบบเดียวกันคือ base บวก ลำดับ คูณ step โดยลำดับคือ xs เท่ากับ 0 ไล่ถึง xl เท่ากับ 4",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10216:1654",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "padding บนล่างเป็น 0 คงที่ทุกขนาด เพราะความสูงของปุ่มเป็นตัวคุมแทน ไม่ได้ปล่อยให้เนื้อหาดันความสูง ส่วนมุมโค้งไม่ได้อยู่ในไฟล์ของปุ่ม แต่หยิบจากสเกลกลางของหน้า 06 Shape เพราะเป็นบุคลิกของแบรนด์",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10216:1654",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -26064,61 +26064,61 @@
           "rows": [
             [
               "button/height/md",
-              "--ntg-button-height-md",
+              "--otpds-button-height-md",
               "40px",
               "ความสูงปุ่มที่มีข้อความ ทุกตระกูล"
             ],
             [
               "button/padding/left/md",
-              "--ntg-button-padding-left-md",
+              "--otpds-button-padding-left-md",
               "12px",
               "ระยะขอบซ้ายขวาของปุ่มที่มีข้อความ"
             ],
             [
               "button/padding/top/md",
-              "--ntg-button-padding-top-md",
+              "--otpds-button-padding-top-md",
               "0px",
               "คงที่ทุกขนาด ความสูงเป็นตัวคุมแทน"
             ],
             [
               "icon-button/padding/left/md",
-              "--ntg-icon-button-padding-left-md",
+              "--otpds-icon-button-padding-left-md",
               "10px",
               "ระยะขอบทั้งสี่ด้านของปุ่มไอคอนล้วน"
             ],
             [
               "button/gap/md",
-              "--ntg-button-gap-md",
+              "--otpds-button-gap-md",
               "6px",
               "ระยะระหว่างไอคอนกับข้อความในปุ่ม"
             ],
             [
               "button/icon/md",
-              "--ntg-button-icon-md",
+              "--otpds-button-icon-md",
               "20px",
               "ขนาดไอคอนในปุ่ม"
             ],
             [
               "button/radius/top-left/md",
-              "--ntg-button-radius-top-left-md",
+              "--otpds-button-radius-top-left-md",
               "8px",
               "มุมโค้ง ผูกแยกทีละมุมทั้งสี่มุม"
             ],
             [
               "button/radius/full",
-              "--ntg-button-radius-full",
+              "--otpds-button-radius-full",
               "9999px",
               "ปุ่มทรงแคปซูล"
             ],
             [
               "link-button/gap/md",
-              "--ntg-link-button-gap-md",
+              "--otpds-link-button-gap-md",
               "5px",
               "ปุ่มลิงก์ ยังพิมพ์ค่าตาย ยังไม่มีสูตร"
             ],
             [
               "link-icon-button/icon-only-padding/top/md",
-              "--ntg-link-icon-button-icon-only-padding-top-md",
+              "--otpds-link-icon-button-icon-only-padding-top-md",
               "3px",
               "ปุ่มลิงก์ไอคอน ยังพิมพ์ค่าตาย ยังไม่มีสูตร"
             ]

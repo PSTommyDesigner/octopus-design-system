@@ -47,8 +47,8 @@ sources_of_truth:
 3. แป้นพิมพ์ตามมาตรฐาน คือ ลูกศรซ้ายขวาย้ายโฟกัสทีละแท็บและวนรอบ Home และ End ไปแท็บแรกและแท็บสุดท้าย
 4. **แท็บเดียวที่อยู่ในลำดับ Tab ของหน้าคือแท็บปัจจุบัน** แท็บอื่นตั้ง `tabindex="-1"` ไม่งั้นผู้ใช้แป้นพิมพ์ต้องกด Tab ผ่านทุกแท็บกว่าจะถึงเนื้อหา
 5. **พื้นที่แตะไม่ผ่านเกณฑ์ 44 แม้ขนาด `md`** ให้ซ้อนชั้นมองไม่เห็นที่ `min-height: 44px` เฉพาะ `@media (pointer: coarse)` ห้ามยืดความสูงของตัวแท็บเอง เพราะจะไปทับแผงเนื้อหาด้านล่างหรือหัวข้อด้านบน
-6. ความหนาเส้นมี 3 ตัวแยกกัน คือ `--ntg-tab-indicator` (2) ขีดใต้แท็บปัจจุบัน `--ntg-tab-rail` (1) เส้นรางที่แท็บอื่นวางอยู่ และ `--ntg-tab-divider` (1) เส้นแบ่งระหว่างแท็บของทรงกล่อง **ห้ามรวมเป็นตัวเดียว** ค่าเท่ากันตอนนี้แต่คนละหน้าที่
-7. **สถานะโฟกัสบอกด้วยพื้นหลังสีแบรนด์ ไม่ใช่วงแหวน** (ตัดสิน 2026-10-02) ใช้ `--ntg-color-background-brand-primary-hover` คู่กับข้อความ `--ntg-color-text-brand-primary` ทั้งสองทรง ทรงขีดเส้นใต้เพิ่มขีดใต้สีแบรนด์ด้วย **แผงเนื้อหายังใช้วงแหวน `--ntg-focused-ring-default` ตามปกติ** เพราะเป็นพื้นที่ใหญ่ที่ไม่ได้วางติดกับอะไร
+6. ความหนาเส้นมี 3 ตัวแยกกัน คือ `--otpds-tab-indicator` (2) ขีดใต้แท็บปัจจุบัน `--otpds-tab-rail` (1) เส้นรางที่แท็บอื่นวางอยู่ และ `--otpds-tab-divider` (1) เส้นแบ่งระหว่างแท็บของทรงกล่อง **ห้ามรวมเป็นตัวเดียว** ค่าเท่ากันตอนนี้แต่คนละหน้าที่
+7. **สถานะโฟกัสบอกด้วยพื้นหลังสีแบรนด์ ไม่ใช่วงแหวน** (ตัดสิน 2026-10-02) ใช้ `--otpds-color-background-brand-primary-hover` คู่กับข้อความ `--otpds-color-text-brand-primary` ทั้งสองทรง ทรงขีดเส้นใต้เพิ่มขีดใต้สีแบรนด์ด้วย **แผงเนื้อหายังใช้วงแหวน `--otpds-focused-ring-default` ตามปกติ** เพราะเป็นพื้นที่ใหญ่ที่ไม่ได้วางติดกับอะไร
 8. **ความกว้างมาจากเนื้อหา** ไม่มี token ความกว้างโดยตั้งใจ ห้ามตรึงความกว้างแท็บ
 9. แท็บล้นจอให้เลื่อนแนวนอนได้ และบนเดสก์ท็อปจึงค่อยโชว์ปุ่มลูกศรซ้ายขวา
 
@@ -119,17 +119,17 @@ sources_of_truth:
 
 | ชื่อใน Figma | ชื่อในโค้ด | จำนวน |
 |---|---|---:|
-| `tab/height/{ขนาด}` | `--ntg-tab-height-{ขนาด}` | 5 |
-| `tab/padding/x/{ขนาด}` | `--ntg-tab-padding-x-{ขนาด}` | 5 |
-| `tab/padding/y/{ขนาด}` | `--ntg-tab-padding-y-{ขนาด}` | 5 |
-| `tab/icon-only-padding/{ด้าน}/{ขนาด}` | `--ntg-tab-icon-only-padding-{ด้าน}-{ขนาด}` | 20 |
-| `tab/gap/{ขนาด}` | `--ntg-tab-gap-{ขนาด}` | 5 |
-| `tab/icon/{ขนาด}` | `--ntg-tab-icon-{ขนาด}` | 5 |
-| `tab/unread/{ขนาด}` | `--ntg-tab-unread-{ขนาด}` | 5 |
-| `tab/indicator` | `--ntg-tab-indicator` | 1 |
-| `tab/rail` | `--ntg-tab-rail` | 1 |
-| `tab/divider` | `--ntg-tab-divider` | 1 |
-| `tab/radius/group/{ขนาด}` | `--ntg-tab-radius-group-{ขนาด}` | 5 |
+| `tab/height/{ขนาด}` | `--otpds-tab-height-{ขนาด}` | 5 |
+| `tab/padding/x/{ขนาด}` | `--otpds-tab-padding-x-{ขนาด}` | 5 |
+| `tab/padding/y/{ขนาด}` | `--otpds-tab-padding-y-{ขนาด}` | 5 |
+| `tab/icon-only-padding/{ด้าน}/{ขนาด}` | `--otpds-tab-icon-only-padding-{ด้าน}-{ขนาด}` | 20 |
+| `tab/gap/{ขนาด}` | `--otpds-tab-gap-{ขนาด}` | 5 |
+| `tab/icon/{ขนาด}` | `--otpds-tab-icon-{ขนาด}` | 5 |
+| `tab/unread/{ขนาด}` | `--otpds-tab-unread-{ขนาด}` | 5 |
+| `tab/indicator` | `--otpds-tab-indicator` | 1 |
+| `tab/rail` | `--otpds-tab-rail` | 1 |
+| `tab/divider` | `--otpds-tab-divider` | 1 |
+| `tab/radius/group/{ขนาด}` | `--otpds-tab-radius-group-{ขนาด}` | 5 |
 
 ### 4.6 สีของแต่ละสถานะ
 

@@ -88,7 +88,7 @@ sections:
       - level: must-not
         statement: >-
           Use the TextField padding or gap tokens for TagField, or the other way round, even where the values happen to match.
-          TagField has its own tokens, such as --ntg-input-tag-padding-top-md and --ntg-input-tag-gap-md.
+          TagField has its own tokens, such as --otpds-input-tag-padding-top-md and --otpds-input-tag-gap-md.
         checkedBy: manual
       - level: must-not
         statement: >-
@@ -181,33 +181,33 @@ sections:
     context: anatomy
     items:
       - term: Stack
-        definition: The root. A vertical stack of label row, box and hint, with --ntg-input-stack-gap between them.
+        definition: The root. A vertical stack of label row, box and hint, with --otpds-input-stack-gap between them.
       - term: Label row
         definition: >-
           Shown when label is set. A label element tied to the input, followed by an asterisk when required is true
-          (aria-hidden, gap --ntg-input-label-gap). Text style body/sm. Color at rest, disabled and read-only is
-          --ntg-color-text-general-section-heading, hover --ntg-color-text-general-label, focused --ntg-color-text-brand-primary,
-          error and error-focused --ntg-color-text-system-error, error-hover --ntg-color-text-system-error-hover.
+          (aria-hidden, gap --otpds-input-label-gap). Text style body/sm. Color at rest, disabled and read-only is
+          --otpds-color-text-general-section-heading, hover --otpds-color-text-general-label, focused --otpds-color-text-brand-primary,
+          error and error-focused --otpds-color-text-system-error, error-hover --otpds-color-text-system-error-hover.
           The same colors as TextField.
       - term: Box
         definition: >-
-          Padding on all four sides is --ntg-input-tag-padding-<side>-<size> (5, 7, 9), worked out in tokens/scale/input.mjs
+          Padding on all four sides is --otpds-input-tag-padding-<side>-<size> (5, 7, 9), worked out in tokens/scale/input.mjs
           as (field height 32, 40, 48 minus tag height 22, 26, 30) divided by two. The gap between the tag area, divider and
-          add button is --ntg-input-tag-gap-<size> (5, 7, 9). Corner radius --ntg-input-radius-<corner>-<size>, border 1px
+          add button is --otpds-input-tag-gap-<size> (5, 7, 9). Corner radius --otpds-input-radius-<corner>-<size>, border 1px
           drawn as an inset box-shadow. In Figma the minimum height is bound to input/height/<size>.
       - term: Fill, border and effect
         definition: >-
-          Fill: default and focused --ntg-color-background-general-primary, hover --ntg-color-background-general-primary-hover,
-          read-only --ntg-color-background-general-secondary, disabled --ntg-color-background-general-disabled-subtle.
-          Border: default --ntg-color-border-general-primary, hover --ntg-color-border-general-primary-hover,
-          focused --ntg-color-border-brand-solid, disabled --ntg-color-border-general-disabled-subtle,
-          read-only --ntg-color-border-general-secondary, error --ntg-color-system-error, error-hover
-          --ntg-color-system-error-hover, error-focused --ntg-color-border-system-error-solid. Hover and error-hover add
-          --ntg-shadows-bottom-xs, focused adds --ntg-focused-ring-brand, error-focused adds --ntg-focused-ring-error.
+          Fill: default and focused --otpds-color-background-general-primary, hover --otpds-color-background-general-primary-hover,
+          read-only --otpds-color-background-general-secondary, disabled --otpds-color-background-general-disabled-subtle.
+          Border: default --otpds-color-border-general-primary, hover --otpds-color-border-general-primary-hover,
+          focused --otpds-color-border-brand-solid, disabled --otpds-color-border-general-disabled-subtle,
+          read-only --otpds-color-border-general-secondary, error --otpds-color-system-error, error-hover
+          --otpds-color-system-error-hover, error-focused --otpds-color-border-system-error-solid. Hover and error-hover add
+          --otpds-shadows-bottom-xs, focused adds --otpds-focused-ring-brand, error-focused adds --otpds-focused-ring-error.
           Focus is taken from :focus-visible on the input.
       - term: Tag area
         definition: >-
-          Holds the tags and the input and wraps onto new lines, with --ntg-input-tag-tag-gap-<size> (4, 8, 8) between tags
+          Holds the tags and the input and wraps onto new lines, with --otpds-input-tag-tag-gap-<size> (4, 8, 8) between tags
           in both directions. Figma draws one row with tag-1 to tag-5, of which 3 to 5 are hidden.
       - term: Tags
         definition: >-
@@ -216,13 +216,13 @@ sections:
       - term: Input
         definition: >-
           Always present in code, where new values are typed (the Figma property show-input-text can hide it).
-          Text style body/xs at size sm and body/sm at md and lg. Placeholder color --ntg-color-text-general-placeholder,
-          disabled text --ntg-color-text-general-disabled-subtle. Enter adds the trimmed text, and empty text adds nothing.
+          Text style body/xs at size sm and body/sm at md and lg. Placeholder color --otpds-color-text-general-placeholder,
+          disabled text --otpds-color-text-general-disabled-subtle. Enter adds the trimmed text, and empty text adds nothing.
           A value already in the list is not added again and the typed text is cleared. Backspace in an empty input removes
           the last tag.
       - term: Divider
         definition: >-
-          A line between the tag area and the add button, aria-hidden, width --ntg-divider-thickness, in the box border color.
+          A line between the tag area and the add button, aria-hidden, width --otpds-divider-thickness, in the box border color.
           It stretches to the box height and never has a fixed height. Figma uses a vertical-divider instance.
           Not drawn when showAddButton is false.
       - term: Add button
@@ -233,8 +233,8 @@ sections:
       - term: Hint
         definition: >-
           Shown when hint is set. Tied to the input with aria-describedby. Text style body/sm, color
-          --ntg-color-text-general-text, and --ntg-color-text-system-error when error is true.
-      # NEEDS CLARIFICATION: Figma binds the minimum height of the box to input/height/<size>, and docs/13-input.md section 4.6 says the same, but TagField.base.css and the generated TagField.module.css set no min-height, so an empty field relies on the input and add button to reach 32, 40 or 48. Should the code bind --ntg-input-height-<size> as min-height?
+          --otpds-color-text-general-text, and --otpds-color-text-system-error when error is true.
+      # NEEDS CLARIFICATION: Figma binds the minimum height of the box to input/height/<size>, and docs/13-input.md section 4.6 says the same, but TagField.base.css and the generated TagField.module.css set no min-height, so an empty field relies on the input and add button to reach 32, 40 or 48. Should the code bind --otpds-input-height-<size> as min-height?
       # NEEDS CLARIFICATION: in the Figma disabled variants the tags stay state=default, but TagField.tsx passes disabled to each Tag, which gives the Tag disabled look. Which look is right for tags in a disabled field?
 
 uses:

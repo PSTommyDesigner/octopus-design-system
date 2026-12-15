@@ -11,7 +11,7 @@ Each icon keeps the same two layers as the Figma component.
 | Layer | Drawn by default | Colour | Figma binding |
 |---|---|---|---|
 | `outline` | yes | `currentColor` | `icon/general/primary` |
-| `solid` | only with `filled` | `var(--ntg-icon-brand-primary)` | `icon/brand/primary` |
+| `solid` | only with `filled` | `var(--otpds-icon-brand-primary)` | `icon/brand/primary` |
 
 In Figma the solid layer is switched off on all 151 components and turned on per instance. `filled` is the same switch.
 
@@ -29,7 +29,7 @@ import { NationHouseIcon } from '@/components/NationHouseIcon';
 Colour follows the surrounding text colour, so set it on a parent or on the icon itself:
 
 ```tsx
-<span style={{ color: 'var(--ntg-icon-brand-primary)' }}>
+<span style={{ color: 'var(--otpds-icon-brand-primary)' }}>
   <NationHouseIcon name="aoe" />
 </span>
 ```

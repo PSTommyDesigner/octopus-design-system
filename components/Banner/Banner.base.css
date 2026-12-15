@@ -50,7 +50,7 @@
   inline-size: 1px;
   block-size: 1px;
   margin: -1px;
-  padding: var(--ntg-size-space-none);
+  padding: var(--otpds-size-space-none);
   border: 0;
   overflow: hidden;
   clip-path: inset(50%);
@@ -85,7 +85,7 @@
 }
 
 .title {
-  margin: var(--ntg-size-space-none);
+  margin: var(--otpds-size-space-none);
   color: var(--bn-fg);
   font-family: var(--bn-title-family);
   font-size: var(--bn-title-size);
@@ -96,7 +96,7 @@
 }
 
 .description {
-  margin: var(--ntg-size-space-none);
+  margin: var(--otpds-size-space-none);
   color: var(--bn-desc-fg);
   font-family: var(--bn-desc-family);
   font-size: var(--bn-desc-size);
@@ -130,7 +130,7 @@
   box-sizing: border-box;
   inline-size: var(--bn-icon);
   block-size: var(--bn-title-line);
-  padding: var(--ntg-size-space-none);
+  padding: var(--otpds-size-space-none);
   border: none;
   /*
    * กลุ่ม banner ไม่มี token มุมโค้งเต็มของตัวเอง จึงหยิบของป้ายกลมมาใช้
@@ -162,7 +162,7 @@
 .close:focus-visible {
   outline: none;
   /* วงแหวนโฟกัสของปุ่ม ไม่ใช่เงายกตัวของแถบ แถบยังไม่มีเงาตามกฎที่หัวไฟล์ */
-  box-shadow: var(--ntg-focused-ring-default);
+  box-shadow: var(--otpds-focused-ring-default);
 }
 
 /* ═══ 2 ระดับ ต่างกันที่มุมโค้งอย่างเดียว ═══════════════════════════ */

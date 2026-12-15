@@ -5,7 +5,7 @@ Nothing here is part of the design system. The full rules in Thai are `../docs/r
 
 - `candidates/<name>/candidate.yaml` is the proposal. Copy `_template.candidate.yaml` and fill every field.
   The registry page reads these files, so keep to `key: value` on one line, with `>-` for a folded `problem`
-- `candidates/<name>/<Name>.stories.tsx` is an optional example, built from `--ntg-` tokens only, so the team
+- `candidates/<name>/<Name>.stories.tsx` is an optional example, built from `--otpds-` tokens only, so the team
   can look at the thing before deciding. Its Storybook title starts with `Candidates/`
 - MUST NOT put a candidate in `components/`, import one from a prototype, or ship one in a product.
   A candidate becomes real only after the team accepts it and it is built through the Figma flow in `../components/AGENTS.md`

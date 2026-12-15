@@ -17,7 +17,7 @@
         {
           "type": "p",
           "text": "หน้า 13 Input เก็บช่องกรอกทั้งหมดของระบบ 3 ชุด รวม 72 แบบ ทุกชุดมีโครงเดียวกันคือ 3 ขนาดคูณ 8 สถานะ\nช่องกรอกเป็นของที่วางในแถวเดียวกับปุ่มบ่อยที่สุด ความสูงจึงใช้สูตรร่วมกับปุ่ม แก้ที่เดียวขยับทั้งคู่\nช่องกรอกเลขบัตรไม่มีชุดของตัวเอง ให้ใช้ช่องกรอกทั่วไปแล้วเปิดช่องเสียบหน้าสลับเป็นโลโก้บัตร",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -100,7 +100,7 @@
         {
           "type": "p",
           "text": "เป็นกองแนวตั้ง 3 ชั้น คือแถวป้ายกำกับ กล่องกรอก และข้อความช่วย ห่างกันชั้นละ 4\nแถวป้ายกำกับมีป้ายกับดอกจันบังคับกรอก เปิดปิดแยกกันได้\nกล่องกรอกมีช่องเสียบหน้าและหลังอย่างละ 2 ช่อง คือไอคอนกับเส้นคั่น ซ่อนไว้เป็นค่าเริ่มต้น\nระยะขอบซ้ายขวาประกาศครั้งเดียวบนกล่อง ไม่มีกรอบซ้อนมาเติมระยะอีกชั้นเหมือนรุ่นก่อน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -141,7 +141,7 @@
         {
           "type": "p",
           "text": "ทั้ง 3 ชุดมีแกนเดียวกัน คือขนาด 3 ระดับคูณสถานะ 8 แบบ ได้ชุดละ 24 แบบ\nของที่เปิดปิดได้แต่ไม่คูณจำนวนแบบ คือป้ายกำกับ ข้อความช่วย ดอกจันบังคับกรอก และช่องเสียบทั้ง 4 ช่อง\nข้อความในช่องเป็นคุณสมบัติข้อความ ไม่ใช่ตัวเลือกแบบ เพราะการมีค่าหรือไม่มีค่าไม่ใช่สไตล์",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -224,7 +224,7 @@
         {
           "type": "p",
           "text": "ช่องกรอกไม่มีแกน primary secondary tertiary แบบปุ่ม เพราะทุกช่องในฟอร์มผู้ใช้ต้องอ่านและกรอกอยู่ดี ไม่ได้แข่งกันเรียกความสนใจ วิธีบอกว่าช่องไหนสำคัญกว่าจึงใช้ดอกจันของช่องที่บังคับกรอก ลำดับการวางจากบนลงล่าง และขนาดที่ใหญ่ขึ้นสำหรับช่องหลักของหน้า ตัวอย่างข้างล่างคือฟอร์มเดียวกันสามระดับ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -311,7 +311,7 @@
         {
           "type": "p",
           "text": "sm 32, md 40, lg 48 ใช้สูตรเดียวกับความสูงปุ่ม คือเริ่มที่ 24 เพิ่มทีละ 8\nไม่เปิด xs 24 เพราะเป็นเส้นขั้นต่ำพอดีของเกณฑ์การเข้าถึง ไม่มีที่เหลือให้พลาด\nไม่เปิด xl 56 เพราะไม่มีระบบไหนในตลาดใช้ช่องกรอกสูงเกิน 48 บนเดสก์ท็อป\nฟอร์มที่ออกแบบเพื่อมือถือให้ใช้ lg เป็นค่าเริ่มต้น เพราะผ่านเกณฑ์พื้นที่แตะของทั้งสองแพลตฟอร์ม",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -398,7 +398,7 @@
         {
           "type": "p",
           "text": "default, hover, focused, disabled, read-only, error, error-hover, error-focused\nread-only ต่างจาก disabled ตรงที่ค่ายังถูกส่งไปกับฟอร์ม คัดลอกได้ โฟกัสได้ และโปรแกรมอ่านหน้าจออ่านให้ฟัง\nสถานะความผิดพลาดซ้อนกับสถานะการโต้ตอบได้จริง จึงมี error-hover และ error-focused แยกออกมา",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -600,7 +600,7 @@
         {
           "type": "p",
           "text": "ควรใส่ป้ายกำกับเสมอ อย่าใช้ข้อความตัวอย่างในช่องแทนป้ายกำกับ เพราะมันหายไปทันทีที่ผู้ใช้เริ่มพิมพ์\nควรทำเครื่องหมายฝั่งบังคับกรอกด้วยดอกจัน และบอกไว้ต้นฟอร์มว่าดอกจันหมายถึงอะไร\nไม่ควรบอกความผิดพลาดด้วยสีแดงอย่างเดียว ต้องมีข้อความบอกว่าผิดตรงไหนและแก้อย่างไร\nไม่ควรเอาข้อมูลที่ผู้ใช้ต้องอ่านไปใส่ช่อง disabled ให้ใช้ read-only แทน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -736,7 +736,7 @@
         {
           "type": "p",
           "text": "ป้ายกำกับต้องผูกกับช่องกรอกจริงในโค้ด ไม่ใช่แค่วางไว้ใกล้กัน\nข้อความช่วยและข้อความผิดพลาดต้องผูกกับช่องด้วย aria-describedby\nการบอกความผิดพลาดด้วยสีอย่างเดียวเป็นข้อที่เกณฑ์การเข้าถึงระบุว่าไม่ผ่าน ต้องมีข้อความกำกับเสมอ\nช่องที่เก็บข้อมูลของผู้ใช้ควรใส่ autocomplete ให้ตรงชนิด",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -747,8 +747,8 @@
         },
         {
           "type": "p",
-          "text": "• รูปแบบชื่อใน Figma  input/<ส่วน>/<ขนาด> เช่น input/height/md และ input/padding/left/md\n• รูปแบบชื่อในโค้ด  --ntg-space-input-<ส่วน>-<ขนาด> และ --ntg-input-radius-<มุม>-<ขนาด>\n• ความสูงใช้สเกลกลางร่วมกับปุ่ม แก้ที่ CONTROL_HEIGHT แล้วขยับทั้งคู่\n• ตารางจับคู่ชื่อเต็มอยู่ในเอกสาร Input Token\n• สูตรต้นทางที่ tokens/scale/input.mjs และเอกสารในเครื่องที่ docs/13-input.md",
-          "color": "--ntg-color-text-general-supporting-text",
+          "text": "• รูปแบบชื่อใน Figma  input/<ส่วน>/<ขนาด> เช่น input/height/md และ input/padding/left/md\n• รูปแบบชื่อในโค้ด  --otpds-space-input-<ส่วน>-<ขนาด> และ --otpds-input-radius-<มุม>-<ขนาด>\n• ความสูงใช้สเกลกลางร่วมกับปุ่ม แก้ที่ CONTROL_HEIGHT แล้วขยับทั้งคู่\n• ตารางจับคู่ชื่อเต็มอยู่ในเอกสาร Input Token\n• สูตรต้นทางที่ tokens/scale/input.mjs และเอกสารในเครื่องที่ docs/13-input.md",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -760,7 +760,7 @@
         {
           "type": "p",
           "text": "• ความสูง  sm 32, md 40, lg 48 มาจากสเกลความสูงตัวควบคุมกลาง\n• ระยะขอบซ้ายขวา  10, 12, 14 ประกาศค่าเดียวบนกล่องเดียว ห้ามมีกรอบซ้อนใส่ระยะเพิ่ม\n• ระยะขอบบนล่างของช่องบรรทัดเดียว  เป็น 0 ความสูงตรึงด้วย height แล้วจัดกึ่งกลางแนวตั้ง\n• ช่องแท็ก  ระยะขอบ 5, 7, 9 เท่ากันทั้ง 4 ด้าน คำนวณจาก (ความสูงช่อง ลบความสูงแท็กขนาดเดียวกัน) หารสอง ช่องไฟระหว่างแท็ก 4, 8, 8\n• มุมโค้ง  7, 8, 9 ผันตามขนาดเหมือนปุ่ม\n• ระยะแนวตั้งระหว่างป้ายกำกับ ช่องกรอก และข้อความช่วย  4 เท่ากันทุกขนาด",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -772,7 +772,7 @@
         {
           "type": "p",
           "text": "12 Buttons ใช้สูตรความสูงตัวเดียวกับช่องกรอก แก้ที่เดียวขยับทั้งคู่\n09 Third-party Logos เป็นที่มาของโลโก้บัตร เวลาทำช่องกรอกเลขบัตรให้หยิบจากหน้านั้น\nเอกสารฝั่งโค้ดอยู่ที่ docs/13-input.md\nงานวิจัยที่ใช้ตัดสินอยู่ที่ docs/research/input-component.md",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         }
       ]
@@ -792,23 +792,23 @@
         {
           "type": "p",
           "text": "ครอบคลุมสี ตัวอักษร และเอฟเฟกต์ที่ช่องกรอกใช้ ส่วนขนาดและระยะห่างมีตารางของตัวเองอยู่ที่เอกสาร Input Space เพราะมีสูตรกำกับที่ต้องอธิบายแยก",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10340:37455",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "สีทุกตัวในตารางนี้ผูกเป็นตัวแปรแล้วในไฟล์ออกแบบ และต้นฉบับไม่เหลือสีที่ผูกตัวแปรไม่ได้เลยสักจุด ยกเว้นตอนหยิบโลโก้บัตรจากหน้า 09 มาใส่ในช่องกรอก ซึ่งเป็นสีอัตลักษณ์ของแบรนด์ภายนอกที่ต้องคงค่าไว้",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10340:37455",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ถ้าต้องเพิ่มสีหรือสถานะใหม่ ให้เพิ่มที่ชั้นตัวแปรก่อนเสมอ แล้วค่อยผูกเข้ากับชิ้นงาน ห้ามใส่ค่าลงไปตรง ๆ ที่ชิ้นงาน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10340:37455",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -843,55 +843,55 @@
           "rows": [
             [
               "color/border/general/primary\nตัวแปรสี",
-              "--ntg-color-border-general-primary\nตัวแปร CSS",
+              "--otpds-color-border-general-primary\nตัวแปร CSS",
               "เทาอ่อน",
               "เส้นขอบสถานะปกติ"
             ],
             [
               "color/border/general/primary-hover\nตัวแปรสี",
-              "--ntg-color-border-general-primary-hover\nตัวแปร CSS",
+              "--otpds-color-border-general-primary-hover\nตัวแปร CSS",
               "เทาเข้มขึ้น",
               "เส้นขอบตอนเอาเมาส์ชี้"
             ],
             [
               "color/border/brand/solid\nตัวแปรสี",
-              "--ntg-color-border-brand-solid\nตัวแปร CSS",
+              "--otpds-color-border-brand-solid\nตัวแปร CSS",
               "น้ำเงินแบรนด์",
               "เส้นขอบตอนโฟกัส"
             ],
             [
               "color/border/general/secondary\nตัวแปรสี",
-              "--ntg-color-border-general-secondary\nตัวแปร CSS",
+              "--otpds-color-border-general-secondary\nตัวแปร CSS",
               "เทาอ่อนกว่าปกติ",
               "เส้นขอบและพื้นของสถานะ read-only"
             ],
             [
               "color/border/general/disabled-subtle\nตัวแปรสี",
-              "--ntg-color-border-general-disabled-subtle\nตัวแปร CSS",
+              "--otpds-color-border-general-disabled-subtle\nตัวแปร CSS",
               "เทาจาง",
               "เส้นขอบสถานะ disabled"
             ],
             [
               "color/system/error\nตัวแปรสี",
-              "--ntg-color-system-error\nตัวแปร CSS",
+              "--otpds-color-system-error\nตัวแปร CSS",
               "แดง",
               "เส้นขอบสถานะผิดพลาด และสีของดอกจันบังคับกรอก"
             ],
             [
               "color/border/system/error-solid\nตัวแปรสี",
-              "--ntg-color-border-system-error-solid\nตัวแปร CSS",
+              "--otpds-color-border-system-error-solid\nตัวแปร CSS",
               "แดงเข้ม",
               "เส้นขอบตอนผิดพลาดพร้อมโฟกัส"
             ],
             [
               "body/sm\ntext style",
-              ".ntg-typography-body-sm\nคลาส CSS",
+              ".otpds-typography-body-sm\nคลาส CSS",
               "14px",
               "ป้ายกำกับ ข้อความช่วย และดอกจัน"
             ],
             [
               "body/md\ntext style",
-              ".ntg-typography-body-md\nคลาส CSS",
+              ".otpds-typography-body-md\nคลาส CSS",
               "16px",
               "ข้อความในช่องกรอก"
             ],
@@ -903,7 +903,7 @@
             ],
             [
               "input/ ทุกตัว รวม 65 ตัว\nตัวแปรตัวเลข",
-              "--ntg-space-input-* และ --ntg-input-radius-*\nตัวแปร CSS",
+              "--otpds-space-input-* และ --otpds-input-radius-*\nตัวแปร CSS",
               "ดูที่ Input Space",
               "ขนาดและระยะห่างทั้งหมด มีสูตรกำกับ จึงแยกไปอธิบายที่เอกสาร Input Space"
             ]
@@ -1008,7 +1008,7 @@
         {
           "type": "p",
           "text": "• เลิกทรงขีดล่าง ตัดสิน 2026-09-01 ชุดเดิม 63 แบบถูกลบทิ้งเพราะไม่มีที่ไหนใช้เลยสักจุด\n• งานวิจัยของ Material เองพบว่าคนไม่รู้ว่าเส้นใต้กดได้ และเข้าใจผิดว่าเป็นเส้นคั่น จึงเปลี่ยนไปใช้กล่องที่มีขอบ\n• ความสูงใช้สูตรร่วมกับปุ่ม ต่างจากอวาตาร์ที่ตัดสินว่าไม่รวมสูตร เพราะอวาตาร์ไม่ได้วางในแถวเดียวกับปุ่ม\n• สถานะยุบเป็นคุณสมบัติเดียว 8 ค่า จากเดิมเป็นตัวเปิดปิดแยก 3 ตัวที่เปิดพร้อมกันได้ทั้งที่เป็นไปไม่ได้จริง\n• แท็กกับช่องบัตรแยกออกเป็นชุดของตัวเอง เพราะตลาดไม่ได้ใส่ไว้ในช่องกรอกหลัก\n• ดอกจันทำเครื่องหมายฝั่งบังคับกรอก ไม่ใช่ฝั่งไม่บังคับ\n• ลบชุดช่องกรอกเลขบัตรทิ้ง ตัดสิน 2026-09-01 เพราะโครงเหมือนช่องกรอกทั่วไปที่เปิดช่องเสียบหน้าทุกประการ ความต่างอยู่ในโค้ดไม่ได้อยู่ในไฟล์ออกแบบ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         }
       ]
@@ -1892,7 +1892,7 @@
         {
           "type": "p",
           "text": "text-area  24 แบบ",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-sm"
         },
         {
@@ -2431,16 +2431,16 @@
         {
           "type": "p",
           "text": "สูตรของช่องกรอกอยู่ที่ tokens/scale/input.mjs มีสูตรครบทุกมิติ ทั้งความสูง ระยะขอบ ระยะห่างภายใน ขนาดไอคอน มุมโค้ง และระยะขอบของช่องหลายบรรทัด",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10340:37501",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ช่องกรอกเปิดใช้แค่ 3 ขนาดจาก 5 ขนาดของสเกลกลาง ไม่เปิด xs เพราะ 24 คือเส้นขั้นต่ำพอดีของเกณฑ์การเข้าถึง และไม่เปิด xl เพราะไม่มีระบบไหนใช้ช่องกรอกสูงเกิน 48\nระยะขอบบนล่างของช่องแท็กไม่มีสูตร เพราะเป็นผลลัพธ์จากความสูงของแท็กตัวจริงในหน้า 21 Tags ซึ่งไม่ได้เรียงเป็นขั้นเท่ากัน",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "10340:37501",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -2564,85 +2564,85 @@
           "rows": [
             [
               "input/height/sm .. lg",
-              "--ntg-space-input-height-*",
+              "--otpds-space-input-height-*",
               "32, 40, 48",
               "ความสูงกล่องช่องกรอก"
             ],
             [
               "input/padding/left และ right/sm .. lg",
-              "--ntg-space-input-padding-*",
+              "--otpds-space-input-padding-*",
               "10, 12, 14",
               "ระยะขอบซ้ายขวาของ text-field และ text-area ส่วน tag-field ใช้ตัวแปรของตัวเอง"
             ],
             [
               "input/gap/sm .. lg",
-              "--ntg-space-input-gap-*",
+              "--otpds-space-input-gap-*",
               "4, 6, 8",
               "ระยะระหว่างไอคอนกับข้อความ"
             ],
             [
               "input/icon/sm .. lg",
-              "--ntg-space-input-icon-*",
+              "--otpds-space-input-icon-*",
               "18, 20, 22",
               "ไอคอนในช่องกรอก"
             ],
             [
               "input/border",
-              "--ntg-space-input-border",
+              "--otpds-space-input-border",
               "1",
               "เส้นขอบของกล่อง"
             ],
             [
               "input/stack-gap",
-              "--ntg-space-input-stack-gap",
+              "--otpds-space-input-stack-gap",
               "4",
               "ระยะระหว่างป้ายกำกับ ช่องกรอก และข้อความช่วย"
             ],
             [
               "input/label-gap",
-              "--ntg-input-label-gap",
+              "--otpds-input-label-gap",
               "2",
               "ช่องไฟระหว่างป้ายชื่อกับดอกจันบังคับกรอก"
             ],
             [
               "input/textarea/padding/top และ bottom/sm .. lg",
-              "--ntg-space-input-textarea-padding-*",
+              "--otpds-space-input-textarea-padding-*",
               "6, 8, 10",
               "ระยะขอบบนล่างของช่องหลายบรรทัด"
             ],
             [
               "input/tag/padding/top และ bottom/sm .. lg",
-              "--ntg-space-input-tag-padding-top-* และ -bottom-*",
+              "--otpds-space-input-tag-padding-top-* และ -bottom-*",
               "5, 7, 9",
               "ระยะขอบบนล่างของกล่องช่องแท็ก คำนวณจาก (ความสูงช่อง ลบความสูงแท็กขนาดเดียวกัน) หารสอง"
             ],
             [
               "input/tag/padding/left และ right/sm .. lg",
-              "--ntg-space-input-tag-padding-left-* และ -right-*",
+              "--otpds-space-input-tag-padding-left-* และ -right-*",
               "5, 7, 9",
               "ระยะขอบซ้ายขวาของกล่องช่องแท็ก ค่าเดียวกับบนล่าง ใช้ตัวแปรคนละชุดกับ text-field"
             ],
             [
               "input/tag/gap/sm .. lg",
-              "--ntg-space-input-tag-gap-*",
+              "--otpds-space-input-tag-gap-*",
               "5, 7, 9",
               "ช่องไฟในกล่องช่องแท็ก ระหว่างกลุ่มแท็ก เส้นคั่น และปุ่มเพิ่ม เท่าระยะขอบของกล่อง"
             ],
             [
               "input/tag/tag-gap/sm .. lg",
-              "--ntg-space-input-tag-tag-gap-*",
+              "--otpds-space-input-tag-tag-gap-*",
               "4, 8, 8",
               "ช่องไฟระหว่างแท็ก ทั้งแนวนอนและตอนขึ้นบรรทัดใหม่"
             ],
             [
               "input/padding/top และ bottom/sm .. lg",
-              "--ntg-space-input-padding-*",
+              "--otpds-space-input-padding-*",
               "0 ทุกขนาด",
               "ระยะขอบบนล่างของช่องบรรทัดเดียว เป็น 0 เพราะความสูงถูกตรึงไว้แล้วจัดกึ่งกลางแนวตั้ง"
             ],
             [
               "input/radius/มุม/sm .. lg",
-              "--ntg-input-radius-*",
+              "--otpds-input-radius-*",
               "7, 8, 9",
               "มุมโค้งรายมุม ผันตามขนาดเหมือนปุ่ม"
             ]

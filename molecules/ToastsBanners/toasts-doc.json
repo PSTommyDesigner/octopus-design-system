@@ -370,16 +370,16 @@
         {
           "type": "p",
           "text": "หน้า 19 มีตัวแปร 75 ตัว แยกเป็นของ toast 40 ตัว ของ banner 31 ตัว และสีไอคอนบนพื้นอ่อนอีก 4 ตัว ทุกตัวอยู่ใน collection ชื่อ component ซึ่งเป็นชั้นเดียวที่อนุญาตให้ผูกใช้งานจริง",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11197:188",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ตารางด้านล่างแสดงเฉพาะขนาด md ของแต่ละกลุ่ม เพราะขนาดอื่นมาจากสูตร base บวก step ที่ประกาศไว้ในไฟล์ tokens scale toast และ banner ดูค่าทุกขนาดได้ในเอกสาร Space ของหน้านี้",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11197:188",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -414,115 +414,115 @@
           "rows": [
             [
               "toast/width/md",
-              "--ntg-toast-width-md",
+              "--otpds-toast-width-md",
               "360px",
               "ความกว้างกล่องบนเดสก์ท็อป บนมือถือยืดเต็มจอ"
             ],
             [
               "toast/padding/md",
-              "--ntg-toast-padding-md",
+              "--otpds-toast-padding-md",
               "16px",
               "ระยะขอบทั้งสี่ด้านของกล่อง"
             ],
             [
               "toast/gap/md",
-              "--ntg-toast-gap-md",
+              "--otpds-toast-gap-md",
               "16px",
               "ช่องไฟระหว่างไอคอน ข้อความ และปุ่มปิด"
             ],
             [
               "toast/stack/md",
-              "--ntg-toast-stack-md",
+              "--otpds-toast-stack-md",
               "2px",
               "ระยะระหว่างหัวข้อกับข้อความรอง"
             ],
             [
               "toast/action-gap/md",
-              "--ntg-toast-action-gap-md",
+              "--otpds-toast-action-gap-md",
               "8px",
               "ระยะจากข้อความลงมาถึงปุ่มกระทำ"
             ],
             [
               "toast/icon/md",
-              "--ntg-toast-icon-md",
+              "--otpds-toast-icon-md",
               "24px",
               "ขนาดไอคอนบอกชนิดและปุ่มปิด"
             ],
             [
               "toast/text-width/md",
-              "--ntg-toast-text-width-md",
+              "--otpds-toast-text-width-md",
               "248px",
               "ที่ว่างที่เหลือให้กลุ่มข้อความ เป็นค่าอนุพันธ์"
             ],
             [
               "toast/radius/md",
-              "--ntg-toast-radius-md",
+              "--otpds-toast-radius-md",
               "16px",
               "มุมโค้งของกล่อง"
             ],
             [
               "banner/padding/md",
-              "--ntg-banner-padding-md",
+              "--otpds-banner-padding-md",
               "16px",
               "ระยะขอบทั้งสี่ด้านของแถบ"
             ],
             [
               "banner/gap/md",
-              "--ntg-banner-gap-md",
+              "--otpds-banner-gap-md",
               "16px",
               "ช่องไฟระหว่างไอคอน ข้อความ และปุ่มปิด"
             ],
             [
               "banner/stack/md",
-              "--ntg-banner-stack-md",
+              "--otpds-banner-stack-md",
               "2px",
               "ระยะระหว่างหัวข้อกับข้อความรอง"
             ],
             [
               "banner/action-gap/md",
-              "--ntg-banner-action-gap-md",
+              "--otpds-banner-action-gap-md",
               "8px",
               "ระยะจากข้อความลงมาถึงปุ่มกระทำ"
             ],
             [
               "banner/icon/md",
-              "--ntg-banner-icon-md",
+              "--otpds-banner-icon-md",
               "24px",
               "ขนาดไอคอนบอกชนิดและปุ่มปิด"
             ],
             [
               "banner/radius/page",
-              "--ntg-banner-radius-page",
+              "--otpds-banner-radius-page",
               "0px",
               "มุมโค้งของแถบระดับหน้า เท่ากันทุกขนาด"
             ],
             [
               "banner/radius/section/md",
-              "--ntg-banner-radius-section-md",
+              "--otpds-banner-radius-section-md",
               "16px",
               "มุมโค้งของแถบระดับกล่องเนื้อหา"
             ],
             [
               "icon/brand/on-subtle",
-              "--ntg-icon-brand-on-subtle",
+              "--otpds-icon-brand-on-subtle",
               "#1640d6",
               "ไอคอนชนิด brand บนพื้นสีอ่อน"
             ],
             [
               "icon/system/error-on-subtle",
-              "--ntg-icon-system-error-on-subtle",
+              "--otpds-icon-system-error-on-subtle",
               "#b42318",
               "ไอคอนชนิด error บนพื้นสีอ่อน"
             ],
             [
               "icon/system/warning-on-subtle",
-              "--ntg-icon-system-warning-on-subtle",
+              "--otpds-icon-system-warning-on-subtle",
               "#a15c07",
               "ไอคอนชนิด warning บนพื้นสีอ่อน"
             ],
             [
               "icon/system/success-on-subtle",
-              "--ntg-icon-system-success-on-subtle",
+              "--otpds-icon-system-success-on-subtle",
               "#027a48",
               "ไอคอนชนิด success บนพื้นสีอ่อน"
             ]
@@ -2236,9 +2236,9 @@
         {
           "type": "p",
           "text": "toast และ banner ใช้ตัวเลขชุดเดียวกันทุกมิติโดยตั้งใจ เพราะทั้งสองเป็นแผ่นเนื้อหาที่มีไอคอน หัวข้อ ข้อความรอง และปุ่มปิดเหมือนกัน ถ้าใช้คนละชุด เวลาวางคู่กันในหน้าเดียวจะเห็นทันทีว่าขอบไม่ตรงกัน แต่แยกเจ้าของตัวแปรไว้ เผื่อวันหนึ่งอยากให้แถบในหน้าแน่นกว่าได้โดยไม่กระทบอีกตัว",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11198:188",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",

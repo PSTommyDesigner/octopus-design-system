@@ -22,7 +22,7 @@
  *    ขั้นคือ niceCeil(ค่าสูงสุด / 4) จากชุด 1, 1.5, 2, 2.5, 3, 4, 5, 6, 8 คูณสิบยกกำลัง แกนเริ่มที่ 0 เสมอ
  *    ค่าสูงสุดของแกนนับทั้งชุดแท่งและชุดเส้นที่อยู่แกนนั้น
  *
- * ⚠️ ช่องของหนึ่งหมวดกว้าง 28 (--ntg-size-space-s2-xl) แท่งอยู่กลางช่อง
+ * ⚠️ ช่องของหนึ่งหมวดกว้าง 28 (--otpds-size-space-s2-xl) แท่งอยู่กลางช่อง
  *    มีชุดแท่งชุดเดียว แท่งกว้าง 12 อยู่กลางช่อง สองชุด แท่ง 12 สองแท่งห่างกัน 4 เต็มช่องพอดี
  *    จุดของเส้นอยู่กลางช่องที่ความสูงของค่าบนแกนของชุดเส้น
  *
@@ -316,11 +316,11 @@ export function BarChart({
   // อ่านตำแหน่งกลางของจุดทุกจุดหลังจัดผัง ทำทุก render แต่ตั้งค่าเฉพาะเมื่อเปลี่ยน จึงไม่วนไม่จบ
   useIsoLayoutEffect(() => {
     // คำใบ้ของหมวดที่ชิดขอบ ถ้าจัดกลางจะล้นออกนอกกราฟ จึงชิดขอบแทน (Tooltip ยังไม่มีกลไกพลิกเมื่อชนขอบ)
-    // ครึ่งความกว้างสูงสุดของคำใบ้อ่านจาก token --ntg-tooltip-max-width-sm ไม่ได้พิมพ์ค่าเอง
+    // ครึ่งความกว้างสูงสุดของคำใบ้อ่านจาก token --otpds-tooltip-max-width-sm ไม่ได้พิมพ์ค่าเอง
     const root = rootRef.current;
     if (root) {
       const box = root.getBoundingClientRect();
-      const half = parseFloat(getComputedStyle(root).getPropertyValue('--ntg-tooltip-max-width-sm')) / 2 || 0;
+      const half = parseFloat(getComputedStyle(root).getPropertyValue('--otpds-tooltip-max-width-sm')) / 2 || 0;
       const next = slotRefs.current
         .slice(0, count)
         .map((el) => {
@@ -518,7 +518,7 @@ export function BarChart({
                     {categories.map((c, ci) => {
                       const barTop = Math.max(0, ...barSeries.map((s) => pctOf(s, ci)));
                       const anchor = lineSeries
-                        ? `max(${barTop}%, calc(${pctOf(lineSeries, ci)}% + var(--ntg-chart-point-size) / 2))`
+                        ? `max(${barTop}%, calc(${pctOf(lineSeries, ci)}% + var(--otpds-chart-point-size) / 2))`
                         : `${barTop}%`;
                       const lines = seriesLines(ci);
                       return (

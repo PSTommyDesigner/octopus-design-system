@@ -58,7 +58,7 @@ shared:
           - id: focus-visible
             level: must
             statement: >-
-              Keyboard focus shows a focus ring, a --ntg-focused-ring-* token on :focus-visible only, never on :focus, so it
+              Keyboard focus shows a focus ring, a --otpds-focused-ring-* token on :focus-visible only, never on :focus, so it
               doesn't flash on mouse clicks. The ring is never removed. If it overlaps a neighbor, add space instead.
             evidence:
               - href: https://www.w3.org/WAI/WCAG22/Understanding/focus-visible

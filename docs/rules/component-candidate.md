@@ -34,7 +34,7 @@ status: "active"
 1. คัดลอก `candidates/_template.candidate.yaml` ไปเป็น `candidates/<ชื่อ>/candidate.yaml` แล้วกรอกให้ครบ
    ชื่อโฟลเดอร์ต้องตรงกับช่อง `name` และเป็นตัวพิมพ์เล็กคั่นขีด
 2. ช่อง `triedInstead` ต้องบอกว่าลอง component เดิมตัวไหนแล้วใช้ไม่ได้เพราะอะไร ไม่ใช่เขียนว่าไม่มี
-3. ถ้ามีตัวอย่างให้ดู เขียนเป็น story ในโฟลเดอร์เดียวกัน ใช้ token `--ntg-` ล้วน ตั้งชื่อเรื่องขึ้นต้นด้วย `Candidates/`
+3. ถ้ามีตัวอย่างให้ดู เขียนเป็น story ในโฟลเดอร์เดียวกัน ใช้ token `--otpds-` ล้วน ตั้งชื่อเรื่องขึ้นต้นด้วย `Candidates/`
    และใส่ `Banner` เตือนว่ายังไม่ใช่ component ของระบบ
 4. รัน `npm run verify:candidates` ให้ผ่าน
 5. เปิด Pull Request ที่แตะเฉพาะ `candidates/` ห้ามปนไฟล์อื่น แล้วแจ้งทีม Design System

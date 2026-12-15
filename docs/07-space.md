@@ -40,8 +40,8 @@ sources_of_truth:
 4. ถ้าค่าที่ต้องการไม่มีในสเกล **แจ้งก่อน** อย่าพิมพ์ค่าดิบไปก่อน เพราะต้องไปเพิ่มขั้นในโค้ดแล้ว build ออกมา
 
 ### สำหรับ Developer
-1. เรียกตัวแปรจาก CSS เช่น `padding: var(--ntg-size-space-s2-sm);` (16px)
-2. ระยะห่างของปุ่มใช้ตัวที่แยกตามขนาด เช่น `var(--ntg-button-padding-left-md)` ไม่ใช่สเกลกลาง
+1. เรียกตัวแปรจาก CSS เช่น `padding: var(--otpds-size-space-s2-sm);` (16px)
+2. ระยะห่างของปุ่มใช้ตัวที่แยกตามขนาด เช่น `var(--otpds-button-padding-left-md)` ไม่ใช่สเกลกลาง
 3. **ห้ามคัดลอกตัวเลข** ตัวเลขในเอกสารมีไว้ตรวจว่าสองฝั่งตรงกันเท่านั้น
 4. ต้องการเปลี่ยนค่า ให้แก้ที่ `tokens/scale/global-scale.config.mjs` แล้วรัน `npm run tokens:build` ไม่ใช่แก้ที่ Figma
 
@@ -81,32 +81,32 @@ Figma  3. ค่าที่ใช้จริงของ component   button/pa
 
 | ตัวแปร Figma | CSS | ค่า | กลุ่ม | ใช้ตรงไหน |
 |---|---|---:|---|---|
-| `size/space/none` | `--ntg-size-space-none` | 0 |  | ชิดกันสนิท |
-| `size/space/s1/xs` | `--ntg-size-space-s1-xs` | 2 | ชิดในกลุ่ม | สองบรรทัดที่เป็นเรื่องเดียวกัน |
-| `size/space/s1/sm` | `--ntg-size-space-s1-sm` | 4 | ชิดในกลุ่ม | ป้ายกำกับกับค่าที่มันอธิบาย |
-| `size/space/s1/md` | `--ntg-size-space-s1-md` | 6 | ชิดในกลุ่ม | กลุ่มเมตา เช่นผู้เขียนกับเวลา |
-| `size/space/s1/lg` | `--ntg-size-space-s1-lg` | 8 | ชิดในกลุ่ม | หัวข้อกับคำโปรย ใช้ร่วมกันทั้ง 21 หน้า |
-| `size/space/s1/xl` | `--ntg-size-space-s1-xl` | 10 | ชิดในกลุ่ม | ระยะชิดที่ต้องการช่องไฟมากขึ้น |
-| `size/space/s2/xs` | `--ntg-size-space-s2-xs` | 12 | ระหว่างชิ้น | ระยะระหว่างชิ้นย่อยในกล่องเดียวกัน |
-| `size/space/s2/sm` | `--ntg-size-space-s2-sm` | 16 | ระหว่างชิ้น | padding ของกล่องเนื้อหา ใช้ใน 19 หน้า |
-| `size/space/s2/md` | `--ntg-size-space-s2-md` | 20 | ระหว่างชิ้น | กล่องที่ต้องการพื้นที่หายใจมากขึ้น |
-| `size/space/s2/lg` | `--ntg-size-space-s2-lg` | 24 | ระหว่างชิ้น | gap ระหว่างกลุ่มการ์ด ใช้ใน 16 หน้า |
-| `size/space/s2/xl` | `--ntg-size-space-s2-xl` | 28 | ระหว่างชิ้น | ใช้อยู่หน้าเดียวในไฟล์ปัจจุบัน |
-| `size/space/s3/xs` | `--ntg-size-space-s3-xs` | 32 | ระดับ section | ช่องไฟระหว่างบล็อกเนื้อหา |
-| `size/space/s3/sm` | `--ntg-size-space-s3-sm` | 40 | ระดับ section | กรอบในของ section เอกสาร |
-| `size/space/s3/md` | `--ntg-size-space-s3-md` | 48 | ระดับ section | gap ระหว่าง section ย่อย |
-| `size/space/s3/lg` | `--ntg-size-space-s3-lg` | 56 | ระดับ section | ใช้อยู่หน้าเดียวในไฟล์ปัจจุบัน |
-| `size/space/s3/xl` | `--ntg-size-space-s3-xl` | 64 | ระดับ section | gap ระหว่าง section ใหญ่ |
-| `size/space/s4/xs` | `--ntg-size-space-s4-xs` | 72 | ระดับหน้า | ยังไม่มีที่ไหนใช้ในไฟล์ปัจจุบัน |
-| `size/space/s4/sm` | `--ntg-size-space-s4-sm` | 80 | ระดับหน้า | กรอบนอกของ section เอกสาร ใช้ใน 6 หน้า |
-| `size/space/s4/md` | `--ntg-size-space-s4-md` | 88 | ระดับหน้า | ใช้อยู่ 2 หน้าในไฟล์ปัจจุบัน |
-| `size/space/s4/lg` | `--ntg-size-space-s4-lg` | 96 | ระดับหน้า | ยังไม่มีที่ไหนใช้ในไฟล์ปัจจุบัน |
-| `size/space/s4/xl` | `--ntg-size-space-s4-xl` | 104 | ระดับหน้า | ยังไม่มีที่ไหนใช้ในไฟล์ปัจจุบัน |
-| `size/space/s5/xs` | `--ntg-size-space-s5-xs` | 112 | เปิดหน้าใหญ่ | ยังไม่มีที่ไหนใช้ในไฟล์ปัจจุบัน |
-| `size/space/s5/sm` | `--ntg-size-space-s5-sm` | 120 | เปิดหน้าใหญ่ | ยังไม่มีที่ไหนใช้ในไฟล์ปัจจุบัน |
-| `size/space/s5/md` | `--ntg-size-space-s5-md` | 128 | เปิดหน้าใหญ่ | ยังไม่มีที่ไหนใช้ในไฟล์ปัจจุบัน |
-| `size/space/s5/lg` | `--ntg-size-space-s5-lg` | 136 | เปิดหน้าใหญ่ | ยังไม่มีที่ไหนใช้ในไฟล์ปัจจุบัน |
-| `size/space/s5/xl` | `--ntg-size-space-s5-xl` | 144 | เปิดหน้าใหญ่ | ยังไม่มีที่ไหนใช้ในไฟล์ปัจจุบัน |
+| `size/space/none` | `--otpds-size-space-none` | 0 |  | ชิดกันสนิท |
+| `size/space/s1/xs` | `--otpds-size-space-s1-xs` | 2 | ชิดในกลุ่ม | สองบรรทัดที่เป็นเรื่องเดียวกัน |
+| `size/space/s1/sm` | `--otpds-size-space-s1-sm` | 4 | ชิดในกลุ่ม | ป้ายกำกับกับค่าที่มันอธิบาย |
+| `size/space/s1/md` | `--otpds-size-space-s1-md` | 6 | ชิดในกลุ่ม | กลุ่มเมตา เช่นผู้เขียนกับเวลา |
+| `size/space/s1/lg` | `--otpds-size-space-s1-lg` | 8 | ชิดในกลุ่ม | หัวข้อกับคำโปรย ใช้ร่วมกันทั้ง 21 หน้า |
+| `size/space/s1/xl` | `--otpds-size-space-s1-xl` | 10 | ชิดในกลุ่ม | ระยะชิดที่ต้องการช่องไฟมากขึ้น |
+| `size/space/s2/xs` | `--otpds-size-space-s2-xs` | 12 | ระหว่างชิ้น | ระยะระหว่างชิ้นย่อยในกล่องเดียวกัน |
+| `size/space/s2/sm` | `--otpds-size-space-s2-sm` | 16 | ระหว่างชิ้น | padding ของกล่องเนื้อหา ใช้ใน 19 หน้า |
+| `size/space/s2/md` | `--otpds-size-space-s2-md` | 20 | ระหว่างชิ้น | กล่องที่ต้องการพื้นที่หายใจมากขึ้น |
+| `size/space/s2/lg` | `--otpds-size-space-s2-lg` | 24 | ระหว่างชิ้น | gap ระหว่างกลุ่มการ์ด ใช้ใน 16 หน้า |
+| `size/space/s2/xl` | `--otpds-size-space-s2-xl` | 28 | ระหว่างชิ้น | ใช้อยู่หน้าเดียวในไฟล์ปัจจุบัน |
+| `size/space/s3/xs` | `--otpds-size-space-s3-xs` | 32 | ระดับ section | ช่องไฟระหว่างบล็อกเนื้อหา |
+| `size/space/s3/sm` | `--otpds-size-space-s3-sm` | 40 | ระดับ section | กรอบในของ section เอกสาร |
+| `size/space/s3/md` | `--otpds-size-space-s3-md` | 48 | ระดับ section | gap ระหว่าง section ย่อย |
+| `size/space/s3/lg` | `--otpds-size-space-s3-lg` | 56 | ระดับ section | ใช้อยู่หน้าเดียวในไฟล์ปัจจุบัน |
+| `size/space/s3/xl` | `--otpds-size-space-s3-xl` | 64 | ระดับ section | gap ระหว่าง section ใหญ่ |
+| `size/space/s4/xs` | `--otpds-size-space-s4-xs` | 72 | ระดับหน้า | ยังไม่มีที่ไหนใช้ในไฟล์ปัจจุบัน |
+| `size/space/s4/sm` | `--otpds-size-space-s4-sm` | 80 | ระดับหน้า | กรอบนอกของ section เอกสาร ใช้ใน 6 หน้า |
+| `size/space/s4/md` | `--otpds-size-space-s4-md` | 88 | ระดับหน้า | ใช้อยู่ 2 หน้าในไฟล์ปัจจุบัน |
+| `size/space/s4/lg` | `--otpds-size-space-s4-lg` | 96 | ระดับหน้า | ยังไม่มีที่ไหนใช้ในไฟล์ปัจจุบัน |
+| `size/space/s4/xl` | `--otpds-size-space-s4-xl` | 104 | ระดับหน้า | ยังไม่มีที่ไหนใช้ในไฟล์ปัจจุบัน |
+| `size/space/s5/xs` | `--otpds-size-space-s5-xs` | 112 | เปิดหน้าใหญ่ | ยังไม่มีที่ไหนใช้ในไฟล์ปัจจุบัน |
+| `size/space/s5/sm` | `--otpds-size-space-s5-sm` | 120 | เปิดหน้าใหญ่ | ยังไม่มีที่ไหนใช้ในไฟล์ปัจจุบัน |
+| `size/space/s5/md` | `--otpds-size-space-s5-md` | 128 | เปิดหน้าใหญ่ | ยังไม่มีที่ไหนใช้ในไฟล์ปัจจุบัน |
+| `size/space/s5/lg` | `--otpds-size-space-s5-lg` | 136 | เปิดหน้าใหญ่ | ยังไม่มีที่ไหนใช้ในไฟล์ปัจจุบัน |
+| `size/space/s5/xl` | `--otpds-size-space-s5-xl` | 144 | เปิดหน้าใหญ่ | ยังไม่มีที่ไหนใช้ในไฟล์ปัจจุบัน |
 
 **ชื่อตัวแปร** `size/space/<กลุ่ม>/<ขนาด>` เช่น `size/space/s2/xs` เท่ากับ 12px และมี `size/space/none` สำหรับค่า 0 (ใช้ตัวเล็กให้เหมือนตัวแปรอื่นทั้งไฟล์)
 

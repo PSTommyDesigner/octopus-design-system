@@ -404,16 +404,16 @@
         {
           "type": "p",
           "text": "สี 18 ตัวอยู่ใน chart/color ทุกตัวชี้ไปตัวแปร semantic ค่าจึงเปลี่ยนตามโหมดสว่างและโหมดมืดเอง ส่วนตัวเลข 15 ตัวมาจากไฟล์ tokens/scale/chart.mjs คือมุมโค้งของแท่ง ความหนาเส้น ขนาดจุด และขนาดกับความหนาวงโดนัท 5 ขนาด ช่องคั่นระหว่างชิ้นชี้ไปสเกลกลาง size/space/s1/xs",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11835:856",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ระยะห่างของกราฟไม่อยู่ในตารางนี้ เพราะผูกกับสเกลกลาง size/space ของหน้า 07 Space ค่าที่ใช้จริงทุกตัวอยู่ในเอกสาร Chart Space",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11835:856",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -448,199 +448,199 @@
           "rows": [
             [
               "chart/color/series-1",
-              "--ntg-chart-color-series-1",
+              "--otpds-chart-color-series-1",
               "#1e58f2 มืด #3578fc",
               "แท่งของชุดแบบแท่งชุดแรก และจุดของชุดนั้นใน legend"
             ],
             [
               "chart/color/series-2",
-              "--ntg-chart-color-series-2",
+              "--otpds-chart-color-series-2",
               "#bdd8ff มืด #1936b4",
               "แท่งของชุดแบบแท่งชุดที่สอง ใช้คู่กับ series-2-border เสมอ"
             ],
             [
               "chart/color/series-2-border",
-              "--ntg-chart-color-series-2-border",
+              "--otpds-chart-color-series-2-border",
               "#1e58f2 มืด #3578fc",
               "ขอบ 1px ของแท่งชุดที่สองและจุดใน legend ให้ผ่าน contrast 3:1"
             ],
             [
               "chart/color/grid",
-              "--ntg-chart-color-grid",
+              "--otpds-chart-color-grid",
               "#d0d5dd มืด #94969c",
               "เส้นกริดแนวนอน 5 เส้นและเส้นฐาน"
             ],
             [
               "chart/color/axis-text",
-              "--ntg-chart-color-axis-text",
+              "--otpds-chart-color-axis-text",
               "#667085 มืด #94969c",
               "ป้ายแกน x แกน y และชื่อชุดใน legend"
             ],
             [
               "chart/color/line",
-              "--ntg-chart-color-line",
+              "--otpds-chart-color-line",
               "#dc6803 มืด #fdb022",
               "เส้นและขอบจุดของชุดแบบเส้น"
             ],
             [
               "chart/color/point-fill",
-              "--ntg-chart-color-point-fill",
+              "--otpds-chart-color-point-fill",
               "#ffffff มืด #0c111d",
               "พื้นจุดบนเส้น จุดจึงเป็นวงกลมกลวง"
             ],
             [
               "chart/color/hover",
-              "--ntg-chart-color-hover",
+              "--otpds-chart-color-hover",
               "#f2f4f7 มืด #161b26",
               "แถบพื้นหลังของหมวดที่ชี้หรือโฟกัสอยู่"
             ],
             [
               "chart/radius/top-left",
-              "--ntg-chart-radius-top-left",
+              "--otpds-chart-radius-top-left",
               "2px",
               "มุมบนซ้ายของแท่ง มุมล่างเหลี่ยมให้ชิดเส้นฐาน"
             ],
             [
               "chart/radius/top-right",
-              "--ntg-chart-radius-top-right",
+              "--otpds-chart-radius-top-right",
               "2px",
               "มุมบนขวาของแท่ง"
             ],
             [
               "chart/line-width",
-              "--ntg-chart-line-width",
+              "--otpds-chart-line-width",
               "2px",
               "ความหนาเส้นของชุดแบบเส้นและขอบจุด"
             ],
             [
               "chart/point-size",
-              "--ntg-chart-point-size",
+              "--otpds-chart-point-size",
               "8px",
               "ความกว้างและความสูงของจุดบนเส้น"
             ],
             [
               "chart/color/category-1",
-              "--ntg-chart-color-category-1",
+              "--otpds-chart-color-category-1",
               "#1e58f2 มืด #3578fc",
               "ชิ้นที่ 1 ของกราฟวงกลมและจุดใน legend สีเดียวกับ series-1"
             ],
             [
               "chart/color/category-2",
-              "--ntg-chart-color-category-2",
+              "--otpds-chart-color-category-2",
               "#dc6803 มืด #fdb022",
               "ชิ้นที่ 2"
             ],
             [
               "chart/color/category-3",
-              "--ntg-chart-color-category-3",
+              "--otpds-chart-color-category-3",
               "#107569 มืด #5fe9d0",
               "ชิ้นที่ 3"
             ],
             [
               "chart/color/category-4",
-              "--ntg-chart-color-category-4",
+              "--otpds-chart-color-category-4",
               "#dd2590 มืด #f670c7",
               "ชิ้นที่ 4"
             ],
             [
               "chart/color/category-5",
-              "--ntg-chart-color-category-5",
+              "--otpds-chart-color-category-5",
               "#503624 มืด #ad8768",
               "ชิ้นที่ 5"
             ],
             [
               "chart/color/category-6",
-              "--ntg-chart-color-category-6",
+              "--otpds-chart-color-category-6",
               "#a15c07 มืด #fde272",
               "ชิ้นที่ 6 ใช้เมื่อตั้ง maxSlices เกิน 5"
             ],
             [
               "chart/color/category-7",
-              "--ntg-chart-color-category-7",
+              "--otpds-chart-color-category-7",
               "#9f1ab1 มืด #eeaafd",
               "ชิ้นที่ 7 ใช้เมื่อตั้ง maxSlices เกิน 5"
             ],
             [
               "chart/color/category-8",
-              "--ntg-chart-color-category-8",
+              "--otpds-chart-color-category-8",
               "#039855 มืด #32d583",
               "ชิ้นที่ 8 ใช้เมื่อตั้ง maxSlices เกิน 5 เกินกว่านี้สีวนกลับไปชิ้นที่ 1"
             ],
             [
               "chart/color/category-other",
-              "--ntg-chart-color-category-other",
+              "--otpds-chart-color-category-other",
               "#667085 มืด #85888e",
               "ชิ้น อื่น ๆ ที่รวมหมวดที่ไม่ได้แสดงชื่อ อยู่ท้ายวงเสมอ"
             ],
             [
               "chart/color/dim",
-              "--ntg-chart-color-dim",
+              "--otpds-chart-color-dim",
               "#ffffff โปร่ง 70% มืด #0c111d โปร่ง 70%",
               "ชั้นทับชิ้นที่ไม่ได้ชี้หรือโฟกัส ให้ชิ้นนั้นจางลง"
             ],
             [
               "chart/slice-gap",
-              "--ntg-chart-slice-gap",
+              "--otpds-chart-slice-gap",
               "2px",
               "ช่องคั่นระหว่างชิ้น วาดเป็นเส้นขอบสีพื้นรอบทุกชิ้น"
             ],
             [
               "chart/pie/diameter/xs",
-              "--ntg-chart-pie-diameter-xs",
+              "--otpds-chart-pie-diameter-xs",
               "96px",
               "เส้นผ่านศูนย์กลางวงโดนัทขนาด xs"
             ],
             [
               "chart/pie/diameter/sm",
-              "--ntg-chart-pie-diameter-sm",
+              "--otpds-chart-pie-diameter-sm",
               "128px",
               "เส้นผ่านศูนย์กลางวงโดนัทขนาด sm"
             ],
             [
               "chart/pie/diameter/md",
-              "--ntg-chart-pie-diameter-md",
+              "--otpds-chart-pie-diameter-md",
               "160px",
               "เส้นผ่านศูนย์กลางวงโดนัทขนาด md"
             ],
             [
               "chart/pie/diameter/lg",
-              "--ntg-chart-pie-diameter-lg",
+              "--otpds-chart-pie-diameter-lg",
               "192px",
               "เส้นผ่านศูนย์กลางวงโดนัทขนาด lg"
             ],
             [
               "chart/pie/diameter/xl",
-              "--ntg-chart-pie-diameter-xl",
+              "--otpds-chart-pie-diameter-xl",
               "224px",
               "เส้นผ่านศูนย์กลางวงโดนัทขนาด xl"
             ],
             [
               "chart/pie/thickness/xs",
-              "--ntg-chart-pie-thickness-xs",
+              "--otpds-chart-pie-thickness-xs",
               "16px",
               "ความหนาวงโดนัทขนาด xs"
             ],
             [
               "chart/pie/thickness/sm",
-              "--ntg-chart-pie-thickness-sm",
+              "--otpds-chart-pie-thickness-sm",
               "18px",
               "ความหนาวงโดนัทขนาด sm"
             ],
             [
               "chart/pie/thickness/md",
-              "--ntg-chart-pie-thickness-md",
+              "--otpds-chart-pie-thickness-md",
               "20px",
               "ความหนาวงโดนัทขนาด md"
             ],
             [
               "chart/pie/thickness/lg",
-              "--ntg-chart-pie-thickness-lg",
+              "--otpds-chart-pie-thickness-lg",
               "22px",
               "ความหนาวงโดนัทขนาด lg"
             ],
             [
               "chart/pie/thickness/xl",
-              "--ntg-chart-pie-thickness-xl",
+              "--otpds-chart-pie-thickness-xl",
               "24px",
               "ความหนาวงโดนัทขนาด xl"
             ]
@@ -1196,16 +1196,16 @@
         {
           "type": "p",
           "text": "ตัวเลขของกราฟเองมี 15 ตัว คือมุมโค้งบนของแท่งสองมุม ความหนาเส้น ขนาดจุด และเส้นผ่านศูนย์กลางกับความหนาวงโดนัทอย่างละ 5 ขนาด ไฟล์สูตรตรวจว่าจุดต้องใหญ่กว่าเส้นอย่างน้อยเท่าตัว ไม่กว้างเกินแท่ง และความหนาวงต้องอยู่ราว 20 ถึง 35% ของรัศมี",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11841:1171",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "p",
           "text": "ค่ารวมบวกกลับได้ กว้าง 48 + 8 + 1280 + 8 + 48 เท่ากับ 1392 สูง 22 + 16 + 340 + 16 + 22 เท่ากับ 416 พื้นที่กราฟ 10 + 320 + 10 เท่ากับ 340",
-          "color": "--ntg-color-text-general-supporting-text",
+          "color": "--otpds-color-text-general-supporting-text",
           "stack": "11841:1171",
-          "stackGap": "--ntg-size-space-s1-lg"
+          "stackGap": "--otpds-size-space-s1-lg"
         },
         {
           "type": "h",
@@ -1237,7 +1237,7 @@
               "จุดใน legend แบบแท่ง",
               "12",
               "size/space/s2/xs",
-              "เท่ากับความกว้างแท่ง ตรงกับโค้ดที่ใช้ --ntg-size-space-s2-xs"
+              "เท่ากับความกว้างแท่ง ตรงกับโค้ดที่ใช้ --otpds-size-space-s2-xs"
             ],
             [
               "เส้นสั้นของ legend แบบเส้น",

@@ -105,15 +105,15 @@ sections:
       - level: may
         statement: >-
           Raise the tooltip's layer by setting --tooltip-layer on an outer element, when an app has a layer above
-          --ntg-layer-floating. Never edit the component files for it.
+          --otpds-layer-floating. Never edit the component files for it.
         checkedBy: manual
       - level: must-not
         statement: Limit the number of lines or cut the text with an ellipsis. Long text wraps onto the next line.
         checkedBy: manual
       - level: must-not
         statement: >-
-          Set a fixed width on the tooltip. The box shrinks to its content up to --ntg-tooltip-max-width-<size>, and the
-          description also stops at --ntg-tooltip-text-max-width-<size>.
+          Set a fixed width on the tooltip. The box shrinks to its content up to --otpds-tooltip-max-width-<size>, and the
+          description also stops at --otpds-tooltip-text-max-width-<size>.
         checkedBy: manual
       - level: must-not
         statement: Set pointer-events none on the tooltip box. The pointer must be able to move into the box without it closing.
@@ -242,44 +242,44 @@ sections:
           A div with role tooltip and aria-hidden true, set together on purpose. aria-hidden stops screen readers reading
           the box as a separate thing, while the name and description computed through aria-labelledby and
           aria-describedby still read its text. It stays in the DOM and is hidden with CSS when closed, so a label
-          relationship works all the time. Its layer is --tooltip-layer, else --ntg-layer-floating (200).
-          It is as wide as its text, up to --ntg-tooltip-max-width-<size> (200 to 360), and sits
-          --ntg-tooltip-offset-<size> (4 to 8) from the trigger, measured from the box edge without the arrow.
+          relationship works all the time. Its layer is --tooltip-layer, else --otpds-layer-floating (200).
+          It is as wide as its text, up to --otpds-tooltip-max-width-<size> (200 to 360), and sits
+          --otpds-tooltip-offset-<size> (4 to 8) from the trigger, measured from the box edge without the arrow.
           className goes here.
       - term: Surface
         definition: >-
-          The visible shape inside the box. Padding is --ntg-tooltip-padding-<size> (8 to 16), corner radius is
-          --ntg-tooltip-radius-<size> (4 to 12), fill is --ntg-color-background-general-solid, shadow is
-          --ntg-shadows-bottom-md, and the gap between title and description is --ntg-tooltip-stack-<size> (2 to 6).
+          The visible shape inside the box. Padding is --otpds-tooltip-padding-<size> (8 to 16), corner radius is
+          --otpds-tooltip-radius-<size> (4 to 12), fill is --otpds-color-background-general-solid, shadow is
+          --otpds-shadows-bottom-md, and the gap between title and description is --otpds-tooltip-stack-<size> (2 to 6).
           Height comes from the content.
       - term: Title
         definition: >-
-          The required title prop. Color is --ntg-color-text-general-const-white. Text style is label/xs to label/xl,
+          The required title prop. Color is --otpds-color-text-general-const-white. Text style is label/xs to label/xl,
           matching the size.
       - term: Description
         definition: >-
           Optional text under the title, shown when description is a non-empty string. Figma variant supporting-text=true.
-          Color is --ntg-color-text-general-const-white, the same as the title (a lighter gray reached only 3.79:1 on the dark fill),
+          Color is --otpds-color-text-general-const-white, the same as the title (a lighter gray reached only 3.79:1 on the dark fill),
           so the two differ by weight only. Text style is meta/credit for size xs, body/xs for sm, body/sm for md,
-          body/md for lg and body/lg for xl. It stops at --ntg-tooltip-text-max-width-<size> and wraps.
+          body/md for lg and body/lg for xl. It stops at --otpds-tooltip-text-max-width-<size> and wraps.
       - term: Arrow
         definition: >-
           Shown when arrow is true, on the box edge that faces the trigger, pointing back at it. A triangle cut with
-          clip-path, base --ntg-tooltip-arrow-<size> (8 to 16) and height --ntg-tooltip-arrow-height-<size> (half the base,
-          4 to 8), filled with --ntg-color-background-general-solid and with no shadow. It is centered, or for a -start or
+          clip-path, base --otpds-tooltip-arrow-<size> (8 to 16) and height --otpds-tooltip-arrow-height-<size> (half the base,
+          4 to 8), filled with --otpds-color-background-general-solid and with no shadow. It is centered, or for a -start or
           -end placement set in from the corner by the corner radius. Its tip touches the trigger, because the offset
           equals the arrow height. In Figma it is an instance of tooltip-arrow, whose direction names where the tip points.
       - term: Safe area
         definition: >-
-          An invisible ::before on the surface that fills the gap to the trigger, exactly --ntg-tooltip-offset-<size> deep
-          and wider by --ntg-size-space-s1-lg (8) on both sides along the edge, so the pointer can cross the gap.
+          An invisible ::before on the surface that fills the gap to the trigger, exactly --otpds-tooltip-offset-<size> deep
+          and wider by --otpds-size-space-s1-lg (8) on both sides along the edge, so the pointer can cross the gap.
           It never reaches over the trigger.
       - term: Motion
         definition: >-
-          Enter and exit both use --ntg-motion-duration-fast (150ms), with --ntg-motion-easing-enter and
-          --ntg-motion-easing-exit. The box fades in while sliding --ntg-size-space-s1-xs (2px) from the side it sits on,
+          Enter and exit both use --otpds-motion-duration-fast (150ms), with --otpds-motion-easing-enter and
+          --otpds-motion-easing-exit. The box fades in while sliding --otpds-size-space-s1-xs (2px) from the side it sits on,
           with no scaling. A tooltip that opens right after another one closed skips the enter motion.
-      # NEEDS CLARIFICATION: context/styles/styles.dsds.yaml says --ntg-motion-duration-default (250ms) is for the entry of tooltips, but Tooltip.base.css, Tooltip.tsx (TOOLTIP_MOTION) and README.md use --ntg-motion-duration-fast (150ms) for both enter and exit. Which is right?
+      # NEEDS CLARIFICATION: context/styles/styles.dsds.yaml says --otpds-motion-duration-default (250ms) is for the entry of tooltips, but Tooltip.base.css, Tooltip.tsx (TOOLTIP_MOTION) and README.md use --otpds-motion-duration-fast (150ms) for both enter and exit. Which is right?
       - term: Timing
         definition: >-
           From TOOLTIP_TIMING, the same everywhere, with no prop to change it. The pointer opens it after 300ms and it
@@ -287,7 +287,7 @@ sections:
           Within 300ms after any tooltip on the page closed (the grace period), the next one opens at once.
       - term: Mobile width
         definition: >-
-          --ntg-tooltip-max-width-mobile-<size> (160 to 320) is set on the box but no CSS rule uses it yet.
+          --otpds-tooltip-max-width-mobile-<size> (160 to 320) is set on the box but no CSS rule uses it yet.
 
   - kind: definitions
     for: all
@@ -299,7 +299,7 @@ sections:
           them on purpose, because Figma variables have no place for time units.
       - term: TOOLTIP_MOTION
         definition: >-
-          enterMs 150 and exitMs 150, a copy of --ntg-motion-duration-fast for JavaScript, which needs to wait for the exit
+          enterMs 150 and exitMs 150, a copy of --otpds-motion-duration-fast for JavaScript, which needs to wait for the exit
           motion before hiding the box. When the token changes, TOOLTIP_MOTION must change with it.
       - term: isTooltipWarm
         definition: >-

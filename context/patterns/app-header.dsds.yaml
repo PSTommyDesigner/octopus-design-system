@@ -88,7 +88,7 @@ sections:
           empty alt text because the button name already says it.
       - term: Actions
         definition: >-
-          At the end, --ntg-size-space-s1-sm apart: badge, then button. The row has --ntg-size-space-s2-sm between
+          At the end, --otpds-size-space-s1-sm apart: badge, then button. The row has --otpds-size-space-s2-sm between
           the logo and the actions.
       - term: Breadcrumb
         definition: >-

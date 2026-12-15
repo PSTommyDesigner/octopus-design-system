@@ -14,7 +14,7 @@ entries:
     name: Text colors
     description: >-
       Text colors for screens: heading, section-heading, label, text, supporting-text, caption, footer-text, placeholder,
-      placeholder-subtle, disabled, disabled-subtle, const-white and const-black. For example --ntg-color-text-general-heading.
+      placeholder-subtle, disabled, disabled-subtle, const-white and const-black. For example --otpds-color-text-general-heading.
     metadata:
       status: {status: beta}
       group: color.text
@@ -38,8 +38,8 @@ entries:
     name: Brand text and on-brand colors
     description: >-
       Brand-colored text (tertiary, secondary-alt, tertiary-alt with hover and pressed) and text placed on a brand fill
-      (on-brand-primary, on-brand-secondary, on-brand-tertiary). For example --ntg-color-brand-on-brand-primary.
-      Not the brand ramp: --ntg-color-brand-500 is a primitive.
+      (on-brand-primary, on-brand-secondary, on-brand-tertiary). For example --otpds-color-brand-on-brand-primary.
+      Not the brand ramp: --otpds-color-brand-500 is a primitive.
     metadata:
       status: {status: beta}
       group: color.brand
@@ -52,7 +52,7 @@ entries:
     description: >-
       Page and surface fills: primary, secondary, tertiary, quaternary, with hover and pressed for primary and secondary,
       plus active, disabled, disabled-subtle, solid, solid-secondary, const-white and const-black.
-      For example --ntg-color-background-general-primary.
+      For example --otpds-color-background-general-primary.
     metadata:
       status: {status: beta}
       group: color.background
@@ -71,8 +71,8 @@ entries:
     name: Border colors
     description: >-
       The component collection holds border colors for hover, pressed, solid and disabled states only
-      (for example --ntg-color-border-general-primary-hover). The rest-state borders primary, secondary and tertiary
-      exist only in the semantic collection: --ntg-color-border-general-primary, -secondary and -tertiary.
+      (for example --otpds-color-border-general-primary-hover). The rest-state borders primary, secondary and tertiary
+      exist only in the semantic collection: --otpds-color-border-general-primary, -secondary and -tertiary.
     metadata:
       status: {status: beta}
       group: color.border
@@ -81,7 +81,7 @@ entries:
         for: all
         items:
           - level: may
-            statement: In code, use the semantic --ntg-color-border-general-primary, -secondary or -tertiary for a border at rest, because the component collection has none.
+            statement: In code, use the semantic --otpds-color-border-general-primary, -secondary or -tertiary for a border at rest, because the component collection has none.
       # NEEDS CLARIFICATION: in Figma the rule is component collection only, so which variable should a rest-state border bind to?
     tokenType: color
     source: ../../tokens/tokens.json/semantics-light-mode.json
@@ -90,8 +90,8 @@ entries:
     id: color.foreground.general
     name: Icon and graphic colors
     description: >-
-      Colors for icons and graphics: --ntg-icon-general-* (primary to quinary with hover and pressed, disable, const-white,
-      const-black), --ntg-icon-brand-*, --ntg-icon-system-* and --ntg-icon-ams-*, and the matching --ntg-color-foreground-* tokens.
+      Colors for icons and graphics: --otpds-icon-general-* (primary to quinary with hover and pressed, disable, const-white,
+      const-black), --otpds-icon-brand-*, --otpds-icon-system-* and --otpds-icon-ams-*, and the matching --otpds-color-foreground-* tokens.
     metadata:
       status: {status: beta}
       group: color.foreground
@@ -109,8 +109,8 @@ entries:
     id: color.system
     name: Status colors
     description: >-
-      Error, warning and success colors: --ntg-color-system-error, -warning, -success with hover, pressed and alt forms,
-      plus the semantic fills --ntg-color-background-system-<status>-<variant> and --ntg-icon-system-*.
+      Error, warning and success colors: --otpds-color-system-error, -warning, -success with hover, pressed and alt forms,
+      plus the semantic fills --otpds-color-background-system-<status>-<variant> and --otpds-icon-system-*.
     metadata:
       status: {status: beta}
       group: color.system
@@ -134,8 +134,8 @@ entries:
     id: color.ams
     name: AMS colors
     description: >-
-      The AMS product's own color family, separate from the group brand: --ntg-color-ams-*, --ntg-color-background-ams-*,
-      --ntg-color-border-ams-* and --ntg-icon-ams-*.
+      The AMS product's own color family, separate from the group brand: --otpds-color-ams-*, --otpds-color-background-ams-*,
+      --otpds-color-border-ams-* and --otpds-icon-ams-*.
     metadata:
       status: {status: beta}
       group: color.ams
@@ -144,7 +144,7 @@ entries:
         for: all
         items:
           - level: must-not
-            statement: Use the primitive AMS ramp (--ntg-color-ams-600 and the like). Use the role tokens above.
+            statement: Use the primitive AMS ramp (--otpds-color-ams-600 and the like). Use the role tokens above.
             checkedBy: manual
       # NEEDS CLARIFICATION: are the ams tokens for AMS screens only, or may other products use them?
     tokenType: color
@@ -154,7 +154,7 @@ entries:
     id: color.utility
     name: Utility colors
     description: >-
-      Colors by hue for keylines, charts, status and decoration, for example --ntg-color-utility-u-gray-400.
+      Colors by hue for keylines, charts, status and decoration, for example --otpds-color-utility-u-gray-400.
       Semantic collection only.
     metadata:
       status: {status: beta}
@@ -177,7 +177,7 @@ entries:
     name: Fixed colors
     description: >-
       Fixed colors for file types and fixed icons: excel, pdf, powerpoint, word, bin-blue, icon-dark, icon-gray.
-      For example --ntg-color-other-pdf. They don't change with the theme.
+      For example --otpds-color-other-pdf. They don't change with the theme.
     metadata:
       status: {status: beta}
       group: color.other
@@ -191,7 +191,7 @@ entries:
       26 spacing values in 5 groups for layout: none 0, s1 2 to 10 (tight spacing inside a content group, such as a heading
       and its summary or a label and its value), s2 12 to 28 (between pieces in a group, card grid gaps, padding of a content box),
       s3 32 to 64 (section level), s4 72 to 104 (page level), s5 112 to 144 (very large page openings).
-      Each group has xs, sm, md, lg, xl, for example --ntg-size-space-s2-sm is 16px.
+      Each group has xs, sm, md, lg, xl, for example --otpds-size-space-s2-sm is 16px.
     metadata:
       status: {status: beta}
       group: size.space
@@ -203,7 +203,7 @@ entries:
           - level: should
             statement: Use for layout spacing of pages, sections and groups. Pick the group by the range the space belongs to.
           - level: must-not
-            statement: Use the layout scale for spacing inside a component. Components use their own tokens, such as --ntg-button-padding-left-md.
+            statement: Use the layout scale for spacing inside a component. Components use their own tokens, such as --otpds-button-padding-left-md.
             checkedBy: manual
       - kind: guidelines
         for: all
@@ -221,8 +221,8 @@ entries:
     id: radius
     name: Corner radius
     description: >-
-      There is no shared radius token. Each component has its own, such as --ntg-card-radius-top-left or
-      --ntg-button-radius-top-left-md, computed from RADIUS_SCALE (none 0, xs 2, sm 4, md 8, lg 12, xl 16, full 9999).
+      There is no shared radius token. Each component has its own, such as --otpds-card-radius-top-left or
+      --otpds-button-radius-top-left-md, computed from RADIUS_SCALE (none 0, xs 2, sm 4, md 8, lg 12, xl 16, full 9999).
     metadata:
       status: {status: beta}
       group: radius
@@ -249,7 +249,7 @@ entries:
     id: shadows
     name: Shadows
     description: >-
-      15 shadows named by direction and size, --ntg-shadows-<bottom|top|center>-<xs|sm|md|lg|xl>. bottom is for most things that
+      15 shadows named by direction and size, --otpds-shadows-<bottom|top|center>-<xs|sm|md|lg|xl>. bottom is for most things that
       float, top for bars fixed to the bottom of the screen, center for things floating with no light direction.
       bottom-xs is the system default (cards, bars), bottom-md tooltips and dropdowns, bottom-xl dialogs.
     metadata:
@@ -260,7 +260,7 @@ entries:
         for: all
         items:
           - level: must
-            statement: Use box-shadow with a --ntg-shadows-* token. Never type shadow values, even when you know the numbers.
+            statement: Use box-shadow with a --otpds-shadows-* token. Never type shadow values, even when you know the numbers.
             checkedBy: manual
           - level: must-not
             statement: Add shadows for the dark theme, two-layer shadows or inset shadows. None of them are part of the system yet.
@@ -272,7 +272,7 @@ entries:
     id: focused-ring
     name: Focus rings
     description: >-
-      Focus ring shadows --ntg-focused-ring-brand (main buttons and links), -default (neutral buttons and fields),
+      Focus ring shadows --otpds-focused-ring-brand (main buttons and links), -default (neutral buttons and fields),
       -error (fields in error, delete buttons), -warning and -success.
     metadata:
       status: {status: beta}
@@ -291,7 +291,7 @@ entries:
     id: effect.background-blur
     name: Background blur
     description: >-
-      Blur amounts for backdrop-filter, --ntg-effect-background-blur-<xs|sm|md|lg|xl> (4, 8, 16, 24, 40).
+      Blur amounts for backdrop-filter, --otpds-effect-background-blur-<xs|sm|md|lg|xl> (4, 8, 16, 24, 40).
       xs for a bar over content that must stay readable, sm for a see-through navigation bar, md and lg behind dialogs.
     metadata:
       status: {status: beta}
@@ -303,7 +303,7 @@ entries:
     id: typography
     name: Typography presets
     description: >-
-      48 presets in 9 families, as .ntg-typography-<family>-<size> classes in tokens/output/css/typography.css.
+      48 presets in 9 families, as .otpds-typography-<family>-<size> classes in tokens/output/css/typography.css.
       display (hero), page-heading (page title, H1), section-heading (H2 to H4), title (card, module and list titles),
       body (general UI text), article (article body, reading pages only), article-pullquote, meta (byline, overline,
       timestamp, caption, read-time, helper, credit, micro) and label (labels on components such as buttons, tags and tabs).

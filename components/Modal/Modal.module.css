@@ -16,10 +16,10 @@
  *    ค่าเหล่านี้ไม่มีชั้นใน Figma ให้ผูก ส่วนอื่นทั้งหมดต้องมาจาก --md-*
  *
  * การตัดสินใจฝั่งเว็บที่ไม่มีในไฟล์ออกแบบ
- *   1. ตัวกล่องคือ <dialog> เอง เปิดด้วย showModal() จึงอยู่ใน top layer ชั้น --ntg-layer-overlay เป็นแค่ค่าสำรอง
+ *   1. ตัวกล่องคือ <dialog> เอง เปิดด้วย showModal() จึงอยู่ใน top layer ชั้น --otpds-layer-overlay เป็นแค่ค่าสำรอง
  *   2. ความสูงหดตามเนื้อหา และชนเพดานที่ความสูงจอลบขอบบนล่าง หัวกับท้ายอยู่กับที่ ส่วน body เลื่อนเอง
  *   3. ขอบจอ 32 (s3-xs) บนจอใหญ่ และ 16 (s2-sm) บนจอแคบ ตามงานวิจัยข้อ 2
- *   4. จอแคบกว่า 768 (--ntg-grid-breakpoint-tablet-v) กล่องกว้างเต็มจอลบขอบข้างละ 16 และระยะขอบเหลือ 16 ทุกขนาด
+ *   4. จอแคบกว่า 768 (--otpds-grid-breakpoint-tablet-v) กล่องกว้างเต็มจอลบขอบข้างละ 16 และระยะขอบเหลือ 16 ทุกขนาด
  *      ตัวแปร CSS ใช้ใน media query ไม่ได้ จึงเขียนเลขตรงแบบที่ Pagination ทำ (767.98px)
  *   5. ฉากหลังอ่าน --md-backdrop ที่สืบทอดจาก <dialog> และมีค่าสำรองเป็น token ตรง ๆ (อ้าง :root)
  *      เพราะ Safari และ Firefox รุ่นเก่ายังไม่ให้ ::backdrop สืบทอดค่าจากองค์ประกอบต้นทาง (งานวิจัยข้อ 3)
@@ -37,7 +37,7 @@
   inset: 0;
   margin: auto;
   border: 0;
-  z-index: var(--ntg-layer-overlay);
+  z-index: var(--otpds-layer-overlay);
 
   box-sizing: border-box;
   inline-size: var(--md-w);
@@ -57,25 +57,25 @@
 .dialog[open] {
   display: flex;
   flex-direction: column;
-  animation: modal-in var(--ntg-motion-duration-default) var(--ntg-motion-easing-enter);
+  animation: modal-in var(--otpds-motion-duration-default) var(--otpds-motion-easing-enter);
 }
 
 .dialog::backdrop {
-  background: var(--md-backdrop, var(--ntg-modal-color-backdrop));
-  -webkit-backdrop-filter: blur(var(--ntg-effect-background-blur-md));
-  backdrop-filter: blur(var(--ntg-effect-background-blur-md));
+  background: var(--md-backdrop, var(--otpds-modal-color-backdrop));
+  -webkit-backdrop-filter: blur(var(--otpds-effect-background-blur-md));
+  backdrop-filter: blur(var(--otpds-effect-background-blur-md));
 }
 .dialog[open]::backdrop {
-  animation: modal-fade-in var(--ntg-motion-duration-default) var(--ntg-motion-easing-enter);
+  animation: modal-fade-in var(--otpds-motion-duration-default) var(--otpds-motion-easing-enter);
 }
 
 /* ขาออก: JS ใส่ data-closing แล้วรอให้ภาพจบก่อนเรียก close() */
 .dialog[data-closing] {
-  animation: modal-out var(--ntg-motion-duration-fast) var(--ntg-motion-easing-exit) forwards;
+  animation: modal-out var(--otpds-motion-duration-fast) var(--otpds-motion-easing-exit) forwards;
   pointer-events: none;
 }
 .dialog[data-closing]::backdrop {
-  animation: modal-fade-out var(--ntg-motion-duration-fast) var(--ntg-motion-easing-exit) forwards;
+  animation: modal-fade-out var(--otpds-motion-duration-fast) var(--otpds-motion-easing-exit) forwards;
 }
 
 @keyframes modal-in {
@@ -207,13 +207,13 @@
 /* ═══ ส่วนที่สร้างจากไฟล์ออกแบบ ═══ */
 
 /* ── โครง (ระยะ ขนาด มุมโค้ง เงา) ต่อ ชุด × ขนาด อ่านจากชั้นของตระกูลอ้างอิง ── */
-.dialog.sm { --md-w: var(--ntg-modal-width-sm); --md-pt: var(--ntg-modal-padding-sm); --md-pr: var(--ntg-modal-padding-sm); --md-pb: var(--ntg-modal-padding-sm); --md-pl: var(--ntg-modal-padding-sm); --md-r-tl: var(--ntg-modal-radius-top-left); --md-r-tr: var(--ntg-modal-radius-top-right); --md-r-br: var(--ntg-modal-radius-bottom-right); --md-r-bl: var(--ntg-modal-radius-bottom-left); --md-head-gap: var(--ntg-size-space-s2-sm); --md-head-pb: var(--ntg-size-space-s2-sm); --md-stack: var(--ntg-size-space-s1-sm); --md-foot-gap: var(--ntg-size-space-s2-xs); --md-foot-pt: var(--ntg-size-space-s2-lg); --md-backdrop: var(--ntg-modal-color-backdrop); --md-close-inset: var(--ntg-size-space-s1-lg); --md-margin: var(--ntg-size-space-s3-xs); --md-margin-mobile: var(--ntg-size-space-s2-sm); --md-pad-mobile: var(--ntg-size-space-s2-sm); }
-.dialog.md { --md-w: var(--ntg-modal-width-md); --md-pt: var(--ntg-modal-padding-md); --md-pr: var(--ntg-modal-padding-md); --md-pb: var(--ntg-modal-padding-md); --md-pl: var(--ntg-modal-padding-md); --md-r-tl: var(--ntg-modal-radius-top-left); --md-r-tr: var(--ntg-modal-radius-top-right); --md-r-br: var(--ntg-modal-radius-bottom-right); --md-r-bl: var(--ntg-modal-radius-bottom-left); --md-head-gap: var(--ntg-size-space-s2-sm); --md-head-pb: var(--ntg-size-space-s2-sm); --md-stack: var(--ntg-size-space-s1-sm); --md-foot-gap: var(--ntg-size-space-s2-xs); --md-foot-pt: var(--ntg-size-space-s2-lg); --md-backdrop: var(--ntg-modal-color-backdrop); --md-close-inset: var(--ntg-size-space-s1-lg); --md-margin: var(--ntg-size-space-s3-xs); --md-margin-mobile: var(--ntg-size-space-s2-sm); --md-pad-mobile: var(--ntg-size-space-s2-sm); }
-.dialog.lg { --md-w: var(--ntg-modal-width-lg); --md-pt: var(--ntg-modal-padding-lg); --md-pr: var(--ntg-modal-padding-lg); --md-pb: var(--ntg-modal-padding-lg); --md-pl: var(--ntg-modal-padding-lg); --md-r-tl: var(--ntg-modal-radius-top-left); --md-r-tr: var(--ntg-modal-radius-top-right); --md-r-br: var(--ntg-modal-radius-bottom-right); --md-r-bl: var(--ntg-modal-radius-bottom-left); --md-head-gap: var(--ntg-size-space-s2-sm); --md-head-pb: var(--ntg-size-space-s2-sm); --md-stack: var(--ntg-size-space-s1-sm); --md-foot-gap: var(--ntg-size-space-s2-xs); --md-foot-pt: var(--ntg-size-space-s2-lg); --md-backdrop: var(--ntg-modal-color-backdrop); --md-close-inset: var(--ntg-size-space-s1-lg); --md-margin: var(--ntg-size-space-s3-xs); --md-margin-mobile: var(--ntg-size-space-s2-sm); --md-pad-mobile: var(--ntg-size-space-s2-sm); }
-.dialog.bare.sm { --md-w: var(--ntg-modal-width-sm); --md-pt: var(--ntg-modal-padding-sm); --md-pr: var(--ntg-modal-padding-sm); --md-pb: var(--ntg-modal-padding-sm); --md-pl: var(--ntg-modal-padding-sm); --md-r-tl: var(--ntg-modal-radius-top-left); --md-r-tr: var(--ntg-modal-radius-top-right); --md-r-br: var(--ntg-modal-radius-bottom-right); --md-r-bl: var(--ntg-modal-radius-bottom-left); --md-foot-gap: var(--ntg-size-space-s2-xs); --md-foot-pt: var(--ntg-size-space-s2-lg); --md-backdrop: var(--ntg-modal-color-backdrop); --md-close-inset: var(--ntg-size-space-s1-lg); --md-margin: var(--ntg-size-space-s3-xs); --md-margin-mobile: var(--ntg-size-space-s2-sm); --md-pad-mobile: var(--ntg-size-space-s2-sm); }
-.dialog.bare.md { --md-w: var(--ntg-modal-width-md); --md-pt: var(--ntg-modal-padding-md); --md-pr: var(--ntg-modal-padding-md); --md-pb: var(--ntg-modal-padding-md); --md-pl: var(--ntg-modal-padding-md); --md-r-tl: var(--ntg-modal-radius-top-left); --md-r-tr: var(--ntg-modal-radius-top-right); --md-r-br: var(--ntg-modal-radius-bottom-right); --md-r-bl: var(--ntg-modal-radius-bottom-left); --md-foot-gap: var(--ntg-size-space-s2-xs); --md-foot-pt: var(--ntg-size-space-s2-lg); --md-backdrop: var(--ntg-modal-color-backdrop); --md-close-inset: var(--ntg-size-space-s1-lg); --md-margin: var(--ntg-size-space-s3-xs); --md-margin-mobile: var(--ntg-size-space-s2-sm); --md-pad-mobile: var(--ntg-size-space-s2-sm); }
-.dialog.bare.lg { --md-w: var(--ntg-modal-width-lg); --md-pt: var(--ntg-modal-padding-lg); --md-pr: var(--ntg-modal-padding-lg); --md-pb: var(--ntg-modal-padding-lg); --md-pl: var(--ntg-modal-padding-lg); --md-r-tl: var(--ntg-modal-radius-top-left); --md-r-tr: var(--ntg-modal-radius-top-right); --md-r-br: var(--ntg-modal-radius-bottom-right); --md-r-bl: var(--ntg-modal-radius-bottom-left); --md-foot-gap: var(--ntg-size-space-s2-xs); --md-foot-pt: var(--ntg-size-space-s2-lg); --md-backdrop: var(--ntg-modal-color-backdrop); --md-close-inset: var(--ntg-size-space-s1-lg); --md-margin: var(--ntg-size-space-s3-xs); --md-margin-mobile: var(--ntg-size-space-s2-sm); --md-pad-mobile: var(--ntg-size-space-s2-sm); }
+.dialog.sm { --md-w: var(--otpds-modal-width-sm); --md-pt: var(--otpds-modal-padding-sm); --md-pr: var(--otpds-modal-padding-sm); --md-pb: var(--otpds-modal-padding-sm); --md-pl: var(--otpds-modal-padding-sm); --md-r-tl: var(--otpds-modal-radius-top-left); --md-r-tr: var(--otpds-modal-radius-top-right); --md-r-br: var(--otpds-modal-radius-bottom-right); --md-r-bl: var(--otpds-modal-radius-bottom-left); --md-head-gap: var(--otpds-size-space-s2-sm); --md-head-pb: var(--otpds-size-space-s2-sm); --md-stack: var(--otpds-size-space-s1-sm); --md-foot-gap: var(--otpds-size-space-s2-xs); --md-foot-pt: var(--otpds-size-space-s2-lg); --md-backdrop: var(--otpds-modal-color-backdrop); --md-close-inset: var(--otpds-size-space-s1-lg); --md-margin: var(--otpds-size-space-s3-xs); --md-margin-mobile: var(--otpds-size-space-s2-sm); --md-pad-mobile: var(--otpds-size-space-s2-sm); }
+.dialog.md { --md-w: var(--otpds-modal-width-md); --md-pt: var(--otpds-modal-padding-md); --md-pr: var(--otpds-modal-padding-md); --md-pb: var(--otpds-modal-padding-md); --md-pl: var(--otpds-modal-padding-md); --md-r-tl: var(--otpds-modal-radius-top-left); --md-r-tr: var(--otpds-modal-radius-top-right); --md-r-br: var(--otpds-modal-radius-bottom-right); --md-r-bl: var(--otpds-modal-radius-bottom-left); --md-head-gap: var(--otpds-size-space-s2-sm); --md-head-pb: var(--otpds-size-space-s2-sm); --md-stack: var(--otpds-size-space-s1-sm); --md-foot-gap: var(--otpds-size-space-s2-xs); --md-foot-pt: var(--otpds-size-space-s2-lg); --md-backdrop: var(--otpds-modal-color-backdrop); --md-close-inset: var(--otpds-size-space-s1-lg); --md-margin: var(--otpds-size-space-s3-xs); --md-margin-mobile: var(--otpds-size-space-s2-sm); --md-pad-mobile: var(--otpds-size-space-s2-sm); }
+.dialog.lg { --md-w: var(--otpds-modal-width-lg); --md-pt: var(--otpds-modal-padding-lg); --md-pr: var(--otpds-modal-padding-lg); --md-pb: var(--otpds-modal-padding-lg); --md-pl: var(--otpds-modal-padding-lg); --md-r-tl: var(--otpds-modal-radius-top-left); --md-r-tr: var(--otpds-modal-radius-top-right); --md-r-br: var(--otpds-modal-radius-bottom-right); --md-r-bl: var(--otpds-modal-radius-bottom-left); --md-head-gap: var(--otpds-size-space-s2-sm); --md-head-pb: var(--otpds-size-space-s2-sm); --md-stack: var(--otpds-size-space-s1-sm); --md-foot-gap: var(--otpds-size-space-s2-xs); --md-foot-pt: var(--otpds-size-space-s2-lg); --md-backdrop: var(--otpds-modal-color-backdrop); --md-close-inset: var(--otpds-size-space-s1-lg); --md-margin: var(--otpds-size-space-s3-xs); --md-margin-mobile: var(--otpds-size-space-s2-sm); --md-pad-mobile: var(--otpds-size-space-s2-sm); }
+.dialog.bare.sm { --md-w: var(--otpds-modal-width-sm); --md-pt: var(--otpds-modal-padding-sm); --md-pr: var(--otpds-modal-padding-sm); --md-pb: var(--otpds-modal-padding-sm); --md-pl: var(--otpds-modal-padding-sm); --md-r-tl: var(--otpds-modal-radius-top-left); --md-r-tr: var(--otpds-modal-radius-top-right); --md-r-br: var(--otpds-modal-radius-bottom-right); --md-r-bl: var(--otpds-modal-radius-bottom-left); --md-foot-gap: var(--otpds-size-space-s2-xs); --md-foot-pt: var(--otpds-size-space-s2-lg); --md-backdrop: var(--otpds-modal-color-backdrop); --md-close-inset: var(--otpds-size-space-s1-lg); --md-margin: var(--otpds-size-space-s3-xs); --md-margin-mobile: var(--otpds-size-space-s2-sm); --md-pad-mobile: var(--otpds-size-space-s2-sm); }
+.dialog.bare.md { --md-w: var(--otpds-modal-width-md); --md-pt: var(--otpds-modal-padding-md); --md-pr: var(--otpds-modal-padding-md); --md-pb: var(--otpds-modal-padding-md); --md-pl: var(--otpds-modal-padding-md); --md-r-tl: var(--otpds-modal-radius-top-left); --md-r-tr: var(--otpds-modal-radius-top-right); --md-r-br: var(--otpds-modal-radius-bottom-right); --md-r-bl: var(--otpds-modal-radius-bottom-left); --md-foot-gap: var(--otpds-size-space-s2-xs); --md-foot-pt: var(--otpds-size-space-s2-lg); --md-backdrop: var(--otpds-modal-color-backdrop); --md-close-inset: var(--otpds-size-space-s1-lg); --md-margin: var(--otpds-size-space-s3-xs); --md-margin-mobile: var(--otpds-size-space-s2-sm); --md-pad-mobile: var(--otpds-size-space-s2-sm); }
+.dialog.bare.lg { --md-w: var(--otpds-modal-width-lg); --md-pt: var(--otpds-modal-padding-lg); --md-pr: var(--otpds-modal-padding-lg); --md-pb: var(--otpds-modal-padding-lg); --md-pl: var(--otpds-modal-padding-lg); --md-r-tl: var(--otpds-modal-radius-top-left); --md-r-tr: var(--otpds-modal-radius-top-right); --md-r-br: var(--otpds-modal-radius-bottom-right); --md-r-bl: var(--otpds-modal-radius-bottom-left); --md-foot-gap: var(--otpds-size-space-s2-xs); --md-foot-pt: var(--otpds-size-space-s2-lg); --md-backdrop: var(--otpds-modal-color-backdrop); --md-close-inset: var(--otpds-size-space-s1-lg); --md-margin: var(--otpds-size-space-s3-xs); --md-margin-mobile: var(--otpds-size-space-s2-sm); --md-pad-mobile: var(--otpds-size-space-s2-sm); }
 
 /* ── สี ต่อ ชุด × ตระกูล × แกน × สถานะ อ่านจาก fill/stroke ของทุกชั้น ── */
-.dialog { --md-bg: var(--ntg-color-background-general-primary); --md-shadow: var(--ntg-shadows-bottom-xl); --md-title-fg: var(--ntg-color-text-general-heading); --md-desc-fg: var(--ntg-color-text-general-supporting-text); --md-body-fg: var(--ntg-color-text-general-text); }
-.dialog.bare { --md-bg: var(--ntg-color-background-general-primary); --md-shadow: var(--ntg-shadows-bottom-xl); --md-body-fg: var(--ntg-color-text-general-text); }
+.dialog { --md-bg: var(--otpds-color-background-general-primary); --md-shadow: var(--otpds-shadows-bottom-xl); --md-title-fg: var(--otpds-color-text-general-heading); --md-desc-fg: var(--otpds-color-text-general-supporting-text); --md-body-fg: var(--otpds-color-text-general-text); }
+.dialog.bare { --md-bg: var(--otpds-color-background-general-primary); --md-shadow: var(--otpds-shadows-bottom-xl); --md-body-fg: var(--otpds-color-text-general-text); }

@@ -241,13 +241,13 @@ sections:
     items:
       - term: Stack viewport
         definition: >-
-          The outer box of ToastStack, fixed to the bottom right of the screen with an inset of --ntg-toast-padding-md
+          The outer box of ToastStack, fixed to the bottom right of the screen with an inset of --otpds-toast-padding-md
           from the bottom and end edges. Clicks pass through it to the page, and only the toasts take clicks.
-          Its layer is --ntg-layer-notification (400), the highest layer in the system.
+          Its layer is --otpds-layer-notification (400), the highest layer in the system.
           An app with a higher layer overrides it from an outer element with the component's own --ts-layer custom property, never by editing the component files.
       # components/Toast/README.md names the override --toast-layer, but Toast.base.css and Toast.module.css read --ts-layer
-          Narrower than 768px (--ntg-grid-breakpoint-tablet-v, written as a number because a media query can't read a variable)
-          the viewport also holds the start edge at --ntg-toast-padding-md, so the stack sits at the bottom center and
+          Narrower than 768px (--otpds-grid-breakpoint-tablet-v, written as a number because a media query can't read a variable)
+          the viewport also holds the start edge at --otpds-toast-padding-md, so the stack sits at the bottom center and
           stretches to the screen width minus that padding on each side, and each toast in it stretches to the stack
           instead of its desktop width. Added to Toast.base.css on 2026-12-03 after a 360 wide toast overflowed
           a 320 to 375 screen in ATS; Figma page 19 (Toast Information), docs/19-toasts-banners.md section 4.9
@@ -257,51 +257,51 @@ sections:
           NEEDS CLARIFICATION: should ToastStack take a placement prop instead of a className override?
       - term: Stack list
         definition: >-
-          An ordered list (ol) named by the label prop, with --ntg-size-space-s1-lg between toasts. It shows the last
+          An ordered list (ol) named by the label prop, with --otpds-size-space-s1-lg between toasts. It shows the last
           max items (default 3) as a list, not a card deck, and new toasts enter at the bottom. Each toast in it is an li.
           When there are more items than max, the oldest are not drawn until a shown one is removed, but each item is
           announced when it is added.
       - term: Container
         definition: >-
-          The toast box, a div on its own or an li in ToastStack. Padding is --ntg-toast-padding-<size> on all four sides,
-          corner radius is --ntg-toast-radius-<size>, shadow is --ntg-shadows-bottom-md.
-          Width is --ntg-toast-width-<size> (280 to 440px). Height comes from the content.
-          --ntg-toast-gap-<size> separates the icon, the text group and the close button, and --ntg-toast-text-width-<size> is the width left for the text group.
+          The toast box, a div on its own or an li in ToastStack. Padding is --otpds-toast-padding-<size> on all four sides,
+          corner radius is --otpds-toast-radius-<size>, shadow is --otpds-shadows-bottom-md.
+          Width is --otpds-toast-width-<size> (280 to 440px). Height comes from the content.
+          --otpds-toast-gap-<size> separates the icon, the text group and the close button, and --otpds-toast-text-width-<size> is the width left for the text group.
       - term: Type colors
         definition: >-
           One look for every type, a light fill with dark gray text. Fill and icon color per type are
-          default --ntg-color-background-general-secondary and --ntg-icon-general-primary,
-          brand --ntg-color-background-brand-primary and --ntg-icon-brand-on-subtle,
-          error --ntg-color-background-system-error-primary and --ntg-icon-system-error-on-subtle,
-          warning --ntg-color-background-system-warning-primary and --ntg-icon-system-warning-on-subtle,
-          success --ntg-color-background-system-success-primary and --ntg-icon-system-success-on-subtle.
+          default --otpds-color-background-general-secondary and --otpds-icon-general-primary,
+          brand --otpds-color-background-brand-primary and --otpds-icon-brand-on-subtle,
+          error --otpds-color-background-system-error-primary and --otpds-icon-system-error-on-subtle,
+          warning --otpds-color-background-system-warning-primary and --otpds-icon-system-warning-on-subtle,
+          success --otpds-color-background-system-success-primary and --otpds-icon-system-success-on-subtle.
       - term: Type icon
         definition: >-
-          Shown when showIcon is true. Size is --ntg-toast-icon-<size> (20 to 28px), and its box is as tall as the first
+          Shown when showIcon is true. Size is --otpds-toast-icon-<size> (20 to 28px), and its box is as tall as the first
           title line so the icon centers on it. The default icon is info-circle for default and brand,
           error-circle for error, warning for warning and check-circle for success. The icon prop swaps it for another icon name from the DS icon set and takes no custom element.
       - term: Title
         definition: >-
-          The required title prop, the first line. Color is --ntg-color-text-general-heading, medium weight.
+          The required title prop, the first line. Color is --otpds-color-text-general-heading, medium weight.
           Text style is label/sm for size xs, label/md for sm, label/lg for md, label/xl for lg and title/lg for xl.
       - term: Description
         definition: >-
           Optional text under the title, shown when description is passed and showDescription isn't false (Figma property show-support).
-          Color is --ntg-color-text-general-text, regular weight.
-          Text style is body/xs for sizes xs and sm, body/sm for md, body/md for lg and body/lg for xl. The gap above it is --ntg-toast-stack-<size>.
+          Color is --otpds-color-text-general-text, regular weight.
+          Text style is body/xs for sizes xs and sm, body/sm for md, body/md for lg and body/lg for xl. The gap above it is --otpds-toast-stack-<size>.
       - term: Action
         definition: >-
           One LinkButton family neutral at the toast size, built from the action prop (label, onClick and an optional icon shown as leftIcon).
-          It sits on its own row under the text, never on the row with the icon and close button. The gap above it is --ntg-toast-action-gap-<size>.
+          It sits on its own row under the text, never on the row with the icon and close button. The gap above it is --otpds-toast-action-gap-<size>.
           Shown when action is passed and showAction isn't false.
       - term: Close button
         definition: >-
           A native button with the close icon from Nation UI Icons, at the same size as the type icon. Color is
-          --ntg-icon-general-quaternary in every type, as bound in Figma, and on hover it takes the type icon color.
-          Keyboard focus shows --ntg-focused-ring-default. It comes after the text group as its sibling, not inside it,
+          --otpds-icon-general-quaternary in every type, as bound in Figma, and on hover it takes the type icon color.
+          Keyboard focus shows --otpds-focused-ring-default. It comes after the text group as its sibling, not inside it,
           so screen readers read the message before the word close. Its accessible name is closeLabel, default ปิดข้อความแจ้ง.
           Pressing it calls onClose. Shown when showClose is true.
-      # components/Toast/README.md still says the close icon uses --ntg-icon-general-secondary. Figma, the generated Toast.module.css and docs/19 section 4.7 use --ntg-icon-general-quaternary
+      # components/Toast/README.md still says the close icon uses --otpds-icon-general-secondary. Figma, the generated Toast.module.css and docs/19 section 4.7 use --otpds-icon-general-quaternary
       - term: Live region
         definition: >-
           A hidden span with aria-live set by type and aria-atomic true, outside the visible content. It reads announcement,
@@ -309,8 +309,8 @@ sections:
           ToastStack instead has two of its own, one polite and one assertive, because switching aria-live on one region midway makes some screen readers skip that announcement.
       - term: Motion
         definition: >-
-          Enter uses --ntg-motion-duration-default (250ms) and --ntg-motion-easing-enter, sliding up 50 percent from below while fading in.
-          Exit uses --ntg-motion-duration-fast (150ms) and --ntg-motion-easing-exit, sliding down 15 percent while fading out.
+          Enter uses --otpds-motion-duration-default (250ms) and --otpds-motion-easing-enter, sliding up 50 percent from below while fading in.
+          Exit uses --otpds-motion-duration-fast (150ms) and --otpds-motion-easing-exit, sliding down 15 percent while fading out.
           With prefers-reduced-motion the timer stops and ToastStack removes a closed toast at once.
       # NEEDS CLARIFICATION: components/Toast/README.md says prefers-reduced-motion turns all toast motion off, but Toast.base.css has no prefers-reduced-motion rule, so the enter and exit animations still play. Should the CSS turn them off?
 
@@ -335,7 +335,7 @@ sections:
         definition: The aria-live value per type, polite for default and brand, assertive for error, warning and success.
       - term: TOAST_MOTION
         definition: >-
-          enterMs 250 and leaveMs 150, a copy of --ntg-motion-duration-default and --ntg-motion-duration-fast for JavaScript,
+          enterMs 250 and leaveMs 150, a copy of --otpds-motion-duration-default and --otpds-motion-duration-fast for JavaScript,
           which ToastStack needs to wait for the exit animation. When either token changes, TOAST_MOTION must change with it.
       - term: TOAST_STACK_MAX
         definition: 3, the decided number of toasts shown in the stack at once and the default of max.

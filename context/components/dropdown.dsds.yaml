@@ -221,81 +221,81 @@ sections:
     items:
       - term: Label
         definition: >-
-          The label prop, above the field, with --ntg-input-stack-gap between label, field and hint. It names the field for
-          screen readers through aria-labelledby. Text style body/sm, color --ntg-color-text-general-section-heading in every
-          state. With required, a * in --ntg-color-system-error follows it, --ntg-input-label-gap away, hidden from screen readers.
+          The label prop, above the field, with --otpds-input-stack-gap between label, field and hint. It names the field for
+          screen readers through aria-labelledby. Text style body/sm, color --otpds-color-text-general-section-heading in every
+          state. With required, a * in --otpds-color-system-error follows it, --otpds-input-label-gap away, hidden from screen readers.
       - term: Field
         definition: >-
-          The button that opens and closes the panel, Figma set dropdown with 9 states. Height is --ntg-dropdown-height-<size>,
-          side padding is --ntg-dropdown-padding-x-<size> (no top or bottom padding, the height sets it),
-          space between icon, text and chevron is --ntg-dropdown-gap-<size>, icon size is --ntg-dropdown-icon-<size>
-          and corner radius is --ntg-dropdown-radius-<size>. All five come from TextField. Text style is body/sm, body/md or
+          The button that opens and closes the panel, Figma set dropdown with 9 states. Height is --otpds-dropdown-height-<size>,
+          side padding is --otpds-dropdown-padding-x-<size> (no top or bottom padding, the height sets it),
+          space between icon, text and chevron is --otpds-dropdown-gap-<size>, icon size is --otpds-dropdown-icon-<size>
+          and corner radius is --otpds-dropdown-radius-<size>. All five come from TextField. Text style is body/sm, body/md or
           body/lg for sm, md and lg.
       - term: Field states
         definition: >-
-          The same colors and effects as the TextField box. Fill --ntg-color-background-general-primary, on hover
-          --ntg-color-background-general-primary-hover, read-only --ntg-color-background-general-secondary, disabled
-          --ntg-color-background-general-disabled-subtle. Border --ntg-color-border-general-primary, hover
-          --ntg-color-border-general-primary-hover, focused and open --ntg-color-border-brand-solid, read-only
-          --ntg-color-border-general-secondary, disabled --ntg-color-border-general-disabled-subtle, error --ntg-color-system-error,
-          error-hover --ntg-color-system-error-hover, error-focused --ntg-color-border-system-error-solid. Hover and error-hover
-          add --ntg-shadows-bottom-xs, focused and open add --ntg-focused-ring-brand, error-focused adds --ntg-focused-ring-error.
+          The same colors and effects as the TextField box. Fill --otpds-color-background-general-primary, on hover
+          --otpds-color-background-general-primary-hover, read-only --otpds-color-background-general-secondary, disabled
+          --otpds-color-background-general-disabled-subtle. Border --otpds-color-border-general-primary, hover
+          --otpds-color-border-general-primary-hover, focused and open --otpds-color-border-brand-solid, read-only
+          --otpds-color-border-general-secondary, disabled --otpds-color-border-general-disabled-subtle, error --otpds-color-system-error,
+          error-hover --otpds-color-system-error-hover, error-focused --otpds-color-border-system-error-solid. Hover and error-hover
+          add --otpds-shadows-bottom-xs, focused and open add --otpds-focused-ring-brand, error-focused adds --otpds-focused-ring-error.
       - term: Value and placeholder
         definition: >-
           The selected option's label, with its leadingIcon before it when it has one. With no value, the placeholder shows
-          in --ntg-color-text-general-placeholder, or --ntg-color-text-general-placeholder-subtle when disabled. The value
-          turns --ntg-color-text-general-heading on hover, focus and open. The default placeholder is เลือก.
+          in --otpds-color-text-general-placeholder, or --otpds-color-text-general-placeholder-subtle when disabled. The value
+          turns --otpds-color-text-general-heading on hover, focus and open. The default placeholder is เลือก.
       - term: Chevron
         definition: >-
           The Nation UI Icons chevron-down at the end of the field, in the placeholder color at rest,
-          --ntg-color-text-general-heading on hover, focus and open, and --ntg-color-text-general-placeholder-subtle when
+          --otpds-color-text-general-heading on hover, focus and open, and --otpds-color-text-general-placeholder-subtle when
           disabled. It turns up while the panel is open (Figma swaps in chevron-up, code rotates it with
-          --ntg-motion-duration-fast and --ntg-motion-easing-enter), which is why Figma keeps open as a state separate from focused.
+          --otpds-motion-duration-fast and --otpds-motion-easing-enter), which is why Figma keeps open as a state separate from focused.
       - term: Panel
         definition: >-
-          The listbox under the field, Figma set dropdown-menu. Fill --ntg-color-background-general-primary, a 1 wide border in
-          --ntg-color-border-general-primary, shadow --ntg-shadows-bottom-md. Gap from the field is --ntg-dropdown-panel-offset-<size>,
-          top and bottom padding is --ntg-dropdown-panel-padding-y-<size> and side padding is --ntg-dropdown-panel-padding-x-<size>
-          (both 0 since 2026-11-11), corner radius is --ntg-dropdown-radius-<size>. Code adds the border width to the side padding
+          The listbox under the field, Figma set dropdown-menu. Fill --otpds-color-background-general-primary, a 1 wide border in
+          --otpds-color-border-general-primary, shadow --otpds-shadows-bottom-md. Gap from the field is --otpds-dropdown-panel-offset-<size>,
+          top and bottom padding is --otpds-dropdown-panel-padding-y-<size> and side padding is --otpds-dropdown-panel-padding-x-<size>
+          (both 0 since 2026-11-11), corner radius is --otpds-dropdown-radius-<size>. Code adds the border width to the side padding
           so rows don't cover the border, which is a box-shadow inset on the web.
-          Max height is --ntg-dropdown-panel-max-height-<size>, or
-          --ntg-dropdown-panel-max-height-supporting-<size> for the whole panel when any option has supportingText.
+          Max height is --otpds-dropdown-panel-max-height-<size>, or
+          --otpds-dropdown-panel-max-height-supporting-<size> for the whole panel when any option has supportingText.
           The max height is row height times 5.5 plus padding, so half of the sixth row shows as a sign that the list scrolls.
           The panel always opens downward, and pressing outside it closes it.
           In Figma, show it by setting the field to state open and placing dropdown-menu of the same size under it.
       - term: Option row
         definition: >-
-          One option, Figma set _dropdown-option at the same size as the field. Height equals --ntg-dropdown-row-height-<size>,
-          the field height, or --ntg-dropdown-row-height-supporting-<size> with supporting text, made of
-          --ntg-dropdown-row-padding-y-<size> above and below the text. Side padding is --ntg-dropdown-row-padding-x-<size>, equal to the field's padding-x, and the gap is the field's. Label text is
-          body/sm, body/md or body/lg for sm, md and lg, in --ntg-color-text-general-text, or --ntg-color-text-general-disabled
+          One option, Figma set _dropdown-option at the same size as the field. Height equals --otpds-dropdown-row-height-<size>,
+          the field height, or --otpds-dropdown-row-height-supporting-<size> with supporting text, made of
+          --otpds-dropdown-row-padding-y-<size> above and below the text. Side padding is --otpds-dropdown-row-padding-x-<size>, equal to the field's padding-x, and the gap is the field's. Label text is
+          body/sm, body/md or body/lg for sm, md and lg, in --otpds-color-text-general-text, or --otpds-color-text-general-disabled
           when the option is disabled. Figma states are default, hover, focused, selected, selected-hover and disabled.
-          Hover fill is --ntg-color-background-general-primary-hover. The keyboard's active row gets --ntg-focused-ring-default
+          Hover fill is --otpds-color-background-general-primary-hover. The keyboard's active row gets --otpds-focused-ring-default
           drawn inside the row. Mouse hover doesn't move the keyboard pointer, so the hover fill and the keyboard ring are separate signals.
       - term: Selected row
         definition: >-
-          Fill --ntg-color-background-brand-primary-alt, or --ntg-color-background-brand-primary-alt-hover on hover and while
-          active, with the label in --ntg-color-text-brand-primary. A check icon in the same color sits at the end of the row
+          Fill --otpds-color-background-brand-primary-alt, or --otpds-color-background-brand-primary-alt-hover on hover and while
+          active, with the label in --otpds-color-text-brand-primary. A check icon in the same color sits at the end of the row
           (Nation UI Icons check, status-&-feedback/check in Figma), so selected is not shown by background color alone.
       - term: Leading icon
         definition: >-
-          Optional, set with leadingIcon on the option. A name from Nation UI Icons only, size --ntg-dropdown-icon-<size>,
-          color --ntg-icon-general-quaternary. Figma toggle show-leading-icon, default account-&-auth/person.
+          Optional, set with leadingIcon on the option. A name from Nation UI Icons only, size --otpds-dropdown-icon-<size>,
+          color --otpds-icon-general-quaternary. Figma toggle show-leading-icon, default account-&-auth/person.
       - term: Leading avatar
         definition: >-
           Optional, set with avatarSrc and avatarName on the option. It is the Avatar component, Avatar xs at size md and Avatar sm at size lg,
-          matching --ntg-dropdown-leading-avatar-md and --ntg-dropdown-leading-avatar-lg. Size sm has no avatar.
+          matching --otpds-dropdown-leading-avatar-md and --otpds-dropdown-leading-avatar-lg. Size sm has no avatar.
           avatarName gives the initials when there is no photo. Figma toggle show-leading-avatar.
       - term: Supporting text
         definition: >-
           Optional, set with supportingText on the option. A second line under the label, one text step smaller
-          (body/xs, body/sm or body/md for sm, md and lg), in --ntg-color-text-general-supporting-text. Figma toggle show-supporting-text.
+          (body/xs, body/sm or body/md for sm, md and lg), in --otpds-color-text-general-supporting-text. Figma toggle show-supporting-text.
       - term: Group header
         definition: >-
           Set with group on the option. Options with the same group get one header, Figma set _dropdown-group-header,
           and the group has role group named by the header. The header can't be picked, and the arrow keys skip it.
-          Color --ntg-color-text-general-label, with the row's padding. In Figma its height is
-          --ntg-dropdown-group-header-height-<size> (30, 38, 46) and its text style is label/sm, label/md or label/lg.
+          Color --otpds-color-text-general-label, with the row's padding. In Figma its height is
+          --otpds-dropdown-group-header-height-<size> (30, 38, 46) and its text style is label/sm, label/md or label/lg.
           In Figma the dropdown-menu toggle show-group-header turns on the header and the Horizontal divider from page 26 together.
           Code has no such toggle, the header comes from the options.
         # NEEDS CLARIFICATION: Figma (show-group-header) and the RichOptions story say a group gets a header and a divider, but the code draws no divider between groups, and the generated Dropdown.module.css sets no text style for the header, so it doesn't get label/sm, label/md or label/lg. Must the code draw the divider and the header text style?
@@ -304,7 +304,7 @@ sections:
       - term: Hint
         definition: >-
           The hint prop, under the field, tied to it with aria-describedby. Text style body/sm, color
-          --ntg-color-text-general-text, or --ntg-color-text-system-error when error is true.
+          --otpds-color-text-general-text, or --otpds-color-text-system-error when error is true.
       - term: Empty message
         definition: emptyText, shown in the panel when options is empty, with the row's padding in the supporting text color. The default is ไม่มีรายการ.
       - term: Hidden input
