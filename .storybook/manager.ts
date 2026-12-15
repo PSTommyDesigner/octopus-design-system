@@ -1,7 +1,7 @@
 import { STORY_RENDERED } from 'storybook/internal/core-events'
 import { addons, type API } from 'storybook/manager-api'
 import { create } from 'storybook/theming/create'
-import ntgdsLogo from './assets/ntgds-logo.svg'
+import octopusLogo from './assets/octopus-logo-1-1.svg'
 
 // หน้าที่แผงด้านขวาไม่ได้คุม component ไม่ต้องมีแผง (ผู้ใช้สั่ง 2026-11-02)
 // หน้า Atoms เป็นเอกสาร ยกเว้นหน้า 02 Icon ที่เป็น component จริง ส่วนหน้า prototype เป็นหน้าจอเต็ม
@@ -23,13 +23,16 @@ const hasNoComponentExample = (storyId = '', importPath = '') =>
   isMoleculeDocPage(importPath) ||
   (storyId.startsWith('atoms-identity-') && !storyId.startsWith('atoms-identity-02-icon-'))
 
-// โลโก้มุมซ้ายบนเป็นโลโก้ nation-group-fixed-height จาก Figma โหนด 4650:14104 (ผู้ใช้สั่ง 2026-11-25)
+// โลโก้มุมซ้ายบนเป็นมาร์ก Octopus ทรงจัตุรัส 40 คูณ 40 (ผู้ใช้ส่งไฟล์ให้ 2026-12-15 ตอนเปลี่ยนชื่อระบบ)
+// ของเดิมคือโลโก้บริษัท nation-group-fixed-height จาก Figma โหนด 4650:14104 ซึ่งไม่ใช่โลโก้ของระบบเอง
 // ธีมยังเป็นสีสว่างของ Storybook เปลี่ยนแค่โลโก้ ชื่อ และลิงก์ คลิกโลโก้แล้วกลับหน้าแรก
+// NEEDS CLARIFICATION: ยังไม่มีชนิดเต็มความสูงที่มีชื่อระบบอยู่ข้างมาร์ก Storybook จึงโชว์มาร์กอย่างเดียว
+//   เพราะ brandImage ทับ brandTitle เสมอ ชื่อเต็มคือ Octopus Design System by Nation Group Thailand
 const theme = create({
   base: 'light',
-  brandTitle: 'Nation Design System',
+  brandTitle: 'Octopus Design System',
   brandUrl: './',
-  brandImage: ntgdsLogo,
+  brandImage: octopusLogo,
   brandTarget: '_self',
 })
 
