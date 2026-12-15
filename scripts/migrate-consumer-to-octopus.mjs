@@ -24,8 +24,18 @@ import path from 'node:path'
 const ROOT = process.argv[2]
 const APPLY = process.argv.includes('--apply')
 
-if (!ROOT || !fs.existsSync(ROOT)) {
-  console.error('ต้องส่ง path ของโปรเจกต์ย่อยมาด้วย เช่น  node migrate-consumer-to-octopus.mjs ~/ats-prototype')
+if (!ROOT) {
+  console.error('ต้องส่ง path ของโปรเจกต์ย่อยมาด้วย เช่น')
+  console.error('  node scripts/migrate-consumer-to-octopus.mjs ~/path/to/project')
+  process.exit(1)
+}
+if (!fs.existsSync(ROOT)) {
+  console.error('ไม่พบโฟลเดอร์นี้บนเครื่อง: ' + path.resolve(ROOT))
+  console.error('ถ้า path มีช่องว่าง ต้องใส่เครื่องหมายคำพูดครอบ เช่น  ~/"IT Project/ชื่อโปรเจกต์"')
+  process.exit(1)
+}
+if (!fs.statSync(ROOT).isDirectory()) {
+  console.error('path นี้ไม่ใช่โฟลเดอร์: ' + path.resolve(ROOT))
   process.exit(1)
 }
 
