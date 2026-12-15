@@ -16,7 +16,7 @@ owner: "ux-researcher"
 
 > **สิ่งที่ตัดสินแล้ว ไม่เปิดใหม่ในเอกสารนี้** ชื่อ component, ทำแท่งก่อนแต่วางโครงให้ line กับ pie เข้าตระกูลเดียวกันได้, แท่งจับกลุ่มหลายชุด, แกน y ข้างที่สองเป็นตัวเลือก, เส้นกริดแนวนอน, ชื่อแกน, ป้ายแกน x ใต้แต่ละกลุ่ม, คำอธิบายสีอยู่นอกกราฟเป็นจุดสีกับป้าย, token ใหม่ 4 ตัว (`chart/color/series-1` `chart/color/series-2` `chart/color/grid` `chart/color/axis-text`), การเข้าถึงด้วย `role="img"` กับ `aria-label` บวกตารางข้อมูลที่ซ่อนจากสายตา และ tooltip เลื่อนไปรอบสอง
 >
-> **ของที่มีอยู่แล้วในเครื่อง** ไฟล์ใน `docs/research/design-systems/` (carbon, material-3, polaris, atlassian, fluent-2 และ `_ntgds-recommendations.md`) เป็นงานวิจัยเรื่องโครงสร้างองค์กรและ token pipeline สแกนคำว่า chart และ data viz แล้วไม่พบข้อมูลกราฟเลย รายงาน component เดิมที่แตะเรื่องนี้มีแค่ประโยคเดียวของ Polaris ใน [progress-component.md](progress-component.md) ข้อมูลในเอกสารนี้จึงเก็บใหม่ทั้งหมด
+> **ของที่มีอยู่แล้วในเครื่อง** ไฟล์ใน `docs/research/design-systems/` (carbon, material-3, polaris, atlassian, fluent-2 และ `_octopus-recommendations.md`) เป็นงานวิจัยเรื่องโครงสร้างองค์กรและ token pipeline สแกนคำว่า chart และ data viz แล้วไม่พบข้อมูลกราฟเลย รายงาน component เดิมที่แตะเรื่องนี้มีแค่ประโยคเดียวของ Polaris ใน [progress-component.md](progress-component.md) ข้อมูลในเอกสารนี้จึงเก็บใหม่ทั้งหมด
 >
 > **ข้อจำกัดของแหล่ง** m3.material.io ไม่มีหน้า data visualization ที่ค้นเจอ และหน้า data visualization ของ Material 2 ประกอบด้วยสคริปต์จนดึงเนื้อหาไม่ได้ ข้อมูลฝั่ง Google จึงมาจาก Google Charts แบบ Material แทน ส่วนหน้า charts ของ fluent2.microsoft.design คืน 404 ข้อมูล Fluent มาจากไฟล์ต้นทาง `@fluentui/react-charts` บน GitHub และ Polaris Viz ถูก Shopify archive แล้ว ([18]) ใช้เป็นข้อมูลอ้างอิงได้ แต่ไม่ควรถือเป็นทิศทางของตลาด
 

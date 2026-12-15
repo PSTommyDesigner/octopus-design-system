@@ -2,7 +2,7 @@
 
 > **Single source of truth** สำหรับการตั้งชื่อ design token ของ Octopus Design System
 > เอกสารทางการ อ่านแล้วตั้งชื่อ token ใหม่ได้ทันที อัปเดต 2026-07-10
-> ที่มา: ขยายจาก `docs/research/design-systems/_ntgds-recommendations.md` (workstream #2) → เอกสารเต็ม
+> ที่มา: ขยายจาก `docs/research/design-systems/_octopus-recommendations.md` (workstream #2) → เอกสารเต็ม
 > ตรวจสอบกับ token จริงใน `tokens/output/css/variables.css` (1,243 ตัว) + `typography.css` (28 classes)
 
 ---
@@ -273,5 +273,5 @@ nation.effect.<property>.<scale>
 
 ### อ้างอิง
 - Nathan Curtis, *"Naming Tokens in Design Systems"* (EightShapes, 2020) · level-order framework
-- `docs/research/design-systems/_ntgds-recommendations.md` §workstream #2, #4 · ที่มา + mode/collision
+- `docs/research/design-systems/_octopus-recommendations.md` §workstream #2, #4 · ที่มา + mode/collision
 - Material 3 (`ref→sys→comp`) · NYT / Carbon (mode = build layer) · Fluent / Polaris (state-in-name)
