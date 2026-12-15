@@ -1,5 +1,5 @@
 /**
- * Divider Nation Design System
+ * Divider Octopus Design System
  *
  * เส้นคั่นระหว่างกลุ่มเนื้อหา ตรงกับ component set ใน Figma หน้า 26 Dividers
  * สองชุดคือ horizontal-divider และ vertical-divider ชุดละ 2 แบบ (type=solid กับ type=dash)

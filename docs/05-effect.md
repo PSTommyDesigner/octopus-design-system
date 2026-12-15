@@ -1,5 +1,5 @@
 ---
-title: "05 Effect Nation Design System"
+title: "05 Effect Octopus Design System"
 description: "เอฟเฟคทั้งหมดของระบบ ได้แก่ เงา 15 แบบ พื้นหลังเบลอ 5 ระดับ และวงแหวนโฟกัส 5 แบบ พร้อมหลักการเลือกใช้และการ sync ระหว่าง Figma กับโค้ด"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
@@ -11,7 +11,7 @@ sources_of_truth:
   prototype: "tokens/output/css/variables.css"
 ---
 
-# 05 Effect Nation Design System
+# 05 Effect Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

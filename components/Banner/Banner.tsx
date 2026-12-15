@@ -1,5 +1,5 @@
 /**
- * Banner Nation Design System
+ * Banner Octopus Design System
  *
  * แถบแจ้งที่อยู่ในสายเนื้อหา บอกสถานะที่ยังค้างอยู่ และคาอยู่จนกว่าจะกดปิด
  * หรือจนกว่าเรื่องนั้นจะจบ ตรงกับ component set ในไฟล์ออกแบบหน้า 19 Toasts and Banners

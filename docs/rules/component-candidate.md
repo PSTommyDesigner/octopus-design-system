@@ -1,5 +1,5 @@
 ---
-title: "Component Candidate Nation Design System"
+title: "Component Candidate Octopus Design System"
 description: "กติกาเสนอ component ที่ระบบยังไม่มี โปรเจกต์ย่อยเสนอยังไง ทีม Design System ตัดสินยังไง และของชั่วคราวอยู่ได้นานแค่ไหน"
 version: "1.0.0"
 last_updated: "2026-11-27"
@@ -51,7 +51,7 @@ status: "active"
 | `merged` | รวมเข้า component เดิมเป็น variant | บอกใน `notes` ว่าเป็น variant ของตัวไหน |
 | `rejected` | ไม่รับ | บอกใน `notes` ว่าให้ใช้อะไรแทน |
 
-**รับ ไม่ได้แปลว่าย้ายโค้ดเข้า `components/` ทันที** เพราะ ntgds ออกแบบใน Figma ก่อน แล้วสร้างไฟล์ CSS จากค่าในไฟล์ Figma
+**รับ ไม่ได้แปลว่าย้ายโค้ดเข้า `components/` ทันที** เพราะ Octopus ออกแบบใน Figma ก่อน แล้วสร้างไฟล์ CSS จากค่าในไฟล์ Figma
 โค้ดที่โปรเจกต์ย่อยส่งมาเป็นแค่ต้นแบบอ้างอิง
 
 ## 5. พอรับแล้วสร้างจริงยังไง

@@ -1,5 +1,5 @@
 ---
-title: "06 Shape Nation Design System"
+title: "06 Shape Octopus Design System"
 description: "ระบบมุมโค้งของทั้งระบบ สเกลกลางอยู่ในโค้ด ตัวแปรใน Figma มีชั้นเดียวคือระดับ component พร้อมเหตุผลว่าทำไมถึงจัดแบบนี้"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "2.0.0"
@@ -11,7 +11,7 @@ sources_of_truth:
   code: "tokens/tokens.json/component.json → tokens/output/css/variables.css"
 ---
 
-# 06 Shape Nation Design System
+# 06 Shape Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

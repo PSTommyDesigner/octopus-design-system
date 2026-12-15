@@ -1,5 +1,5 @@
 /**
- * Avatar Nation Design System
+ * Avatar Octopus Design System
  *
  * อวาตาร์แสดงตัวตนผู้ใช้ ตรงกับ component set ใน Figma หน้า 11 Avatar (7 ชุด 118 แบบ)
  * ไฟล์นี้รวม 3 ชิ้นที่ใช้ร่วมกัน

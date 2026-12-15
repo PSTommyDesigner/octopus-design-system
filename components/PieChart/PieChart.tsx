@@ -1,5 +1,5 @@
 /**
- * PieChart Nation Design System
+ * PieChart Octopus Design System
  *
  * กราฟวงกลมแบบโดนัท มียอดรวมกลางวงและคำอธิบายสีใต้วง ตรงกับ component `pie-chart` ในไฟล์ออกแบบหน้า 29 Chart
  * (node 12008:1686) และชิ้นส่วนแถวคำอธิบายสี `_pie-chart-legend-item` (node 12007:1482)

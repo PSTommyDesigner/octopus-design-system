@@ -1,6 +1,6 @@
 ---
-title: "01 Color Nation Design System"
-description: "ระบบสีของ Nation Design System primitive palette, semantic/component/utility variables, gradients, รองรับ light/dark mode และมาตรฐาน WCAG contrast"
+title: "01 Color Octopus Design System"
+description: "ระบบสีของ Octopus Design System primitive palette, semantic/component/utility variables, gradients, รองรับ light/dark mode และมาตรฐาน WCAG contrast"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.1.0"
 last_updated: "2026-07-10"
@@ -12,13 +12,13 @@ sources_of_truth:
   code: "generated CSS variables (--otpds-color-*)"
 ---
 
-# 01 Color Nation Design System
+# 01 Color Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 
 | ฟิลด์ | รายละเอียด |
 |---|---|
-| **Title** | Nation Design System Color |
+| **Title** | Octopus Design System Color |
 | **Description** | ระบบสีกลาง: primitive palette → semantic/component/utility variables รองรับ light/dark mode และตรวจ WCAG contrast sync Figma Variables ↔ tokens |
 | **Target Audience** | Designer (ใช้ variable จาก palette), Developer (ใช้ CSS variable/token), Maintainer (ดูแล token/sync) |
 | **Source of Truth** | Figma หน้า `01 Color` (ดีไซน์) `tokens/tokens.json` (Style Dictionary) → CSS variables |

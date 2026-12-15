@@ -1,5 +1,5 @@
 ---
-title: "02 Icons Nation Design System"
+title: "02 Icons Octopus Design System"
 description: "ระบบไอคอนกลางของ Nation Group ครอบคลุมชุดไอคอนใน Figma และ Icon component ในโค้ด ใช้ร่วมกันทุกเว็บในเครือ"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
@@ -11,14 +11,14 @@ sources_of_truth:
   storybook: "components/Icon/Icon.stories.tsx"
 ---
 
-# 02 Icons Nation Design System
+# 02 Icons Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 
 
 | ฟิลด์ | รายละเอียด |
 |---|---|
-| **Title** | Nation Design System Icons |
+| **Title** | Octopus Design System Icons |
 | **Description** | ระบบไอคอนกลางของ Nation Group ประกอบด้วยชุดไอคอนใน Figma (5 Documents) และ `Icon` component ในโค้ด (React/TypeScript) ทำ bidirectional sync ระหว่าง Figma ↔ code |
 | **Target Audience** | Designer (ใช้จาก Figma Assets), Developer (ใช้ผ่าน `Icon` component), Maintainer (ดูแล token/sync) |
 | **Source of Truth** | Figma หน้า `02 Icon` (ดีไซน์) `components/Icon/` (โค้ด) |

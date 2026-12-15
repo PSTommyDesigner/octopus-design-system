@@ -1,5 +1,5 @@
 /**
- * BarChart Nation Design System
+ * BarChart Octopus Design System
  *
  * กราฟแท่งแนวตั้งแบบจัดกลุ่ม (grouped) แกน y ได้สองข้าง ผสมเส้นได้หนึ่งชุด ตรงกับ component `bar-chart`
  * ในไฟล์ออกแบบหน้า 29 Chart (node 11797:2) และชิ้นส่วนแท่ง `_bar-chart-bar` (node 11796:5)

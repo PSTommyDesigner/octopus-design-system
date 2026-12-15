@@ -17,7 +17,7 @@ description: >-
   sizes, the shared spacing scale and the text presets, and grow with their content instead of having fixed heights.
 
 metadata:
-  owner: Nation Design System team
+  owner: Octopus Design System team
   updated: {date: 2026-10-27}
   tags: [content, news]
   status: {status: beta}

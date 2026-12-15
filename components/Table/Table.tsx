@@ -1,5 +1,5 @@
 /**
- * Table Nation Design System
+ * Table Octopus Design System
  *
  * ตารางข้อมูลของโปรดักต์ ตรงกับชุดที่ลงท้ายด้วย table-cell ใน Figma หน้า 28 Table (15 ชนิด)
  * รับข้อมูลเป็น array แล้วกำหนดคอลัมน์ด้วย config ผู้ใช้ไม่ต้องเขียนแถวเอง

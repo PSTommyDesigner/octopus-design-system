@@ -1,5 +1,5 @@
 ---
-title: "03 Typography Nation Design System"
+title: "03 Typography Octopus Design System"
 description: "ระบบตัวอักษร Nation DS 2 ฟอนต์ 2 หน้าที่ (Prompt/Sarabun), atomic 2-tier (primitive→semantic), 48 text-style presets 9 ตระกูล"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Maintainer"]
 version: "2.2.0"
@@ -11,7 +11,7 @@ sources_of_truth:
   prototype: "-"
 ---
 
-# 03 Typography Nation Design System
+# 03 Typography Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

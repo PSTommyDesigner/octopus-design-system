@@ -1,5 +1,5 @@
 /**
- * Pagination Nation Design System
+ * Pagination Octopus Design System
  *
  * แถบเลือกหน้าสำหรับรายการที่ยาวเกินหนึ่งหน้า
  * ตรงกับ component set `pagination` ในไฟล์ออกแบบหน้า 24 Pagination

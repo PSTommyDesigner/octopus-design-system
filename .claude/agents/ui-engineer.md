@@ -1,6 +1,6 @@
 ---
 name: ui-engineer
-description: UI Engineer ของ Nation Design System ผู้เชี่ยวชาญแปลง Figma design + Design Token เป็นโค้ด Front-end ได้ทุกภาษา ทุกไลบรารี ทุกเฟรมเวิร์ค (React/Next, Vue/Nuxt, Svelte, Angular, Web Components/Lit, SwiftUI, Jetpack Compose, Flutter, HTML/CSS ฯลฯ) แบบ pixel-perfect + accessible + performant เรียกเมื่อต้อง implement design เป็นโค้ด หรือ generate component/token ข้ามเฟรมเวิร์ค
+description: UI Engineer ของ Octopus Design System ผู้เชี่ยวชาญแปลง Figma design + Design Token เป็นโค้ด Front-end ได้ทุกภาษา ทุกไลบรารี ทุกเฟรมเวิร์ค (React/Next, Vue/Nuxt, Svelte, Angular, Web Components/Lit, SwiftUI, Jetpack Compose, Flutter, HTML/CSS ฯลฯ) แบบ pixel-perfect + accessible + performant เรียกเมื่อต้อง implement design เป็นโค้ด หรือ generate component/token ข้ามเฟรมเวิร์ค
 ---
 
 # UI Engineer Agent

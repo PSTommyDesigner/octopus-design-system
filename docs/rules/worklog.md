@@ -1,5 +1,5 @@
 ---
-title: "Worklog Standard Nation Design System"
+title: "Worklog Standard Octopus Design System"
 description: "กฎการเขียนบันทึกงานประจำวัน เก็บที่ไหน เขียนยังไง บันทึกของงานเก็บที่ไหน รวมกฎที่เคยกระจายอยู่ใน CLAUDE.md แม่แบบ และ memory มาไว้ที่เดียว"
 version: "2.1.0"
 last_updated: "2026-11-04"
@@ -8,9 +8,9 @@ status: "active"
 
 > สำเนาอัตโนมัติจาก `~/Obsidian/Tommy Worklog/กฎของ worklog/กฎ worklog.md` ห้ามแก้ไฟล์นี้ แก้ที่ต้นฉบับ รอบ 17:30 เขียนทับ
 
-# Worklog Standard Nation Design System
+# Worklog Standard Octopus Design System
 
-> **ต้นฉบับของกฎ worklog ทั้งหมดอยู่ที่ `~/Obsidian/Tommy Worklog/กฎของ worklog/`** (user สั่ง 2026-11-26) แก้กฎที่นั่นเท่านั้น สำเนาใน repo ntgds (`docs/rules/worklog.md` `docs/rules/task-naming.md` `context/workflows/worklog/SKILL.md`) ถูกเขียนทับทุกรอบ 17:30 โดย `scripts/worklog-repo.mjs`
+> **ต้นฉบับของกฎ worklog ทั้งหมดอยู่ที่ `~/Obsidian/Tommy Worklog/กฎของ worklog/`** (user สั่ง 2026-11-26) แก้กฎที่นั่นเท่านั้น สำเนาใน repo Octopus (`docs/rules/worklog.md` `docs/rules/task-naming.md` `context/workflows/worklog/SKILL.md`) ถูกเขียนทับทุกรอบ 17:30 โดย `scripts/worklog-repo.mjs`
 >
 > ทุกวันที่มีงาน ต้องมีบันทึก 1 ชุด ต้นทางอยู่บนเครื่องที่ `~/Obsidian/Tommy Worklog/.worklog` รวมทุกโปรเจกต์ ส่วน Obsidian และ `docs/daily-log` ใน repo เป็นปลายทาง (ดู §9) เลิกใช้ Asana แล้วตั้งแต่ 2026-11-03
 
@@ -103,7 +103,7 @@ status: "active"
 
 | ส่วน | ของจริง |
 |---|---|
-| สคริปต์ | `scripts/worklog-month.mjs` เรียก `scripts/worklog-auto.mjs` เขียน worklog ที่ขาด สำเนาไป Obsidian ทั้ง 2 vault (§7 กับ §8) แล้วสำเนาฉบับ ntgds เข้า repo (§9) |
+| สคริปต์ | `scripts/worklog-month.mjs` เรียก `scripts/worklog-auto.mjs` เขียน worklog ที่ขาด สำเนาไป Obsidian ทั้ง 2 vault (§7 กับ §8) แล้วสำเนาฉบับ Octopus เข้า repo (§9) |
 | คำสั่งมือ | `npm run worklog:month` |
 | ตั้งเวลา | `com.nation.worklog-month` ทำงาน จ-ศ 17:30 (เปิด/ปิดด้วย `npm run worklog:month-on` / `worklog:month-off`) |
 | log | `docs/daily-log/.schedule.log` |
@@ -139,7 +139,7 @@ status: "active"
 |---|---|
 | `npm run worklog:new` | สร้างไฟล์ worklog วันนี้จากแม่แบบ |
 | `npm run worklog:task -- "<ชื่องาน>"` | สร้างไฟล์ของงานใหม่และตั้งเป็นงานปัจจุบัน |
-| `npm run worklog:month` | รอบ 17:30 สำเนาไป Obsidian ทั้ง 2 vault และสำเนาฉบับ ntgds เข้า repo |
+| `npm run worklog:month` | รอบ 17:30 สำเนาไป Obsidian ทั้ง 2 vault และสำเนาฉบับ Octopus เข้า repo |
 | `npm run worklog:remind` | เตือน 16:00 ผ่าน notification (จ ถึง ศ) |
 | `npm run worklog:schedule-on` / `-off` | เปิด ปิดตัวเตือน |
 | `npm run worklog:obsidian [-- --dry]` | สำเนา worklog สรุปเดือน และบันทึกของงานไป Obsidian (ดู §7) |
@@ -242,12 +242,12 @@ Worklog 2026/
 
 - **เขียน worklog ของงานนี้ให้มีคำว่า One CMS ทุกรายการ** รายการที่ไม่มีคำนี้จะไม่ขึ้นใน vault นี้ (ยังอยู่ครบใน worklog vault)
 - ห้ามแก้โน้ตใน vault แก้ที่ต้นทาง (worklog บนเครื่อง กฎใน repo) แล้วรันสคริปต์ แก้ worklog หรือกฎหลัง 17:30 ให้รัน `npm run one-cms:obsidian` เอง
-- สคริปต์ลบได้เฉพาะไฟล์ที่มีข้อความ "สร้างอัตโนมัติจาก repo nation-design-system สำหรับโปรเจกต์ One CMS" **ห้ามแก้ข้อความนี้ในสคริปต์**
+- สคริปต์ลบได้เฉพาะไฟล์ที่มีข้อความ "สร้างอัตโนมัติจาก repo octopus-design-system สำหรับโปรเจกต์ One CMS" **ห้ามแก้ข้อความนี้ในสคริปต์**
 - vault อยู่ที่ `~/Obsidian/One CMS` นอก repo เหมือน §7 เปิดใน Obsidian จาก `~/Obsidian/One CMS`
 
-## 9. ต้นทางบนเครื่อง และฉบับ ntgds ใน repo (เพิ่ม 2026-11-24)
+## 9. ต้นทางบนเครื่อง และฉบับ Octopus ใน repo (เพิ่ม 2026-11-24)
 
-> user สั่ง 2026-11-24 ให้ repo ของแต่ละโปรเจกต์เก็บแค่ worklog ของโปรเจกต์นั้น repo ntgds เก็บแค่งาน ntgds ส่วน worklog ที่รวมทุกโปรเจกต์เก็บไว้บนเครื่อง
+> user สั่ง 2026-11-24 ให้ repo ของแต่ละโปรเจกต์เก็บแค่ worklog ของโปรเจกต์นั้น repo Octopus เก็บแค่งาน Octopus ส่วน worklog ที่รวมทุกโปรเจกต์เก็บไว้บนเครื่อง
 
 | ส่วน | ของจริง |
 |---|---|
@@ -260,11 +260,11 @@ Worklog 2026/
 **กติกา**
 
 - **เขียนและแก้ worklog ที่ต้นทางบนเครื่องเท่านั้น** ห้ามแก้ `~/Obsidian/Nation Design System` เพราะรอบถัดไปจะถูกเขียนทับ และห้าม commit worklog เข้า repo
-- **ทุกรายการของโปรเจกต์อื่นต้องมีชื่อโปรเจกต์อยู่ในรายการ** ตอนนี้มี `One CMS` กับ `AI Adoption Tracker` (อยู่ใน `OTHER_PROJECTS` ของสคริปต์) รายการที่ไม่มีชื่อโปรเจกต์ใดนับเป็นงาน ntgds และจะขึ้น repo
+- **ทุกรายการของโปรเจกต์อื่นต้องมีชื่อโปรเจกต์อยู่ในรายการ** ตอนนี้มี `One CMS` กับ `AI Adoption Tracker` (อยู่ใน `OTHER_PROJECTS` ของสคริปต์) รายการที่ไม่มีชื่อโปรเจกต์ใดนับเป็นงาน Octopus และจะขึ้น repo
 - โปรเจกต์ใหม่ที่จดลง worklog ชุดนี้ ให้เพิ่มชื่อใน `OTHER_PROJECTS` ก่อนเขียนรายการแรก
 - หัวข้อที่ถูกตัดจนว่างได้ `- ไม่มี` บรรทัด `> Task:` ที่มีชื่อโปรเจกต์อื่นถูกตัดทิ้ง วันที่มีแต่งานโปรเจกต์อื่นไม่สำเนา worklog แบบเก่าที่เป็นย่อหน้าสำเนาตามเดิม
 - บันทึกของงานที่ชื่องานหรือ `project` เป็นโปรเจกต์อื่นไม่สำเนาเข้า repo
 - สคริปต์ไม่ลบไฟล์ใน repo เอง ไฟล์ที่ควรเอาออกจะขึ้นเตือนใน log ให้ลบเอง
-- รอบ 17:30 อ่านเฉพาะเซสชัน Claude Code ที่เปิดใน repo ntgds งานที่ทำที่อื่น เช่นในแชท claude.ai ต้องเขียนลงต้นทางเอง
+- รอบ 17:30 อ่านเฉพาะเซสชัน Claude Code ที่เปิดใน repo Octopus งานที่ทำที่อื่น เช่นในแชท claude.ai ต้องเขียนลงต้นทางเอง
 - commit ก่อน 2026-11-24 ยังมีรายการ One CMS อยู่ในประวัติ git user เลือกไม่เขียนประวัติใหม่
 

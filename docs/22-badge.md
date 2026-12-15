@@ -1,5 +1,5 @@
 ---
-title: "22 Badge Nation Design System"
+title: "22 Badge Octopus Design System"
 description: "ป้ายบอกสถานะที่ระบบเป็นคนกำหนดค่า 5 ชนิด 11 ตระกูลสี 3 ระดับความเด่น 5 ขนาด รวม 715 แบบ ผูกตัวแปรขนาดครบทุกแบบ"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "2.0.0"
@@ -11,13 +11,13 @@ sources_of_truth:
   prototype: "ยังไม่มี"
 ---
 
-# 22 Badge Nation Design System
+# 22 Badge Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 
 | ฟิลด์ | รายละเอียด |
 |---|---|
-| **Title** | 22 Badge Nation Design System |
+| **Title** | 22 Badge Octopus Design System |
 | **Description** | ป้ายบอกสถานะของสิ่งที่มันเกาะอยู่ ค่าถูกกำหนดโดยระบบ ผู้ใช้กดไม่ได้ หน้านี้เก็บ 55 ชุด 715 แบบ แยกเป็น 5 ชนิดคูณ 11 ตระกูลสี |
 | **Target Audience** | Designer หยิบ component จากแผง Assets ไปใช้ Developer อ่านชื่อตัวแปรไปเขียนโค้ด Maintainer แก้สูตรขนาดที่ `tokens/scale/badge.mjs` |
 | **Source of Truth** | สูตรขนาดอยู่ที่ `tokens/scale/badge.mjs` รูปร่างและสีอยู่ที่หน้า Figma 22 Badge |

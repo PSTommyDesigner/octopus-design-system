@@ -117,7 +117,7 @@ function componentNames() {
 
 /** tag 4 หมวดของบันทึกหนึ่งวัน */
 function tagsOf(w, comps) {
-  const t = { project: new Set([slug(envValue('WORKLOG_PROJECT') || 'Nation Design System')]), system: new Set(), feature: new Set(), component: new Set() }
+  const t = { project: new Set([slug(envValue('WORKLOG_PROJECT') || 'Octopus Design System')]), system: new Set(), feature: new Set(), component: new Set() }
   const feature = (raw) => {
     let f = raw.trim()
     f = FEATURE_ALIAS[f] || f

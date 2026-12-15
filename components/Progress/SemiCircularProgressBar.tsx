@@ -1,5 +1,5 @@
 /**
- * SemiCircularProgressBar Nation Design System
+ * SemiCircularProgressBar Octopus Design System
  *
  * วงแหวนครึ่งวง ใช้เป็นหน้าปัดวัดค่าในแดชบอร์ด
  * ตรงกับ component set `semi-circular-progress-bar` ในไฟล์ออกแบบหน้า 23 Progress Bars

@@ -1,5 +1,5 @@
 ---
-title: "Task Done Checklist Nation Design System"
+title: "Task Done Checklist Octopus Design System"
 description: "เช็คลิสต์หลังจบงาน 1 งาน รวมทุกฝั่งไว้ที่เดียว Figma Code Storybook GitHub และบันทึกงาน ข้อไหนมีรายละเอียดอยู่ในไฟล์กฎอื่นให้ลิงก์ไปที่นั่น"
 version: "1.0.0"
 last_updated: "2026-11-04"
@@ -56,7 +56,7 @@ status: "active"
 
 - [ ] commit เฉพาะไฟล์ของงานนั้น ไม่รวมงานของคนอื่นหรือเซสชันอื่น ตรวจว่าไม่มีไฟล์ตกเพราะ `.gitignore`
 - [ ] push แล้วรอ Deploy Storybook ผ่าน ดูด้วย `gh run list`
-- [ ] เปิดเว็บทีม https://pstommydesigner.github.io/nation-design-system ดูหน้าที่แก้อีกรอบ จะบอกว่า "sync แล้ว" ได้ต้องผ่านข้อนี้
+- [ ] เปิดเว็บทีม https://pstommydesigner.github.io/octopus-design-system ดูหน้าที่แก้อีกรอบ จะบอกว่า "sync แล้ว" ได้ต้องผ่านข้อนี้
 - [ ] ห้าม force push และห้ามเปลี่ยน visibility ของ repo ถ้าไม่ได้ถาม
 
 ## 5. บันทึกงานและ Obsidian

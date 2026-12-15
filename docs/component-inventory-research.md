@@ -1,4 +1,4 @@
-# Nation Design System Component Inventory & Token Needs (research)
+# Octopus Design System Component Inventory & Token Needs (research)
 
 > **สถานะ: DRAFT รอ review** เรียบเรียงจากความรู้ DS มาตรฐาน **Material 3 Ant Design IBM Carbon** + บริบท Nation (Thai news media, มี light/dark, brand + ams sub-brand)
 > **จุดประสงค์:** เป็น input ให้ขั้น **สร้าง Variable (component-tier token)** ก่อนลงมือทำ component ทีละหน้าใน Figma

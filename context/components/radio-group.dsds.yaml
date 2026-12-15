@@ -16,7 +16,7 @@ description: >-
   one Tab stop with arrow keys between the options, and one place that holds the value.
 
 metadata:
-  owner: Nation Design System team
+  owner: Octopus Design System team
   updated: {date: 2026-10-27}
   tags: [form, selection]
   status: {status: beta}

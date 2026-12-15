@@ -1,7 +1,7 @@
 # Microsoft Fluent 2 Design System Study
 
 > Research date: 2026-07-10 Scope: 2024–2026
-> เพื่อประกอบการปรับปรุง Nation Design System (6 เว็บข่าว, Figma + Style Dictionary, W3C DTCG)
+> เพื่อประกอบการปรับปรุง Octopus Design System (6 เว็บข่าว, Figma + Style Dictionary, W3C DTCG)
 
 ## Overview
 - Fluent 2 = design system ของ Microsoft ครอบ Windows, Office/Microsoft 365, Teams, web (Fluent UI React v9)

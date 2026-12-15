@@ -1,5 +1,5 @@
 /**
- * Radio Nation Design System
+ * Radio Octopus Design System
  *
  * ปุ่มตัวเลือก ตรงกับ component set ใน Figma หน้า 16 Radio (ชุด radio และ text-radio ชุดละ 40 แบบ)
  * โครงสองชั้นแบบเดียวกับช่องติ๊กและสวิตช์ คือภาพวงกลมมีสเกลของตัวเอง

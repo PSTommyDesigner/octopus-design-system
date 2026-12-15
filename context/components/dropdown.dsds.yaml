@@ -17,7 +17,7 @@ description: >-
   and so option rows can carry an icon, an avatar, supporting text or a group header, which the native select can't.
 
 metadata:
-  owner: Nation Design System team
+  owner: Octopus Design System team
   updated: {date: 2026-11-26}
   tags: [form]
   status: {status: beta}

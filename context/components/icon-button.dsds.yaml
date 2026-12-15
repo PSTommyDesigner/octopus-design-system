@@ -14,7 +14,7 @@ description: >-
   use the same button colors and states as Button, and always carry a name that screen readers can read.
 
 metadata:
-  owner: Nation Design System team
+  owner: Octopus Design System team
   updated: {date: 2026-10-27}
   tags: [action]
   status: {status: beta}

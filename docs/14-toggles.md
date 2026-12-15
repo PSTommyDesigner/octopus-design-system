@@ -1,5 +1,5 @@
 ---
-title: "14 Toggles Nation Design System"
+title: "14 Toggles Octopus Design System"
 description: "สวิตช์เปิดปิด 1 ชุด 40 แบบ 5 ขนาด 4 สถานะ โครงสเกลสองชั้น ภาพสวิตช์อิสระ แถวที่กดได้อ้างสเกลกลาง พร้อมตัวแปร 28 ตัว"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
@@ -11,7 +11,7 @@ sources_of_truth:
   research: "docs/research/toggle-component.md"
 ---
 
-# 14 Toggles Nation Design System
+# 14 Toggles Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

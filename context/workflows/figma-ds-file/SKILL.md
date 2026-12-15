@@ -1,7 +1,7 @@
 ---
 name: figma-ds-file
 description: >-
-  Rules for working inside the Nation Design System Figma file (QgmoT5Uuvv3elB96F4nsTq). Use before any
+  Rules for working inside the Octopus Design System Figma file (QgmoT5Uuvv3elB96F4nsTq). Use before any
   use_figma call that changes the file: writing or fixing a page's documentation, building or editing
   components or variants, renaming layers or components, binding variables, effects or radius,
   cleanup scans for raw colors, and bulk moves, replaces or deletes.

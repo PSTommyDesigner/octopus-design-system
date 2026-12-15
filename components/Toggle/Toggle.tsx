@@ -1,5 +1,5 @@
 /**
- * Toggle Nation Design System
+ * Toggle Octopus Design System
  *
  * สวิตช์เปิดปิด ตรงกับ component set ใน Figma หน้า 14 Toggles (40 แบบ)
  * โครงสองชั้นแบบ Adobe Spectrum คือภาพสวิตช์มีสเกลของตัวเอง

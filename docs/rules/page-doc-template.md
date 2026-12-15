@@ -8,7 +8,7 @@ TEMPLATE: เอกสารประจำหน้า/ไฟล์ Design Syst
 ลบ comment block นี้ทั้งหมดหลังใช้งาน
 -->
 ---
-title: "«NN ชื่อหน้า» Nation Design System"
+title: "«NN ชื่อหน้า» Octopus Design System"
 description: "«สรุป 1 ประโยคว่าหน้านี้คืออะไร ครอบคลุมอะไร»"
 target_audience: ["«เช่น UI/UX Designer»", "«Frontend Developer»", "«Maintainer»"]
 version: "1.0.0"
@@ -20,7 +20,7 @@ sources_of_truth:
   prototype: "«path prototype ถ้ามี»"
 ---
 
-# «NN ชื่อหน้า» Nation Design System
+# «NN ชื่อหน้า» Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 _ระบุข้อมูลกำกับเอกสาร ใครใช้ ที่มาของความจริงอยู่ไหน_

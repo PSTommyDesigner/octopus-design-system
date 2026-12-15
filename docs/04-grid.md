@@ -1,5 +1,5 @@
 ---
-title: "04 Grid Nation Design System"
+title: "04 Grid Octopus Design System"
 description: "ระบบเส้นกริดสำหรับจัดวางองค์ประกอบบนหน้าจอ ครอบคลุม 2 ระบบ (เว็บทั่วไป Version 2022 Nation Digital) ครบ 5 ขนาดจอ พร้อมชุดมือถือรุ่น 2026 ที่ใช้ฐาน 8 บนแคนวาส 360"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Maintainer"]
 version: "1.3.0"
@@ -11,7 +11,7 @@ sources_of_truth:
   prototype: "ยังไม่มี"
 ---
 
-# 04 Grid Nation Design System
+# 04 Grid Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

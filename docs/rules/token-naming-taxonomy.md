@@ -1,6 +1,6 @@
-# Nation Design System Token Naming Taxonomy (ntgds)
+# Octopus Design System Token Naming Taxonomy (Octopus)
 
-> **Single source of truth** สำหรับการตั้งชื่อ design token ของ Nation Group Design System
+> **Single source of truth** สำหรับการตั้งชื่อ design token ของ Octopus Design System
 > เอกสารทางการ อ่านแล้วตั้งชื่อ token ใหม่ได้ทันที อัปเดต 2026-07-10
 > ที่มา: ขยายจาก `docs/research/design-systems/_ntgds-recommendations.md` (workstream #2) → เอกสารเต็ม
 > ตรวจสอบกับ token จริงใน `tokens/output/css/variables.css` (1,243 ตัว) + `typography.css` (28 classes)

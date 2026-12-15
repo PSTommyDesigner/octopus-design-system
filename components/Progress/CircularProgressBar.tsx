@@ -1,5 +1,5 @@
 /**
- * CircularProgressBar Nation Design System
+ * CircularProgressBar Octopus Design System
  *
  * วงแหวนเต็มวงบอกความคืบหน้า ใช้เมื่อพื้นที่แคบจนวางแถบแนวนอนไม่ได้
  * ตรงกับ component set `circular-progress-bar` ในไฟล์ออกแบบหน้า 23 Progress Bars

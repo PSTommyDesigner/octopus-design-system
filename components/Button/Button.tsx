@@ -1,5 +1,5 @@
 /**
- * Button Nation Design System
+ * Button Octopus Design System
  *
  * ปุ่มข้อความ ครอบคลุมทรง semi-rounded และ pill ตาม component set ใน Figma
  * (หน้า 12 Buttons · ตระกูล Brand / Neutral / Error / Alpha)

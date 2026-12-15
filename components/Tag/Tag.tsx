@@ -1,5 +1,5 @@
 /**
- * Tag Nation Design System
+ * Tag Octopus Design System
  *
  * ป้ายจัดหมวดที่ผู้ใช้แตะได้ กรองได้ เลือกได้ ปิดได้
  * ตรงกับ component set ใน Figma หน้า 21 Tags (121 ชุด 4,095 แบบ)

@@ -1,5 +1,5 @@
 ---
-title: "19 Toasts and Banners Nation Design System"
+title: "19 Toasts and Banners Octopus Design System"
 description: "ข้อความแจ้ง 2 ชิ้นงาน คือ toast 25 แบบ ที่ลอยทับเนื้อหาแล้วหายเอง และ banner 50 แบบ ที่อยู่ในสายเนื้อหาและคาอยู่จนกว่าจะกดปิด พร้อมตัวแปร 80 ตัว"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
@@ -12,7 +12,7 @@ sources_of_truth:
   research: "docs/research/toast-banner-component.md"
 ---
 
-# 19 Toasts and Banners Nation Design System
+# 19 Toasts and Banners Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

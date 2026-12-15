@@ -1,5 +1,5 @@
 ---
-title: "28 Table Nation Design System"
+title: "28 Table Octopus Design System"
 description: "ตารางข้อมูลของโปรดักต์ เซล 17 ชนิด ระยะขอบ 12 เท่ากันทุกด้าน ความสูงมาจากเนื้อหาไม่ได้ตั้งตายตัว"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.1.0"
@@ -11,7 +11,7 @@ sources_of_truth:
   code: "components/Table"
 ---
 
-# 28 Table Nation Design System
+# 28 Table Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

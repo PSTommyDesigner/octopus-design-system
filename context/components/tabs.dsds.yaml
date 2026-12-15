@@ -14,7 +14,7 @@ description: >-
   touch area and keyboard behavior, and so a tab row lines up with a Button or TextField of the same size.
 
 metadata:
-  owner: Nation Design System team
+  owner: Octopus Design System team
   updated: {date: 2026-10-27}
   tags: [navigation]
   status: {status: beta}

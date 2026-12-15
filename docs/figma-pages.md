@@ -1,5 +1,5 @@
 ---
-title: "Figma Pages Inventory Nation Design System"
+title: "Figma Pages Inventory Octopus Design System"
 description: "รายชื่อหน้าทั้งหมดในไฟล์ Figma DS หลัก (QgmoT5) พร้อม node id ใช้ตรวจลำดับเลข/หา node เร็ว"
 figma_file: "QgmoT5Uuvv3elB96F4nsTq (DS หลัก)"
 last_checked: "2026-10-28"

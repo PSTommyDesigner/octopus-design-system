@@ -5,7 +5,7 @@
  */
 
 /*
- * Button ส่วนโครงที่เขียนมือ (Nation Design System)
+ * Button ส่วนโครงที่เขียนมือ (Octopus Design System)
  *
  * ไฟล์นี้คือ "วิธีวาด" เท่านั้น ไม่มีชื่อตัวแปร token แม้แต่ตัวเดียว ค่าทุกค่ามาจาก --btn-* ซึ่ง
  * scripts/generate-component-css.mjs สร้างจาก tokens/figma-layers/button.json (spec ชั้นจากไฟล์ออกแบบหน้า 12)

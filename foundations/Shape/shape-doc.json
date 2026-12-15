@@ -6,7 +6,7 @@
       "id": "9991:2",
       "name": "06 Shape Documentation",
       "title": "06 Shape Documentation",
-      "subtitle": "• ระบบมุมโค้งของ Nation Design System\n• สเกลกลางอยู่ในโค้ด ตัวแปรใน Figma มีชั้นเดียวคือระดับ component",
+      "subtitle": "• ระบบมุมโค้งของ Octopus Design System\n• สเกลกลางอยู่ในโค้ด ตัวแปรใน Figma มีชั้นเดียวคือระดับ component",
       "blocks": [
         {
           "type": "h",
@@ -15,7 +15,7 @@
         },
         {
           "type": "p",
-          "text": "หน้านี้เก็บระบบมุมโค้งทั้งหมดของ Nation Design System",
+          "text": "หน้านี้เก็บระบบมุมโค้งทั้งหมดของ Octopus Design System",
           "color": "--otpds-color-text-general-supporting-text",
           "textStyle": "body-md",
           "stack": "9991:5",

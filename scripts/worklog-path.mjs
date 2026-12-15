@@ -8,7 +8,7 @@ import { homedir } from 'node:os'
 import { fileURLToPath } from 'node:url'
 
 // ต้นทางของ worklog ทุกโปรเจกต์อยู่บนเครื่อง ตั้งใน WORKLOG_ROOT ของ .env (user สั่ง 2026-11-24)
-// ไม่ได้ตั้งก็ใช้ docs/daily-log ใน repo เหมือนเดิม ส่วน docs/daily-log เก็บเฉพาะงาน ntgds ที่ worklog-repo.mjs สำเนาให้
+// ไม่ได้ตั้งก็ใช้ docs/daily-log ใน repo เหมือนเดิม ส่วน docs/daily-log เก็บเฉพาะงาน Octopus ที่ worklog-repo.mjs สำเนาให้
 export const REPO_DIR = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 export const REPO_ROOT = 'docs/daily-log'
 

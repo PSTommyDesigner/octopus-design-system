@@ -1,5 +1,5 @@
 /**
- * Checkbox Nation Design System
+ * Checkbox Octopus Design System
  *
  * ช่องติ๊ก ตรงกับ component set ใน Figma หน้า 15 Checkbox (ชุด checkbox และ text-checkbox ชุดละ 60 แบบ)
  * โครงสองชั้นแบบเดียวกับสวิตช์ คือภาพกล่องติ๊กมีสเกลของตัวเอง

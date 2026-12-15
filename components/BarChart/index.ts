@@ -1,5 +1,5 @@
 /**
- * BarChart กราฟแท่งแนวตั้งแบบจัดกลุ่ม ผสมเส้นได้ Nation Design System หน้า 29 Chart
+ * BarChart กราฟแท่งแนวตั้งแบบจัดกลุ่ม ผสมเส้นได้ Octopus Design System หน้า 29 Chart
  */
 export {
   BarChart,

@@ -6,7 +6,7 @@
 //
 // user สั่ง 2026-11-24: repo ของแต่ละโปรเจกต์เก็บแค่ worklog ของโปรเจกต์นั้น ต้นทางที่รวมทุกโปรเจกต์อยู่บนเครื่อง
 // กติกา
-//   - รายการ (บรรทัดขึ้นต้นด้วย "- ") ที่มีชื่อใน OTHER_PROJECTS ถูกตัดทิ้ง รายการที่ไม่มีชื่อโปรเจกต์ใดนับเป็นงาน ntgds
+//   - รายการ (บรรทัดขึ้นต้นด้วย "- ") ที่มีชื่อใน OTHER_PROJECTS ถูกตัดทิ้ง รายการที่ไม่มีชื่อโปรเจกต์ใดนับเป็นงาน Octopus
 //   - หัวข้อที่ไม่เหลือรายการ ใส่ "- ไม่มี" และบรรทัด "> Task:" ที่มีชื่อโปรเจกต์อื่นถูกตัดทิ้ง
 //   - วันที่มีแต่รายการของโปรเจกต์อื่นไม่สำเนา บันทึกของงานที่เป็นโปรเจกต์อื่น (ชื่องานหรือ project) ไม่สำเนา
 //   - เขียนเฉพาะไฟล์ที่เนื้อหาเปลี่ยน ไม่ลบไฟล์ใน repo เอง ไฟล์ใน repo ที่ไม่ควรอยู่จะรายงานไว้ให้ลบ
@@ -19,9 +19,9 @@ import { homedir } from 'node:os'
 import { vaultPath, envValue, expandHome } from './worklog-obsidian.mjs'
 
 /** ที่เก็บ worklog ฉบับ ntgds: NTGDS_WORKLOG ใน .env ไม่ได้ตั้งใช้ ~/Obsidian/Nation Design System */
-export function ntgdsDir() {
+export function octopusDir() {
   const v = envValue('NTGDS_WORKLOG')
-  return resolve(v ? expandHome(v) : join(homedir(), 'Obsidian', 'Nation Design System'))
+  return resolve(v ? expandHome(v) : join(homedir(), 'Obsidian', 'Octopus Design System'))
 }
 
 // user สั่ง 2026-11-26: ต้นฉบับกฎ worklog ทั้งหมดอยู่ใน vault ที่ <OBSIDIAN_VAULT>/กฎของ worklog/ ไฟล์ใน repo เป็นสำเนา เขียนทับทุกรอบ
@@ -58,7 +58,7 @@ const isOther = (s) => OTHER_PROJECTS.some((p) => s.includes(p))
 const isItem = (l) => /^- /.test(l)
 const isNone = (l) => /^- ไม่มี\s*$/.test(l)
 
-/** ตัดรายการของโปรเจกต์อื่นออกจาก worklog 1 วัน คืนเนื้อหาใหม่ จำนวนรายการ ntgds ที่เหลือ และจำนวนที่ตัดทิ้ง
+/** ตัดรายการของโปรเจกต์อื่นออกจาก worklog 1 วัน คืนเนื้อหาใหม่ จำนวนรายการ Octopus ที่เหลือ และจำนวนที่ตัดทิ้ง
  *  worklog แบบเก่าที่เป็นย่อหน้า ไม่มีรายการ จะได้ kept 0 dropped 0 และยังสำเนาตามเดิม */
 export function filterDay(md) {
   const out = []
@@ -104,7 +104,7 @@ function put(path, content, dry, stat) {
 
 export function syncRepo({ dry = false } = {}) {
   const src = resolve(ROOT)
-  const dest = ntgdsDir()
+  const dest = octopusDir()
   if (src === dest || src === resolve(REPO_DIR, REPO_ROOT)) return { skipped: 'ยังไม่ได้ตั้ง WORKLOG_ROOT ต้นทางกับปลายทางเป็นที่เดียวกัน' }
   if (!existsSync(src)) throw new Error(`ไม่พบต้นทาง ${src}`)
   const stat = { dest, days: 0, noNtgds: [], tasks: 0, otherTasks: [], unchanged: 0, written: [], removeFromRepo: [] }
@@ -136,17 +136,17 @@ if (isMain) {
   const dry = process.argv.includes('--dry')
   try {
     const r = syncRepo({ dry })
-    if (r.skipped) { console.log(`📁 worklog ntgds: ข้าม (${r.skipped})`); process.exit(0) }
-    console.log(`📁 worklog ntgds ไป ${r.dest}${dry ? ' (ลองดู)' : ''}: ${r.days} วัน บันทึกงาน ${r.tasks} ไฟล์ ${dry ? 'จะเขียน' : 'เขียน'} ${r.written.length} ไฟล์ เหมือนเดิม ${r.unchanged} ไฟล์`)
+    if (r.skipped) { console.log(`📁 worklog Octopus: ข้าม (${r.skipped})`); process.exit(0) }
+    console.log(`📁 worklog Octopus ไป ${r.dest}${dry ? ' (ลองดู)' : ''}: ${r.days} วัน บันทึกงาน ${r.tasks} ไฟล์ ${dry ? 'จะเขียน' : 'เขียน'} ${r.written.length} ไฟล์ เหมือนเดิม ${r.unchanged} ไฟล์`)
     console.log(`   กฎ worklog จาก vault: ${typeof r.rules === 'number' ? `${r.rules} ไฟล์` : `ข้าม (${r.rules})`}`)
     for (const w of r.warnings || []) console.warn(`   ⚠️ ${w}`)
-    console.log(`   ไม่สำเนา: วันที่ไม่มีงาน ntgds ${r.noNtgds.length} วัน บันทึกงานโปรเจกต์อื่น ${r.otherTasks.length} ไฟล์`)
+    console.log(`   ไม่สำเนา: วันที่ไม่มีงาน Octopus ${r.noNtgds.length} วัน บันทึกงานโปรเจกต์อื่น ${r.otherTasks.length} ไฟล์`)
     if (r.removeFromRepo.length) {
       console.warn(`⚠️ ไฟล์ใน ${r.dest} ที่มีแต่งานโปรเจกต์อื่น ควรลบ ${r.removeFromRepo.length} ไฟล์:`)
       for (const p of r.removeFromRepo) console.warn(`   ${p}`)
     }
   } catch (e) {
-    console.error(`✗ สำเนา worklog ntgds ไม่สำเร็จ: ${e.message}`)
+    console.error(`✗ สำเนา worklog Octopus ไม่สำเร็จ: ${e.message}`)
     process.exit(1)
   }
 }

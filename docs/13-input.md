@@ -1,5 +1,5 @@
 ---
-title: "13 Input Nation Design System"
+title: "13 Input Octopus Design System"
 description: "ช่องกรอก 3 ชุด 72 แบบ 3 ขนาด 8 สถานะ ใช้สูตรความสูงร่วมกับปุ่ม พร้อมตัวแปร 41 ตัว"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
@@ -11,7 +11,7 @@ sources_of_truth:
   research: "docs/research/input-component.md"
 ---
 
-# 13 Input Nation Design System
+# 13 Input Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

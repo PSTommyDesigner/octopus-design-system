@@ -1,5 +1,5 @@
 ---
-title: "20 Tooltips Nation Design System"
+title: "20 Tooltips Octopus Design System"
 description: "คำใบ้ 40 แบบ บวกลูกศร 4 แบบ และป้ายบอกค่าที่ใช้รูปทรงเดียวกัน พร้อมตัวแปร 45 ตัว ยุบจากของเดิม 4 ชุด 78 แบบ"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
@@ -12,7 +12,7 @@ sources_of_truth:
   research: "docs/research/tooltip-component.md"
 ---
 
-# 20 Tooltips Nation Design System
+# 20 Tooltips Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

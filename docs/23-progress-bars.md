@@ -1,5 +1,5 @@
 ---
-title: "23 Progress Bars Nation Design System"
+title: "23 Progress Bars Octopus Design System"
 description: "แถบความคืบหน้า 3 ทรง 20 แบบ พร้อมตัวแปร 51 ตัว ยุบจากของเดิม 3 ชุด 91 แบบ โดยถอดค่าเปอร์เซ็นต์ออกจากแกนของชุด"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
@@ -12,7 +12,7 @@ sources_of_truth:
   research: "docs/research/progress-component.md"
 ---
 
-# 23 Progress Bars Nation Design System
+# 23 Progress Bars Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

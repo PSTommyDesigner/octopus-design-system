@@ -1,5 +1,5 @@
 ---
-title: "11 Avatar Nation Design System"
+title: "11 Avatar Octopus Design System"
 description: "อวาตาร์ 7 ชุด 118 แบบ 4 ชนิด 5 ขนาด พร้อมสูตรขนาดและตัวแปร 24 ตัวที่ผูกครบแล้ว"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "2.0.0"
@@ -11,7 +11,7 @@ sources_of_truth:
   research: "docs/research/avatar-component.md"
 ---
 
-# 11 Avatar Nation Design System
+# 11 Avatar Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

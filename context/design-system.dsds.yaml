@@ -12,19 +12,19 @@
 
 schemaVersion: "0.23.0"
 
-name: Nation Design System
+name: Octopus Design System
 
 entries:
   - kind: system
-    id: nation-design-system
-    name: Nation Design System
+    id: octopus-design-system
+    name: Octopus Design System
     description: >-
       The shared design system of Nation Group (Thailand), used by the group's news websites and internal systems
       (HRM, Nation News Center, Nation House, AMS). Code is React and TypeScript with CSS Modules, tokens build to CSS
       variables with the prefix --otpds-, and the design source is the Figma file QgmoT5Uuvv3elB96F4nsTq.
       It exists so every team builds screens that look and behave the same, without making the same decisions again.
     metadata:
-      owner: Nation Design System team
+      owner: Octopus Design System team
       status: {status: beta}
       organization: Nation Group (Thailand)
       platforms: [react]

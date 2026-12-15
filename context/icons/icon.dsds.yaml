@@ -14,7 +14,7 @@ description: >-
   sized by tokens and colored by the text or foreground color around it.
 
 metadata:
-  owner: Nation Design System team
+  owner: Octopus Design System team
   updated: {date: 2026-10-27}
   tags: [visual, icon]
   status: {status: beta}

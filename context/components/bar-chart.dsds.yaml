@@ -17,7 +17,7 @@ description: >-
   tokens and gives screen readers the same summary and data table.
 
 metadata:
-  owner: Nation Design System team
+  owner: Octopus Design System team
   updated: {date: 2026-10-28}
   tags: [data-display, chart]
   status: {status: beta}

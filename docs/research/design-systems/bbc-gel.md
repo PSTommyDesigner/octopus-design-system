@@ -1,6 +1,6 @@
 # BBC GEL (Global Experience Language) + BBC Design System
 
-> Research reference สำหรับ Nation Design System อัปเดต 2026-07-10
+> Research reference สำหรับ Octopus Design System อัปเดต 2026-07-10
 > โฟกัส: multi-brand news + editorial typography
 
 ## Overview

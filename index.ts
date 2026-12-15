@@ -1,17 +1,17 @@
 /**
- * Nation Design System จุดเข้าหลักของ package
+ * Octopus Design System จุดเข้าหลักของ package
  *
  * โปรเจกต์ที่ใช้ import ได้สองทาง
- *   import { Table } from 'nation-design-system'
- *   import { Table } from 'nation-design-system/components/Table'
+ *   import { Table } from 'octopus-design-system'
+ *   import { Table } from 'octopus-design-system/components/Table'
  *
  * ⚠️ ไฟล์นี้สร้างด้วย scripts/generate-entry.mjs จากโฟลเดอร์ใน components/
  *    เพิ่ม component ใหม่แล้วรัน npm run build ไฟล์นี้จะอัปเดตเอง ห้ามแก้ด้วยมือ
  *
  * ⚠️ CSS ไม่ได้มากับไฟล์นี้ โปรเจกต์ที่ใช้ต้องโหลดเองหนึ่งครั้ง
- *    import 'nation-design-system/tokens.css'
- *    import 'nation-design-system/typography.css'
- *    import 'nation-design-system/styles.css'
+ *    import 'octopus-design-system/tokens.css'
+ *    import 'octopus-design-system/typography.css'
+ *    import 'octopus-design-system/styles.css'
  *    และโหลดฟอนต์ Prompt กับ Sarabun เอง ไลบรารีไม่โหลดฟอนต์ให้
  */
 export * from './components/Avatar/index.js';

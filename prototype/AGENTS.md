@@ -1,6 +1,6 @@
 # prototype/
 
-Page prototypes built from the Nation Design System: one folder per project, one Storybook story per page.
+Page prototypes built from the Octopus Design System: one folder per project, one Storybook story per page.
 Before working here, read `../context/workflows/prototype/SKILL.md`. It also says how to record the patterns and rules each page produces.
 
 - `prototype/<project>/<page>.stories.tsx` holds one page. The Storybook title is `Page (Prototype)/<Project>/<Page>`

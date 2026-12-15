@@ -1,5 +1,5 @@
 ---
-title: "17 Sliders Nation Design System"
+title: "17 Sliders Octopus Design System"
 description: "แถบเลื่อน 3 ชุด รวม 45 แบบ คือ slider แบบค่าเดียว 10 แบบ range-slider แบบช่วง 10 แบบ และ slider-handle ปุ่มจับ 25 แบบ พร้อมตัวแปร 36 ตัว"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
@@ -11,7 +11,7 @@ sources_of_truth:
   research: "docs/research/slider-component.md"
 ---
 
-# 17 Sliders Nation Design System
+# 17 Sliders Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

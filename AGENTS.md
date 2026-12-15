@@ -1,4 +1,4 @@
-# Nation Design System
+# Octopus Design System
 
 This file holds the main rules for every AI tool (Claude, Codex, Cursor, Copilot) working in this repo.
 It is read at the start of every task, so it holds only what applies to every task. Everything else lives in `context/`,
@@ -14,7 +14,7 @@ If you don't follow a SHOULD or SHOULD NOT rule, say why in your task summary.
 - Tokens live in `tokens/tokens.json/*.json` (W3C DTCG, one file per Figma collection) and build with Style Dictionary to CSS variables with the prefix `--otpds-`
 - Docs for AI follow DSDS 0.23 (`.dsds.yaml` files) in `context/`. The list of everything is `context/design-system.dsds.yaml`
 - Docs for people are in Thai in `docs/`, starting at `docs/README.md`. Official rule files are in `docs/rules/`
-- The Obsidian vaults live outside the repo at `~/Obsidian` (paths in `.env`). Scripts copy into them from the worklog source `~/Obsidian/worklog` (`WORKLOG_ROOT`) and `context/features/` for reading. MUST NOT read them as a source or edit them: use the files they were copied from. `docs/daily-log/` is a generated ntgds-only copy of that source: MUST NOT edit it
+- The Obsidian vaults live outside the repo at `~/Obsidian` (paths in `.env`). Scripts copy into them from the worklog source `~/Obsidian/worklog` (`WORKLOG_ROOT`) and `context/features/` for reading. MUST NOT read them as a source or edit them: use the files they were copied from. `docs/daily-log/` is a generated Octopus-only copy of that source: MUST NOT edit it
 
 ## At the start of every task
 1. MUST open `context/index.md` first to see which files this task needs

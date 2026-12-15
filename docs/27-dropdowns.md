@@ -1,5 +1,5 @@
 ---
-title: "27 Dropdowns Nation Design System"
+title: "27 Dropdowns Octopus Design System"
 description: "ช่องเลือกจากรายการ 4 ชุด 51 แบบ พร้อมตัวแปร 41 ตัว ค่าหลักยืมจากช่องกรอกหน้า 13 เพราะเป็นของชนิดเดียวกันที่วางคู่กันในฟอร์มเดียวกัน รวมหน้า Lists (เลขเดิม 27 ยุบไปแล้ว) เข้ามาแล้ว"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.2.0"
@@ -12,7 +12,7 @@ sources_of_truth:
   research: "docs/research/dropdown-component.md"
 ---
 
-# 27 Dropdowns Nation Design System
+# 27 Dropdowns Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

@@ -1,5 +1,5 @@
 ---
-title: "21 Tags Nation Design System"
+title: "21 Tags Octopus Design System"
 description: "แท็กสำหรับติดป้ายกำกับเนื้อหา 11 ชนิด 11 ตระกูลสี 2 ระดับความเด่น 5 ขนาด 3 สถานะ รวม 4,095 แบบ ผูกตัวแปรขนาดครบทุกแบบ"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "3.0.0"
@@ -11,13 +11,13 @@ sources_of_truth:
   prototype: "ยังไม่มี"
 ---
 
-# 21 Tags Nation Design System
+# 21 Tags Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 
 | ฟิลด์ | รายละเอียด |
 |---|---|
-| **Title** | 21 Tags Nation Design System |
+| **Title** | 21 Tags Octopus Design System |
 | **Description** | แท็กใช้ติดป้ายกำกับเนื้อหา บอกหมวดหมู่ สถานะ หรือค่าที่ผู้ใช้เลือกไว้ หน้านี้เก็บ 121 ชุด 4,095 แบบ แยกเป็น 11 ชนิดคูณ 11 ตระกูลสี |
 | **Target Audience** | Designer หยิบ component จากแผง Assets ไปใช้ Developer อ่านชื่อตัวแปรไปเขียนโค้ด Maintainer แก้สูตรขนาดที่ `tokens/scale/tag.mjs` |
 | **Source of Truth** | สูตรขนาดอยู่ที่ `tokens/scale/tag.mjs` รูปร่างและสีอยู่ที่หน้า Figma 21 Tags |

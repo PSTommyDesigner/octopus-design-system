@@ -54,7 +54,7 @@ const docsTheme = create({
   inputTextColor: '#101828',
   inputBorderRadius: 8,
 
-  brandTitle: 'Nation Design System',
+  brandTitle: 'Octopus Design System',
 })
 
 const preview: Preview = {

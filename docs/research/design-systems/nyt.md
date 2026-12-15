@@ -1,6 +1,6 @@
 # The New York Times Design System
 
-> Research reference สำหรับ Nation Design System อัปเดต 2026-07-10
+> Research reference สำหรับ Octopus Design System อัปเดต 2026-07-10
 > โฟกัส: editorial typography + section-specific systems + token layers
 
 ## Overview

@@ -1,6 +1,6 @@
 # Git and GitHub
 
-The main repo is `PSTommyDesigner/nation-design-system` (private). Local git was set up on 2026-10-18 and first pushed to GitHub on 2026-10-19.
+The main repo is `PSTommyDesigner/octopus-design-system` (private). Local git was set up on 2026-10-18 and first pushed to GitHub on 2026-10-19.
 
 ## Ask first
 Creating a repo, changing its visibility, or force pushing: ask first, every time.

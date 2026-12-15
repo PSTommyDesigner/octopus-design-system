@@ -15,7 +15,7 @@ description: >-
   with the same placement, timing and screen reader wiring, mainly in back-office tools used with a mouse and keyboard.
 
 metadata:
-  owner: Nation Design System team
+  owner: Octopus Design System team
   updated: {date: 2026-10-27}
   tags: [overlay]
   status: {status: beta}

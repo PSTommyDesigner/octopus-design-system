@@ -1,5 +1,5 @@
 ---
-title: "24 Pagination Nation Design System"
+title: "24 Pagination Octopus Design System"
 description: "ตัวแบ่งหน้าแบบเลขหน้า 3 ชุด 40 แบบ พร้อมตัวแปร 30 ตัว สำหรับหลังบ้านและหน้าค้นหา ส่วนหน้าอ่านข่าวใช้ปุ่มโหลดเพิ่มซึ่งเป็นคนละชิ้นงาน"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
@@ -12,7 +12,7 @@ sources_of_truth:
   research: "docs/research/pagination-component.md"
 ---
 
-# 24 Pagination Nation Design System
+# 24 Pagination Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

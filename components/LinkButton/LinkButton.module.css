@@ -5,7 +5,7 @@
  */
 
 /*
- * LinkButton ส่วนโครงที่เขียนมือ (Nation Design System)
+ * LinkButton ส่วนโครงที่เขียนมือ (Octopus Design System)
  * ไฟล์นี้คือ "วิธีวาด" เท่านั้น ค่าทุกค่ามาจาก --lb-* ที่ scripts/generate-component-css.mjs สร้างจาก
  * tokens/figma-layers/link-button.json แล้วต่อท้ายเป็น LinkButton.module.css ห้ามแก้ไฟล์นั้นตรง ๆ
  *

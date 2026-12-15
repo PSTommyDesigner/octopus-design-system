@@ -1,5 +1,5 @@
 /**
- * TextField Nation Design System
+ * TextField Octopus Design System
  *
  * ช่องกรอกข้อความ ตรงกับ component set ใน Figma หน้า 13 Input
  * ครอบคลุมชุด `text-field` และ `text-area` (ส่งพร็อพ multiline)

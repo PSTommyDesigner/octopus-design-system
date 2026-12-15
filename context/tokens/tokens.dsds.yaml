@@ -6,7 +6,7 @@
 
 schemaVersion: "0.23.0"
 
-name: Nation Design System Tokens
+name: Octopus Design System Tokens
 
 entries:
   - kind: token

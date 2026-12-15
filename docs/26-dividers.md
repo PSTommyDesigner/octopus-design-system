@@ -1,5 +1,5 @@
 ---
-title: "26 Dividers Nation Design System"
+title: "26 Dividers Octopus Design System"
 description: "เส้นคั่น 2 ชุด 4 แบบ หนา 1 สีผูกกับตัวแปรเส้นขอบกลาง ใช้แบ่งกลุ่มเนื้อหาเมื่อระยะห่างอย่างเดียวบอกไม่ชัดพอ"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
@@ -11,7 +11,7 @@ sources_of_truth:
   code: "components/Divider (ยังไม่ได้ทำ)"
 ---
 
-# 26 Dividers Nation Design System
+# 26 Dividers Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

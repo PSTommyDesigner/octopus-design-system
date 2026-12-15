@@ -1,5 +1,5 @@
 {
-  "name": "nation-design-system",
+  "name": "octopus-design-system",
   "version": "0.1.0",
   "description": "Nation Group Thailand Design System: React components, design tokens and Storybook",
   "type": "module",
@@ -66,7 +66,7 @@
   "private": true,
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/PSTommyDesigner/nation-design-system.git"
+    "url": "git+https://github.com/PSTommyDesigner/octopus-design-system.git"
   },
   "sideEffects": [
     "*.css"

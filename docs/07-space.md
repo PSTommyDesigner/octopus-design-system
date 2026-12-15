@@ -1,5 +1,5 @@
 ---
-title: "07 Space Nation Design System"
+title: "07 Space Octopus Design System"
 description: "สเกลระยะห่างกลาง 26 ค่าสำหรับจัดเนื้อหาในหน้าและใน section นิยามในโค้ดและเป็นตัวแปรใน Figma ส่วนระยะห่างภายใน component ไม่อยู่ในขอบเขตนี้"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
@@ -12,7 +12,7 @@ sources_of_truth:
   research: "docs/research/spacing-scale.md"
 ---
 
-# 07 Space Nation Design System
+# 07 Space Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

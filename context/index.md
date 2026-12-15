@@ -1,4 +1,4 @@
-# Nation Design System Context
+# Octopus Design System Context
 
 > Table of contents for all AI context. Every line links to a file and says when to open it.
 > `.dsds.yaml` files follow Design System Doc Spec (DSDS) 0.23 https://designsystemdocspec.org

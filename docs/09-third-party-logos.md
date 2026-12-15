@@ -1,5 +1,5 @@
 ---
-title: "09 Third-party Logos Nation Design System"
+title: "09 Third-party Logos Octopus Design System"
 description: "โลโก้ที่ไม่ใช่อัตลักษณ์ของเครือ 505 ตัว แยกออกจากหน้า 08 Logo เมื่อ 2026-08-27 พร้อมสถานะการใช้งานจริง"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
@@ -9,7 +9,7 @@ sources_of_truth:
   figma_page: "09 Third-party Logos (ไฟล์ QgmoT5 node 10246:172) section third-party-logos"
 ---
 
-# 09 Third-party Logos Nation Design System
+# 09 Third-party Logos Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

@@ -1,5 +1,5 @@
 ---
-title: "15 Checkbox Nation Design System"
+title: "15 Checkbox Octopus Design System"
 description: "ช่องติ๊ก 2 ชุด ชุดละ 60 แบบ 5 ขนาด 4 สถานะ 3 สถานะการติ๊ก คือ checkbox ตัวควบคุมล้วน และ text-checkbox ที่มีข้อความกำกับ พร้อมตัวแปร 42 ตัว"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
@@ -11,7 +11,7 @@ sources_of_truth:
   research: "ไม่มี ทำตามแบบของ toggle ทั้งชุด (ผู้ใช้สั่ง 2026-09-11)"
 ---
 
-# 15 Checkbox Nation Design System
+# 15 Checkbox Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

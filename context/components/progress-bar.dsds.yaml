@@ -16,7 +16,7 @@ description: >-
   shows progress uses the same shape, sizes and colors, and gives screen readers the same name and values.
 
 metadata:
-  owner: Nation Design System team
+  owner: Octopus Design System team
   updated: {date: 2026-10-27}
   tags: [feedback, progress]
   status: {status: beta}

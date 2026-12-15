@@ -1,7 +1,7 @@
-# ntgds Core ข้อเสนอปรับปรุง Design System (spec สำหรับรีวิว)
+# Octopus Core ข้อเสนอปรับปรุง Design System (spec สำหรับรีวิว)
 
 > เอกสารข้อเสนอ ยังไม่แตะโค้ด ให้ user รีวิว/ยืนยันก่อนลงมือ อัปเดต 2026-07-10
-> **Scope:** ทำเฉพาะ **core ntgds** ไม่ทำ multi-brand 6 เว็บ (พักไว้ แต่ละเว็บทำ DS ย่อยเอง)
+> **Scope:** ทำเฉพาะ **core Octopus** ไม่ทำ multi-brand 6 เว็บ (พักไว้ แต่ละเว็บทำ DS ย่อยเอง)
 > **ข้ามในรอบนี้:** governance / lint / changelog / RFC / contribution tiers
 > อ้างอิง research 11 ไฟล์ที่ `docs/research/design-systems/` + setup จริง (`tokens/tokens.json/*`, `tokens/output/css/*`, `style-dictionary.config.mjs`, CLAUDE.md)
 

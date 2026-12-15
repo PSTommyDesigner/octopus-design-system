@@ -1,5 +1,5 @@
 /**
- * Slider Nation Design System
+ * Slider Octopus Design System
  *
  * แถบเลื่อนเลือกค่าตัวเลข ตรงกับ component set ในไฟล์ออกแบบหน้า 17 Sliders
  * (`slider` 10 แบบ · `range-slider` 10 แบบ · `slider-handle` 25 แบบ)

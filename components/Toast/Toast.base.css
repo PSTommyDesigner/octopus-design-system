@@ -1,5 +1,5 @@
 /*
- * Toast ส่วนโครงที่เขียนมือ (Nation Design System)
+ * Toast ส่วนโครงที่เขียนมือ (Octopus Design System)
  *
  * ไฟล์นี้คือ "วิธีวาด" ค่าที่มาจากไฟล์ออกแบบทั้งหมดอยู่ในช่อง --ts-* ซึ่ง
  * scripts/generate-component-css.mjs สร้างจาก tokens/figma-layers/toast.json (spec ชั้นจากไฟล์ออกแบบหน้า 19)

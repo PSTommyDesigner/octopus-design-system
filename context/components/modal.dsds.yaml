@@ -15,7 +15,7 @@ description: >-
   built on the browser's own dialog element opened with showModal().
 
 metadata:
-  owner: Nation Design System team
+  owner: Octopus Design System team
   updated: {date: 2026-12-03}
   tags: [overlay]
   status: {status: beta}

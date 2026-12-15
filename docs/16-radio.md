@@ -1,5 +1,5 @@
 ---
-title: "16 Radio Nation Design System"
+title: "16 Radio Octopus Design System"
 description: "ปุ่มตัวเลือก 2 ชุด ชุดละ 40 แบบ 5 ขนาด 4 สถานะ 2 สถานะการเลือก คือ radio ตัวควบคุมล้วน และ text-radio ที่มีข้อความกำกับ พร้อมตัวแปร 24 ตัว"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
@@ -11,7 +11,7 @@ sources_of_truth:
   research: "ไม่มี ทำตามแบบของ checkbox ทั้งชุด (ผู้ใช้สั่ง 2026-09-18)"
 ---
 
-# 16 Radio Nation Design System
+# 16 Radio Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

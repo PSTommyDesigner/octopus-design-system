@@ -1,5 +1,5 @@
 ---
-title: "Nation Design System ภาพรวมระบบ"
+title: "Octopus Design System ภาพรวมระบบ"
 description: "จุดเริ่มต้นของเอกสารทั้งหมด บอกว่าระบบประกอบด้วยอะไร ความจริงอยู่ที่ไหน ค่าไหลจากไฟล์ออกแบบไปเป็นโค้ดอย่างไร และเอกสารแต่ละฉบับอยู่ตรงไหน"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
@@ -11,7 +11,7 @@ sources_of_truth:
   prototype: "prototype/"
 ---
 
-# Nation Design System ภาพรวมระบบ
+# Octopus Design System ภาพรวมระบบ
 
 ระบบออกแบบกลางของเครือเนชั่น ใช้ร่วมกันทุกเว็บในเครือ (bangkokbiznews, nationtv, komchadluek, thansettakij, springnews, posttoday)
 เอกสารฉบับนี้เป็นจุดเริ่มต้น อ่านก่อนแตะอะไรก็ตามในโปรเจกต์

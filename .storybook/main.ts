@@ -1,6 +1,6 @@
 import type { StorybookConfig } from '@storybook/react-vite'
 
-// ตั้งค่า Storybook ของ Nation Design System
+// ตั้งค่า Storybook ของ Octopus Design System
 // ของเดิมสร้างด้วย `npx storybook init` แล้วตัดส่วนที่เกินขอบเขตที่ตกลงกันออก
 // (Chromatic, Vitest/Playwright testing addon, addon-a11y, addon-mcp)
 // รอบนี้ทำแค่ core + docs เท่านั้น ส่วน a11y/interaction addon ไว้ทำแยกทีหลัง

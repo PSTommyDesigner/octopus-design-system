@@ -16,7 +16,7 @@ description: >-
   on every page.
 
 metadata:
-  owner: Nation Design System team
+  owner: Octopus Design System team
   updated: {date: 2026-11-24}
   tags: [pattern, organism, navigation]
   status: {status: beta}
@@ -54,7 +54,7 @@ sections:
           IF the page is not the first page, and is not an error page, THEN put a breadcrumb under the header that
           starts with the first page's name, so users know where they are.
         checkedBy: manual
-      # NEEDS CLARIFICATION: ntgds has no Breadcrumb component. The ATS prototype builds it from LinkButton and Icon. Should it become a component?
+      # NEEDS CLARIFICATION: Octopus has no Breadcrumb component. The ATS prototype builds it from LinkButton and Icon. Should it become a component?
       # NEEDS CLARIFICATION: should the header stick to the top on scroll, as the One CMS header does
 
       - level: should

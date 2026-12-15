@@ -1,5 +1,5 @@
 /**
- * Tabs Nation Design System
+ * Tabs Octopus Design System
  *
  * แท็บสลับเนื้อหาภายในหน้าเดียว ตรงกับ component set ในไฟล์ออกแบบหน้า 18 Tabs
  * (`segmented-tab` 160 แบบ · `underline-tab` 160 แบบ · กล่องครอบอีกทรงละ 15 แบบ)

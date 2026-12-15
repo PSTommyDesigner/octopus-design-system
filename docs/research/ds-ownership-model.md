@@ -321,7 +321,7 @@ Carbon ใช้กลไกเดียวกันในชื่อ **Carbon 
 |---|---|---|
 | จำนวนแบรนด์ | 6 เว็บหลัก (บริบทงาน) `docs/brand-codes.md` ระบุ code ไว้ 11 เว็บลูก + core `ntg` | เข้าเงื่อนไขที่สำนัก A ออกแบบมาเพื่อแก้พอดี |
 | จำนวนคนทำ DS | ทีม agent 3 บทบาท + user เป็น lead | **ยังไม่มีทีมโปรดักต์ที่พร้อมเป็นเจ้าของ recipe layer** สำนัก C federated ยังไม่คุ้ม |
-| สถานะ core DS | 51 หน้าใน Figma token 1,243 ตัว `_ntgds-recommendations.md` ระบุ scope ปัจจุบันคือ "ทำเฉพาะ core ntgds ไม่ทำ multi-brand" | ตรงกับคำเตือนของ Frost ว่าอย่าเพิ่มชั้นก่อนมีความต้องการจริง |
+| สถานะ core DS | 51 หน้าใน Figma token 1,243 ตัว `_ntgds-recommendations.md` ระบุ scope ปัจจุบันคือ "ทำเฉพาะ core Octopus ไม่ทำ multi-brand" | ตรงกับคำเตือนของ Frost ว่าอย่าเพิ่มชั้นก่อนมีความต้องการจริง |
 | ประสบการณ์ปัญหาจริง | ปัญหาที่บันทึกใน CLAUDE.md เป็นเรื่อง สีดิบ typography compose เอง scale หาย doc ผิดชนิด | **ไม่มีข้อไหนที่ ownership model แก้ได้** ปัญหาปัจจุบันคือ enforcement ไม่ใช่ taxonomy |
 | ข้อจำกัดเครื่องมือ | Figma Pro = 4 modes/collection ทำ 12 แบรนด์ × light/dark ใน mode เดียวไม่ได้ | ผลักให้ต้องแยกที่ build layer อยู่แล้ว ซึ่งสอดคล้องกับ ownership เชิง token |
 

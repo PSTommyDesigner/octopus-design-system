@@ -1,5 +1,5 @@
 /**
- * LinkButton Nation Design System
+ * LinkButton Octopus Design System
  *
  * ปุ่มแบบลิงก์ ครอบคลุมทั้งแบบมีข้อความและไอคอนล้วน ตาม component set ใน Figma
  * (หน้า 12 Buttons · link-button / link-icon-button)

@@ -1,7 +1,7 @@
 ---
 name: design-system
 description: >-
-  Picks the Nation Design System context files that match the task. Use when building or editing UI with the
+  Picks the Octopus Design System context files that match the task. Use when building or editing UI with the
   design system, placing a component, choosing a color, spacing, radius, shadow or text style, adding an icon,
   laying out a page on the grid, writing on-screen copy, or reviewing whether work uses the design system correctly.
 ---

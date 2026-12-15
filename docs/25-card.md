@@ -1,5 +1,5 @@
 ---
-title: "25 Card Nation Design System"
+title: "25 Card Octopus Design System"
 description: "การ์ด 13 ชุดสำหรับเว็บข่าว บวกชิ้นส่วนภายใน 4 ชุด และการ์ดของระบบเอกสาร 3 ใบ ที่เอกสารทุกหน้าในไฟล์นี้ใช้อยู่ 95 จุด"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
@@ -11,7 +11,7 @@ sources_of_truth:
   code: "components/Card (ยังไม่ได้ทำ)"
 ---
 
-# 25 Card Nation Design System
+# 25 Card Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

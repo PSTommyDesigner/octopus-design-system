@@ -1,5 +1,5 @@
 ---
-title: "12 Buttons Nation Design System"
+title: "12 Buttons Octopus Design System"
 description: "Button component ทุก family (brand/error/alpha/gray/neutral/link) token component-tier ผูกกับ Figma component set หน้า 12 Buttons"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Maintainer"]
 version: "1.1.0"
@@ -11,7 +11,7 @@ sources_of_truth:
   prototype: "-"
 ---
 
-# 12 Buttons Nation Design System
+# 12 Buttons Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

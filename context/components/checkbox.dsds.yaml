@@ -17,7 +17,7 @@ description: >-
   and so the box size changes for every product from one formula in tokens/scale/checkbox.mjs.
 
 metadata:
-  owner: Nation Design System team
+  owner: Octopus Design System team
   updated: {date: 2026-10-27}
   tags: [form, selection]
   status: {status: beta}

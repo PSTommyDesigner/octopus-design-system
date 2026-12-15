@@ -1,5 +1,5 @@
 /**
- * ชิ้นงานความคืบหน้า Nation Design System หน้า 23 Progress Bars
+ * ชิ้นงานความคืบหน้า Octopus Design System หน้า 23 Progress Bars
  *
  * มีสามทรง เลือกตามโจทย์ ไม่ใช่ตามพื้นที่อย่างเดียว
  *   ProgressBar               แถบแนวนอน ตัวเริ่มต้นของระบบ ใช้ได้กับเกือบทุกงาน

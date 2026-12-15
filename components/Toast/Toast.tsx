@@ -1,5 +1,5 @@
 /**
- * Toast Nation Design System
+ * Toast Octopus Design System
  *
  * ข้อความแจ้งลอยที่ทับเนื้อหา บอกผลของสิ่งที่เพิ่งเกิดขึ้น แล้วหายไปเอง
  * ตรงกับ component set ในไฟล์ออกแบบหน้า 19 Toasts and Banners

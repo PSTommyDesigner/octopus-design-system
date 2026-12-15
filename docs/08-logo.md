@@ -1,5 +1,5 @@
 ---
-title: "08 Logo Nation Design System"
+title: "08 Logo Octopus Design System"
 description: "โลโก้ของทุกแบรนด์ในเครือ 13 แบรนด์ รวม 40 ต้นฉบับ แยก 3 ชนิดตามการใช้งาน พร้อมกติกาการใช้และข้อยกเว้นเรื่องสี"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Marketing", "Design System Maintainer"]
 version: "1.0.0"
@@ -10,7 +10,7 @@ sources_of_truth:
   brand_codes: "docs/brand-codes.md"
 ---
 
-# 08 Logo Nation Design System
+# 08 Logo Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

@@ -1,5 +1,5 @@
 /**
- * Badge Nation Design System
+ * Badge Octopus Design System
  *
  * ป้ายบอกสถานะของสิ่งที่มันเกาะอยู่ ค่าถูกกำหนดโดยระบบ ผู้ใช้กดไม่ได้
  * ตรงกับ component set ใน Figma หน้า 22 Badge (11 ตระกูล 55 ชุด 715 แบบ)

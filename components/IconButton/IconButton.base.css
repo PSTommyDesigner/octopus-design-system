@@ -1,5 +1,5 @@
 /*
- * IconButton ส่วนโครงที่เขียนมือ (Nation Design System)
+ * IconButton ส่วนโครงที่เขียนมือ (Octopus Design System)
  * ไฟล์นี้คือ "วิธีวาด" เท่านั้น ค่าทุกค่ามาจาก --btn-* ที่ scripts/generate-component-css.mjs สร้างจาก
  * tokens/figma-layers/icon-button.json แล้วต่อท้ายเป็น IconButton.module.css ห้ามแก้ไฟล์นั้นตรง ๆ
  * การตัดสินใจฝั่งเว็บเหมือน Button.base.css ทุกข้อ (เส้นขอบ box-shadow inset, :active ใช้ token ชุด pressed)

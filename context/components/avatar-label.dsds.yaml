@@ -15,7 +15,7 @@ description: >-
   list, always has the same gap, text styles and colors, and nobody places name text next to an Avatar by hand.
 
 metadata:
-  owner: Nation Design System team
+  owner: Octopus Design System team
   updated: {date: 2026-10-27}
   tags: [identity]
   status: {status: beta}

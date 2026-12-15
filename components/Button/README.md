@@ -1,6 +1,6 @@
 # Button
 
-ปุ่มข้อความของ Nation Design System · ตรงกับ component set `semi-rounded-button` และ `pill-button` ในหน้า Figma **12 Buttons**
+ปุ่มข้อความของ Octopus Design System · ตรงกับ component set `semi-rounded-button` และ `pill-button` ในหน้า Figma **12 Buttons**
 
 ## ใช้งาน
 ```tsx

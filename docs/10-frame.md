@@ -1,5 +1,5 @@
 ---
-title: "10 Frame Nation Design System"
+title: "10 Frame Octopus Design System"
 description: "ภาพแทนรูปภาพและวีดีโอ mockup-media 40 แบบ 4 สัดส่วน พร้อมกติกาการเลือกสัดส่วนและการยืดขยาย"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Content", "Design System Maintainer"]
 version: "2.0.0"
@@ -9,7 +9,7 @@ sources_of_truth:
   figma_page: "10 Frame (ไฟล์ QgmoT5 node 562:4386) ต้นฉบับอยู่ในเฟรม Mockup Media Component Previews"
 ---
 
-# 10 Frame Nation Design System
+# 10 Frame Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

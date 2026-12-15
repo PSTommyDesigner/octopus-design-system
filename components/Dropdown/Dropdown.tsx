@@ -1,5 +1,5 @@
 /**
- * Dropdown Nation Design System
+ * Dropdown Octopus Design System
  *
  * ช่องที่กดแล้วเปิดแผงรายการให้เลือกค่าเดียว ตรงกับ component set ใน Figma หน้า 27 Dropdowns
  * (ชุด dropdown, dropdown-menu, _dropdown-option และ _dropdown-group-header)

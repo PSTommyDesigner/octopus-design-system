@@ -16,7 +16,7 @@ description: >-
   frames (image-16:9 to video-9:16) that page 10 used to have; they were swapped out everywhere and deleted.
 
 metadata:
-  owner: Nation Design System team
+  owner: Octopus Design System team
   updated: {date: 2026-11-12}
   tags: [media, prototype]
   status: {status: beta}

@@ -1,5 +1,5 @@
 ---
-title: "29 Chart Nation Design System"
+title: "29 Chart Octopus Design System"
 description: "กราฟของระบบ 2 ชุด กราฟแท่งจัดกลุ่มที่วางเส้นทับได้ (bar-chart) และกราฟวงกลมแบบโดนัทที่บอกสัดส่วน (pie-chart)"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
@@ -11,7 +11,7 @@ sources_of_truth:
   code: "components/BarChart, components/PieChart"
 ---
 
-# 29 Chart Nation Design System
+# 29 Chart Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

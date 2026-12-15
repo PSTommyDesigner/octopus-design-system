@@ -1,5 +1,5 @@
 /**
- * Card Nation Design System
+ * Card Octopus Design System
  *
  * การ์ดข่าว ตรงกับ component set ใน Figma หน้า 25 Card
  * ไฟล์นี้เป็น component เดียวที่คุมด้วย props ไม่ได้แยกเป็นหลาย component ตามชุดในไฟล์ออกแบบ

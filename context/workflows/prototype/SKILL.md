@@ -1,7 +1,7 @@
 ---
 name: prototype
 description: >-
-  Builds a page prototype for one project from the Nation Design System, one page at a time, and records the
+  Builds a page prototype for one project from the Octopus Design System, one page at a time, and records the
   patterns and rules decided along the way. Use when asked to make, change or review a prototype page in
   prototype/, or to save a pattern or a project rule that came out of one.
 ---

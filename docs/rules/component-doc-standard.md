@@ -1,12 +1,12 @@
 ---
-title: "Component Documentation Standard Nation Design System"
+title: "Component Documentation Standard Octopus Design System"
 description: "มาตรฐานการทำเอกสารประจำ component/หน้าทุกหน้า ทั้ง Markdown page doc และ Figma visual doc ใช้ซ้ำทุก component (อนาคต + ย้อนหลัง)"
 version: "1.0.0"
 last_updated: "2026-07-16"
 status: "active"
 ---
 
-# Component Documentation Standard Nation Design System
+# Component Documentation Standard Octopus Design System
 
 > มาตรฐานกลาง: ทุก component/หน้าใน DS ต้องมีเอกสาร **2 ชนิด** ตามโครงนี้ ใช้กับหน้าใหม่ (Input/Badge/...) **และย้อนหลังหน้าที่ทำแล้ว** อ้างอิงจากแนวทาง Material 3 Carbon Polaris Spectrum Atlassian Ant
 

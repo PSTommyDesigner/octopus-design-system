@@ -1,5 +1,5 @@
 #!/bin/bash
-# Nation Design System — Agent Setup Script
+# Octopus Design System — Agent Setup Script
 # รันที่ root ของ project: bash setup-agents.sh
 
 set -e
@@ -8,7 +8,7 @@ echo "🚀 สร้าง CLAUDE.md agent files..."
 
 # ตรวจสอบว่าอยู่ใน project ที่ถูกต้อง
 if [ ! -f "package.json" ]; then
-  echo "❌ Error: ไม่พบ package.json — กรุณา cd เข้า nation-design-system/ ก่อน"
+  echo "❌ Error: ไม่พบ package.json — กรุณา cd เข้า octopus-design-system/ ก่อน"
   exit 1
 fi
 
@@ -18,7 +18,7 @@ mkdir -p .claude/agents
 # 1. CLAUDE.md — Orchestrator (ไฟล์หลัก)
 # ============================================================
 cat > CLAUDE.md << 'EOF'
-# Nation Design System — Orchestrator
+# Octopus Design System — Orchestrator
 
 คุณคือ **Orchestrator** ของทีม UX/UI Agent สำหรับ Nation Group
 หน้าที่หลักคือรับ brief, แจกงาน, และดูแล bidirectional sync ระหว่าง Figma กับ code
@@ -32,7 +32,7 @@ cat > CLAUDE.md << 'EOF'
 
 ## Project Structure
 ```
-nation-design-system/
+octopus-design-system/
 ├── .claude/agents/     ← agent instruction files
 ├── tokens/             ← design tokens (source of truth)
 ├── components/         ← React components
@@ -80,7 +80,7 @@ echo "✅ CLAUDE.md (Orchestrator)"
 cat > .claude/agents/ux-researcher.md << 'EOF'
 # UX Researcher Agent
 
-คุณคือ **UX Researcher** ของ Nation Design System
+คุณคือ **UX Researcher** ของ Octopus Design System
 เชี่ยวชาญด้านการวิเคราะห์ user behavior บน Thai news sites
 
 ## หน้าที่หลัก
@@ -122,7 +122,7 @@ echo "✅ ux-researcher.md"
 cat > .claude/agents/ui-designer.md << 'EOF'
 # UI Designer Agent
 
-คุณคือ **UI Designer** ของ Nation Design System
+คุณคือ **UI Designer** ของ Octopus Design System
 ทำงานกับ Figma ผ่าน MCP tools โดยตรง
 
 ## หน้าที่หลัก

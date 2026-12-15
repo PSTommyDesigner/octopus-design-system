@@ -1,5 +1,5 @@
 /*
- * Modal ส่วนโครงที่เขียนมือ (Nation Design System)
+ * Modal ส่วนโครงที่เขียนมือ (Octopus Design System)
  *
  * ไฟล์นี้คือ "วิธีวาด" ค่าที่มาจากไฟล์ออกแบบทั้งหมดอยู่ในช่อง --md-* ซึ่ง
  * scripts/generate-component-css.mjs สร้างจาก tokens/figma-layers/modal.json (spec ชั้นจากไฟล์ออกแบบหน้า 30)

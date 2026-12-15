@@ -1,5 +1,5 @@
 /**
- * IconButton Nation Design System
+ * IconButton Octopus Design System
  *
  * ปุ่มไอคอนล้วน ครอบคลุมทรง semi-rounded และ circular ตาม component set ใน Figma
  * (หน้า 12 Buttons · semi-rounded-icon-button / circular-icon-button)

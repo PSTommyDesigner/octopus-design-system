@@ -3,13 +3,13 @@
 
 kind: entry
 id: getting-started
-name: Getting started with the Nation Design System
+name: Getting started with the Octopus Design System
 description: >-
   Load the token CSS, load the fonts, set the theme and render a first component. It exists so every project is set
   up the same way and tokens work from the first page.
 
 metadata:
-  owner: Nation Design System team
+  owner: Octopus Design System team
   updated: {date: 2026-10-27}
   tags: [onboarding]
   status: {status: beta}

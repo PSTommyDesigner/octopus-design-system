@@ -16,7 +16,7 @@ description: >-
   the same thickness, color and dash, from one thickness token.
 
 metadata:
-  owner: Nation Design System team
+  owner: Octopus Design System team
   updated: {date: 2026-10-27}
   tags: [layout]
   status: {status: beta}

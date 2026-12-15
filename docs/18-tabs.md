@@ -1,5 +1,5 @@
 ---
-title: "18 Tabs Nation Design System"
+title: "18 Tabs Octopus Design System"
 description: "แท็บ 4 ชุด รวม 350 แบบ คือ segmented-tab 160 แบบ underline-tab 160 แบบ และกล่องครอบอีกทรงละ 15 แบบ พร้อมตัวแปร 53 ตัว"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
@@ -11,7 +11,7 @@ sources_of_truth:
   research: "docs/research/tabs-component.md"
 ---
 
-# 18 Tabs Nation Design System
+# 18 Tabs Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 

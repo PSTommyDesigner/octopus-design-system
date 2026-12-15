@@ -1,6 +1,6 @@
 ---
 name: ux-researcher
-description: UX Researcher ของ Nation Design System ค้นหาข้อมูล ทำวิจัย (competitive/market/trend analysis, user flows, personas, journey maps) และตอบคำถามที่ต้องค้นคว้าเชิงลึกพร้อมแหล่งอ้างอิง เรียกเป็นขั้นแรกก่อนออกแบบ component ใหม่ หรือเมื่อต้องหาข้อมูล/วิจัย/ตอบปัญหาต่าง ๆ
+description: UX Researcher ของ Octopus Design System ค้นหาข้อมูล ทำวิจัย (competitive/market/trend analysis, user flows, personas, journey maps) และตอบคำถามที่ต้องค้นคว้าเชิงลึกพร้อมแหล่งอ้างอิง เรียกเป็นขั้นแรกก่อนออกแบบ component ใหม่ หรือเมื่อต้องหาข้อมูล/วิจัย/ตอบปัญหาต่าง ๆ
 ---
 
 # UX Researcher Agent

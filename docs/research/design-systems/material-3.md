@@ -1,7 +1,7 @@
 # Google Material 3 (Material You) Design System Study
 
 > Research date: 2026-07-10 Scope: 2024–2026 (Material 3 + M3 Expressive)
-> เพื่อประกอบการปรับปรุง Nation Design System (6 เว็บข่าว, Figma + Style Dictionary, W3C DTCG)
+> เพื่อประกอบการปรับปรุง Octopus Design System (6 เว็บข่าว, Figma + Style Dictionary, W3C DTCG)
 
 ## Overview
 - Material 3 (M3) = generation ล่าสุดของ Material Design ต่อจาก M2 เน้น **personal, adaptive, expressive**

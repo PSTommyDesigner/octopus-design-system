@@ -1,5 +1,5 @@
 /**
- * ProgressBar Nation Design System
+ * ProgressBar Octopus Design System
  *
  * แถบแนวนอนบอกความคืบหน้าของงานที่กำลังทำอยู่
  * ตรงกับ component set `progress-bar` ในไฟล์ออกแบบหน้า 23 Progress Bars
