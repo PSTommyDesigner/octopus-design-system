@@ -245,7 +245,6 @@ sections:
           from the bottom and end edges. Clicks pass through it to the page, and only the toasts take clicks.
           Its layer is --otpds-layer-notification (400), the highest layer in the system.
           An app with a higher layer overrides it from an outer element with the component's own --ts-layer custom property, never by editing the component files.
-      # components/Toast/README.md names the override --toast-layer, but Toast.base.css and Toast.module.css read --ts-layer
           Narrower than 768px (--otpds-grid-breakpoint-tablet-v, written as a number because a media query can't read a variable)
           the viewport also holds the start edge at --otpds-toast-padding-md, so the stack sits at the bottom center and
           stretches to the screen width minus that padding on each side, and each toast in it stretches to the stack
@@ -255,6 +254,7 @@ sections:
           An app that wants the stack elsewhere, such as the top right, overrides the inset of the viewport through className
           and keeps the padding tokens (ATS does this, see context/features/ats/AGENTS.md).
           NEEDS CLARIFICATION: should ToastStack take a placement prop instead of a className override?
+      # components/Toast/README.md names the override --toast-layer, but Toast.base.css and Toast.module.css read --ts-layer
       - term: Stack list
         definition: >-
           An ordered list (ol) named by the label prop, with --otpds-size-space-s1-lg between toasts. It shows the last
