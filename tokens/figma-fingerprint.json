@@ -265,7 +265,7 @@
     "component::circular-tag/padding": "20:1d8x7xs",
     "component::circular-tag/size": "5:k2p06l",
     "component::input/label-gap": "1:dk3tdt",
-    "component::chart/color": "18:1b0s4np",
+    "component::chart/color": "22:n0540h",
     "component::chart/radius": "2:1iby8tw",
     "component::chart/line-width": "1:1pr53gj",
     "component::chart/point-size": "1:nainsy",
@@ -534,7 +534,7 @@
     "semantics@dark-mode::typography/font-weight": "48:1p8kp3",
     "semantics@dark-mode::typography/font-family": "48:yfutyd",
     "component::input/label-gap": "1:1pt4hm6",
-    "component::chart/color": "18:c0iqm5",
+    "component::chart/color": "22:l8j7gm",
     "component::chart/radius": "2:6w3hhw",
     "component::chart/line-width": "1:1islq7g",
     "component::chart/point-size": "1:75aixz",
@@ -548,5 +548,6 @@
     "component::chart/slice-gap": "1:18gqeaq",
     "component::chart/pie": "10:1xl3me1"
   },
-  "$noteValue": "ลายนิ้วมือของ \"ค่า\" รายกลุ่ม เฉพาะ collection ที่มี mode เดียว คือ component กับ primitive ใช้ปิดช่องที่ด่านเทียบชื่ออย่างเดียวจับไม่ได้ เช่น ชื่อครบแต่ค่าผิด (เพิ่ม 2026-10-15)"
+  "$noteValue": "ลายนิ้วมือของ \"ค่า\" รายกลุ่ม เฉพาะ collection ที่มี mode เดียว คือ component กับ primitive ใช้ปิดช่องที่ด่านเทียบชื่ออย่างเดียวจับไม่ได้ เช่น ชื่อครบแต่ค่าผิด (เพิ่ม 2026-10-15)",
+  "$lastPartialRefresh": "2026-12-17 รีเฟรชเฉพาะกลุ่ม component::chart/color หลังเพิ่ม series-3 ถึง series-6 ในไฟล์ออกแบบ อ่านยืนยันจาก Figma จริงว่ากลุ่มนี้มี 22 ตัวแปร และทั้งสี่ตัวใหม่อ้าง u-orange-600 u-cyan-700 u-pink-600 u-brown-700 ตรงกับฝั่งโค้ด กลุ่มอื่นยังเป็นของ capturedAt เดิม"
 }

@@ -11428,6 +11428,26 @@
         "$value": "{color.foreground.brand.primary}",
         "$description": "ขอบ 1px ของแท่งและจุด legend ของชุดที่ 2 ให้ผ่าน WCAG 1.4.11 (3:1) ที่มา docs/research/chart-component.md"
       },
+      "series-3": {
+        "$type": "color",
+        "$value": "{color.utility.u-orange-600}",
+        "$description": "สีชุดข้อมูลที่ 3 ของกราฟ orange 600 โหมดมืด orange 400 บนพื้นขาว contrast 3.49:1 บนพื้นมืด 10.25:1 ค่าเดียวกับ category-2 และ line โดยตั้งใจ เพื่อให้ข้อมูลหมวดเดียวกันได้สีตรงกันทั้งกราฟแท่ง กราฟเส้น และกราฟวงกลมในหน้าเดียวกัน ที่มา docs/research/pie-chart.md ข้อ 8.2"
+      },
+      "series-4": {
+        "$type": "color",
+        "$value": "{color.utility.u-cyan-700}",
+        "$description": "สีชุดข้อมูลที่ 4 ของกราฟ cyan 700 โหมดมืด cyan 300 บนพื้นขาว contrast 5.57:1 บนพื้นมืด 12.62:1 ค่าเดียวกับ category-3 ที่มา docs/research/pie-chart.md ข้อ 8.2"
+      },
+      "series-5": {
+        "$type": "color",
+        "$value": "{color.utility.u-pink-600}",
+        "$description": "สีชุดข้อมูลที่ 5 ของกราฟ pink 600 โหมดมืด pink 400 บนพื้นขาว contrast 4.43:1 บนพื้นมืด 7.24:1 ค่าเดียวกับ category-4 ที่มา docs/research/pie-chart.md ข้อ 8.2"
+      },
+      "series-6": {
+        "$type": "color",
+        "$value": "{color.utility.u-brown-700}",
+        "$description": "สีชุดข้อมูลที่ 6 ของกราฟ brown 700 โหมดมืด brown 300 บนพื้นขาว contrast 11.09:1 บนพื้นมืด 5.79:1 ค่าเดียวกับ category-5 ที่มา docs/research/pie-chart.md ข้อ 8.2"
+      },
       "grid": {
         "$type": "color",
         "$value": "{color.border.general.primary}",

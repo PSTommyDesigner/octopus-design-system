@@ -41,6 +41,8 @@ storybook-static
 # ── Obsidian vault ที่สคริปต์สร้างให้อ่าน ────────────────────────
 # สำเนาจาก docs/daily-log และ context/features ต้นทางอยู่ใน repo แล้ว (ย้ายจาก ~/Documents เข้ามา 2026-11-02)
 obsidian/
+# โฟลเดอร์ตั้งค่าแอป Obsidian ถ้าเปิด repo นี้เป็น vault (workspace.json บันทึกว่าเปิดไฟล์อะไรอยู่ repo นี้เป็นสาธารณะ)
+.obsidian/
 
 # ── ผลลัพธ์ของการ build เป็น package (สร้างใหม่ได้เสมอ ไม่เก็บใน git) ──
 dist/

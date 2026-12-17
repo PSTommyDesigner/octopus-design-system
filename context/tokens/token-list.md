@@ -454,7 +454,7 @@ Use these only inside that component's own code. Never on a screen and never on 
 | `--otpds-dropdown-*` | 47 |
 | `--otpds-divider-*` | 1 |
 | `--otpds-circular-tag-*` | 30 |
-| `--otpds-chart-*` | 33 |
+| `--otpds-chart-*` | 37 |
 | `--otpds-modal-*` | 11 |
 | `--otpds-mockup-media-*` | 5 |
 

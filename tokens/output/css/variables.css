@@ -3793,6 +3793,10 @@
   --otpds-chart-color-series-1: var(--otpds-color-foreground-brand-primary); /** สีชุดข้อมูลที่ 1 ของกราฟ (แท่งสีเข้ม) สีเดียวกับ foreground brand primary */
   --otpds-chart-color-series-2: var(--otpds-color-utility-u-brand-200); /** สีชุดข้อมูลที่ 2 ของกราฟ (แท่งสีอ่อน) บนพื้นขาวได้ contrast 1.46:1 ต้องใช้คู่กับ series-2-border เสมอ */
   --otpds-chart-color-series-2-border: var(--otpds-color-foreground-brand-primary); /** ขอบ 1px ของแท่งและจุด legend ของชุดที่ 2 ให้ผ่าน WCAG 1.4.11 (3:1) ที่มา docs/research/chart-component.md */
+  --otpds-chart-color-series-3: var(--otpds-color-utility-u-orange-600); /** สีชุดข้อมูลที่ 3 ของกราฟ orange 600 โหมดมืด orange 400 บนพื้นขาว contrast 3.49:1 บนพื้นมืด 10.25:1 ค่าเดียวกับ category-2 และ line โดยตั้งใจ เพื่อให้ข้อมูลหมวดเดียวกันได้สีตรงกันทั้งกราฟแท่ง กราฟเส้น และกราฟวงกลมในหน้าเดียวกัน ที่มา docs/research/pie-chart.md ข้อ 8.2 */
+  --otpds-chart-color-series-4: var(--otpds-color-utility-u-cyan-700); /** สีชุดข้อมูลที่ 4 ของกราฟ cyan 700 โหมดมืด cyan 300 บนพื้นขาว contrast 5.57:1 บนพื้นมืด 12.62:1 ค่าเดียวกับ category-3 ที่มา docs/research/pie-chart.md ข้อ 8.2 */
+  --otpds-chart-color-series-5: var(--otpds-color-utility-u-pink-600); /** สีชุดข้อมูลที่ 5 ของกราฟ pink 600 โหมดมืด pink 400 บนพื้นขาว contrast 4.43:1 บนพื้นมืด 7.24:1 ค่าเดียวกับ category-4 ที่มา docs/research/pie-chart.md ข้อ 8.2 */
+  --otpds-chart-color-series-6: var(--otpds-color-utility-u-brown-700); /** สีชุดข้อมูลที่ 6 ของกราฟ brown 700 โหมดมืด brown 300 บนพื้นขาว contrast 11.09:1 บนพื้นมืด 5.79:1 ค่าเดียวกับ category-5 ที่มา docs/research/pie-chart.md ข้อ 8.2 */
   --otpds-chart-color-grid: var(--otpds-color-border-general-primary); /** เส้นกริดแนวนอนและเส้นฐานของกราฟ */
   --otpds-chart-color-axis-text: var(--otpds-color-text-quaternary-default); /** ป้ายแกน x แกน y และชื่อแกนของกราฟ สีเดียวกับ text general caption */
   --otpds-chart-color-line: var(--otpds-color-utility-u-orange-600); /** เส้นและขอบจุดของชุดข้อมูลแบบเส้น สีส้มให้แยกจากแท่งสีน้ำเงิน บนพื้นขาว contrast 3.49:1 โหมดมืด 10.25:1 */
