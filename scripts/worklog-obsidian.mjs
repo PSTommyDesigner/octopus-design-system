@@ -47,8 +47,13 @@ const TH_MONTH = ['มกราคม','กุมภาพันธ์','มี�
 const TH_DAY = ['อาทิตย์','จันทร์','อังคาร','พุธ','พฤหัสบดี','ศุกร์','เสาร์']
 const EN_MONTH = ['January','February','March','April','May','June','July','August','September','October','November','December']
 const EN_DAY = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat']
-// ⚠️ ห้ามเปลี่ยนข้อความ BANNER สคริปต์ใช้ข้อความนี้แยกไฟล์ที่ตัวเองสร้างออกจากไฟล์ที่ user เขียนเอง ก่อนลบ
-const BANNER = 'สร้างอัตโนมัติจาก worklog รายวันใน repo nation-design-system'
+// ⚠️ เปลี่ยนข้อความ BANNER ได้ แต่ต้องย้ายข้อความเดิมไปต่อท้าย BANNERS_MINE เสมอ
+// สคริปต์ใช้ข้อความพวกนี้แยกไฟล์ที่ตัวเองสร้างออกจากไฟล์ที่ user เขียนเอง ก่อนลบ
+// ถ้าลืม ไฟล์ที่สคริปต์เคยสร้างจะถูกนับเป็นไฟล์ของ user แล้วค้างใน vault ตลอดไป
+// เปลี่ยนชื่อ repo จาก nation-design-system เป็น octopus-design-system 2026-12-17
+const BANNER = 'สร้างอัตโนมัติจาก worklog รายวันใน repo octopus-design-system'
+const BANNERS_MINE = [BANNER, 'สร้างอัตโนมัติจาก worklog รายวันใน repo nation-design-system']
+const isMine = (text) => BANNERS_MINE.some((b) => text.includes(b))
 const HOWTO = 'แก้ที่ไฟล์ต้นทาง (WORKLOG_ROOT ใน .env) แล้วรัน `npm run worklog:obsidian` (รันเองตอน 17:30) ถ้าแก้ในนี้จะถูกเขียนทับรอบถัดไป'
 
 export const expandHome = (p) => p.replace(/^~(?=\/|$)/, homedir())
@@ -396,7 +401,7 @@ function pruneRoot(vault, out, dry, stat) {
     if (!p.endsWith('.md') || stat.keep.has(p)) continue
     let text = ''
     try { text = readFileSync(p, 'utf8') } catch { continue }
-    if (!text.includes(BANNER)) continue   // ไฟล์ที่ user เขียนเอง ไม่แตะ
+    if (!isMine(text)) continue   // ไฟล์ที่ user เขียนเอง ไม่แตะ
     if (!dry) {
       try { unlinkSync(p) } catch (e) { stat.warnings.push(`ลบไฟล์เก่า ${relative(vault, p)} ไม่ได้ (${e.code || e.message})`); continue }
     }

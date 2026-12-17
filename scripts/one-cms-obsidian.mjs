@@ -31,8 +31,13 @@ const INDEX = 'หน้าหลัก'
 const RULES = 'Rules'
 // โฟลเดอร์ที่สคริปต์นี้เป็นเจ้าของ เก็บกวาดได้เฉพาะในนี้ (หน้าหลักอยู่ที่ราก vault สคริปต์เขียนทับทุกรอบ ไม่ต้องเก็บกวาด)
 const OWNED_ROOT = /^(Rules|Worklog \d{4})$/
-// ⚠️ ห้ามเปลี่ยนข้อความ BANNER สคริปต์ใช้ข้อความนี้แยกไฟล์ที่ตัวเองสร้างออกจากไฟล์ที่ user เขียนเอง ก่อนลบ
-const BANNER = 'สร้างอัตโนมัติจาก repo nation-design-system สำหรับโปรเจกต์ One CMS'
+// ⚠️ เปลี่ยนข้อความ BANNER ได้ แต่ต้องย้ายข้อความเดิมไปต่อท้าย BANNERS_MINE เสมอ
+// สคริปต์ใช้ข้อความพวกนี้แยกไฟล์ที่ตัวเองสร้างออกจากไฟล์ที่ user เขียนเอง ก่อนลบ
+// ถ้าลืม ไฟล์ที่สคริปต์เคยสร้างจะถูกนับเป็นไฟล์ของ user แล้วค้างใน vault ตลอดไป
+// เปลี่ยนชื่อ repo จาก nation-design-system เป็น octopus-design-system 2026-12-17
+const BANNER = 'สร้างอัตโนมัติจาก repo octopus-design-system สำหรับโปรเจกต์ One CMS'
+const BANNERS_MINE = [BANNER, 'สร้างอัตโนมัติจาก repo nation-design-system สำหรับโปรเจกต์ One CMS']
+const isMine = (text) => BANNERS_MINE.some((b) => text.includes(b))
 const HOWTO = 'แก้ที่ไฟล์ต้นทาง (worklog ที่ WORKLOG_ROOT และกฎใน repo) แล้วรัน `npm run one-cms:obsidian` (รันเองตอน 17:30) ถ้าแก้ในนี้จะถูกเขียนทับรอบถัดไป'
 const q = (s) => JSON.stringify(s)
 
@@ -124,7 +129,7 @@ function prune(vault, dry, stat) {
       if (!p.endsWith('.md') || stat.keep.has(p)) continue
       let text = ''
       try { text = readFileSync(p, 'utf8') } catch { continue }
-      if (!text.includes(BANNER)) continue   // ไฟล์ที่ user เขียนเอง ไม่แตะ
+      if (!isMine(text)) continue   // ไฟล์ที่ user เขียนเอง ไม่แตะ
       if (!dry) {
         try { unlinkSync(p) } catch (err) { stat.warnings.push(`ลบไฟล์เก่า ${relative(vault, p)} ไม่ได้ (${err.code || err.message})`); continue }
       }
