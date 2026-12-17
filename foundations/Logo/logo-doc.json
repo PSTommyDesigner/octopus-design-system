@@ -689,6 +689,18 @@
               "gap": "--otpds-size-space-s2-sm",
               "rowGap": "--otpds-size-space-s2-sm",
               "labelBelow": true
+            },
+            {
+              "type": "logo",
+              "file": "octopus-1-1",
+              "label": "octopus-1:1",
+              "width": 40,
+              "height": 40,
+              "box": 64,
+              "cell": 100,
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
+              "labelBelow": true
             }
           ]
         },
@@ -850,6 +862,18 @@
               "file": "the-people-fixed-height",
               "label": "the-people-fixed-height",
               "width": 142,
+              "height": 40,
+              "box": 224,
+              "cell": 224,
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
+              "labelBelow": true
+            },
+            {
+              "type": "logo",
+              "file": "octopus-fixed-height",
+              "label": "octopus-fixed-height",
+              "width": 125,
               "height": 40,
               "box": 224,
               "cell": 224,
@@ -1030,6 +1054,18 @@
               "label": "ams",
               "width": 40,
               "height": 40,
+              "box": 64,
+              "cell": 100,
+              "gap": "--otpds-size-space-s2-sm",
+              "rowGap": "--otpds-size-space-s2-sm",
+              "labelBelow": true
+            },
+            {
+              "type": "logo",
+              "file": "octopus",
+              "label": "octopus",
+              "width": 48,
+              "height": 48,
               "box": 64,
               "cell": 100,
               "gap": "--otpds-size-space-s2-sm",
