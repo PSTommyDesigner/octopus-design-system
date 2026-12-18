@@ -4068,6 +4068,11 @@ export const MockupMediaIconSizeSm = "20px"; // ขนาดไอคอนใ�
 export const MockupMediaIconSizeMd = "24px"; // ขนาดไอคอนในภาพแทนรูปขนาด md เท่ากับ 24px ยืมจาก size/icon/lg ของสเกลไอคอน ขนาดนี้มีแต่ไอคอน ไม่แสดงข้อความ
 export const MockupMediaIconSizeLg = "32px"; // ขนาดไอคอนในภาพแทนรูปขนาด lg เท่ากับ 32px ยืมจาก size/icon/xl ของสเกลไอคอน ขนาดนี้แสดงข้อความ body-sm ใต้ไอคอนด้วย
 export const MockupMediaIconSizeXl = "40px"; // ขนาดไอคอนในภาพแทนรูปขนาด xl เท่ากับ 40px ยืมจาก size/icon/2xl ของสเกลไอคอน ขนาดนี้แสดงข้อความ body-sm ใต้ไอคอนด้วย
+export const StatCardRadiusTopLeft = "4px"; // มุมโค้งซ้ายบนของกล่องตัวเลขสรุป 4px เท่ากับ card/radius เพราะกล่องตัวเลขวางอยู่ในแถวเดียวกับ Card บนหน้าภาพรวม ที่มา docs/research/stat-card-component.md
+export const StatCardRadiusTopRight = "4px"; // มุมโค้งขวาบนของกล่องตัวเลขสรุป 4px เท่ากับ card/radius ที่มา docs/research/stat-card-component.md
+export const StatCardRadiusBottomRight = "4px"; // มุมโค้งขวาล่างของกล่องตัวเลขสรุป 4px เท่ากับ card/radius ที่มา docs/research/stat-card-component.md
+export const StatCardRadiusBottomLeft = "4px"; // มุมโค้งซ้ายล่างของกล่องตัวเลขสรุป 4px เท่ากับ card/radius ที่มา docs/research/stat-card-component.md
+export const StatCardDotSize = "8px"; // เส้นผ่านศูนย์กลางจุดสีของกล่องตัวเลขสรุป 8px วงกลมทึบ สีมาจาก chart/color/series-1 ถึง series-6 ขนาดเท่ากับ chart/point-size เพราะเป็นจุดชุดข้อมูลเดียวกันกับจุดบนเส้นกราฟ ที่มา docs/research/stat-card-component.md
 export const ShadowsCenterXs = {
   color: "rgba(0, 0, 0, 0.05)",
   offsetX: "0px",

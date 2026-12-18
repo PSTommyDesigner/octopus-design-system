@@ -2393,6 +2393,11 @@
   --otpds-mockup-media-icon-size-md: 24px; /** ขนาดไอคอนในภาพแทนรูปขนาด md เท่ากับ 24px ยืมจาก size/icon/lg ของสเกลไอคอน ขนาดนี้มีแต่ไอคอน ไม่แสดงข้อความ */
   --otpds-mockup-media-icon-size-lg: 32px; /** ขนาดไอคอนในภาพแทนรูปขนาด lg เท่ากับ 32px ยืมจาก size/icon/xl ของสเกลไอคอน ขนาดนี้แสดงข้อความ body-sm ใต้ไอคอนด้วย */
   --otpds-mockup-media-icon-size-xl: 40px; /** ขนาดไอคอนในภาพแทนรูปขนาด xl เท่ากับ 40px ยืมจาก size/icon/2xl ของสเกลไอคอน ขนาดนี้แสดงข้อความ body-sm ใต้ไอคอนด้วย */
+  --otpds-stat-card-radius-top-left: 4px; /** มุมโค้งซ้ายบนของกล่องตัวเลขสรุป 4px เท่ากับ card/radius เพราะกล่องตัวเลขวางอยู่ในแถวเดียวกับ Card บนหน้าภาพรวม ที่มา docs/research/stat-card-component.md */
+  --otpds-stat-card-radius-top-right: 4px; /** มุมโค้งขวาบนของกล่องตัวเลขสรุป 4px เท่ากับ card/radius ที่มา docs/research/stat-card-component.md */
+  --otpds-stat-card-radius-bottom-right: 4px; /** มุมโค้งขวาล่างของกล่องตัวเลขสรุป 4px เท่ากับ card/radius ที่มา docs/research/stat-card-component.md */
+  --otpds-stat-card-radius-bottom-left: 4px; /** มุมโค้งซ้ายล่างของกล่องตัวเลขสรุป 4px เท่ากับ card/radius ที่มา docs/research/stat-card-component.md */
+  --otpds-stat-card-dot-size: 8px; /** เส้นผ่านศูนย์กลางจุดสีของกล่องตัวเลขสรุป 8px วงกลมทึบ สีมาจาก chart/color/series-1 ถึง series-6 ขนาดเท่ากับ chart/point-size เพราะเป็นจุดชุดข้อมูลเดียวกันกับจุดบนเส้นกราฟ ที่มา docs/research/stat-card-component.md */
   --otpds-shadows-center-xs: 0px 0px 4px 0px rgba(0, 0, 0, 0.05); /** element เล็กที่ต้องมีเงารอบด้าน เช่น หัวลูกศร tooltip · slider · progress */
   --otpds-shadows-center-sm: 0px 0px 4px 2px rgba(0, 0, 0, 0.05); /** ตาราง · กริด · การ์ดที่ต้องการเงารอบด้านเท่ากัน */
   --otpds-shadows-center-md: 0px 0px 8px 2px rgba(0, 0, 0, 0.1); /** element ลอยรอบด้านขนาดกลาง (ใช้น้อย) */

@@ -11695,5 +11695,34 @@
         "$description": "ขนาดไอคอนในภาพแทนรูปขนาด xl เท่ากับ 40px ยืมจาก size/icon/2xl ของสเกลไอคอน ขนาดนี้แสดงข้อความ body-sm ใต้ไอคอนด้วย"
       }
     }
+  },
+  "stat-card": {
+    "radius": {
+      "top-left": {
+        "$type": "dimension",
+        "$value": "4px",
+        "$description": "มุมโค้งซ้ายบนของกล่องตัวเลขสรุป 4px เท่ากับ card/radius เพราะกล่องตัวเลขวางอยู่ในแถวเดียวกับ Card บนหน้าภาพรวม ที่มา docs/research/stat-card-component.md"
+      },
+      "top-right": {
+        "$type": "dimension",
+        "$value": "4px",
+        "$description": "มุมโค้งขวาบนของกล่องตัวเลขสรุป 4px เท่ากับ card/radius ที่มา docs/research/stat-card-component.md"
+      },
+      "bottom-right": {
+        "$type": "dimension",
+        "$value": "4px",
+        "$description": "มุมโค้งขวาล่างของกล่องตัวเลขสรุป 4px เท่ากับ card/radius ที่มา docs/research/stat-card-component.md"
+      },
+      "bottom-left": {
+        "$type": "dimension",
+        "$value": "4px",
+        "$description": "มุมโค้งซ้ายล่างของกล่องตัวเลขสรุป 4px เท่ากับ card/radius ที่มา docs/research/stat-card-component.md"
+      }
+    },
+    "dot-size": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "เส้นผ่านศูนย์กลางจุดสีของกล่องตัวเลขสรุป 8px วงกลมทึบ สีมาจาก chart/color/series-1 ถึง series-6 ขนาดเท่ากับ chart/point-size เพราะเป็นจุดชุดข้อมูลเดียวกันกับจุดบนเส้นกราฟ ที่มา docs/research/stat-card-component.md"
+    }
   }
 }

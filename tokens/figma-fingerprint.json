@@ -277,7 +277,9 @@
     "component::dropdown/row-padding-x": "3:uhkkap",
     "component::mockup-media/icon-size": "5:ki3hb7",
     "component::chart/slice-gap": "1:d7sifh",
-    "component::chart/pie": "10:1f2vdq6"
+    "component::chart/pie": "10:1f2vdq6",
+    "component::stat-card/radius": "4:1uqyswf",
+    "component::stat-card/dot-size": "1:h8e452"
   },
   "groupsValue": {
     "primitive::color/base": "60:9jlreo",
@@ -546,8 +548,10 @@
     "component::dropdown/row-padding-x": "3:15qdrdn",
     "component::mockup-media/icon-size": "5:1lgf120",
     "component::chart/slice-gap": "1:18gqeaq",
-    "component::chart/pie": "10:1xl3me1"
+    "component::chart/pie": "10:1xl3me1",
+    "component::stat-card/radius": "4:qw0hpr",
+    "component::stat-card/dot-size": "1:ep8qc3"
   },
   "$noteValue": "ลายนิ้วมือของ \"ค่า\" รายกลุ่ม เฉพาะ collection ที่มี mode เดียว คือ component กับ primitive ใช้ปิดช่องที่ด่านเทียบชื่ออย่างเดียวจับไม่ได้ เช่น ชื่อครบแต่ค่าผิด (เพิ่ม 2026-10-15)",
-  "$lastPartialRefresh": "2026-12-17 รีเฟรชเฉพาะกลุ่ม component::chart/color หลังเพิ่ม series-3 ถึง series-6 ในไฟล์ออกแบบ อ่านยืนยันจาก Figma จริงว่ากลุ่มนี้มี 22 ตัวแปร และทั้งสี่ตัวใหม่อ้าง u-orange-600 u-cyan-700 u-pink-600 u-brown-700 ตรงกับฝั่งโค้ด กลุ่มอื่นยังเป็นของ capturedAt เดิม"
+  "$lastPartialRefresh": "2026-12-17 รีเฟรช component::chart/color หลังเพิ่ม series-3 ถึง series-6 · 2026-12-18 เพิ่ม component::stat-card/radius และ component::stat-card/dot-size หลังสร้างตัวแปรของ stat-card ทั้งสองรอบอ่านยืนยันจาก Figma จริงว่าชื่อ ค่า และ scope ตรงกับฝั่งโค้ด กลุ่มอื่นยังเป็นของ capturedAt เดิม"
 }
