@@ -126,9 +126,9 @@ const CandidateCard = ({ row, picked, onPick, onMore }: {
       display: 'flex', flexDirection: 'column',
       border: `var(--otpds-divider-thickness) solid ${picked ? 'var(--otpds-color-background-brand-solid)' : 'var(--otpds-color-border-general-tertiary)'}`,
       borderRadius: 'var(--otpds-card-radius-top-left)',
-      background: picked ? 'var(--otpds-color-background-brand-solid)' : 'var(--otpds-color-background-general-primary)',
+      background: 'var(--otpds-color-background-general-primary)',
       overflow: 'hidden',
-      transition: 'background-color 0.15s ease, border-color 0.15s ease',
+      transition: 'border-color 0.15s ease',
     }}>
       <button
         type="button"
@@ -143,7 +143,7 @@ const CandidateCard = ({ row, picked, onPick, onMore }: {
         <span style={{
           height: 104, display: 'flex', alignItems: 'center', justifyContent: 'center',
           borderRadius: 'var(--otpds-card-radius-top-left)',
-          background: picked ? 'var(--otpds-color-alpha-constant-white-100)' : 'var(--otpds-color-background-general-secondary)',
+          background: 'var(--otpds-color-background-general-secondary)',
           overflow: 'hidden', padding: 'var(--otpds-size-space-s1-lg)',
         }}>
           {big || !Demo ? (
@@ -157,32 +157,41 @@ const CandidateCard = ({ row, picked, onPick, onMore }: {
 
         <span style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
           <strong style={{
-            color: picked ? 'var(--otpds-color-text-primary-on-brand)' : 'var(--otpds-color-text-general-heading)',
+            color: 'var(--otpds-color-text-general-heading)',
             fontFamily: 'var(--otpds-typography-font-family-label-md)',
             fontSize: 'var(--otpds-typography-font-size-label-md)',
           }}>{row.thaiName}</strong>
           <span style={{
-            color: picked ? 'var(--otpds-color-alpha-constant-white-80)' : 'var(--otpds-color-text-quaternary-default)',
+            color: 'var(--otpds-color-text-quaternary-default)',
             fontFamily: 'var(--otpds-typography-font-family-body-xs)',
             fontSize: 'var(--otpds-typography-font-size-body-xs)',
           }}>{row.name}</span>
           <span style={{
-            color: picked ? 'var(--otpds-color-alpha-constant-white-80)' : 'var(--otpds-color-text-general-text)',
+            color: 'var(--otpds-color-text-general-text)',
             fontFamily: 'var(--otpds-typography-font-family-body-xs)',
             fontSize: 'var(--otpds-typography-font-size-body-xs)',
           }}>{row.requestedBy}</span>
         </span>
       </button>
 
+      {/* ซ้ายคือสถานะกับปุ่มดูเพิ่มเติม ขวาคือช่องติ๊กที่บอกว่าเลือกอยู่ไหม ทั้งสามเป็น component ของระบบขนาด sm */}
       <div style={{
         display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 'var(--otpds-size-space-s1-lg)',
         padding: 'var(--otpds-size-space-s1-lg) var(--otpds-size-space-s2-sm)',
-        borderTop: `var(--otpds-divider-thickness) solid ${picked ? 'var(--otpds-color-alpha-constant-white-30)' : 'var(--otpds-color-border-general-tertiary)'}`,
+        borderTop: 'var(--otpds-divider-thickness) solid var(--otpds-color-border-general-tertiary)',
       }}>
-        {expired(row)
-          ? <Badge family="red" hierarchy="secondary" size="sm">เลยกำหนด</Badge>
-          : badge ? <Badge family={badge.family} hierarchy="secondary" size="sm">{badge.text}</Badge> : <span />}
-        <Button family={picked ? 'alpha' : 'neutral'} hierarchy="tertiary" size="sm" onClick={onMore}>เพิ่มเติม</Button>
+        <span style={{ display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s1-lg)' }}>
+          {expired(row)
+            ? <Badge family="red" hierarchy="secondary" size="sm">เลยกำหนด</Badge>
+            : badge ? <Badge family={badge.family} hierarchy="secondary" size="sm">{badge.text}</Badge> : null}
+          <Button family="neutral" hierarchy="tertiary" size="sm" onClick={onMore}>ดูเพิ่มเติม</Button>
+        </span>
+        <Checkbox
+          size="sm"
+          checked={picked}
+          onChange={onPick}
+          aria-label={`เลือก ${row.thaiName}`}
+        />
       </div>
     </div>
   )
@@ -251,21 +260,10 @@ const Page = () => {
                 fontSize: 'var(--otpds-typography-font-size-section-heading-sm)',
               }}>{s.title}</h2>
               <span style={{
-                color: 'var(--otpds-color-text-brand-primary)',
-                fontFamily: 'var(--otpds-typography-font-family-label-sm)',
-                fontSize: 'var(--otpds-typography-font-size-label-sm)',
-              }}>{s.sub}</span>
-              <p style={{
-                margin: 0, color: 'var(--otpds-color-text-general-text)',
-                fontFamily: 'var(--otpds-typography-font-family-body-xs)',
-                fontSize: 'var(--otpds-typography-font-size-body-xs)',
-                lineHeight: 'var(--otpds-typography-line-height-body-xs)',
-              }}>{s.note}</p>
-              <span style={{
                 color: 'var(--otpds-color-text-quaternary-default)',
-                fontFamily: 'var(--otpds-typography-font-family-body-xs)',
-                fontSize: 'var(--otpds-typography-font-size-body-xs)',
-              }}>{s.rows.length} ตัว รอตัดสิน {openRows.length} ตัว</span>
+                fontFamily: 'var(--otpds-typography-font-family-body-sm)',
+                fontSize: 'var(--otpds-typography-font-size-body-sm)',
+              }}>{s.rows.length} ตัว</span>
             </div>
 
             <div style={{ flex: '1 1 520px', display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s2-sm)' }}>
@@ -377,8 +375,9 @@ const Page = () => {
   )
 }
 
+// ชื่อเรื่องไม่มีเครื่องหมายทับ และชื่อ story ตรงกับชื่อเรื่อง Storybook จึงแสดงเป็นรายการเดียว ไม่แตกเป็นหมวดย่อย
 const meta: Meta = {
-  title: 'Candidates/ทะเบียน Candidate',
+  title: 'ทะเบียน Candidate',
   parameters: { layout: 'fullscreen', options: { showPanel: false } },
 }
 export default meta

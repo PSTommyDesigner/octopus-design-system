@@ -93,7 +93,7 @@ const preview: Preview = {
           'Template (Composition)',
           'Page (Prototype)',
           // ท้ายสุดเสมอ: ของที่ยังไม่ใช่ component ของระบบ ไม่ให้ปนกับของที่ออกแล้ว
-          'Candidates',
+          'ทะเบียน Candidate',
         ],
       },
     },
