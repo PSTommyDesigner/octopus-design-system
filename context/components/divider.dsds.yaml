@@ -27,6 +27,11 @@ sections:
     for: all
     framing: when-to-use
     items:
+      - level: must
+        statement: >-
+          Add a divider only when the person asked for one. Never add one on your own judgment to decorate a
+          layout, to close off a card, or to separate blocks that spacing already separates.
+        checkedBy: manual
       - level: should
         statement: Use between groups of content on different topics when space alone doesn't split them clearly.
         checkedBy: manual
@@ -37,6 +42,11 @@ sections:
         checkedBy: manual
       - level: must-not
         statement: Use a divider as the border of a box. Use the box's own border.
+        checkedBy: manual
+      - level: must-not
+        statement: >-
+          Draw a separator line by hand with a CSS border or a thin box when the person did not ask for a divider.
+          Hand drawn lines dodge this rule and still crowd the page.
         checkedBy: manual
       - level: must-not
         statement: >-

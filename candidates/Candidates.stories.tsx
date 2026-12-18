@@ -178,8 +178,7 @@ const CandidateCard = ({ row, picked, onPick, onMore }: {
       {/* ซ้ายคือสถานะกับปุ่มดูเพิ่มเติม ขวาคือช่องติ๊กที่บอกว่าเลือกอยู่ไหม ทั้งสามเป็น component ของระบบขนาด sm */}
       <div style={{
         display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 'var(--otpds-size-space-s1-lg)',
-        padding: 'var(--otpds-size-space-s1-lg) var(--otpds-size-space-s2-sm)',
-        borderTop: 'var(--otpds-divider-thickness) solid var(--otpds-color-border-general-tertiary)',
+        padding: '0 var(--otpds-size-space-s2-sm) var(--otpds-size-space-s2-sm)',
       }}>
         <span style={{ display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s1-lg)' }}>
           {expired(row)
@@ -281,8 +280,6 @@ const Page = () => {
 
             <div style={{
               display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s2-sm)', flexWrap: 'wrap',
-              borderTop: 'var(--otpds-divider-thickness) solid var(--otpds-color-border-general-tertiary)',
-              paddingTop: 'var(--otpds-size-space-s2-sm)',
             }}>
               <Button
                 family="error" hierarchy="secondary" size="sm"

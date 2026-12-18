@@ -30,6 +30,13 @@ To use a component in a screen, read `context/components/AGENTS.md` and the comp
   - MUST NOT guess what a property means from its name. Open the set's children first. On 2026-10-19 `leading-icon-swap` on page 22 was read as an icon before the text. It was really the icon of the icon-only set
 - A component that has a size formula MUST have code here. See `npm run verify:coverage` in `tokens/AGENTS.md`
 
+## Dividers
+- Add a divider only when the person asked for one. Never add one on your own judgment to decorate a layout,
+  to close off a card, or to separate blocks that spacing already separates
+- This covers hand drawn lines too: a CSS `border` or a thin box used as a separator is a divider, and the same
+  rule applies. Use spacing instead
+- Full rules and the exceptions: `context/components/divider.dsds.yaml`
+
 ## Before you say it's done
 - `npm run typecheck` shows 0 errors
 - `npm run verify:css` passes, so every generated `.module.css` matches its Figma spec
