@@ -12,6 +12,10 @@ const ALWAYS = new Set(['package.json', 'README.md', 'LICENSE'])
 // ขั้น 2 เสร็จแล้ว (2026-11-30) มี dist จริงจากการ build จึงปิดซอร์สกลับตามเดิม
 // ของชั่วคราวในขั้น 1.5 ที่เคยเปิด components กับ tokens/output ถูกถอนออกแล้ว
 const ALLOWED_PREFIXES = ['dist/']
+// ไฟล์กฎสำหรับโปรเจกต์ที่ใช้ library ตั้งใจส่งออกไปกับแพ็กเกจ (ผู้ใช้สั่ง 2026-12-18)
+// เพื่อให้กฎเรื่องทะเบียน Candidate ติดไปกับเวอร์ชัน ไม่ใช่ให้แต่ละโปรเจกต์คัดลอกไปเก็บเอง
+// ไฟล์นี้ไม่มีข้อมูลบริษัท มีแต่กติกาการใช้ระบบออกแบบ
+const ALLOWED_FILES = new Set(['octopus-rules.md'])
 // ตาข่ายชั้นสอง เผื่อ files ถูกแก้จนรั่ว ชื่อพวกนี้ต้องไม่โผล่ในแพ็กเกจเด็ดขาด
 const NEVER = [/^context\//, /^docs\//, /^candidates\//, /^scripts\//, /^prototype\//, /^\.storybook\//, /^foundations\//, /^molecules\//, /^organisms\//, /^tokens\/figma/, /^\.env/, /AGENTS\.md$/, /CLAUDE\.md$/]
 
@@ -37,7 +41,7 @@ if (!info) {
 
 const files = info.files.map((f) => f.path)
 
-const outside = files.filter((f) => !ALWAYS.has(f) && !ALLOWED_PREFIXES.some((p) => f.startsWith(p)))
+const outside = files.filter((f) => !ALWAYS.has(f) && !ALLOWED_FILES.has(f) && !ALLOWED_PREFIXES.some((p) => f.startsWith(p)))
 const forbidden = files.filter((f) => NEVER.some((re) => re.test(f)))
 
 if (forbidden.length > 0) {
@@ -46,9 +50,9 @@ if (forbidden.length > 0) {
   process.exit(1)
 }
 if (outside.length > 0) {
-  console.error(`✗ แพ็กเกจมีไฟล์นอกโฟลเดอร์ที่อนุญาต (${ALLOWED_PREFIXES.join(', ')}) ${outside.length} ไฟล์`)
+  console.error(`✗ แพ็กเกจมีไฟล์นอกรายการที่อนุญาต (${ALLOWED_PREFIXES.join(', ')} และ ${[...ALLOWED_FILES].join(', ')}) ${outside.length} ไฟล์`)
   for (const f of outside.slice(0, 20)) console.error(`  - ${f}`)
   process.exit(1)
 }
 const mb = (info.unpackedSize / 1024 / 1024).toFixed(1)
-console.log(`✓ แพ็กเกจมี ${files.length} ไฟล์ ${mb} MB อยู่ในโฟลเดอร์ที่อนุญาตทั้งหมด (${ALLOWED_PREFIXES.join(', ')}) ไม่มีเอกสารภายในหลุด`)
+console.log(`✓ แพ็กเกจมี ${files.length} ไฟล์ ${mb} MB อยู่ในรายการที่อนุญาตทั้งหมด (${ALLOWED_PREFIXES.join(', ')} และ ${[...ALLOWED_FILES].join(', ')}) ไม่มีเอกสารภายในหลุด`)

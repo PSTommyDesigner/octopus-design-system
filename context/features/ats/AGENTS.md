@@ -9,6 +9,18 @@
 - Every number in the prototype is sample data from `src/data.ts` in `ats-prototype`. The company and division list is the real Nation House chart of 23 Nov 2569 (6 companies, 40 divisions)
 - ATS follows the Project Runbook of the base-instruction repo and MUST NOT change or add Runbook steps
 
+## Using the Octopus design system
+- The package ships its own rules file. Read `node_modules/octopus-design-system/octopus-rules.md`
+  and add `@node_modules/octopus-design-system/octopus-rules.md` to this project's `CLAUDE.md`,
+  so the rules follow the version instead of being copied here
+- MUST NOT build a component the design system does not have and keep it. Propose it in the Octopus
+  `candidates/` registry first, with a `candidate.yaml` and a `demo.tsx`, and open a Pull Request that
+  touches `candidates/` only
+- A stand-in while the proposal waits lives in this project's story files only, is built from `--otpds-`
+  tokens only, carries `NEEDS CLARIFICATION`, and dies on the `expires` date in the proposal
+- MUST NOT copy a component's code out of Octopus, reach into its internals with CSS, or import anything
+  from the Octopus `candidates/` folder into this project
+
 ## Rules
 
 ### Counting

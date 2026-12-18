@@ -89,7 +89,8 @@ const STATUS_BADGE: Record<string, { family: BadgeFamily; text: string }> = {
   proposed: { family: 'yellow', text: 'รอตัดสิน' },
   accepted: { family: 'brand', text: 'รับแล้ว' },
   building: { family: 'blue', text: 'กำลังสร้าง' },
-  merged: { family: 'green', text: 'เข้าระบบแล้ว' },
+  shipped: { family: 'green', text: 'เข้าระบบแล้ว' },
+  merged: { family: 'green', text: 'รวมเข้าของเดิม' },
   rejected: { family: 'neutral', text: 'ไม่รับ' },
 }
 

@@ -13,7 +13,7 @@ const DIR = path.join(ROOT, 'candidates')
 const CHECK_EXPIRED = process.argv.includes('--expired')
 
 const REQUIRED = ['name', 'thaiName', 'requestedBy', 'status', 'stage', 'page', 'size', 'submitted', 'expires', 'problem', 'triedInstead']
-const STATUSES = ['proposed', 'accepted', 'building', 'merged', 'rejected']
+const STATUSES = ['proposed', 'accepted', 'building', 'shipped', 'merged', 'rejected']
 // ชั้นตาม Atomic Design ของไฟล์ออกแบบ ใช้แบ่งหมวดในหน้ารวม (เพิ่ม 2026-12-18 ตามที่ผู้ใช้สั่ง)
 const STAGES = ['atoms', 'molecules', 'organisms', 'template', 'page']
 // small แสดงตัวอย่างบนการ์ดได้ large ต้องกดดูเต็มใน Modal
