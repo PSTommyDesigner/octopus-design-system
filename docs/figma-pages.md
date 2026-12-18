@@ -2,16 +2,17 @@
 title: "Figma Pages Inventory Octopus Design System"
 description: "รายชื่อหน้าทั้งหมดในไฟล์ Figma DS หลัก (QgmoT5) พร้อม node id ใช้ตรวจลำดับเลข/หา node เร็ว"
 figma_file: "QgmoT5Uuvv3elB96F4nsTq (DS หลัก)"
-last_checked: "2026-10-28"
+last_checked: "2026-12-18"
 source: "figma.root.children ผ่าน use_figma (get_metadata คืน page list ไม่ครบ อย่าใช้)"
 ---
 
 # Figma Pages Inventory
 
-> Snapshot ล่าสุด: **2026-10-28** (ย้าย 4 หน้าขึ้นชั้น Organisms และเลื่อนเลข ดูประวัติด้านล่าง) ก่อนหน้านั้น **2026-09-11** (อัปเดตหน้า 21 Tags และ 22 Badge หลังยุบโครงให้ใช้แกน hierarchy หน้าอื่นยังเป็นยอดของ 2026-08-27)
+> Snapshot ล่าสุด: **2026-12-18** (เพิ่มหน้า 31 Stat Card) ก่อนหน้านั้น **2026-10-28** (ย้าย 4 หน้าขึ้นชั้น Organisms และเลื่อนเลข ดูประวัติด้านล่าง) ก่อนหน้านั้น **2026-09-11** (อัปเดตหน้า 21 Tags และ 22 Badge หลังยุบโครงให้ใช้แกน hierarchy หน้าอื่นยังเป็นยอดของ 2026-08-27)
 > ดึงจาก `figma.root.children` โดยตรง (get_metadata คืนไม่ครบ เห็นแค่ Thumbnail/08 Logo)
 
 ## ประวัติการเลื่อนเลขหน้า
+- **2026-12-18:** เพิ่มหน้า **31 Stat Card** ต่อท้ายชั้น Organisms ไม่ได้เลื่อนเลขหน้าอื่น
 - **2026-10-28:** ย้าย `25 Dropdowns` `26 Table` `29 Chart` `30 Modal` ขึ้นชั้น **Organisms (Component)** ให้ตรงกับการจัดชั้นในโค้ด (ผู้ใช้ตัดสิน) แล้วเลื่อนเลขให้ต่อเนื่อง `27 Card`→`25 Card` `28 Dividers`→`26 Dividers` `25 Dropdowns`→`27 Dropdowns` `26 Table`→`28 Table` · ชื่อไฟล์ doc เปลี่ยนตาม · ย้ายหน้า `00 Document` ที่หลุดไปอยู่ระหว่าง 21 Tags กับ 22 Badge กลับมาไว้หัวชั้น Atoms
 - **2026-08-27:** เพิ่มหน้า **09 Third-party Logos** (ย้ายโลโก้บริษัทนอก ธงประเทศ และช่องทางชำระเงิน 505 ตัวออกจากหน้า 08 Logo) → เลข `09 Frame`→`10 Frame` เป็นต้นไปเลื่อน +1 ทั้งหมด และเปลี่ยนชื่อไฟล์ `docs/11-buttons.md`→`docs/12-buttons.md`
 - **2026-07-17:** เพิ่มหน้า Table (component ตาราง + table-cell/color-cell) → เลขหลังจากนั้นเลื่อน +1
@@ -70,6 +71,7 @@ source: "figma.root.children ผ่าน use_figma (get_metadata คืน page
 | 28 | Table | `9377:29760` | 4 |
 | 29 | Chart | `11793:2` | 5 |
 | 30 | Modal | `11804:2106` | 6 |
+| 31 | Stat Card | `12111:942` | 6 |
 
 **มีหน้า component อีกครั้งตั้งแต่ 2026-10-28** ผู้ใช้ตัดสินให้ย้ายชิ้นงานที่ประกอบจากหลาย molecule ขึ้นมาชั้นนี้ ให้ตรงกับการจัดชั้นในโค้ดและ Storybook หน้าหัวข้อยังมีเอกสาร 4 ใบ คือ `Organisms Documentation` `Organisms Inventory` `Organism Examples` และ `Organism Exclusions` ซึ่งเขียนไว้ตอนที่ชั้นนี้ยังไม่มี component (ตัดสิน 2026-10-12) ต้องแก้ตามในไฟล์ออกแบบ
 
@@ -79,6 +81,8 @@ source: "figma.root.children ผ่าน use_figma (get_metadata คืน page
 
 > **30 Modal** เพิ่ม 2026-10-28 เป็นที่อยู่ของชุด `modal` (11805:182, กล่องโต้ตอบ 6 แบบ) เอกสารครบ 5 ชนิดเมื่อ 2026-11-02 งานวิจัยอยู่ที่ [research/modal-component.md](research/modal-component.md)
 
+
+> **31 Stat Card** เพิ่ม 2026-12-18 เป็นที่อยู่ของชุด `stat-card` (12112:50, กล่องตัวเลขสรุป 6 แบบ จากแกน Dot และ State) มาจากข้อเสนอ candidate ที่ ATS และ One CMS ขอมาตรงกัน งานวิจัยอยู่ที่ [research/stat-card-component.md](research/stat-card-component.md) ทำเอกสารครบ 5 ชนิดในวันเดียวกัน คือ 31 Stat Card Documentation, Stat Card Token, Stat Card Usage, Stat Card Behavior and Accessibility และ Stat Card Space โดย component จริงอยู่ในใบ Component Previews
 > **28 Table** (เลขเดิม 26) = component ตาราง เป็นที่อยู่ของชุดที่ลงท้ายด้วย `-table-cell` และ `-color-cell` (master ที่หน้า doc อื่นดึง instance ไปใช้) · เปลี่ยนชื่อจากรูปแบบเดิมที่มีขีดทับเมื่อ 2026-09-14
 
 ### Page (Prototype)
