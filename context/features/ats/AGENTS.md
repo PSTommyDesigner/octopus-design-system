@@ -114,6 +114,13 @@
 - This is the user's decision and departs from the Toast rule "must not use Toast for the error summary of a form on submit": the field errors still carry the message at the fields, and the error toast stays until closed
 - TextField has no success state (Toast rule and TextField rule), so nothing turns green on success
 
+### Stat tiles use StatCard (user set 2026-12-18)
+- The four overview tiles and the division-page number tiles use the StatCard component (beta); the self-built tile markup is retired for plain stat boxes
+- StatCard must not be clickable as a whole: the division-list Modal opens from a separate LinkButton below each card
+- The red-number rule for negative-meaning tiles (set 2026-11-30) is revoked: values use StatCard's standard color
+- No `series` prop on these cards: they do not represent a data series of the chart on the same page
+- The production hero box with per-project target slots stays an app-specific box, not a StatCard
+
 ### Desktop layout width (user set 2026-11-30)
 - On desktop every page caps its content width at token `--otpds-grid-breakpoint-desktop` and centers it; no page is full-bleed and no page uses a narrower cap than the others
 
