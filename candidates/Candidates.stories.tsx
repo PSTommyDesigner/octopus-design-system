@@ -246,15 +246,15 @@ const Page = () => {
         const allPicked = openRows.length > 0 && openRows.every((r) => picked[r.id])
         return (
           <section key={s.id} style={{
-            display: 'flex', gap: 'var(--otpds-size-space-s2-md)', alignItems: 'flex-start',
+            display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s2-md)',
             background: 'var(--otpds-color-background-general-primary)',
             border: 'var(--otpds-divider-thickness) solid var(--otpds-color-border-general-tertiary)',
             borderRadius: 'var(--otpds-card-radius-top-left)',
             boxShadow: 'var(--otpds-shadows-bottom-sm)',
             padding: 'var(--otpds-size-space-s2-md)',
-            flexWrap: 'wrap',
           }}>
-            <div style={{ flex: '0 0 220px', display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s1-sm)' }}>
+            {/* บนลงล่าง หัวข้อ กลุ่มการ์ด แล้วกลุ่มปุ่ม */}
+            <div style={{ display: 'flex', alignItems: 'baseline', gap: 'var(--otpds-size-space-s2-xs)' }}>
               <h2 style={{
                 margin: 0, color: 'var(--otpds-color-text-general-heading)',
                 fontFamily: 'var(--otpds-typography-font-family-section-heading-sm)',
@@ -267,58 +267,56 @@ const Page = () => {
               }}>{s.rows.length} ตัว</span>
             </div>
 
-            <div style={{ flex: '1 1 520px', display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s2-sm)' }}>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))', gap: 'var(--otpds-size-space-s2-sm)' }}>
-                {s.rows.map((r) => (
-                  <CandidateCard
-                    key={r.id}
-                    row={r}
-                    picked={!!picked[r.id]}
-                    onPick={() => toggle(r.id)}
-                    onMore={() => setOpenId(r.id)}
-                  />
-                ))}
-              </div>
-
-              <div style={{
-                display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s2-sm)', flexWrap: 'wrap',
-                borderTop: 'var(--otpds-divider-thickness) solid var(--otpds-color-border-general-tertiary)',
-                paddingTop: 'var(--otpds-size-space-s2-sm)',
-              }}>
-                <Button
-                  family="error" hierarchy="secondary" size="sm"
-                  disabled={openRows.length === 0}
-                  onClick={() => setSummary({ title: `ไม่รับทั้งหมวด ${s.title}`, text: makeSummary(openRows, 'reject') })}
-                >ไม่รับทั้งหมด</Button>
-
-                {chosen.length > 0 ? (
-                  <Button
-                    family="brand" hierarchy="primary" size="sm"
-                    onClick={() => setSummary({ title: `รับเข้า Octopus ${chosen.length} ตัว`, text: makeSummary(chosen, 'accept') })}
-                  >รับทั้งหมดที่เลือก</Button>
-                ) : null}
-
-                <Checkbox
-                  size="sm"
-                  label="เลือกทั้งหมด"
-                  checked={allPicked}
-                  disabled={openRows.length === 0}
-                  onChange={() => setPicked((p) => {
-                    const next = { ...p }
-                    for (const r of openRows) next[r.id] = !allPicked
-                    return next
-                  })}
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))', gap: 'var(--otpds-size-space-s2-sm)' }}>
+              {s.rows.map((r) => (
+                <CandidateCard
+                  key={r.id}
+                  row={r}
+                  picked={!!picked[r.id]}
+                  onPick={() => toggle(r.id)}
+                  onMore={() => setOpenId(r.id)}
                 />
+              ))}
+            </div>
 
-                <LinkButton
-                  family="neutral" size="sm"
-                  onClick={() => setPicked((p) => {
-                    const next = { ...p }
-                    for (const r of s.rows) delete next[r.id]
-                    return next
-                  })}
-                >ล้างการเลือก</LinkButton>
-              </div>
+            <div style={{
+              display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s2-sm)', flexWrap: 'wrap',
+              borderTop: 'var(--otpds-divider-thickness) solid var(--otpds-color-border-general-tertiary)',
+              paddingTop: 'var(--otpds-size-space-s2-sm)',
+            }}>
+              <Button
+                family="error" hierarchy="secondary" size="sm"
+                disabled={openRows.length === 0}
+                onClick={() => setSummary({ title: `ไม่รับทั้งหมวด ${s.title}`, text: makeSummary(openRows, 'reject') })}
+              >ไม่รับทั้งหมด</Button>
+
+              {chosen.length > 0 ? (
+                <Button
+                  family="brand" hierarchy="primary" size="sm"
+                  onClick={() => setSummary({ title: `รับเข้า Octopus ${chosen.length} ตัว`, text: makeSummary(chosen, 'accept') })}
+                >รับทั้งหมดที่เลือก</Button>
+              ) : null}
+
+              <Checkbox
+                size="sm"
+                label="เลือกทั้งหมด"
+                checked={allPicked}
+                disabled={openRows.length === 0}
+                onChange={() => setPicked((p) => {
+                  const next = { ...p }
+                  for (const r of openRows) next[r.id] = !allPicked
+                  return next
+                })}
+              />
+
+              <LinkButton
+                family="neutral" size="sm"
+                onClick={() => setPicked((p) => {
+                  const next = { ...p }
+                  for (const r of s.rows) delete next[r.id]
+                  return next
+                })}
+              >ล้างการเลือก</LinkButton>
             </div>
           </section>
         )
