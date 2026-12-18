@@ -4,8 +4,8 @@ import '../tokens/output/css/typography.css'
 import { Button } from '../components/Button'
 import { LinkButton } from '../components/LinkButton'
 import { Checkbox } from '../components/Checkbox'
-import { Badge } from '../components/Badge'
-import type { BadgeFamily } from '../components/Badge'
+import { Tag } from '../components/Tag'
+import type { TagFamily } from '../components/Tag'
 import { Modal } from '../components/Modal'
 import { Icon } from '../components/Icon'
 
@@ -85,7 +85,7 @@ const STAGES = [
   { id: 'page', title: 'Page', sub: 'Prototype', note: 'หน้าจริงที่ประกอบเสร็จแล้ว' },
 ]
 
-const STATUS_BADGE: Record<string, { family: BadgeFamily; text: string }> = {
+const STATUS_BADGE: Record<string, { family: TagFamily; text: string }> = {
   proposed: { family: 'yellow', text: 'รอตัดสิน' },
   accepted: { family: 'brand', text: 'รับแล้ว' },
   building: { family: 'blue', text: 'กำลังสร้าง' },
@@ -123,75 +123,68 @@ const CandidateCard = ({ row, picked, onPick, onMore }: {
   const badge = STATUS_BADGE[row.status]
   const big = row.size === 'large'
   return (
+    // แพดดิ้งอยู่ที่การ์ดที่เดียว ของข้างในไม่มีแพดดิ้งของตัวเอง
     <div style={{
-      display: 'flex', flexDirection: 'column',
+      display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s1-lg)',
       border: `var(--otpds-divider-thickness) solid ${picked ? 'var(--otpds-color-background-brand-solid)' : 'var(--otpds-color-border-general-tertiary)'}`,
       borderRadius: 'var(--otpds-card-radius-top-left)',
       background: 'var(--otpds-color-background-general-primary)',
-      overflow: 'hidden',
+      padding: 'var(--otpds-size-space-s2-sm)',
       transition: 'border-color 0.15s ease',
     }}>
-      <button
-        type="button"
-        onClick={onPick}
-        aria-pressed={picked}
-        style={{
-          appearance: 'none', border: 'none', background: 'transparent', textAlign: 'left',
-          padding: 'var(--otpds-size-space-s2-sm)', cursor: 'pointer',
-          display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s1-lg)', flex: 1,
-        }}
-      >
-        <span style={{
-          height: 104, display: 'flex', alignItems: 'center', justifyContent: 'center',
-          borderRadius: 'var(--otpds-card-radius-top-left)',
-          background: 'var(--otpds-color-background-general-secondary)',
-          overflow: 'hidden', padding: 'var(--otpds-size-space-s1-lg)',
-        }}>
-          {big || !Demo ? (
-            <span aria-hidden="true" style={{ width: 32, height: 32, display: 'inline-flex', color: 'var(--otpds-color-text-quaternary-default)' }}>
-              <Icon name="dashboard" size="100%" />
-            </span>
-          ) : (
-            <span style={{ transform: 'scale(0.78)', transformOrigin: 'center' }}><Demo /></span>
-          )}
-        </span>
+      {/* หัว ชื่อซ้าย สถานะขวา */}
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 'var(--otpds-size-space-s1-lg)' }}>
+        <strong style={{
+          color: 'var(--otpds-color-text-general-heading)',
+          fontFamily: 'var(--otpds-typography-font-family-label-md)',
+          fontSize: 'var(--otpds-typography-font-size-label-md)',
+        }}>{row.thaiName}</strong>
+        {expired(row)
+          ? <Tag shape="link" family="red" size="sm">เลยกำหนด</Tag>
+          : badge ? <Tag shape="link" family={badge.family} size="sm">{badge.text}</Tag> : null}
+      </div>
 
-        <span style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
-          <strong style={{
-            color: 'var(--otpds-color-text-general-heading)',
-            fontFamily: 'var(--otpds-typography-font-family-label-md)',
-            fontSize: 'var(--otpds-typography-font-size-label-md)',
-          }}>{row.thaiName}</strong>
-          <span style={{
-            color: 'var(--otpds-color-text-quaternary-default)',
-            fontFamily: 'var(--otpds-typography-font-family-body-xs)',
-            fontSize: 'var(--otpds-typography-font-size-body-xs)',
-          }}>{row.name}</span>
-          <span style={{
-            color: 'var(--otpds-color-text-general-text)',
-            fontFamily: 'var(--otpds-typography-font-family-body-xs)',
-            fontSize: 'var(--otpds-typography-font-size-body-xs)',
-          }}>{row.requestedBy}</span>
-        </span>
-      </button>
-
-      {/* ซ้ายคือสถานะกับปุ่มดูเพิ่มเติม ขวาคือช่องติ๊กที่บอกว่าเลือกอยู่ไหม ทั้งสามเป็น component ของระบบขนาด sm */}
+      {/* ตัวอย่าง component */}
       <div style={{
-        display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 'var(--otpds-size-space-s1-lg)',
-        padding: '0 var(--otpds-size-space-s2-sm) var(--otpds-size-space-s2-sm)',
+        height: 104, display: 'flex', alignItems: 'center', justifyContent: 'center',
+        borderRadius: 'var(--otpds-card-radius-top-left)',
+        background: 'var(--otpds-color-background-general-secondary)',
+        overflow: 'hidden',
       }}>
-        <span style={{ display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s1-lg)' }}>
-          {expired(row)
-            ? <Badge family="red" hierarchy="secondary" size="sm">เลยกำหนด</Badge>
-            : badge ? <Badge family={badge.family} hierarchy="secondary" size="sm">{badge.text}</Badge> : null}
-          <Button family="neutral" hierarchy="tertiary" size="sm" onClick={onMore}>ดูเพิ่มเติม</Button>
-        </span>
-        <Checkbox
-          size="sm"
-          checked={picked}
-          onChange={onPick}
-          aria-label={`เลือก ${row.thaiName}`}
-        />
+        {big || !Demo ? (
+          <span aria-hidden="true" style={{ width: 32, height: 32, display: 'inline-flex', color: 'var(--otpds-color-text-quaternary-default)' }}>
+            <Icon name="dashboard" size="100%" />
+          </span>
+        ) : (
+          <span style={{ transform: 'scale(0.72)', transformOrigin: 'center' }}><Demo /></span>
+        )}
+      </div>
+
+      {/* รายละเอียด */}
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
+        <span style={{
+          color: 'var(--otpds-color-text-quaternary-default)',
+          fontFamily: 'var(--otpds-typography-font-family-body-xs)',
+          fontSize: 'var(--otpds-typography-font-size-body-xs)',
+        }}>{row.name}</span>
+        <span style={{
+          color: 'var(--otpds-color-text-general-text)',
+          fontFamily: 'var(--otpds-typography-font-family-body-xs)',
+          fontSize: 'var(--otpds-typography-font-size-body-xs)',
+        }}>ขอโดย {row.requestedBy}</span>
+      </div>
+
+      {/* กลุ่มปุ่ม ช่องติ๊กซ้าย ดูเพิ่มเติมขวา */}
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 'var(--otpds-size-space-s1-lg)' }}>
+        <Checkbox size="sm" label="เลือก" checked={picked} onChange={onPick} />
+        {/* ห่อแท็กด้วยปุ่มจริง เพราะแท็กเป็น span กดด้วยแป้นพิมพ์ไม่ได้ */}
+        <button
+          type="button"
+          onClick={onMore}
+          style={{ appearance: 'none', border: 'none', background: 'transparent', padding: 0, cursor: 'pointer' }}
+        >
+          <Tag shape="link" family="brand" size="sm">ดูเพิ่มเติม</Tag>
+        </button>
       </div>
     </div>
   )
@@ -246,11 +239,6 @@ const Page = () => {
         return (
           <section key={s.id} style={{
             display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s2-md)',
-            background: 'var(--otpds-color-background-general-primary)',
-            border: 'var(--otpds-divider-thickness) solid var(--otpds-color-border-general-tertiary)',
-            borderRadius: 'var(--otpds-card-radius-top-left)',
-            boxShadow: 'var(--otpds-shadows-bottom-sm)',
-            padding: 'var(--otpds-size-space-s2-md)',
           }}>
             {/* บนลงล่าง หัวข้อ กลุ่มการ์ด แล้วกลุ่มปุ่ม */}
             <div style={{ display: 'flex', alignItems: 'baseline', gap: 'var(--otpds-size-space-s2-xs)' }}>
