@@ -45,8 +45,9 @@ sections:
         checkedBy: manual
       - level: must-not
         statement: >-
-          Draw a separator line by hand with a CSS border or a thin box when the person did not ask for a divider.
-          Hand drawn lines dodge this rule and still crowd the page.
+          Separate blocks inside a container with a one sided border, such as border-top between stacked rows,
+          when the person did not ask for a divider. That line is a divider drawn by hand. A border that outlines
+          a whole box, a field or a button is the edge of that thing, not a divider, and this rule does not touch it.
         checkedBy: manual
       - level: must-not
         statement: >-

@@ -33,8 +33,10 @@ To use a component in a screen, read `context/components/AGENTS.md` and the comp
 ## Dividers
 - Add a divider only when the person asked for one. Never add one on your own judgment to decorate a layout,
   to close off a card, or to separate blocks that spacing already separates
-- This covers hand drawn lines too: a CSS `border` or a thin box used as a separator is a divider, and the same
-  rule applies. Use spacing instead
+- A one sided border between stacked blocks, such as `border-top` on each row inside a container, is a divider
+  drawn by hand. The same rule applies to it. Use spacing instead
+- A border that outlines a whole box, a field or a button is the edge of that thing, not a divider. This rule
+  does not touch it
 - Full rules and the exceptions: `context/components/divider.dsds.yaml`
 
 ## Before you say it's done
