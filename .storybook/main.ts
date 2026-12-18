@@ -30,6 +30,11 @@ const config: StorybookConfig = {
   typescript: {
     reactDocgen: 'react-docgen-typescript',
   },
+  features: {
+    // กล่อง Get started ในแถบข้างเป็นของ Storybook เอง มากับรุ่น 10.1 สำหรับผู้ใช้ใหม่
+    // ปิดเพราะไม่เกี่ยวกับระบบออกแบบ และกินที่หัวแถบข้างที่ควรเป็นรายการ component
+    sidebarOnboardingChecklist: false,
+  },
   core: {
     disableTelemetry: true,
   },
