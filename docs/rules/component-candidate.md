@@ -34,7 +34,8 @@ status: "active"
 1. คัดลอก `candidates/_template.candidate.yaml` ไปเป็น `candidates/<ชื่อ>/candidate.yaml` แล้วกรอกให้ครบ
    ชื่อโฟลเดอร์ต้องตรงกับช่อง `name` และเป็นตัวพิมพ์เล็กคั่นขีด
 2. ช่อง `triedInstead` ต้องบอกว่าลอง component เดิมตัวไหนแล้วใช้ไม่ได้เพราะอะไร ไม่ใช่เขียนว่าไม่มี
-3. ถ้ามีตัวอย่างให้ดู เขียนเป็น story ในโฟลเดอร์เดียวกัน ใช้ token `--otpds-` ล้วน ตั้งชื่อเรื่องขึ้นต้นด้วย `Candidates/`
+3. เขียนตัวอย่างให้ดูที่ `candidates/<ชื่อ>/demo.tsx` ส่งออกเป็น default component ใช้ token `--otpds-` ล้วน
+   หน้ารวมอ่านไฟล์นี้เอง ไม่ต้องทำเป็น story แยก ตัวที่ `size: large` จะไม่โชว์บนการ์ด แต่โชว์เต็มใน Modal
    และใส่ `Banner` เตือนว่ายังไม่ใช่ component ของระบบ
 4. รัน `npm run verify:candidates` ให้ผ่าน
 5. เปิด Pull Request ที่แตะเฉพาะ `candidates/` ห้ามปนไฟล์อื่น แล้วแจ้งทีม Design System
@@ -73,6 +74,16 @@ status: "active"
 - เลยกำหนดแล้วทะเบียนขึ้นป้ายแดง และรอบเตือนรายสัปดาห์เปิด issue ให้ทีมตัดสิน
 - ถ้ายังตัดสินไม่ได้ ให้เลื่อน `expires` พร้อมเขียนเหตุผลใน `notes` ไม่ใช่ปล่อยค้าง
 
+## 6.1 สามช่องที่หน้ารวมใช้จัดหมวด เพิ่ม 2026-12-18
+
+| ช่อง | ค่า | ใช้ทำอะไร |
+|---|---|---|
+| `stage` | atoms molecules organisms template page | หมวดในหน้ารวม ตามชั้น Atomic Design ของไฟล์ออกแบบ ดูว่าหน้าไหนอยู่ชั้นไหนได้ที่ `docs/figma-pages.md` |
+| `page` | ชื่อหน้าใน Figma หรือคำว่า ใหม่ | หน้าปลายทาง ถ้ารวมเข้าของเดิมให้ใส่ชื่อหน้า เช่น `28 Table` ถ้าเป็นของใหม่ให้ใส่ ใหม่ แล้วค่อยได้เลขหน้าตอนสร้างจริง |
+| `size` | small large | `small` แสดงตัวอย่างบนการ์ดได้เลย `large` ใหญ่เกินการ์ด หน้ารวมจะแสดงไอคอนแล้วให้กดดูเต็มใน Modal |
+
+ด่านตรวจบังคับทั้งสามช่อง และตรวจว่าค่าอยู่ในชุดที่กำหนด
+
 ## 7. ด่านตรวจ
 
 | คำสั่ง | ตรวจอะไร |
@@ -89,7 +100,7 @@ GitHub Actions `candidate-checks.yml` รันด่านนี้กับ Pu
 |---|---|
 | ข้อเสนอ | `candidates/<ชื่อ>/candidate.yaml` |
 | แม่แบบข้อเสนอ | `candidates/_template.candidate.yaml` |
-| ตัวอย่างให้ดู | `candidates/<ชื่อ>/<Name>.stories.tsx` |
+| ตัวอย่างให้ดู | `candidates/<ชื่อ>/demo.tsx` |
 | กฎของโฟลเดอร์ฉบับภาษาอังกฤษสำหรับ AI | `candidates/AGENTS.md` |
 | ทะเบียนที่คนอ่าน | หมวด Candidates ใน Storybook |
 | ด่านตรวจ | `scripts/check-candidates.mjs` |

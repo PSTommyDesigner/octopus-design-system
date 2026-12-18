@@ -2,6 +2,9 @@ name: stat-card
 thaiName: กล่องตัวเลข
 requestedBy: ATS, One CMS
 status: merged
+stage: organisms
+page: 31 Stat Card
+size: small
 submitted: 2026-11-26
 expires: 2026-12-26
 problem: >-

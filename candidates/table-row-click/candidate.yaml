@@ -2,6 +2,9 @@ name: table-row-click
 thaiName: ตารางกดได้ทั้งแถว
 requestedBy: ATS
 status: merged
+stage: organisms
+page: 28 Table
+size: small
 submitted: 2026-11-27
 expires: 2026-12-27
 problem: >-

@@ -9,6 +9,13 @@ requestedBy: โปรเจกต์ที่ขอ คั่นด้วยจ
 status: proposed
 # proposed รอทีม Design System ตัดสิน · accepted รับแล้ว รอสร้างจริงผ่าน Figma
 # building กำลังสร้าง · merged รวมเข้า component เดิมเป็น variant · rejected ไม่รับ (บอกตัวที่ใช้แทนใน notes)
+stage: molecules
+# ชั้นตาม Atomic Design ของไฟล์ออกแบบ atoms molecules organisms template page
+# ใช้แบ่งหมวดในหน้ารวม ดูว่าหน้าไหนอยู่ชั้นไหนได้ที่ docs/figma-pages.md
+page: ใหม่
+# หน้าปลายทางในไฟล์ออกแบบ ถ้ารวมเข้าของเดิมให้ใส่ชื่อหน้า เช่น 28 Table ถ้าเป็นของใหม่ให้ใส่ ใหม่
+size: small
+# small แสดงตัวอย่างบนการ์ดได้เลย large ใหญ่เกินการ์ด หน้ารวมจะแสดงไอคอนแล้วให้กดดูเต็มใน Modal
 submitted: YYYY-MM-DD
 expires: YYYY-MM-DD
 # วันหมดอายุของตัวชั่วคราวในโปรเจกต์ที่ขอ เกินแล้วหน้ารวมจะขึ้นป้ายเลยกำหนด ตั้งไม่เกิน 30 วันจากวันส่ง

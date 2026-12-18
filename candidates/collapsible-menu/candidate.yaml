@@ -2,6 +2,9 @@ name: collapsible-menu
 thaiName: เมนูพับได้บนมือถือ
 requestedBy: One CMS
 status: proposed
+stage: organisms
+page: ใหม่
+size: large
 submitted: 2026-11-27
 expires: 2026-12-27
 problem: >-

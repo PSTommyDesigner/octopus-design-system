@@ -2,6 +2,9 @@ name: date-picker
 thaiName: ตัวเลือกวันที่
 requestedBy: One CMS
 status: accepted
+stage: organisms
+page: ใหม่
+size: large
 submitted: 2026-11-12
 expires: 2026-12-12
 problem: >-

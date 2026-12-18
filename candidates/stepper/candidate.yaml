@@ -2,6 +2,9 @@ name: stepper
 thaiName: เส้นทางขั้นตอน
 requestedBy: ATS
 status: proposed
+stage: molecules
+page: ใหม่
+size: small
 submitted: 2026-11-26
 expires: 2026-12-26
 problem: >-

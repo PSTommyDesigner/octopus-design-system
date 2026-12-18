@@ -12,8 +12,12 @@ const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..')
 const DIR = path.join(ROOT, 'candidates')
 const CHECK_EXPIRED = process.argv.includes('--expired')
 
-const REQUIRED = ['name', 'thaiName', 'requestedBy', 'status', 'submitted', 'expires', 'problem', 'triedInstead']
+const REQUIRED = ['name', 'thaiName', 'requestedBy', 'status', 'stage', 'page', 'size', 'submitted', 'expires', 'problem', 'triedInstead']
 const STATUSES = ['proposed', 'accepted', 'building', 'merged', 'rejected']
+// ชั้นตาม Atomic Design ของไฟล์ออกแบบ ใช้แบ่งหมวดในหน้ารวม (เพิ่ม 2026-12-18 ตามที่ผู้ใช้สั่ง)
+const STAGES = ['atoms', 'molecules', 'organisms', 'template', 'page']
+// small แสดงตัวอย่างบนการ์ดได้ large ต้องกดดูเต็มใน Modal
+const SIZES = ['small', 'large']
 const DATE = /^\d{4}-\d{2}-\d{2}$/
 const MAX_DAYS = 30
 const EM_DASH = String.fromCharCode(0x2014)
@@ -60,6 +64,8 @@ for (const folder of folders) {
   }
   if (row.name && row.name !== folder) errors.push(`${label}: name เป็น ${row.name} ไม่ตรงชื่อโฟลเดอร์ ${folder}`)
   if (row.status && !STATUSES.includes(row.status)) errors.push(`${label}: status ${row.status} ไม่อยู่ในชุด ${STATUSES.join(' ')}`)
+  if (row.stage && !STAGES.includes(row.stage)) errors.push(`${label}: stage ${row.stage} ไม่อยู่ในชุด ${STAGES.join(' ')}`)
+  if (row.size && !SIZES.includes(row.size)) errors.push(`${label}: size ${row.size} ไม่อยู่ในชุด ${SIZES.join(' ')}`)
   for (const k of ['submitted', 'expires']) {
     if (row[k] && !DATE.test(row[k])) errors.push(`${label}: ${k} ต้องเป็น YYYY-MM-DD ได้ ${row[k]}`)
   }
