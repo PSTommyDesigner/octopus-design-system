@@ -1,0 +1,117 @@
+/*
+ * StatCard (Octopus Design System)
+ *
+ * ไฟล์นี้เขียนมือ ไม่ได้สร้างจาก scripts/generate-component-css.mjs
+ *   ตัวสร้างต้องมี spec ชั้นจากไฟล์ออกแบบที่ tokens/figma-layers/<id>.json ซึ่งดึงผ่าน REST API
+ *   เครื่องที่ใช้ทำงานออกไป api.figma.com ไม่ได้ จึงยังดึงไม่ได้ (เหมือน BarChart และ Progress)
+ *   ถ้าวันหน้าดึง spec ของหน้า 31 Stat Card ได้ ให้แยกเป็น StatCard.base.css
+ *   แล้วให้ตัวสร้างเขียนไฟล์นี้แทน
+ *
+ * ที่มาของค่า ไฟล์ออกแบบหน้า 31 Stat Card ชุด stat-card (node 12112:50)
+ *   มุมโค้ง    --otpds-stat-card-radius-*   4px ทั้งสี่มุม เท่ากับ card/radius
+ *   จุดสี      --otpds-stat-card-dot-size   8px เท่ากับ chart/point-size
+ *   ระยะขอบใน  --otpds-size-space-s2-sm     16px
+ *   ช่องไฟ     --otpds-size-space-s1-lg     8px ทั้งระหว่างแถวและภายในแถว
+ *   เส้นขอบ    --otpds-divider-thickness    1px สี border/general/tertiary
+ *   พื้น       background/general/primary   สถานะ hover ใช้ตัวที่ลงท้าย -hover
+ *   ตัวอักษร   display/xs สำหรับตัวเลข  body/sm สำหรับป้ายชื่อกับหน่วย
+ *   สีจุด      --otpds-chart-color-series-1 ถึง series-6 เลือกด้วย prop series
+ *
+ * ⚠️ ไม่ล็อกความกว้าง กล่องยืดเต็มคอลัมน์ที่หน้าภาพรวมจัดให้
+ *    ในไฟล์ออกแบบตั้งคงที่ 240px เพื่อให้ตัวอย่างในใบ Component Previews เรียงสวยเท่านั้น
+ *
+ * ⚠️ สถานะ hover เปลี่ยนแค่สีพื้นกับสีเส้นขอบ ห้ามขยับขนาดหรือเงา
+ *    เพราะกล่องเรียงเป็นแถว ถ้าขยับจะดันกล่องข้างเคียง
+ */
+
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--otpds-size-space-s1-lg);
+  margin: 0;
+  padding: var(--otpds-size-space-s2-sm);
+  background-color: var(--otpds-color-background-general-primary);
+  border: var(--otpds-divider-thickness) solid var(--otpds-color-border-general-tertiary);
+  border-top-left-radius: var(--otpds-stat-card-radius-top-left);
+  border-top-right-radius: var(--otpds-stat-card-radius-top-right);
+  border-bottom-right-radius: var(--otpds-stat-card-radius-bottom-right);
+  border-bottom-left-radius: var(--otpds-stat-card-radius-bottom-left);
+}
+
+/* แถวบน จุดสีกับป้ายชื่อ เป็น dt ของรายการคำกับคำอธิบาย */
+.label {
+  display: flex;
+  align-items: center;
+  gap: var(--otpds-size-space-s1-lg);
+  margin: 0;
+  color: var(--otpds-color-text-general-text);
+  font-family: var(--otpds-typography-font-family-body-sm);
+  font-size: var(--otpds-typography-font-size-body-sm);
+  line-height: var(--otpds-typography-line-height-body-sm);
+  font-weight: var(--otpds-typography-font-weight-body-sm);
+  letter-spacing: var(--otpds-typography-letter-space-body-sm);
+}
+
+/* จุดสีของชุดข้อมูล ซ่อนจากโปรแกรมอ่านหน้าจอที่ฝั่ง tsx เพราะความหมายอยู่ที่ป้ายชื่อแล้ว */
+.dot {
+  flex: none;
+  width: var(--otpds-stat-card-dot-size);
+  height: var(--otpds-stat-card-dot-size);
+  border-radius: 50%;
+  background-color: var(--sc-dot-color);
+}
+
+.series1 { --sc-dot-color: var(--otpds-chart-color-series-1); }
+.series2 { --sc-dot-color: var(--otpds-chart-color-series-2); }
+.series3 { --sc-dot-color: var(--otpds-chart-color-series-3); }
+.series4 { --sc-dot-color: var(--otpds-chart-color-series-4); }
+.series5 { --sc-dot-color: var(--otpds-chart-color-series-5); }
+.series6 { --sc-dot-color: var(--otpds-chart-color-series-6); }
+
+/* ชุดที่ 2 เป็นสีแบรนด์อ่อน contrast 1.46:1 จึงต้องมีขอบเสมอ ตามที่ token เขียนกำกับไว้ */
+.series2 .dot {
+  box-shadow: inset 0 0 0 var(--otpds-divider-thickness) var(--otpds-chart-color-series-2-border);
+}
+
+/* แถวล่าง ตัวเลขกับหน่วย เป็น dd ชิดเส้นฐานเดียวกันเพื่อให้อ่านต่อกันเป็นประโยคเดียว */
+.valueRow {
+  display: flex;
+  align-items: baseline;
+  gap: var(--otpds-size-space-s1-lg);
+  margin: 0;
+}
+
+.value {
+  color: var(--otpds-color-text-general-heading);
+  font-family: var(--otpds-typography-font-family-display-xs);
+  font-size: var(--otpds-typography-font-size-display-xs);
+  line-height: var(--otpds-typography-line-height-display-xs);
+  font-weight: var(--otpds-typography-font-weight-display-xs);
+  letter-spacing: var(--otpds-typography-letter-space-display-xs);
+}
+
+.unit {
+  color: var(--otpds-color-text-general-text);
+  font-family: var(--otpds-typography-font-family-body-sm);
+  font-size: var(--otpds-typography-font-size-body-sm);
+  line-height: var(--otpds-typography-line-height-body-sm);
+  font-weight: var(--otpds-typography-font-weight-body-sm);
+  letter-spacing: var(--otpds-typography-letter-space-body-sm);
+}
+
+/* แบบกดได้ ลิงก์ครอบ dl ไว้ ไม่ใช่ div ที่ผูกเหตุการณ์คลิก */
+.link {
+  display: block;
+  text-decoration: none;
+  border-radius: var(--otpds-stat-card-radius-top-left);
+}
+
+.link:hover .root {
+  background-color: var(--otpds-color-background-general-primary-hover);
+  border-color: var(--otpds-color-border-general-tertiary-hover);
+}
+
+.link:focus-visible {
+  outline: none;
+  box-shadow: var(--otpds-focused-ring-brand);
+}

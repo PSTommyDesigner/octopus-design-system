@@ -1,0 +1,218 @@
+# StatCard in DSDS 0.23 format https://designsystemdocspec.org
+# Facts come from components/StatCard/ (StatCard.tsx, StatCard.module.css, README.md, StatCard.stories.tsx),
+# docs/research/stat-card-component.md, candidates/stat-card/candidate.yaml
+# and the Figma page 31 Stat Card (stat-card 12112:50, built 2026-12-18)
+# Levels go in this order: must, should, may, should-not, must-not
+# The first value of every enum trait is its default
+
+kind: component
+id: stat-card
+name: StatCard
+description: >-
+  A box that states one summary number on an overview page, with a label above it, an optional unit after it and an
+  optional colored dot that ties the box to one data series in a chart on the same page. It matches the Figma component
+  stat-card on page 31 Stat Card, requested by both the ATS and the One CMS dashboards. It exists so every dashboard
+  marks up a label and its number as a description list instead of nested divs, and takes the dot color from the same
+  chart series tokens the chart itself uses.
+
+metadata:
+  owner: Octopus Design System team
+  updated: {date: 2026-12-18}
+  tags: [data-display]
+  status: {status: beta}
+  aliases: [stat-card, metric card, กล่องตัวเลข]
+
+sections:
+  - kind: guidelines
+    for: all
+    framing: when-to-use
+    items:
+      - level: should
+        statement: >-
+          Use on an overview page that states a small number of totals, such as news created, page views or apps
+          released, with one number per box.
+        checkedBy: manual
+      - level: must-not
+        statement: >-
+          Use to compare values across several dimensions at once. Use a table, which can be read and sorted.
+        alternatives:
+          - to: table
+        checkedBy: manual
+      - level: must-not
+        statement: >-
+          Use to show a trend over time. Use a chart, which states direction and shape.
+        alternatives:
+          - to: bar-chart
+        checkedBy: manual
+
+  - kind: guidelines
+    for: all
+    items:
+      - level: must
+        statement: >-
+          Pass a value that is already formatted for reading, with a thousands separator where the number is long.
+          The component does not format numbers.
+        checkedBy: manual
+      - level: must
+        statement: >-
+          IF a chart on the same page shows the series this box stands for THEN pass series with that series number
+          ELSE pass no series, so the box has no dot.
+        checkedBy: manual
+      - level: must
+        statement: >-
+          IF series is passed THEN the label is the same wording the chart legend uses for that series.
+        checkedBy: manual
+      - level: must
+        statement: >-
+          IF the box is clickable THEN pass href, so it renders as a link. The component has no onClick, because a
+          description list cannot sit inside a button.
+        checkedBy: manual
+      - level: should
+        statement: >-
+          Pass linkLabel with href, naming where the link goes, so a screen reader hears more than the number.
+        checkedBy: manual
+      - level: must-not
+        statement: >-
+          Pass 0 while the real value is still loading. 0 is a real value with a meaning, so the caller shows a loading
+          state instead.
+        checkedBy: manual
+      - level: must-not
+        statement: >-
+          Pass a series number above 6. Only chart/color/series-1 to series-6 exist, and a seventh color has to be
+          added to the system first.
+        checks:
+          - href: ../../components/StatCard/StatCard.tsx
+            role: >-
+              The StatCardSeries type allows 1 to 6 only, so npm run typecheck fails on a larger number
+        checkedBy: automated
+      - level: must-not
+        statement: >-
+          Set a fixed width on the box. It stretches to the column the page gives it. The 240 px width in the Figma
+          file only keeps the examples tidy.
+        checkedBy: manual
+
+  - kind: guidelines
+    for: all
+    title: Accessibility
+    tags: [accessibility]
+    items:
+      - level: must
+        statement: >-
+          The label and the number are marked up as a description list, dl with dt and dd, never as nested divs,
+          because they are a term and its description.
+        checkedBy: manual
+      - level: must
+        statement: >-
+          The dot is hidden from screen readers with aria-hidden, because its meaning is already in the label.
+        checkedBy: manual
+      - level: must
+        statement: >-
+          IF the value changes while the user is on the page THEN the caller announces the change to screen readers.
+        checkedBy: manual
+      - level: must-not
+        statement: >-
+          Rely on the dot color alone to tie a box to a line or a bar in the chart. People with color vision
+          deficiency cannot tell the dots apart, so the label carries the link.
+        evidence:
+          - href: https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html
+            role: WCAG 2.2 SC 1.4.1 (A)
+        checkedBy: manual
+      - refs:
+          - to: shared-a11y#focus-visible
+            rel: same-as
+
+  - kind: guidelines
+    for: agent
+    items:
+      - level: must
+        statement: >-
+          IF a dashboard needs a trend arrow, several sizes or a sparkline THEN say it is not in this version and ask
+          before building it ELSE use the component as it is.
+        checkedBy: assisted
+      - level: must
+        statement: >-
+          IF a project asks for a clickable box that does something other than navigate THEN put a separate button
+          next to the box ELSE pass href.
+        checkedBy: assisted
+
+  - kind: definitions
+    for: all
+    context: anatomy
+    items:
+      - term: box
+        definition: >-
+          The outer dl. Background color/background/general/primary, border 1 px of divider/thickness in
+          color/border/general/tertiary, corners from stat-card/radius/top-left and its three siblings, padding
+          size/space/s2/sm, row gap size/space/s1/lg.
+      - term: dot
+        definition: >-
+          An optional circle of stat-card/dot-size filled with chart/color/series-1 to series-6. Series 2 is a pale
+          brand color, so it carries a 1 px inset border of chart/color/series-2-border.
+      - term: label
+        definition: >-
+          The dt. Preset body/sm in color/text/general/text. Sits in the same row as the dot, gap size/space/s1/lg.
+      - term: value
+        definition: The number inside the dd. Preset display/xs in color/text/general/heading.
+      - term: unit
+        definition: >-
+          Optional text after the value, preset body/sm in color/text/general/text, aligned on the same baseline as
+          the value so the two read as one phrase.
+
+uses:
+  - to: bar-chart
+
+alternatives:
+  - to: table
+  - to: bar-chart
+
+refs:
+  - href: ../../components/StatCard/StatCard.tsx
+    rel: source
+    role: Import StatCard from components/StatCard
+  - href: ../../components/StatCard/StatCard.stories.tsx
+    rel: demo
+    role: Storybook stories (npm run storybook)
+  - href: ../../docs/research/stat-card-component.md
+    rel: relates-to
+    role: Research behind every decision, including why it is a description list
+  - href: https://www.figma.com/design/QgmoT5Uuvv3elB96F4nsTq/Nation-Design-System?node-id=12111-942
+    rel: design
+    role: Figma page 31 Stat Card
+
+traits:
+  - traitType: variant
+    kind: enum
+    id: series
+    description: >-
+      Which chart series the box stands for. It picks the dot color. Leave it out and the box has no dot.
+    values:
+      - id: none
+        description: No chart on the page, or the box does not stand for a series.
+      - id: "1"
+        description: First series of the chart, chart/color/series-1.
+      - id: "2"
+        description: Second series, chart/color/series-2, a pale brand color that carries its own border.
+      - id: "3"
+        description: Third series, chart/color/series-3.
+      - id: "4"
+        description: Fourth series, chart/color/series-4.
+      - id: "5"
+        description: Fifth series, chart/color/series-5.
+      - id: "6"
+        description: Sixth series, chart/color/series-6.
+  - traitType: variant
+    kind: boolean
+    id: href
+    description: >-
+      Passing href turns the box into a link. The link gets hover and focus-visible states from the system.
+  - traitType: state
+    kind: boolean
+    id: hover
+    description: >-
+      Only on a box with href. Background and border change color. Size never changes, because the boxes sit in a row
+      and any size change would push the boxes beside it.
+
+$extensions:
+  com.nationgroup:
+    figmaPage: "31 Stat Card"
+    figmaSets: [stat-card]

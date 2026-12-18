@@ -34,6 +34,7 @@ export * from './components/PieChart/index.js';
 export * from './components/Progress/index.js';
 export * from './components/Radio/index.js';
 export * from './components/Slider/index.js';
+export * from './components/StatCard/index.js';
 export * from './components/Table/index.js';
 export * from './components/Tabs/index.js';
 export * from './components/Tag/index.js';

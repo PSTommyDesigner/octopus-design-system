@@ -1326,6 +1326,38 @@
         }
       },
       "notes": "mockup-media เป็นชุดเดียว (11982:151) สร้าง 2026-11-11 เพิ่มแกน ratio 2026-11-12 แทนกรอบสัดส่วน 8 ตัวเดิมของหน้า 10 ข้อความแสดงเฉพาะ lg กับ xl ตามขนาด ไม่มีคุณสมบัติให้เปิดปิด"
+    },
+    "StatCard": {
+      "figmaPage": "31 Stat Card",
+      "figmaSets": [
+        "stat-card"
+      ],
+      "axes": {
+        "Dot": [
+          "True",
+          "False"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Focused"
+        ]
+      },
+      "properties": [],
+      "map": {
+        "axes": {
+          "Dot": {
+            "prop": "series",
+            "note": "ไฟล์ออกแบบเป็นแกนเปิดปิด ฝั่งโค้ดเป็น prop series ที่รับ 1 ถึง 6 ไม่ส่งคือไม่มีจุด"
+          },
+          "State": {
+            "prop": "href",
+            "note": "ไฟล์ออกแบบแยกสถานะเป็นแกน ฝั่งโค้ดเกิดเองจาก hover กับ focus-visible ของลิงก์ เมื่อส่ง href"
+          }
+        },
+        "properties": {}
+      },
+      "notes": "stat-card เป็นชุดเดียว (12112:50) ไม่มี component property ในไฟล์ออกแบบ ข้อความทั้งสามจุดเป็นข้อความในชั้นโดยตรง ฝั่งโค้ดรับเป็น prop label value unit"
     }
   }
 }

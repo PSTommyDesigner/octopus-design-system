@@ -193,6 +193,9 @@ refs:
   - href: ./components/slider.dsds.yaml
     rel: file
     role: Slider
+  - href: ./components/stat-card.dsds.yaml
+    rel: file
+    role: StatCard
   - href: ./components/table.dsds.yaml
     rel: file
     role: Table
