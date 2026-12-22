@@ -2,6 +2,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite'
 import React, { useMemo, useState } from 'react'
 import '../tokens/output/css/typography.css'
 import { Button } from '../components/Button'
+import { LinkButton } from '../components/LinkButton'
 import { Tag } from '../components/Tag'
 import type { TagFamily } from '../components/Tag'
 import { Modal } from '../components/Modal'
@@ -13,14 +14,19 @@ import { Icon } from '../components/Icon'
  * ของเดิมเป็นตารางเดียวยาว ๆ และแยกเป็นแท็บ Docs กับ story
  * ของใหม่เป็นหน้าเดียว แบ่งตามชั้น Atomic Design ของไฟล์ออกแบบ กดการ์ดเพื่อดูรายละเอียด
  *
- * ⚠️ **หน้านี้ดูอย่างเดียว ไม่มีปุ่มตัดสิน** (ตัดสิน 2026-12-22)
- *    เคยมีปุ่มรับกับไม่รับ ช่องติ๊ก และปุ่มรวมท้ายหมวด แต่หน้า Storybook รันในเบราว์เซอร์
- *    เขียนไฟล์ในเครื่องไม่ได้ ปุ่มจึงทำได้แค่พ่นข้อความให้คัดลอก ผู้ใช้ชี้ว่าปุ่มที่กดแล้วไม่เกิดอะไรขึ้น
- *    ก็ไม่ควรมี ถอดออกทั้งชุด ช่องติ๊กกับปุ่มรวมตามไปด้วยเพราะมีไว้ป้อนปุ่มพวกนั้นอย่างเดียว
+ * ⚠️ **หน้านี้ไม่แก้ไฟล์อะไรทั้งสิ้น** หน้า Storybook รันในเบราว์เซอร์ เขียนไฟล์ในเครื่องไม่ได้
+ *    ปุ่มรับกับไม่รับบนการ์ดเป็นแค่เครื่องหมายที่ทำไว้ก่อน กดซ้ำตัวเดิมคือล้าง
+ *    แถบท้ายหน้าคัดลอกคำสั่งไปคลิปบอร์ด เอาไปวางในแชทให้คนหรือ agent ทำต่อ นั่นคือตอนที่ของจริงเกิด
  *
- *    อีกเหตุผลที่ลึกกว่า พอถอดสถานะงานออกไปแล้ว การรับไม่เหลือฟิลด์ไหนให้แก้
+ *    รอบแรก (2026-12-18) ปุ่มชื่อรับกับไม่รับแต่กดแล้วเด้งกล่องข้อความเฉย ๆ
+ *    ผู้ใช้ชี้ 2026-12-22 ว่าปุ่มที่กดแล้วไม่เกิดอะไรขึ้นก็ไม่ควรมี จึงถอดออกหมดก่อน
+ *    แล้วใส่กลับเป็นเครื่องหมายคู่กับการคัดลอก ซึ่งปุ่มทุกตัวทำตรงกับที่เขียนไว้
+ *
+ *    เหตุผลที่ลึกกว่านั้น พอถอดสถานะงานออกไปแล้ว การรับไม่เหลือฟิลด์ไหนให้แก้
  *    รับ = ไปสร้างจริงแล้วลบโฟลเดอร์ ไม่รับ = ลบโฟลเดอร์ ทั้งคู่เป็นงาน ไม่ใช่การกดปุ่ม
- *    คนดูหน้านี้แล้วบอกทีมหรือ agent ให้ไปทำต่อ
+ *
+ *    เลือกคลิปบอร์ดแทนการดาวน์โหลดไฟล์ เพราะวางในแชทได้เลย ไม่ต้องหาไฟล์แล้วลากเข้า
+ *    ทั้งสองทางทำได้จากเบราว์เซอร์ล้วน ไม่ต้องมีเซิร์ฟเวอร์ ต่างจากการเขียนไฟล์ในโปรเจกต์ที่ทำไม่ได้
  *
  * ⚠️ ตัวอย่างของแต่ละ candidate อยู่ที่ candidates/<ชื่อ>/demo.tsx สร้างจาก token --otpds- ล้วน
  *    ตัวที่ size เป็น large จะไม่แสดงตัวอย่างบนการ์ด เพราะล้นการ์ด ให้กดดูเต็มใน Modal แทน
@@ -98,6 +104,8 @@ const EXISTS_BADGE: Record<string, { family: TagFamily; text: string; note: stri
   octopus: { family: 'neutral', text: 'มีแล้ว', note: 'Octopus' },
 }
 
+type Mark = 'accept' | 'reject' | null
+
 const expired = (r: Row) => r.expires !== '' && new Date(r.expires) < new Date()
 
 // ── ส่วนย่อยของหน้า ────────────────────────────────────────────
@@ -119,7 +127,9 @@ const Detail = ({ label, children }: { label: string; children: React.ReactNode 
   </div>
 )
 
-const CandidateCard = ({ row, onMore }: { row: Row; onMore: () => void }) => {
+const CandidateCard = ({ row, mark, onMark, onMore }: {
+  row: Row; mark: Mark; onMark: (next: Mark) => void; onMore: () => void
+}) => {
   const Demo = demoOf(row.id)
   const badge = EXISTS_BADGE[row.exists]
   const big = row.size === 'large'
@@ -194,13 +204,23 @@ const CandidateCard = ({ row, onMore }: { row: Row; onMore: () => void }) => {
         }}>{row.requestedBy}</span>
       </div>
 
-      {/* 3 แถวล่าง ทางเดียวที่หน้านี้ทำได้คือเปิดดูรายละเอียด ชิดซ้ายให้ตรงกับคอลัมน์ข้อความ */}
-      <div style={{ display: 'flex', justifyContent: 'flex-start' }}>
+      {/* 3 แถวล่าง ดูเพิ่มเติมชิดซ้ายให้ตรงกับคอลัมน์ข้อความ เครื่องหมายอยู่ขวา
+          ⚠️ ปุ่มรับกับไม่รับเป็นแค่เครื่องหมายที่ทำไว้ก่อน ไม่ได้แก้ไฟล์อะไรทั้งสิ้น
+             กดซ้ำตัวเดิมคือล้างเครื่องหมาย ของจริงเกิดตอนเอาคำสั่งไปให้คนหรือ agent ทำต่อ */}
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 'var(--otpds-size-space-s1-lg)' }}>
         <Button family="neutral" hierarchy="secondary" shape="pill" size="xs" rightIcon="arrow-right"
           onClick={(e) => { e.stopPropagation(); onMore() }}
         >
           ดูเพิ่มเติม
         </Button>
+        <span style={{ display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s1-lg)' }}>
+          <Button family="brand" hierarchy={mark === 'accept' ? 'primary' : 'secondary'} size="xs" leftIcon="check"
+            onClick={(e) => { e.stopPropagation(); onMark(mark === 'accept' ? null : 'accept') }}
+          >รับ</Button>
+          <Button family="error" hierarchy={mark === 'reject' ? 'primary' : 'secondary'} size="xs" leftIcon="close"
+            onClick={(e) => { e.stopPropagation(); onMark(mark === 'reject' ? null : 'reject') }}
+          >ไม่รับ</Button>
+        </span>
       </div>
     </div>
   )
@@ -208,9 +228,41 @@ const CandidateCard = ({ row, onMore }: { row: Row; onMore: () => void }) => {
 
 // ── หน้าเต็ม ──────────────────────────────────────────────────
 
+// คำสั่งที่คัดลอกไปวางในแชทได้เลย เขียนให้คนอ่านรู้เรื่องและ agent ทำตามได้โดยไม่ต้องเดา
+const buildCommand = (accepted: Row[], rejected: Row[]) => {
+  const line = (r: Row) => `- ${r.name} (${r.thaiName}) ขอโดย ${r.requestedBy} ชั้น ${r.stage} หน้าปลายทาง ${r.page}`
+  const parts = [`ผลตัดสิน candidate ของ Octopus เมื่อ ${new Date().toISOString().slice(0, 10)}`]
+  if (accepted.length > 0) {
+    parts.push('', 'รับ สร้างจริงตามกติกา docs/rules/component-candidate.md ขั้นที่ 1 ถึง 5 แล้วลบโฟลเดอร์ candidate ทิ้ง',
+      ...accepted.map(line))
+  }
+  if (rejected.length > 0) {
+    parts.push('', 'ไม่รับ ลบโฟลเดอร์ candidate ทิ้ง บันทึกเหตุผลและตัวที่ใช้แทนไว้ในข้อความ commit',
+      ...rejected.map(line))
+  }
+  return parts.join('\n')
+}
+
 const Page = () => {
   const [openId, setOpenId] = useState<string | null>(null)
+  const [marks, setMarks] = useState<Record<string, Mark>>({})
+  const [copied, setCopied] = useState<'ok' | 'fail' | null>(null)
   const openRow = useMemo(() => ROWS.find((r) => r.id === openId) ?? null, [openId])
+
+  const accepted = ROWS.filter((r) => marks[r.id] === 'accept')
+  const rejected = ROWS.filter((r) => marks[r.id] === 'reject')
+  const marked = accepted.length + rejected.length
+
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(buildCommand(accepted, rejected))
+      setCopied('ok')
+    } catch {
+      // คลิปบอร์ดใช้ไม่ได้ถ้าหน้าไม่ได้อยู่บน localhost หรือ https เช่นเปิดไฟล์ build ตรง ๆ ด้วย file://
+      setCopied('fail')
+    }
+    setTimeout(() => setCopied(null), 2500)
+  }
 
   const sections = STAGES
     .map((s) => ({ ...s, rows: ROWS.filter((r) => r.stage === s.id) }))
@@ -256,11 +308,50 @@ const Page = () => {
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, minmax(0, 1fr))', gap: 'var(--otpds-size-space-s2-sm)' }}>
             {s.rows.map((r) => (
-              <CandidateCard key={r.id} row={r} onMore={() => setOpenId(r.id)} />
+              <CandidateCard
+                key={r.id}
+                row={r}
+                mark={marks[r.id] ?? null}
+                onMark={(next) => setMarks((m) => ({ ...m, [r.id]: next }))}
+                onMore={() => setOpenId(r.id)}
+              />
             ))}
           </div>
         </section>
       ))}
+
+      {/* แถบส่งออก ติดขอบล่างไว้ จะได้ไม่ต้องเลื่อนกลับลงมาทุกครั้ง มีก็ต่อเมื่อทำเครื่องหมายไว้แล้ว */}
+      {marked > 0 ? (
+        <div style={{
+          position: 'sticky', bottom: 0, zIndex: 1,
+          display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s2-sm)', flexWrap: 'wrap',
+          background: 'var(--otpds-color-background-general-primary)',
+          borderTop: 'var(--otpds-divider-thickness) solid var(--otpds-color-border-general-tertiary)',
+          paddingTop: 'var(--otpds-size-space-s2-sm)',
+          paddingBottom: 'var(--otpds-size-space-s2-sm)',
+        }}>
+          <span style={{
+            color: 'var(--otpds-color-text-general-text)',
+            fontFamily: 'var(--otpds-typography-font-family-body-sm)',
+            fontSize: 'var(--otpds-typography-font-size-body-sm)',
+          }}>
+            รับ {accepted.length} ตัว ไม่รับ {rejected.length} ตัว
+          </span>
+          <Button family="brand" hierarchy="primary" size="sm" leftIcon="copy" onClick={copy}>
+            คัดลอกคำสั่ง
+          </Button>
+          <LinkButton family="neutral" size="sm" onClick={() => setMarks({})}>ล้างเครื่องหมาย</LinkButton>
+          {copied ? (
+            <span role="status" style={{
+              color: copied === 'ok' ? 'var(--otpds-color-text-general-text)' : 'var(--otpds-color-utility-u-red-600)',
+              fontFamily: 'var(--otpds-typography-font-family-body-sm)',
+              fontSize: 'var(--otpds-typography-font-size-body-sm)',
+            }}>
+              {copied === 'ok' ? 'คัดลอกแล้ว วางในแชทได้เลย' : 'คัดลอกไม่สำเร็จ เบราว์เซอร์ไม่ให้สิทธิ์คลิปบอร์ด'}
+            </span>
+          ) : null}
+        </div>
+      ) : null}
 
       {openRow ? (
         <Modal
