@@ -30,7 +30,7 @@ type Row = {
   name: string
   thaiName: string
   requestedBy: string
-  status: string
+  exists: string
   stage: string
   page: string
   size: string
@@ -65,7 +65,7 @@ const parse = (id: string, raw: string): Row => {
   const g = (k: string) => row[k] ?? ''
   return {
     id, name: g('name') || id, thaiName: g('thaiName'), requestedBy: g('requestedBy'),
-    status: g('status'), stage: g('stage'), page: g('page'), size: g('size'),
+    exists: g('exists'), stage: g('stage'), page: g('page'), size: g('size'),
     submitted: g('submitted'), expires: g('expires'), problem: g('problem'),
     triedInstead: g('triedInstead'), figma: g('figma'), pr: g('pr'), notes: g('notes'),
   }
@@ -85,16 +85,17 @@ const STAGES = [
   { id: 'page', title: 'Page', sub: 'Prototype', note: 'หน้าจริงที่ประกอบเสร็จแล้ว' },
 ]
 
-// ป้ายสถานะอ่านว่า ชื่อสถานะ ตามด้วยคำอธิบายว่าตอนนี้รออะไรอยู่
-const STATUS_BADGE: Record<string, { family: TagFamily; text: string; note: string }> = {
-  proposed: { family: 'yellow', text: 'รอตัดสิน', note: 'รอทีมพิจารณา' },
-  building: { family: 'brand', text: 'กำลังสร้าง', note: 'รับแล้วและเข้าระบบอยู่' },
-  rejected: { family: 'neutral', text: 'ไม่รับ', note: 'ดูตัวแทนในหมายเหตุ' },
+// ป้ายบอกว่าของแบบนี้มีอยู่แล้วหรือยัง ไม่ใช่สถานะงาน
+// ทะเบียนมีแต่ของที่ยังไม่ตัดสิน กดรับคือเข้าระบบเลย กดไม่รับคือลบทิ้ง จึงไม่มีสถานะงานให้เก็บ
+// สีบอกว่าต้องดูซ้ำแค่ไหน brand คือช่องว่างจริง yellow คือมีของเดิมแต่เขาไม่ใช้ neutral คือมีให้ใช้อยู่แล้ว
+const EXISTS_BADGE: Record<string, { family: TagFamily; text: string; note: string }> = {
+  none: { family: 'brand', text: 'ยังไม่มี', note: 'รับเข้าได้เลย' },
+  other: { family: 'brand', text: 'มีแล้ว', note: 'โปรเจกต์อื่น' },
+  both: { family: 'yellow', text: 'มีแล้ว', note: 'Octopus + โปรเจกต์อื่น' },
+  octopus: { family: 'neutral', text: 'มีแล้ว', note: 'Octopus' },
 }
 
-// ยังค้างตัดสินคือยังไม่มีใครกดรับหรือไม่รับ ตัวที่กำลังสร้างถือว่าตัดสินไปแล้ว
-const isOpen = (r: Row) => r.status === 'proposed'
-const expired = (r: Row) => isOpen(r) && r.expires !== '' && new Date(r.expires) < new Date()
+const expired = (r: Row) => r.expires !== '' && new Date(r.expires) < new Date()
 
 // ── ส่วนย่อยของหน้า ────────────────────────────────────────────
 
@@ -120,12 +121,12 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
   onVerdict: (verdict: 'accept' | 'reject') => void
 }) => {
   const Demo = demoOf(row.id)
-  const badge = STATUS_BADGE[row.status]
+  const badge = EXISTS_BADGE[row.exists]
   const big = row.size === 'large'
-  const statusText = expired(row)
+  const badgeText = expired(row)
     ? 'เลยกำหนด : ต้องตัดสินแล้ว'
-    : badge ? `${badge.text} : ${badge.note}` : row.status
-  const statusFamily: TagFamily = expired(row) ? 'red' : badge ? badge.family : 'neutral'
+    : badge ? `${badge.text} : ${badge.note}` : row.exists
+  const badgeFamily: TagFamily = expired(row) ? 'red' : badge ? badge.family : 'neutral'
   return (
     // แพดดิ้งอยู่ที่การ์ดที่เดียว ของข้างในไม่มีแพดดิ้งของตัวเอง
     // กดที่ไหนของการ์ดก็เลือกได้ ตัวบอกว่าเลือกอยู่คือช่องติ๊กอย่างเดียว พื้นหลังกับเส้นขอบไม่เปลี่ยน
@@ -176,7 +177,7 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
 
       {/* 2 สถานะซ้าย ดูเพิ่มเติมขวา */}
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 'var(--otpds-size-space-s1-lg)' }}>
-        <Tag shape="link" family={statusFamily} size="md">{statusText}</Tag>
+        <Tag shape="link" family={badgeFamily} size="md">{badgeText}</Tag>
         <Button family="neutral" hierarchy="secondary" shape="pill" size="xs" rightIcon="arrow-right"
           onClick={(e) => { e.stopPropagation(); onMore() }}
         >
@@ -203,17 +204,15 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
         }}>{row.requestedBy}</span>
       </div>
 
-      {/* 4 ตัดสินรายตัว มีเฉพาะตัวที่ยังรอตัดสิน */}
-      {isOpen(row) ? (
-        <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s1-lg)' }}>
-          <Button family="brand" hierarchy="primary" size="xs" leftIcon="check"
-            onClick={(e) => { e.stopPropagation(); onVerdict('accept') }}
-          >รับ</Button>
-          <Button family="error" hierarchy="secondary" size="xs" leftIcon="close"
-            onClick={(e) => { e.stopPropagation(); onVerdict('reject') }}
-          >ไม่รับ</Button>
-        </div>
-      ) : null}
+      {/* 4 ตัดสินรายตัว ทุกตัวในทะเบียนยังไม่ตัดสิน จึงมีปุ่มทุกการ์ด */}
+      <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s1-lg)' }}>
+        <Button family="brand" hierarchy="primary" size="xs" leftIcon="check"
+          onClick={(e) => { e.stopPropagation(); onVerdict('accept') }}
+        >รับ</Button>
+        <Button family="error" hierarchy="secondary" size="xs" leftIcon="close"
+          onClick={(e) => { e.stopPropagation(); onVerdict('reject') }}
+        >ไม่รับ</Button>
+      </div>
     </div>
   )
 }
@@ -261,7 +260,7 @@ const Page = () => {
       </header>
 
       {sections.map((s) => {
-        const openRows = s.rows.filter(isOpen)
+        const openRows = s.rows
         const chosen = s.rows.filter((r) => picked[r.id])
         const allPicked = openRows.length > 0 && openRows.every((r) => picked[r.id])
         return (
@@ -357,7 +356,7 @@ const Page = () => {
             }}>
               {(() => { const D = demoOf(openRow.id); return D ? <D /> : <span style={{ color: 'var(--otpds-color-text-quaternary-default)' }}>ยังไม่มีตัวอย่าง</span> })()}
             </div>
-            <Detail label="สถานะ">{STATUS_BADGE[openRow.status] ? `${STATUS_BADGE[openRow.status].text} : ${STATUS_BADGE[openRow.status].note}` : openRow.status}</Detail>
+            <Detail label="มีอยู่แล้วไหม">{EXISTS_BADGE[openRow.exists] ? `${EXISTS_BADGE[openRow.exists].text} : ${EXISTS_BADGE[openRow.exists].note}` : openRow.exists}</Detail>
             <Detail label="ปัญหา">{openRow.problem}</Detail>
             <Detail label="ของเดิมที่ลองแล้ว">{openRow.triedInstead}</Detail>
             <Detail label="ไฟล์ออกแบบ">{openRow.figma}</Detail>

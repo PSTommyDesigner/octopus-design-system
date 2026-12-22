@@ -12,8 +12,9 @@ const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..')
 const DIR = path.join(ROOT, 'candidates')
 const CHECK_EXPIRED = process.argv.includes('--expired')
 
-const REQUIRED = ['name', 'thaiName', 'requestedBy', 'status', 'stage', 'page', 'size', 'submitted', 'expires', 'problem', 'triedInstead']
-const STATUSES = ['proposed', 'building', 'rejected']
+const REQUIRED = ['name', 'thaiName', 'requestedBy', 'exists', 'stage', 'page', 'size', 'submitted', 'expires', 'problem', 'triedInstead']
+// ของแบบนี้มีอยู่แล้วที่ไหน ไม่ใช่สถานะงาน ทะเบียนมีแต่ของที่ยังไม่ตัดสิน
+const EXISTS = ['none', 'octopus', 'other', 'both']
 // ชั้นตาม Atomic Design ของไฟล์ออกแบบ ใช้แบ่งหมวดในหน้ารวม (เพิ่ม 2026-12-18 ตามที่ผู้ใช้สั่ง)
 const STAGES = ['atoms', 'molecules', 'organisms', 'template', 'page']
 // small แสดงตัวอย่างบนการ์ดได้ large ต้องกดดูเต็มใน Modal
@@ -63,7 +64,7 @@ for (const folder of folders) {
     if (!row[k] || row[k].trim() === '') errors.push(`${label}: ช่อง ${k} ว่าง ดูแม่แบบ candidates/_template.candidate.yaml`)
   }
   if (row.name && row.name !== folder) errors.push(`${label}: name เป็น ${row.name} ไม่ตรงชื่อโฟลเดอร์ ${folder}`)
-  if (row.status && !STATUSES.includes(row.status)) errors.push(`${label}: status ${row.status} ไม่อยู่ในชุด ${STATUSES.join(' ')}`)
+  if (row.exists && !EXISTS.includes(row.exists)) errors.push(`${label}: exists ${row.exists} ไม่อยู่ในชุด ${EXISTS.join(' ')}`)
   if (row.stage && !STAGES.includes(row.stage)) errors.push(`${label}: stage ${row.stage} ไม่อยู่ในชุด ${STAGES.join(' ')}`)
   if (row.size && !SIZES.includes(row.size)) errors.push(`${label}: size ${row.size} ไม่อยู่ในชุด ${SIZES.join(' ')}`)
   for (const k of ['submitted', 'expires']) {
@@ -74,7 +75,8 @@ for (const folder of folders) {
     if (days <= 0) errors.push(`${label}: expires ต้องอยู่หลัง submitted`)
     // เกินเพดานเป็นคำเตือน ไม่ใช่ error เพราะกติกาอนุญาตให้เลื่อน expires พร้อมเหตุผลใน notes
     else if (days > MAX_DAYS) warnings.push(`${label}: expires ห่างจาก submitted ${days} วัน เกินเพดานตั้งต้น ${MAX_DAYS} วัน ถ้าเลื่อนมาต้องมีเหตุผลใน notes`)
-    if (row.status === 'proposed' && row.expires < today) expired.push(`${folder} (${row.thaiName ?? ''}) หมดอายุ ${row.expires} โปรเจกต์ที่ขอ ${row.requestedBy ?? ''}`)
+    // ทุกตัวในทะเบียนยังไม่ตัดสิน จึงเช็กวันหมดอายุทุกตัว
+    if (row.expires && row.expires < today) expired.push(`${folder} (${row.thaiName ?? ''}) หมดอายุ ${row.expires} โปรเจกต์ที่ขอ ${row.requestedBy ?? ''}`)
   }
 }
 

@@ -16,6 +16,8 @@ Nothing here is part of the design system. The full rules in Thai are `../docs/r
 - MUST give every proposal an `expires` date, at most 30 days after `submitted`. The stand-in in the asking project
   dies on that date. The weekly job opens an issue for anything still `proposed` past it
 - `npm run verify:candidates` checks the files against the template. `npm run verify:candidates-expired` adds the expiry check
-- Only the Design System team changes `status`, and only in the Pull Request that decides the proposal
-- There is no status for "already in the system". Once the component is built, delete the whole
-  `candidates/<name>/` folder: it is a component now, not a proposal. Its record lives with the component
+- There is **no workflow status**. Accepting means building it into the system; rejecting means deleting
+  the folder. Either way the folder goes away, so the registry only ever holds undecided proposals
+- `exists` answers "does something like this already exist, and where": `none`, `octopus`, `other`
+  (another project built its own), `both`. Only the Design System team sets it, in the Pull Request
+  that decides the proposal. Name the existing thing in `triedInstead` or `notes`
