@@ -182,7 +182,13 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
           fontFamily: 'var(--otpds-typography-font-family-label-lg)',
           fontSize: 'var(--otpds-typography-font-size-label-lg)',
         }}>{row.name}</strong>
-        <span><Tag shape="link" family={badgeFamily} size="md">{badgeText}</Tag></span>
+        {/* แท็กแบบ link ยก padding ไปไว้ที่ title ข้างใน ไม่ใช่ที่ตัวแท็ก
+            ข้อความจึงเยื้องเข้ามาจากขอบซ้าย 3px ไม่ตรงกับชื่อและโปรเจกต์ที่ชิดซ้าย
+            ถอยกลับด้วย token ตัวเดียวกัน ไม่ใช้เลขดิบ จะได้ขยับตามถ้าค่าใน Figma เปลี่ยน
+            ขนาดต้องตรงกับ size ของแท็กด้านล่าง ตอนนี้คือ md */}
+        <span style={{ marginLeft: 'calc(var(--otpds-link-tag-title-padding-left-md) * -1)' }}>
+          <Tag shape="link" family={badgeFamily} size="md">{badgeText}</Tag>
+        </span>
         <span style={{
           color: 'var(--otpds-color-text-general-text)',
           fontFamily: 'var(--otpds-typography-font-family-body-xs)',
@@ -242,7 +248,7 @@ const Page = () => {
   }
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s3-sm, 32px)', padding: 'var(--otpds-size-space-s2-md)' }}>
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s3-sm)', padding: 'var(--otpds-size-space-s2-md)' }}>
       <header style={{ display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s1-lg)', maxWidth: 820 }}>
         <h1 style={{
           margin: 0, color: 'var(--otpds-color-text-general-heading)',
