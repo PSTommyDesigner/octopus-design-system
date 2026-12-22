@@ -7,8 +7,8 @@ name: ชื่อ-component-ตัวพิมพ์เล็ก-คั่น�
 thaiName: ชื่อไทยที่ทีมเรียก
 requestedBy: โปรเจกต์ที่ขอ คั่นด้วยจุลภาคถ้ามีหลายโปรเจกต์
 status: proposed
-# proposed รอทีม Design System ตัดสิน · accepted รับแล้ว รอสร้างจริงผ่าน Figma
-# building กำลังสร้าง · rejected ไม่รับ (บอกตัวที่ใช้แทนใน notes)
+# proposed รอทีม Design System ตัดสิน · building รับแล้วและกำลังสร้าง · rejected ไม่รับ (บอกตัวที่ใช้แทนใน notes)
+# กดรับแล้วเข้าระบบเลย จึงไม่มีสถานะที่แปลว่ารับแล้วแต่ยังไม่ได้เริ่ม
 # พอสร้างเสร็จเข้าระบบแล้ว ให้ลบโฟลเดอร์ candidate ทิ้ง เพราะมันเป็น component ของระบบแล้ว ไม่ใช่ข้อเสนอ
 stage: molecules
 # ชั้นตาม Atomic Design ของไฟล์ออกแบบ atoms molecules organisms template page

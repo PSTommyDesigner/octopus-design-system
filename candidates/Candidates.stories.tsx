@@ -88,12 +88,12 @@ const STAGES = [
 // ป้ายสถานะอ่านว่า ชื่อสถานะ ตามด้วยคำอธิบายว่าตอนนี้รออะไรอยู่
 const STATUS_BADGE: Record<string, { family: TagFamily; text: string; note: string }> = {
   proposed: { family: 'yellow', text: 'รอตัดสิน', note: 'รอทีมพิจารณา' },
-  accepted: { family: 'brand', text: 'รับแล้ว', note: 'รอเข้าระบบออกแบบ' },
-  building: { family: 'blue', text: 'กำลังสร้าง', note: 'อยู่ระหว่างทำ' },
+  building: { family: 'brand', text: 'กำลังสร้าง', note: 'รับแล้วและเข้าระบบอยู่' },
   rejected: { family: 'neutral', text: 'ไม่รับ', note: 'ดูตัวแทนในหมายเหตุ' },
 }
 
-const isOpen = (r: Row) => r.status === 'proposed' || r.status === 'accepted'
+// ยังค้างตัดสินคือยังไม่มีใครกดรับหรือไม่รับ ตัวที่กำลังสร้างถือว่าตัดสินไปแล้ว
+const isOpen = (r: Row) => r.status === 'proposed'
 const expired = (r: Row) => isOpen(r) && r.expires !== '' && new Date(r.expires) < new Date()
 
 // ── ส่วนย่อยของหน้า ────────────────────────────────────────────
