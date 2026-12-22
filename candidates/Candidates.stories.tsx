@@ -85,13 +85,14 @@ const STAGES = [
   { id: 'page', title: 'Page', sub: 'Prototype', note: 'หน้าจริงที่ประกอบเสร็จแล้ว' },
 ]
 
-const STATUS_BADGE: Record<string, { family: TagFamily; text: string }> = {
-  proposed: { family: 'yellow', text: 'รอตัดสิน' },
-  accepted: { family: 'brand', text: 'รับแล้ว' },
-  building: { family: 'blue', text: 'กำลังสร้าง' },
-  shipped: { family: 'green', text: 'เข้าระบบแล้ว' },
-  merged: { family: 'green', text: 'รวมเข้าของเดิม' },
-  rejected: { family: 'neutral', text: 'ไม่รับ' },
+// ป้ายสถานะอ่านว่า ชื่อสถานะ ตามด้วยคำอธิบายว่าตอนนี้รออะไรอยู่
+const STATUS_BADGE: Record<string, { family: TagFamily; text: string; note: string }> = {
+  proposed: { family: 'yellow', text: 'รอตัดสิน', note: 'รอทีมพิจารณา' },
+  accepted: { family: 'brand', text: 'รับแล้ว', note: 'รอเข้าระบบออกแบบ' },
+  building: { family: 'blue', text: 'กำลังสร้าง', note: 'อยู่ระหว่างทำ' },
+  shipped: { family: 'green', text: 'เข้าระบบแล้ว', note: 'เรียกใช้ได้เลย' },
+  merged: { family: 'green', text: 'รวมเข้าของเดิม', note: 'เป็นตัวเลือกของ component เดิม' },
+  rejected: { family: 'neutral', text: 'ไม่รับ', note: 'ดูตัวแทนในหมายเหตุ' },
 }
 
 const isOpen = (r: Row) => r.status === 'proposed' || r.status === 'accepted'
@@ -123,7 +124,9 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
   const Demo = demoOf(row.id)
   const badge = STATUS_BADGE[row.status]
   const big = row.size === 'large'
-  const statusText = expired(row) ? 'เลยกำหนด' : badge ? badge.text : row.status
+  const statusText = expired(row)
+    ? 'เลยกำหนด : ต้องตัดสินแล้ว'
+    : badge ? `${badge.text} : ${badge.note}` : row.status
   const statusFamily: TagFamily = expired(row) ? 'red' : badge ? badge.family : 'neutral'
   return (
     // แพดดิ้งอยู่ที่การ์ดที่เดียว ของข้างในไม่มีแพดดิ้งของตัวเอง
@@ -167,8 +170,8 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
 
       {/* 2 สถานะซ้าย ดูเพิ่มเติมขวา */}
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 'var(--otpds-size-space-s1-lg)' }}>
-        <Tag shape="link" family={statusFamily} size="sm">{`สถานะ : ${statusText}`}</Tag>
-        <Button family="neutral" hierarchy="secondary" shape="pill" size="sm" rightIcon="arrow-right" onClick={onMore}>
+        <Tag shape="link" family={statusFamily} size="md">{statusText}</Tag>
+        <Button family="neutral" hierarchy="secondary" shape="pill" size="xs" rightIcon="arrow-right" onClick={onMore}>
           ดูเพิ่มเติม
         </Button>
       </div>
@@ -195,8 +198,8 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
       {/* 4 ตัดสินรายตัว มีเฉพาะตัวที่ยังรอตัดสิน */}
       {isOpen(row) ? (
         <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s1-lg)' }}>
-          <Button family="brand" hierarchy="primary" size="sm" leftIcon="check" onClick={() => onVerdict('accept')}>รับ</Button>
-          <Button family="error" hierarchy="secondary" size="sm" leftIcon="close" onClick={() => onVerdict('reject')}>ไม่รับ</Button>
+          <Button family="brand" hierarchy="primary" size="xs" leftIcon="check" onClick={() => onVerdict('accept')}>รับ</Button>
+          <Button family="error" hierarchy="secondary" size="xs" leftIcon="close" onClick={() => onVerdict('reject')}>ไม่รับ</Button>
         </div>
       ) : null}
     </div>
@@ -342,7 +345,7 @@ const Page = () => {
             }}>
               {(() => { const D = demoOf(openRow.id); return D ? <D /> : <span style={{ color: 'var(--otpds-color-text-quaternary-default)' }}>ยังไม่มีตัวอย่าง</span> })()}
             </div>
-            <Detail label="สถานะ">{STATUS_BADGE[openRow.status]?.text ?? openRow.status}</Detail>
+            <Detail label="สถานะ">{STATUS_BADGE[openRow.status] ? `${STATUS_BADGE[openRow.status].text} : ${STATUS_BADGE[openRow.status].note}` : openRow.status}</Detail>
             <Detail label="ปัญหา">{openRow.problem}</Detail>
             <Detail label="ของเดิมที่ลองแล้ว">{openRow.triedInstead}</Detail>
             <Detail label="ไฟล์ออกแบบ">{openRow.figma}</Detail>
