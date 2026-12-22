@@ -2,8 +2,6 @@ import type { Meta, StoryObj } from '@storybook/react-vite'
 import React, { useMemo, useState } from 'react'
 import '../tokens/output/css/typography.css'
 import { Button } from '../components/Button'
-import { LinkButton } from '../components/LinkButton'
-import { Checkbox } from '../components/Checkbox'
 import { Tag } from '../components/Tag'
 import type { TagFamily } from '../components/Tag'
 import { Modal } from '../components/Modal'
@@ -13,11 +11,16 @@ import { Icon } from '../components/Icon'
  * ทะเบียน component candidate หน้าเดียวจบ (รื้อใหม่ 2026-12-18 ตามที่ผู้ใช้สั่ง)
  *
  * ของเดิมเป็นตารางเดียวยาว ๆ และแยกเป็นแท็บ Docs กับ story
- * ของใหม่เป็นหน้าเดียว แบ่งเป็นการ์ด Section ตามชั้น Atomic Design ของไฟล์ออกแบบ
- * หัวข้ออยู่ซ้าย การ์ด component อยู่ขวา กดการ์ดเพื่อเลือก กดปุ่มเพิ่มเติมเพื่อดูตัวอย่างเต็มกับรายละเอียด
+ * ของใหม่เป็นหน้าเดียว แบ่งตามชั้น Atomic Design ของไฟล์ออกแบบ กดการ์ดเพื่อดูรายละเอียด
  *
- * ⚠️ หน้า Storybook เขียนไฟล์ candidate.yaml เองไม่ได้ ปุ่มรับและไม่รับจึงสรุปผลให้คัดลอก
- *    แล้วเอาไปให้คนหรือ agent แก้ไฟล์จริงต่อ ไม่ใช่ปุ่มที่เปลี่ยนสถานะเองเงียบ ๆ
+ * ⚠️ **หน้านี้ดูอย่างเดียว ไม่มีปุ่มตัดสิน** (ตัดสิน 2026-12-22)
+ *    เคยมีปุ่มรับกับไม่รับ ช่องติ๊ก และปุ่มรวมท้ายหมวด แต่หน้า Storybook รันในเบราว์เซอร์
+ *    เขียนไฟล์ในเครื่องไม่ได้ ปุ่มจึงทำได้แค่พ่นข้อความให้คัดลอก ผู้ใช้ชี้ว่าปุ่มที่กดแล้วไม่เกิดอะไรขึ้น
+ *    ก็ไม่ควรมี ถอดออกทั้งชุด ช่องติ๊กกับปุ่มรวมตามไปด้วยเพราะมีไว้ป้อนปุ่มพวกนั้นอย่างเดียว
+ *
+ *    อีกเหตุผลที่ลึกกว่า พอถอดสถานะงานออกไปแล้ว การรับไม่เหลือฟิลด์ไหนให้แก้
+ *    รับ = ไปสร้างจริงแล้วลบโฟลเดอร์ ไม่รับ = ลบโฟลเดอร์ ทั้งคู่เป็นงาน ไม่ใช่การกดปุ่ม
+ *    คนดูหน้านี้แล้วบอกทีมหรือ agent ให้ไปทำต่อ
  *
  * ⚠️ ตัวอย่างของแต่ละ candidate อยู่ที่ candidates/<ชื่อ>/demo.tsx สร้างจาก token --otpds- ล้วน
  *    ตัวที่ size เป็น large จะไม่แสดงตัวอย่างบนการ์ด เพราะล้นการ์ด ให้กดดูเต็มใน Modal แทน
@@ -116,10 +119,7 @@ const Detail = ({ label, children }: { label: string; children: React.ReactNode 
   </div>
 )
 
-const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
-  row: Row; picked: boolean; onPick: () => void; onMore: () => void
-  onVerdict: (verdict: 'accept' | 'reject') => void
-}) => {
+const CandidateCard = ({ row, onMore }: { row: Row; onMore: () => void }) => {
   const Demo = demoOf(row.id)
   const badge = EXISTS_BADGE[row.exists]
   const big = row.size === 'large'
@@ -129,12 +129,9 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
   const badgeFamily: TagFamily = expired(row) ? 'red' : badge ? badge.family : 'neutral'
   return (
     // แพดดิ้งอยู่ที่การ์ดที่เดียว ของข้างในไม่มีแพดดิ้งของตัวเอง
-    // กดที่ไหนของการ์ดก็เลือกได้ ตัวบอกว่าเลือกอยู่คือช่องติ๊กอย่างเดียว พื้นหลังกับเส้นขอบไม่เปลี่ยน
-    // ⚠️ ช่องติ๊กคือตัวควบคุมจริง การกดที่การ์ดเป็นแค่ทางลัดของเมาส์
-    //    ช่องติ๊กจึงไม่ต้องมี onChange ของตัวเอง เพราะทั้งการกดด้วยเมาส์และการเคาะเว้นวรรค
-    //    ยิงเหตุการณ์ click ที่ลอยขึ้นมาถึงการ์ดอยู่แล้ว ถ้าใส่ทั้งสองที่จะสลับสองรอบแล้วกลับค่าเดิม
+    // กดที่ไหนของการ์ดก็เปิดรายละเอียด เหมือนกดปุ่มดูเพิ่มเติม
     <div
-      onClick={onPick}
+      onClick={onMore}
       style={{
         display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s1-lg)',
         border: 'var(--otpds-divider-thickness) solid var(--otpds-color-border-general-tertiary)',
@@ -144,17 +141,13 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
         cursor: 'pointer',
       }}
     >
-      {/* 1 ตัวอย่าง component ช่องติ๊กวางทับมุมซ้ายบน */}
+      {/* 1 ตัวอย่าง component */}
       <div style={{
-        position: 'relative',
         height: 180, display: 'flex', alignItems: 'center', justifyContent: 'center',
         borderRadius: 'var(--otpds-card-radius-top-left)',
         background: 'var(--otpds-color-background-general-secondary)',
         overflow: 'hidden',
       }}>
-        <span style={{ position: 'absolute', top: 'var(--otpds-size-space-s1-lg)', left: 'var(--otpds-size-space-s1-lg)' }}>
-          <Checkbox size="md" checked={picked} onChange={() => {}} aria-label={`เลือก ${row.name}`} />
-        </span>
         {big || !Demo ? (
           <span style={{
             display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 'var(--otpds-size-space-s1-sm)',
@@ -201,20 +194,8 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
         }}>{row.requestedBy}</span>
       </div>
 
-      {/* 3 แถวล่าง ตัดสินอยู่ซ้าย ดูเพิ่มเติมอยู่ขวา */}
-      {/*   ทุกตัวในทะเบียนยังไม่ตัดสิน จึงมีปุ่มรับไม่รับทุกการ์ด */}
-      <div style={{
-        display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-        gap: 'var(--otpds-size-space-s1-lg)',
-      }}>
-        <span style={{ display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s1-lg)' }}>
-          <Button family="brand" hierarchy="primary" size="xs" leftIcon="check"
-            onClick={(e) => { e.stopPropagation(); onVerdict('accept') }}
-          >รับ</Button>
-          <Button family="error" hierarchy="secondary" size="xs" leftIcon="close"
-            onClick={(e) => { e.stopPropagation(); onVerdict('reject') }}
-          >ไม่รับ</Button>
-        </span>
+      {/* 3 แถวล่าง ทางเดียวที่หน้านี้ทำได้คือเปิดดูรายละเอียด ชิดซ้ายให้ตรงกับคอลัมน์ข้อความ */}
+      <div style={{ display: 'flex', justifyContent: 'flex-start' }}>
         <Button family="neutral" hierarchy="secondary" shape="pill" size="xs" rightIcon="arrow-right"
           onClick={(e) => { e.stopPropagation(); onMore() }}
         >
@@ -228,24 +209,12 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
 // ── หน้าเต็ม ──────────────────────────────────────────────────
 
 const Page = () => {
-  const [picked, setPicked] = useState<Record<string, boolean>>({})
   const [openId, setOpenId] = useState<string | null>(null)
-  const [summary, setSummary] = useState<{ title: string; text: string } | null>(null)
-
-  const toggle = (id: string) => setPicked((p) => ({ ...p, [id]: !p[id] }))
   const openRow = useMemo(() => ROWS.find((r) => r.id === openId) ?? null, [openId])
 
   const sections = STAGES
     .map((s) => ({ ...s, rows: ROWS.filter((r) => r.stage === s.id) }))
     .filter((s) => s.rows.length > 0)
-
-  const makeSummary = (rows: Row[], verdict: 'accept' | 'reject') => {
-    const head = verdict === 'accept'
-      ? 'รับเข้า Octopus ตามกติกา docs/rules/component-candidate.md ขั้นที่ 1 ถึง 5'
-      : 'ไม่รับ ให้ลบโฟลเดอร์ทิ้ง ถ้าโปรเจกต์ต้นทางถามหา ให้ชี้ไปที่ของเดิมที่ทำงานเดียวกัน หรือยกมาพิจารณาใหม่พร้อมกันรอบหน้า'
-    const lines = rows.map((r) => `- ${r.name} (${r.thaiName}) ขอโดย ${r.requestedBy} ชั้น ${r.stage} หน้าปลายทาง ${r.page}`)
-    return `${head}\n\n${lines.join('\n')}\n\nรวม ${rows.length} ตัว`
-  }
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s3-sm)', padding: 'var(--otpds-size-space-s2-md)' }}>
@@ -262,89 +231,36 @@ const Page = () => {
           lineHeight: 'var(--otpds-typography-line-height-body-md)',
         }}>
           ของที่โปรเจกต์ย่อยต้องใช้แต่ระบบยังไม่มี แบ่งตามชั้น Atomic Design ของไฟล์ออกแบบ
-          กดการ์ดเพื่อเลือก กดปุ่มเพิ่มเติมเพื่อดูตัวอย่างเต็มกับรายละเอียด
-          ปุ่มท้ายหมวดจะสรุปผลให้คัดลอกไปแก้ไฟล์จริง เพราะหน้านี้เขียนไฟล์เองไม่ได้
+          กดการ์ดเพื่อดูตัวอย่างเต็มและรายละเอียด
+          หน้านี้ดูอย่างเดียว ตัดสินแล้วบอกทีมหรือ agent ให้ไปสร้างจริงหรือลบโฟลเดอร์ทิ้ง
         </p>
       </header>
 
-      {sections.map((s) => {
-        const openRows = s.rows
-        const chosen = s.rows.filter((r) => picked[r.id])
-        const allPicked = openRows.length > 0 && openRows.every((r) => picked[r.id])
-        return (
-          <section key={s.id} style={{
-            display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s2-md)',
-          }}>
-            {/* บนลงล่าง หัวข้อ กลุ่มการ์ด แล้วกลุ่มปุ่ม */}
-            <div style={{ display: 'flex', alignItems: 'baseline', gap: 'var(--otpds-size-space-s2-xs)' }}>
-              <h2 style={{
-                margin: 0, color: 'var(--otpds-color-text-general-heading)',
-                fontFamily: 'var(--otpds-typography-font-family-section-heading-sm)',
-                fontSize: 'var(--otpds-typography-font-size-section-heading-sm)',
-              }}>{s.title}</h2>
-              <span style={{
-                color: 'var(--otpds-color-text-quaternary-default)',
-                fontFamily: 'var(--otpds-typography-font-family-body-sm)',
-                fontSize: 'var(--otpds-typography-font-size-body-sm)',
-              }}>{s.rows.length} ตัว</span>
-            </div>
+      {sections.map((s) => (
+        <section key={s.id} style={{
+          display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s2-md)',
+        }}>
+          {/* บนลงล่าง หัวข้อ แล้วกลุ่มการ์ด */}
+          <div style={{ display: 'flex', alignItems: 'baseline', gap: 'var(--otpds-size-space-s2-xs)' }}>
+            <h2 style={{
+              margin: 0, color: 'var(--otpds-color-text-general-heading)',
+              fontFamily: 'var(--otpds-typography-font-family-section-heading-sm)',
+              fontSize: 'var(--otpds-typography-font-size-section-heading-sm)',
+            }}>{s.title}</h2>
+            <span style={{
+              color: 'var(--otpds-color-text-quaternary-default)',
+              fontFamily: 'var(--otpds-typography-font-family-body-sm)',
+              fontSize: 'var(--otpds-typography-font-size-body-sm)',
+            }}>{s.rows.length} ตัว</span>
+          </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, minmax(0, 1fr))', gap: 'var(--otpds-size-space-s2-sm)' }}>
-              {s.rows.map((r) => (
-                <CandidateCard
-                  key={r.id}
-                  row={r}
-                  picked={!!picked[r.id]}
-                  onPick={() => toggle(r.id)}
-                  onMore={() => setOpenId(r.id)}
-                  onVerdict={(verdict) => setSummary({
-                    title: verdict === 'accept' ? `รับเข้า Octopus ${r.thaiName}` : `ไม่รับ ${r.thaiName}`,
-                    text: makeSummary([r], verdict),
-                  })}
-                />
-              ))}
-            </div>
-
-            <div style={{
-              display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s2-sm)', flexWrap: 'wrap',
-            }}>
-              <Button
-                family="error" hierarchy="secondary" size="sm"
-                disabled={openRows.length === 0}
-                onClick={() => setSummary({ title: `ไม่รับทั้งหมวด ${s.title}`, text: makeSummary(openRows, 'reject') })}
-              >ไม่รับทั้งหมด</Button>
-
-              {chosen.length > 0 ? (
-                <Button
-                  family="brand" hierarchy="primary" size="sm"
-                  onClick={() => setSummary({ title: `รับเข้า Octopus ${chosen.length} ตัว`, text: makeSummary(chosen, 'accept') })}
-                >รับทั้งหมดที่เลือก</Button>
-              ) : null}
-
-              <Checkbox
-                size="sm"
-                label="เลือกทั้งหมด"
-                checked={allPicked}
-                disabled={openRows.length === 0}
-                onChange={() => setPicked((p) => {
-                  const next = { ...p }
-                  for (const r of openRows) next[r.id] = !allPicked
-                  return next
-                })}
-              />
-
-              <LinkButton
-                family="neutral" size="sm"
-                onClick={() => setPicked((p) => {
-                  const next = { ...p }
-                  for (const r of s.rows) delete next[r.id]
-                  return next
-                })}
-              >ล้างการเลือก</LinkButton>
-            </div>
-          </section>
-        )
-      })}
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, minmax(0, 1fr))', gap: 'var(--otpds-size-space-s2-sm)' }}>
+            {s.rows.map((r) => (
+              <CandidateCard key={r.id} row={r} onMore={() => setOpenId(r.id)} />
+            ))}
+          </div>
+        </section>
+      ))}
 
       {openRow ? (
         <Modal
@@ -374,26 +290,6 @@ const Page = () => {
         </Modal>
       ) : null}
 
-      {summary ? (
-        <Modal
-          open
-          size="md"
-          title={summary.title}
-          description="หน้านี้เขียนไฟล์ candidate.yaml เองไม่ได้ คัดลอกข้อความนี้ไปให้คนหรือ agent แก้ไฟล์จริงต่อ"
-          onClose={() => setSummary(null)}
-          footer={<Button family="neutral" hierarchy="secondary" size="sm" onClick={() => setSummary(null)}>ปิด</Button>}
-        >
-          <pre style={{
-            margin: 0, whiteSpace: 'pre-wrap',
-            background: 'var(--otpds-color-background-general-secondary)',
-            borderRadius: 'var(--otpds-card-radius-top-left)',
-            padding: 'var(--otpds-size-space-s2-sm)',
-            color: 'var(--otpds-color-text-general-heading)',
-            fontFamily: 'var(--otpds-typography-font-family-body-sm)',
-            fontSize: 'var(--otpds-typography-font-size-body-sm)',
-          }}>{summary.text}</pre>
-        </Modal>
-      ) : null}
     </div>
   )
 }
