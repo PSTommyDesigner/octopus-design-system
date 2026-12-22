@@ -138,25 +138,25 @@ const CandidateCard = ({ row, mark, onMark, onMore }: {
     : badge ? `${badge.text} : ${badge.note}` : row.exists
   const badgeFamily: TagFamily = expired(row) ? 'red' : badge ? badge.family : 'neutral'
   return (
-    // แพดดิ้งอยู่ที่การ์ดที่เดียว ของข้างในไม่มีแพดดิ้งของตัวเอง
+    // ตัวการ์ดไม่มีแพดดิ้งและไม่มีแก็บ กล่องตัวอย่างจึงชนขอบการ์ดทั้งบน ซ้าย และขวา
+    // overflow hidden ทำให้มุมบนของกล่องตัวอย่างโดนตัดตามรัศมีของการ์ดเอง
+    // แพดดิ้งย้ายไปอยู่ที่บล็อกเนื้อหาข้างล่างแทน
     // กดที่ไหนของการ์ดก็เปิดรายละเอียด เหมือนกดปุ่มดูเพิ่มเติม
     <div
       onClick={onMore}
       style={{
-        display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s1-lg)',
+        display: 'flex', flexDirection: 'column',
         border: 'var(--otpds-divider-thickness) solid var(--otpds-color-border-general-tertiary)',
         borderRadius: 'var(--otpds-card-radius-top-left)',
         background: 'var(--otpds-color-background-general-primary)',
-        padding: 'var(--otpds-size-space-s2-sm)',
+        overflow: 'hidden',
         cursor: 'pointer',
       }}
     >
-      {/* 1 ตัวอย่าง component */}
+      {/* 1 ตัวอย่าง component ชนขอบการ์ด ไม่ต้องมีรัศมีของตัวเอง เพราะการ์ดตัดมุมให้แล้ว */}
       <div style={{
         height: 180, display: 'flex', alignItems: 'center', justifyContent: 'center',
-        borderRadius: 'var(--otpds-card-radius-top-left)',
         background: 'var(--otpds-color-background-general-secondary)',
-        overflow: 'hidden',
       }}>
         {big || !Demo ? (
           <span style={{
@@ -178,49 +178,58 @@ const CandidateCard = ({ row, mark, onMark, onMore }: {
         )}
       </div>
 
-      {/* 2 รายละเอียด ชื่ออังกฤษ แท็ก ชื่อไทย ชื่อโปรเจกต์ เรียงบนลงล่าง */}
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s1-xs)' }}>
-        <strong style={{
-          color: 'var(--otpds-color-text-general-heading)',
-          fontFamily: 'var(--otpds-typography-font-family-label-lg)',
-          fontSize: 'var(--otpds-typography-font-size-label-lg)',
-        }}>{row.name}</strong>
-        {/* แท็กแบบ link ยก padding ไปไว้ที่ title ข้างใน ไม่ใช่ที่ตัวแท็ก
-            ข้อความจึงเยื้องเข้ามาจากขอบซ้าย 3px ไม่ตรงกับชื่อและโปรเจกต์ที่ชิดซ้าย
-            ถอยกลับด้วย token ตัวเดียวกัน ไม่ใช้เลขดิบ จะได้ขยับตามถ้าค่าใน Figma เปลี่ยน
-            ขนาดต้องตรงกับ size ของแท็กด้านล่าง ตอนนี้คือ md */}
-        <span style={{ marginLeft: 'calc(var(--otpds-link-tag-title-padding-left-md) * -1)' }}>
-          <Tag shape="link" family={badgeFamily} size="md">{badgeText}</Tag>
-        </span>
-        <span style={{
-          color: 'var(--otpds-color-text-general-text)',
-          fontFamily: 'var(--otpds-typography-font-family-body-xs)',
-          fontSize: 'var(--otpds-typography-font-size-body-xs)',
-        }}>{row.thaiName}</span>
-        <span style={{
-          color: 'var(--otpds-color-text-quaternary-default)',
-          fontFamily: 'var(--otpds-typography-font-family-body-xs)',
-          fontSize: 'var(--otpds-typography-font-size-body-xs)',
-        }}>{row.requestedBy}</span>
-      </div>
+      {/* 2 เนื้อหา แพดดิ้งกับช่องว่างระหว่างบล็อกอยู่ตรงนี้ ไม่ได้อยู่ที่การ์ด */}
+      <div style={{
+        display: 'flex', flexDirection: 'column',
+        gap: 'var(--otpds-size-space-s2-sm)',
+        padding: 'var(--otpds-size-space-s2-sm)',
+      }}>
 
-      {/* 3 แถวล่าง ดูเพิ่มเติมชิดซ้ายให้ตรงกับคอลัมน์ข้อความ เครื่องหมายอยู่ขวา
-          ⚠️ ปุ่มรับกับไม่รับเป็นแค่เครื่องหมายที่ทำไว้ก่อน ไม่ได้แก้ไฟล์อะไรทั้งสิ้น
-             กดซ้ำตัวเดิมคือล้างเครื่องหมาย ของจริงเกิดตอนเอาคำสั่งไปให้คนหรือ agent ทำต่อ */}
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 'var(--otpds-size-space-s1-lg)' }}>
-        <Button family="neutral" hierarchy="secondary" shape="pill" size="xs" rightIcon="arrow-right"
-          onClick={(e) => { e.stopPropagation(); onMore() }}
-        >
-          ดูเพิ่มเติม
-        </Button>
-        <span style={{ display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s1-lg)' }}>
-          <Button family="brand" hierarchy={mark === 'accept' ? 'primary' : 'secondary'} size="xs" leftIcon="check"
-            onClick={(e) => { e.stopPropagation(); onMark(mark === 'accept' ? null : 'accept') }}
-          >รับ</Button>
-          <Button family="error" hierarchy={mark === 'reject' ? 'primary' : 'secondary'} size="xs" leftIcon="close"
-            onClick={(e) => { e.stopPropagation(); onMark(mark === 'reject' ? null : 'reject') }}
-          >ไม่รับ</Button>
-        </span>
+        {/* 2.1 รายละเอียด ชื่ออังกฤษ แท็ก ชื่อไทย ชื่อโปรเจกต์ เรียงบนลงล่าง */}
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s1-xs)' }}>
+          <strong style={{
+            color: 'var(--otpds-color-text-general-heading)',
+            fontFamily: 'var(--otpds-typography-font-family-label-lg)',
+            fontSize: 'var(--otpds-typography-font-size-label-lg)',
+          }}>{row.name}</strong>
+          {/* แท็กแบบ link ยก padding ไปไว้ที่ title ข้างใน ไม่ใช่ที่ตัวแท็ก
+              ข้อความจึงเยื้องเข้ามาจากขอบซ้าย 3px ไม่ตรงกับชื่อและโปรเจกต์ที่ชิดซ้าย
+              ถอยกลับด้วย token ตัวเดียวกัน ไม่ใช้เลขดิบ จะได้ขยับตามถ้าค่าใน Figma เปลี่ยน
+              ขนาดต้องตรงกับ size ของแท็กด้านล่าง ตอนนี้คือ md */}
+          <span style={{ marginLeft: 'calc(var(--otpds-link-tag-title-padding-left-md) * -1)' }}>
+            <Tag shape="link" family={badgeFamily} size="md">{badgeText}</Tag>
+          </span>
+          <span style={{
+            color: 'var(--otpds-color-text-general-text)',
+            fontFamily: 'var(--otpds-typography-font-family-body-xs)',
+            fontSize: 'var(--otpds-typography-font-size-body-xs)',
+          }}>{row.thaiName}</span>
+          <span style={{
+            color: 'var(--otpds-color-text-quaternary-default)',
+            fontFamily: 'var(--otpds-typography-font-family-body-xs)',
+            fontSize: 'var(--otpds-typography-font-size-body-xs)',
+          }}>{row.requestedBy}</span>
+        </div>
+
+        {/* 2.2 แถวล่าง เครื่องหมายอยู่ซ้าย ดูเพิ่มเติมอยู่ขวา ตามภาพตัวอย่างของผู้ใช้
+             ⚠️ ปุ่มรับกับไม่รับเป็นแค่เครื่องหมายที่ทำไว้ก่อน ไม่ได้แก้ไฟล์อะไรทั้งสิ้น
+                กดซ้ำตัวเดิมคือล้างเครื่องหมาย ของจริงเกิดตอนกดคัดลอกคำสั่งที่แถบท้ายหน้า */}
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 'var(--otpds-size-space-s1-lg)' }}>
+          <span style={{ display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s1-lg)' }}>
+            <Button family="brand" hierarchy={mark === 'accept' ? 'primary' : 'secondary'} size="xs" leftIcon="check"
+              onClick={(e) => { e.stopPropagation(); onMark(mark === 'accept' ? null : 'accept') }}
+            >รับ</Button>
+            <Button family="error" hierarchy={mark === 'reject' ? 'primary' : 'secondary'} size="xs" leftIcon="close"
+              onClick={(e) => { e.stopPropagation(); onMark(mark === 'reject' ? null : 'reject') }}
+            >ไม่รับ</Button>
+          </span>
+          <Button family="neutral" hierarchy="secondary" shape="pill" size="xs" rightIcon="arrow-right"
+            onClick={(e) => { e.stopPropagation(); onMore() }}
+          >
+            ดูเพิ่มเติม
+          </Button>
+        </div>
+
       </div>
     </div>
   )
