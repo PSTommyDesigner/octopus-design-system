@@ -90,8 +90,6 @@ const STATUS_BADGE: Record<string, { family: TagFamily; text: string; note: stri
   proposed: { family: 'yellow', text: 'รอตัดสิน', note: 'รอทีมพิจารณา' },
   accepted: { family: 'brand', text: 'รับแล้ว', note: 'รอเข้าระบบออกแบบ' },
   building: { family: 'blue', text: 'กำลังสร้าง', note: 'อยู่ระหว่างทำ' },
-  shipped: { family: 'green', text: 'เข้าระบบแล้ว', note: 'เรียกใช้ได้เลย' },
-  merged: { family: 'green', text: 'รวมเข้าของเดิม', note: 'เป็นตัวเลือกของ component เดิม' },
   rejected: { family: 'neutral', text: 'ไม่รับ', note: 'ดูตัวแทนในหมายเหตุ' },
 }
 
