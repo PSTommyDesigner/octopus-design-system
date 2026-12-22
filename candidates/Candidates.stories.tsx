@@ -165,8 +165,10 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
               <Icon name="warning" size="100%" />
             </span>
             <span style={{
-              fontFamily: 'var(--otpds-typography-font-family-body-sm)',
-              fontSize: 'var(--otpds-typography-font-size-body-sm)',
+              fontFamily: 'var(--otpds-typography-font-family-credit)',
+              fontSize: 'var(--otpds-typography-font-size-credit)',
+              lineHeight: 'var(--otpds-typography-line-height-credit)',
+              letterSpacing: 'var(--otpds-typography-letter-space-credit)',
             }}>คอมโพแนนท์มีขนาดใหญ่</span>
           </span>
         ) : (
