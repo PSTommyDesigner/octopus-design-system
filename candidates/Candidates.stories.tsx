@@ -267,7 +267,7 @@ const Page = () => {
               }}>{s.rows.length} ตัว</span>
             </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))', gap: 'var(--otpds-size-space-s2-sm)' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, minmax(0, 1fr))', gap: 'var(--otpds-size-space-s2-sm)' }}>
               {s.rows.map((r) => (
                 <CandidateCard
                   key={r.id}
