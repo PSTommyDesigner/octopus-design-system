@@ -175,23 +175,14 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
         )}
       </div>
 
-      {/* 2 สถานะซ้าย ดูเพิ่มเติมขวา */}
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 'var(--otpds-size-space-s1-lg)' }}>
-        <Tag shape="link" family={badgeFamily} size="md">{badgeText}</Tag>
-        <Button family="neutral" hierarchy="secondary" shape="pill" size="xs" rightIcon="arrow-right"
-          onClick={(e) => { e.stopPropagation(); onMore() }}
-        >
-          ดูเพิ่มเติม
-        </Button>
-      </div>
-
-      {/* 3 ชื่อ */}
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
+      {/* 2 รายละเอียด ชื่ออังกฤษ แท็ก ชื่อไทย ชื่อโปรเจกต์ เรียงบนลงล่าง */}
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s1-sm)' }}>
         <strong style={{
           color: 'var(--otpds-color-text-general-heading)',
           fontFamily: 'var(--otpds-typography-font-family-label-lg)',
           fontSize: 'var(--otpds-typography-font-size-label-lg)',
         }}>{row.name}</strong>
+        <span><Tag shape="link" family={badgeFamily} size="md">{badgeText}</Tag></span>
         <span style={{
           color: 'var(--otpds-color-text-general-text)',
           fontFamily: 'var(--otpds-typography-font-family-body-xs)',
@@ -204,14 +195,25 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
         }}>{row.requestedBy}</span>
       </div>
 
-      {/* 4 ตัดสินรายตัว ทุกตัวในทะเบียนยังไม่ตัดสิน จึงมีปุ่มทุกการ์ด */}
-      <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s1-lg)' }}>
-        <Button family="brand" hierarchy="primary" size="xs" leftIcon="check"
-          onClick={(e) => { e.stopPropagation(); onVerdict('accept') }}
-        >รับ</Button>
-        <Button family="error" hierarchy="secondary" size="xs" leftIcon="close"
-          onClick={(e) => { e.stopPropagation(); onVerdict('reject') }}
-        >ไม่รับ</Button>
+      {/* 3 แถวล่าง ตัดสินอยู่ซ้าย ดูเพิ่มเติมอยู่ขวา */}
+      {/*   ทุกตัวในทะเบียนยังไม่ตัดสิน จึงมีปุ่มรับไม่รับทุกการ์ด */}
+      <div style={{
+        display: 'flex', alignItems: 'center', justifyContent: 'space-between',
+        gap: 'var(--otpds-size-space-s1-lg)',
+      }}>
+        <span style={{ display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s1-lg)' }}>
+          <Button family="brand" hierarchy="primary" size="xs" leftIcon="check"
+            onClick={(e) => { e.stopPropagation(); onVerdict('accept') }}
+          >รับ</Button>
+          <Button family="error" hierarchy="secondary" size="xs" leftIcon="close"
+            onClick={(e) => { e.stopPropagation(); onVerdict('reject') }}
+          >ไม่รับ</Button>
+        </span>
+        <Button family="neutral" hierarchy="secondary" shape="pill" size="xs" rightIcon="arrow-right"
+          onClick={(e) => { e.stopPropagation(); onMore() }}
+        >
+          ดูเพิ่มเติม
+        </Button>
       </div>
     </div>
   )
