@@ -176,7 +176,7 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
       </div>
 
       {/* 2 รายละเอียด ชื่ออังกฤษ แท็ก ชื่อไทย ชื่อโปรเจกต์ เรียงบนลงล่าง */}
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s1-sm)' }}>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s1-xs)' }}>
         <strong style={{
           color: 'var(--otpds-color-text-general-heading)',
           fontFamily: 'var(--otpds-typography-font-family-label-lg)',
