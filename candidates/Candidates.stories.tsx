@@ -130,15 +130,21 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
   const statusFamily: TagFamily = expired(row) ? 'red' : badge ? badge.family : 'neutral'
   return (
     // แพดดิ้งอยู่ที่การ์ดที่เดียว ของข้างในไม่มีแพดดิ้งของตัวเอง
-    // ตอนเลือกเปลี่ยนแค่พื้นหลัง เส้นขอบคงเดิม
-    <div style={{
-      display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s1-lg)',
-      border: 'var(--otpds-divider-thickness) solid var(--otpds-color-border-general-tertiary)',
-      borderRadius: 'var(--otpds-card-radius-top-left)',
-      background: picked ? 'var(--otpds-color-brand-50)' : 'var(--otpds-color-background-general-primary)',
-      padding: 'var(--otpds-size-space-s2-sm)',
-      transition: 'background-color 0.15s ease',
-    }}>
+    // กดที่ไหนของการ์ดก็เลือกได้ ตัวบอกว่าเลือกอยู่คือช่องติ๊กอย่างเดียว พื้นหลังกับเส้นขอบไม่เปลี่ยน
+    // ⚠️ ช่องติ๊กคือตัวควบคุมจริง การกดที่การ์ดเป็นแค่ทางลัดของเมาส์
+    //    ช่องติ๊กจึงไม่ต้องมี onChange ของตัวเอง เพราะทั้งการกดด้วยเมาส์และการเคาะเว้นวรรค
+    //    ยิงเหตุการณ์ click ที่ลอยขึ้นมาถึงการ์ดอยู่แล้ว ถ้าใส่ทั้งสองที่จะสลับสองรอบแล้วกลับค่าเดิม
+    <div
+      onClick={onPick}
+      style={{
+        display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s1-lg)',
+        border: 'var(--otpds-divider-thickness) solid var(--otpds-color-border-general-tertiary)',
+        borderRadius: 'var(--otpds-card-radius-top-left)',
+        background: 'var(--otpds-color-background-general-primary)',
+        padding: 'var(--otpds-size-space-s2-sm)',
+        cursor: 'pointer',
+      }}
+    >
       {/* 1 ตัวอย่าง component ช่องติ๊กวางทับมุมซ้ายบน */}
       <div style={{
         position: 'relative',
@@ -148,7 +154,7 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
         overflow: 'hidden',
       }}>
         <span style={{ position: 'absolute', top: 'var(--otpds-size-space-s1-lg)', left: 'var(--otpds-size-space-s1-lg)' }}>
-          <Checkbox size="md" checked={picked} onChange={onPick} aria-label={`เลือก ${row.name}`} />
+          <Checkbox size="md" checked={picked} onChange={() => {}} aria-label={`เลือก ${row.name}`} />
         </span>
         {big || !Demo ? (
           <span style={{
@@ -156,12 +162,12 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
             color: 'var(--otpds-color-text-quaternary-default)',
           }}>
             <span aria-hidden="true" style={{ width: 32, height: 32, display: 'inline-flex' }}>
-              <Icon name="image" size="100%" />
+              <Icon name="warning" size="100%" />
             </span>
             <span style={{
               fontFamily: 'var(--otpds-typography-font-family-body-sm)',
               fontSize: 'var(--otpds-typography-font-size-body-sm)',
-            }}>ตัวอย่างคอมโพแนนท์</span>
+            }}>คอมโพแนนท์มีขนาดใหญ่</span>
           </span>
         ) : (
           <span style={{ transform: 'scale(0.78)', transformOrigin: 'center' }}><Demo /></span>
@@ -171,7 +177,9 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
       {/* 2 สถานะซ้าย ดูเพิ่มเติมขวา */}
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 'var(--otpds-size-space-s1-lg)' }}>
         <Tag shape="link" family={statusFamily} size="md">{statusText}</Tag>
-        <Button family="neutral" hierarchy="secondary" shape="pill" size="xs" rightIcon="arrow-right" onClick={onMore}>
+        <Button family="neutral" hierarchy="secondary" shape="pill" size="xs" rightIcon="arrow-right"
+          onClick={(e) => { e.stopPropagation(); onMore() }}
+        >
           ดูเพิ่มเติม
         </Button>
       </div>
@@ -198,8 +206,12 @@ const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
       {/* 4 ตัดสินรายตัว มีเฉพาะตัวที่ยังรอตัดสิน */}
       {isOpen(row) ? (
         <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s1-lg)' }}>
-          <Button family="brand" hierarchy="primary" size="xs" leftIcon="check" onClick={() => onVerdict('accept')}>รับ</Button>
-          <Button family="error" hierarchy="secondary" size="xs" leftIcon="close" onClick={() => onVerdict('reject')}>ไม่รับ</Button>
+          <Button family="brand" hierarchy="primary" size="xs" leftIcon="check"
+            onClick={(e) => { e.stopPropagation(); onVerdict('accept') }}
+          >รับ</Button>
+          <Button family="error" hierarchy="secondary" size="xs" leftIcon="close"
+            onClick={(e) => { e.stopPropagation(); onVerdict('reject') }}
+          >ไม่รับ</Button>
         </div>
       ) : null}
     </div>
