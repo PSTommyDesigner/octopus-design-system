@@ -116,12 +116,15 @@ const Detail = ({ label, children }: { label: string; children: React.ReactNode 
   </div>
 )
 
-const CandidateCard = ({ row, picked, onPick, onMore }: {
+const CandidateCard = ({ row, picked, onPick, onMore, onVerdict }: {
   row: Row; picked: boolean; onPick: () => void; onMore: () => void
+  onVerdict: (verdict: 'accept' | 'reject') => void
 }) => {
   const Demo = demoOf(row.id)
   const badge = STATUS_BADGE[row.status]
   const big = row.size === 'large'
+  const statusText = expired(row) ? 'เลยกำหนด' : badge ? badge.text : row.status
+  const statusFamily: TagFamily = expired(row) ? 'red' : badge ? badge.family : 'neutral'
   return (
     // แพดดิ้งอยู่ที่การ์ดที่เดียว ของข้างในไม่มีแพดดิ้งของตัวเอง
     // ตอนเลือกเปลี่ยนแค่พื้นหลัง เส้นขอบคงเดิม
@@ -133,32 +136,50 @@ const CandidateCard = ({ row, picked, onPick, onMore }: {
       padding: 'var(--otpds-size-space-s2-sm)',
       transition: 'background-color 0.15s ease',
     }}>
-      {/* 1 ตัวอย่าง component */}
+      {/* 1 ตัวอย่าง component ช่องติ๊กวางทับมุมซ้ายบน */}
       <div style={{
-        height: 104, display: 'flex', alignItems: 'center', justifyContent: 'center',
+        position: 'relative',
+        height: 180, display: 'flex', alignItems: 'center', justifyContent: 'center',
         borderRadius: 'var(--otpds-card-radius-top-left)',
         background: 'var(--otpds-color-background-general-secondary)',
         overflow: 'hidden',
       }}>
+        <span style={{ position: 'absolute', top: 'var(--otpds-size-space-s1-lg)', left: 'var(--otpds-size-space-s1-lg)' }}>
+          <Checkbox size="md" checked={picked} onChange={onPick} aria-label={`เลือก ${row.name}`} />
+        </span>
         {big || !Demo ? (
-          <span aria-hidden="true" style={{ width: 32, height: 32, display: 'inline-flex', color: 'var(--otpds-color-text-quaternary-default)' }}>
-            <Icon name="dashboard" size="100%" />
+          <span style={{
+            display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 'var(--otpds-size-space-s1-sm)',
+            color: 'var(--otpds-color-text-quaternary-default)',
+          }}>
+            <span aria-hidden="true" style={{ width: 32, height: 32, display: 'inline-flex' }}>
+              <Icon name="image" size="100%" />
+            </span>
+            <span style={{
+              fontFamily: 'var(--otpds-typography-font-family-body-sm)',
+              fontSize: 'var(--otpds-typography-font-size-body-sm)',
+            }}>ตัวอย่างคอมโพแนนท์</span>
           </span>
         ) : (
-          <span style={{ transform: 'scale(0.72)', transformOrigin: 'center' }}><Demo /></span>
+          <span style={{ transform: 'scale(0.78)', transformOrigin: 'center' }}><Demo /></span>
         )}
       </div>
 
-      {/* 2 รายละเอียด ช่องติ๊กอยู่หน้าชื่อภาษาอังกฤษ */}
+      {/* 2 สถานะซ้าย ดูเพิ่มเติมขวา */}
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 'var(--otpds-size-space-s1-lg)' }}>
+        <Tag shape="link" family={statusFamily} size="sm">{`สถานะ : ${statusText}`}</Tag>
+        <Button family="neutral" hierarchy="secondary" shape="pill" size="sm" rightIcon="arrow-right" onClick={onMore}>
+          ดูเพิ่มเติม
+        </Button>
+      </div>
+
+      {/* 3 ชื่อ */}
       <div style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
-        <span style={{ display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s1-sm)' }}>
-          <Checkbox size="sm" checked={picked} onChange={onPick} aria-label={`เลือก ${row.name}`} />
-          <strong style={{
-            color: 'var(--otpds-color-text-general-heading)',
-            fontFamily: 'var(--otpds-typography-font-family-label-lg)',
-            fontSize: 'var(--otpds-typography-font-size-label-lg)',
-          }}>{row.name}</strong>
-        </span>
+        <strong style={{
+          color: 'var(--otpds-color-text-general-heading)',
+          fontFamily: 'var(--otpds-typography-font-family-label-lg)',
+          fontSize: 'var(--otpds-typography-font-size-label-lg)',
+        }}>{row.name}</strong>
         <span style={{
           color: 'var(--otpds-color-text-general-text)',
           fontFamily: 'var(--otpds-typography-font-family-body-xs)',
@@ -168,23 +189,16 @@ const CandidateCard = ({ row, picked, onPick, onMore }: {
           color: 'var(--otpds-color-text-quaternary-default)',
           fontFamily: 'var(--otpds-typography-font-family-body-xs)',
           fontSize: 'var(--otpds-typography-font-size-body-xs)',
-        }}>ขอโดย {row.requestedBy}</span>
+        }}>{row.requestedBy}</span>
       </div>
 
-      {/* 3 กลุ่มปุ่ม สถานะซ้าย ดูเพิ่มเติมขวา */}
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 'var(--otpds-size-space-s1-lg)' }}>
-        {expired(row)
-          ? <Tag shape="link" family="red" size="sm">เลยกำหนด</Tag>
-          : badge ? <Tag shape="link" family={badge.family} size="sm">{badge.text}</Tag> : <span />}
-        {/* ห่อแท็กด้วยปุ่มจริง เพราะแท็กเป็น span กดด้วยแป้นพิมพ์ไม่ได้ */}
-        <button
-          type="button"
-          onClick={onMore}
-          style={{ appearance: 'none', border: 'none', background: 'transparent', padding: 0, cursor: 'pointer' }}
-        >
-          <Tag shape="link" family="brand" size="sm">ดูเพิ่มเติม</Tag>
-        </button>
-      </div>
+      {/* 4 ตัดสินรายตัว มีเฉพาะตัวที่ยังรอตัดสิน */}
+      {isOpen(row) ? (
+        <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--otpds-size-space-s1-lg)' }}>
+          <Button family="brand" hierarchy="primary" size="sm" leftIcon="check" onClick={() => onVerdict('accept')}>รับ</Button>
+          <Button family="error" hierarchy="secondary" size="sm" leftIcon="close" onClick={() => onVerdict('reject')}>ไม่รับ</Button>
+        </div>
+      ) : null}
     </div>
   )
 }
@@ -261,6 +275,10 @@ const Page = () => {
                   picked={!!picked[r.id]}
                   onPick={() => toggle(r.id)}
                   onMore={() => setOpenId(r.id)}
+                  onVerdict={(verdict) => setSummary({
+                    title: verdict === 'accept' ? `รับเข้า Octopus ${r.thaiName}` : `ไม่รับ ${r.thaiName}`,
+                    text: makeSummary([r], verdict),
+                  })}
                 />
               ))}
             </div>
