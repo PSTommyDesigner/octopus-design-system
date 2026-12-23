@@ -384,7 +384,7 @@
         {
           "type": "h",
           "text": "ของที่เกี่ยวข้อง",
-          "sub": "งานวิจัยอยู่ที่ docs/research/chart-component.md กับ docs/research/pie-chart.md spec สำหรับ AI อยู่ที่ context/components/bar-chart.dsds.yaml กับ pie-chart.dsds.yaml โค้ดอยู่ที่ components/BarChart กับ components/PieChart tooltip ที่ใช้คือชุด tooltip ของหน้า 20 Tooltips และตารางในโหมดดูเป็นตารางคือ Table ของหน้า 28",
+          "sub": "งานวิจัยอยู่ที่ docs/research/chart-component.md กับ docs/research/pie-chart.md spec สำหรับ AI อยู่ที่ context/components/bar-chart.dsds.yaml กับ pie-chart.dsds.yaml โค้ดอยู่ที่ components/BarChart กับ components/PieChart tooltip ที่ใช้คือชุด tooltip ของหน้า 20 Tooltips และตารางในโหมดดูเป็นตารางคือ Table ของหน้า 30",
           "section": true
         }
       ]
