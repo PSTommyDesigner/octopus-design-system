@@ -2,7 +2,7 @@
  * StatCard Octopus Design System
  *
  * กล่องตัวเลขสรุปสำหรับหน้าภาพรวม บอกค่าเดียวที่สำคัญ พร้อมป้ายชื่อ หน่วย และจุดสีที่โยงไปยังกราฟ
- * ตรงกับ component `stat-card` ในไฟล์ออกแบบหน้า 31 Stat Card (node 12112:50)
+ * ตรงกับ component `stat-card` ในไฟล์ออกแบบหน้า 33 Stat Card (node 12112:50)
  * ที่มาของทุกการตัดสินใจ docs/research/stat-card-component.md
  *
  * ⚠️ โครงสร้างเป็น dl dt dd ไม่ใช่ div ซ้อน div

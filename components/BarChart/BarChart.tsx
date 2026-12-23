@@ -2,7 +2,7 @@
  * BarChart Octopus Design System
  *
  * กราฟแท่งแนวตั้งแบบจัดกลุ่ม (grouped) แกน y ได้สองข้าง ผสมเส้นได้หนึ่งชุด ตรงกับ component `bar-chart`
- * ในไฟล์ออกแบบหน้า 29 Chart (node 11797:2) และชิ้นส่วนแท่ง `_bar-chart-bar` (node 11796:5)
+ * ในไฟล์ออกแบบหน้า 31 Chart (node 11797:2) และชิ้นส่วนแท่ง `_bar-chart-bar` (node 11796:5)
  * ที่มาของทุกการตัดสินใจ docs/research/chart-component.md หัวข้อ 9
  *
  * ⚠️ แท่งกับจุดวาดด้วย HTML กับ CSS (flex) เส้นวาดด้วย SVG ไม่ใช้ไลบรารีกราฟ และไม่ยืดด้วย viewBox

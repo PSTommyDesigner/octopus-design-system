@@ -1,26 +1,26 @@
 ---
-title: "28 Table Octopus Design System"
+title: "30 Table Octopus Design System"
 description: "ตารางข้อมูลของโปรดักต์ เซล 17 ชนิด ระยะขอบ 12 เท่ากันทุกด้าน ความสูงมาจากเนื้อหาไม่ได้ตั้งตายตัว"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.1.0"
 last_updated: "2026-11-27"
 status: "active"
 sources_of_truth:
-  figma_page: "28 Table (ไฟล์ QgmoT5) ต้นฉบับเซลอยู่ในเอกสาร Data table"
+  figma_page: "30 Table (ไฟล์ QgmoT5) ต้นฉบับเซลอยู่ในเอกสาร Data table"
   scale_spec: "tokens/scale/table.mjs"
   code: "components/Table"
 ---
 
-# 28 Table Octopus Design System
+# 30 Table Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 
 | ฟิลด์ | รายละเอียด |
 |---|---|
-| **Title** | 28 Table (ตารางข้อมูล) |
+| **Title** | 30 Table (ตารางข้อมูล) |
 | **Description** | ตารางข้อมูลของโปรดักต์ ประกอบจากเซล 17 ชนิดที่ใช้ระยะห่างชุดเดียวกัน |
 | **Target Audience** | Designer เลือกชนิดเซล, Developer ทำโครงตารางจริงและการเข้าถึง, Maintainer ดูแลระยะห่างกับมุมโค้ง |
-| **Source of Truth** | **Figma หน้า 28 Table** สำหรับหน้าตา และ `tokens/scale/table.mjs` สำหรับค่า |
+| **Source of Truth** | **Figma หน้า 30 Table** สำหรับหน้าตา และ `tokens/scale/table.mjs` สำหรับค่า |
 | **Version / Updated** | 1.0.0 (2026-10-15) |
 
 ## 2. วัตถุประสงค์ (Objective & Business Logic)

@@ -1,27 +1,27 @@
 ---
-title: "27 Dropdowns Octopus Design System"
+title: "29 Dropdowns Octopus Design System"
 description: "ช่องเลือกจากรายการ 4 ชุด 51 แบบ พร้อมตัวแปร 41 ตัว ค่าหลักยืมจากช่องกรอกหน้า 13 เพราะเป็นของชนิดเดียวกันที่วางคู่กันในฟอร์มเดียวกัน รวมหน้า Lists (เลขเดิม 27 ยุบไปแล้ว) เข้ามาแล้ว"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.2.0"
 last_updated: "2026-11-26"
 status: "active"
 sources_of_truth:
-  figma_page: "27 Dropdowns (ไฟล์ QgmoT5) ต้นฉบับอยู่ในชุด dropdown, dropdown-menu, _dropdown-option และ _dropdown-group-header"
+  figma_page: "29 Dropdowns (ไฟล์ QgmoT5) ต้นฉบับอยู่ในชุด dropdown, dropdown-menu, _dropdown-option และ _dropdown-group-header"
   scale_spec: "tokens/scale/dropdown.mjs"
   code: "components/Dropdown (ยังไม่ได้ทำ)"
   research: "docs/research/dropdown-component.md"
 ---
 
-# 27 Dropdowns Octopus Design System
+# 29 Dropdowns Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 
 | ฟิลด์ | รายละเอียด |
 |---|---|
-| **Title** | 27 Dropdowns (ช่องเลือกจากรายการ) |
+| **Title** | 29 Dropdowns (ช่องเลือกจากรายการ) |
 | **Description** | ช่องที่กดแล้วเปิดแผงรายการให้เลือกค่าเดียว ใช้ในฟอร์มและแผงตัวกรอง |
 | **Target Audience** | Designer เลือกชนิดและขนาด, Developer ทำโครงการเข้าถึงและพฤติกรรมแผง, Maintainer ดูแลสูตรและด่านตรวจ |
-| **Source of Truth** | **Figma หน้า 27 Dropdowns** และสูตรที่ `tokens/scale/dropdown.mjs` |
+| **Source of Truth** | **Figma หน้า 29 Dropdowns** และสูตรที่ `tokens/scale/dropdown.mjs` |
 | **Version / Updated** | 1.1.0 (2026-10-12) |
 
 ## 2. วัตถุประสงค์ (Objective & Business Logic)

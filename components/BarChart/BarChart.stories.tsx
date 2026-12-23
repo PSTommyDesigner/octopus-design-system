@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite'
 import { BarChart, type BarChartSeries } from './BarChart'
 
 // หน้า Docs จัดกลุ่ม story ตาม parameters.docs.section ดูกติกาที่ .storybook/CustomDocsPage.tsx
-// ไฟล์ออกแบบหน้า 29 Chart มีชุด bar-chart (11797:2) กับชิ้นส่วนแท่ง _bar-chart-bar (11796:5)
+// ไฟล์ออกแบบหน้า 31 Chart มีชุด bar-chart (11797:2) กับชิ้นส่วนแท่ง _bar-chart-bar (11796:5)
 // property ของ bar-chart คือ show-legend show-right-axis และ show-tooltip
 // show-tooltip เป็นภาพตัวอย่างสถานะ hover ในไฟล์ออกแบบ ฝั่งโค้ดชี้หรือโฟกัสหมวดแล้วโผล่เอง ไม่มี prop
 //
@@ -13,7 +13,7 @@ const DAYS = Array.from({ length: 31 }, (_, i) => String(i + 1))
 const NEWS = [80, 66, 58, 71, 47, 57, 75, 80, 45, 28, 47, 57, 66, 58, 71, 31, 75, 45, 51, 47, 80, 66, 58, 47, 71, 31, 57, 75, 45, 28, 47]
 const VIEWS = [216000, 169412, 139765, 105176, 114353, 155294, 194824, 220941, 127059, 126353, 110824, 157412, 217412, 126353, 180000, 69882, 74118, 93176, 126353, 110824, 228000, 170118, 165176, 110824, 187765, 74824, 163765, 177882, 93176, 72706, 110824]
 
-// One CMS ข่าวที่สร้างเป็นแท่งที่แกนขวา การเข้าชมเป็นเส้นที่แกนซ้าย (ไฟล์ออกแบบหน้า 29 Chart ปรับแล้ว)
+// One CMS ข่าวที่สร้างเป็นแท่งที่แกนขวา การเข้าชมเป็นเส้นที่แกนซ้าย (ไฟล์ออกแบบหน้า 31 Chart ปรับแล้ว)
 const ONE_CMS: BarChartSeries[] = [
   { label: 'ข่าวที่สร้าง', values: NEWS, axis: 'right', unit: 'ข่าว' },
   { label: 'การเข้าชม', values: VIEWS, axis: 'left', type: 'line', unit: 'ครั้ง' },
@@ -26,7 +26,7 @@ const TWO_BARS: BarChartSeries[] = [
 const SUMMARY = 'ข่าวที่สร้างและการเข้าชมรายวัน 31 วัน ข่าวสูงสุด 80 ข่าวในวันที่ 1, 8 และ 21 การเข้าชมสูงสุด 228,000 ครั้งในวันที่ 21'
 
 const meta: Meta<typeof BarChart> = {
-  title: 'Organisms (Component)/29 Chart/BarChart Component',
+  title: 'Organisms (Component)/31 Chart/BarChart Component',
   component: BarChart,
   tags: ['autodocs'],
   args: {

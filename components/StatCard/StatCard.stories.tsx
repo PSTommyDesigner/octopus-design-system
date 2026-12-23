@@ -3,9 +3,9 @@ import { StatCard } from './StatCard'
 import { Preview, Labeled, DoDont, Do, Dont } from '../../.storybook/docs-blocks'
 
 // หน้า Docs จัดกลุ่ม story ตาม parameters.docs.section ดูกติกาที่ .storybook/CustomDocsPage.tsx
-// ไฟล์ออกแบบหน้า 31 Stat Card มีชุด stat-card 6 แบบ จากแกน Dot คูณแกน State
+// ไฟล์ออกแบบหน้า 33 Stat Card มีชุด stat-card 6 แบบ จากแกน Dot คูณแกน State
 const meta: Meta<typeof StatCard> = {
-  title: 'Organisms (Component)/31 Stat Card/StatCard Component',
+  title: 'Organisms (Component)/33 Stat Card/StatCard Component',
   component: StatCard,
   tags: ['autodocs'],
   args: { label: 'ข่าวที่สร้าง', value: '1,284', unit: 'ข่าว' },

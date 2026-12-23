@@ -1,6 +1,6 @@
 # Modal in DSDS 0.23 format https://designsystemdocspec.org
 # Facts come from components/Modal/, docs/research/modal-component.md, tokens/scale/modal.mjs, tokens/figma-components.json,
-# tokens/figma-layers/modal.json and the Figma file (page 30 Modal, read 2026-10-28)
+# tokens/figma-layers/modal.json and the Figma file (page 32 Modal, read 2026-10-28)
 # Levels go in this order: must, should, may, should-not, must-not
 # Sections go from broad to narrow: when-to-use before how-to-use, for: all before for: agent
 
@@ -10,7 +10,7 @@ name: Modal
 description: >-
   A dialog in the middle of the screen that opens over the whole page, with a dark blurred backdrop, so the user
   reads or decides one thing before going back to the page. The page behind can't be used or scrolled until it closes.
-  It matches the Figma set modal on page 30 Modal (axes size and header, slots body and footer).
+  It matches the Figma set modal on page 32 Modal (axes size and header, slots body and footer).
   It exists so every dialog in the group's products opens, closes, traps focus and returns focus the same way,
   built on the browser's own dialog element opened with showModal().
 
@@ -190,7 +190,7 @@ refs:
     role: Research on modal components across 11 design systems
   - href: https://www.figma.com/design/QgmoT5Uuvv3elB96F4nsTq/Nation-Design-System?node-id=11804-2106
     rel: design
-    role: Figma page 30 Modal
+    role: Figma page 32 Modal
 
 traits:
   - traitType: variant
@@ -238,5 +238,5 @@ traits:
 
 $extensions:
   com.nationgroup:
-    figmaPage: "30 Modal"
+    figmaPage: "32 Modal"
     figmaSets: [modal]

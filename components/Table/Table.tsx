@@ -1,7 +1,7 @@
 /**
  * Table Octopus Design System
  *
- * ตารางข้อมูลของโปรดักต์ ตรงกับชุดที่ลงท้ายด้วย table-cell ใน Figma หน้า 28 Table (15 ชนิด)
+ * ตารางข้อมูลของโปรดักต์ ตรงกับชุดที่ลงท้ายด้วย table-cell ใน Figma หน้า 30 Table (15 ชนิด)
  * รับข้อมูลเป็น array แล้วกำหนดคอลัมน์ด้วย config ผู้ใช้ไม่ต้องเขียนแถวเอง
  * แต่เปิดช่อง `render` ไว้ให้วาดเนื้อในเซลเองได้เมื่อเซลนั้นเป็นของผสม
  *
@@ -24,7 +24,7 @@ import { Checkbox } from '../Checkbox';
 import { Icon } from '../Icon';
 import styles from './Table.module.css';
 
-/** ชนิดของเซล ตรงกับชุดที่ลงท้ายด้วย table-cell ในหน้า 28 Table */
+/** ชนิดของเซล ตรงกับชุดที่ลงท้ายด้วย table-cell ในหน้า 30 Table */
 export type TableCellVariant =
   | 'text'
   | 'number'

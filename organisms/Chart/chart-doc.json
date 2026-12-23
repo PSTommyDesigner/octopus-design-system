@@ -1,11 +1,11 @@
 {
-  "_comment": "สร้างโดย scripts/extract-figma-atom-doc.mjs จากหน้า 29 Chart ในไฟล์ออกแบบ ห้ามแก้มือ แก้ที่ Figma แล้วรัน npm run figma:atom-doc -- chart",
-  "page": "29 Chart",
+  "_comment": "สร้างโดย scripts/extract-figma-atom-doc.mjs จากหน้า 31 Chart ในไฟล์ออกแบบ ห้ามแก้มือ แก้ที่ Figma แล้วรัน npm run figma:atom-doc -- chart",
+  "page": "31 Chart",
   "documents": [
     {
       "id": "11831:42",
-      "name": "29 Chart Documentation",
-      "title": "29 Chart",
+      "name": "31 Chart Documentation",
+      "title": "31 Chart",
       "subtitle": "กราฟของระบบ ตอนนี้มีชุดเดียวคือ bar-chart กราฟแท่งจัดกลุ่มที่วางชุดข้อมูลแบบเส้นทับได้ แกน y สองฝั่ง และ tooltip ตอนชี้หรือโฟกัส",
       "blocks": [
         {
@@ -393,12 +393,12 @@
       "id": "11835:853",
       "name": "Chart Token",
       "title": "Chart Token",
-      "subtitle": "ตารางจับคู่ชื่อตัวแปรของหน้า 29 Chart ในไฟล์ออกแบบกับชื่อในโค้ด พร้อมค่าจริงทั้งโหมดสว่างและโหมดมืด",
+      "subtitle": "ตารางจับคู่ชื่อตัวแปรของหน้า 31 Chart ในไฟล์ออกแบบกับชื่อในโค้ด พร้อมค่าจริงทั้งโหมดสว่างและโหมดมืด",
       "blocks": [
         {
           "type": "h",
           "text": "เอกสารนี้คืออะไร",
-          "sub": "พจนานุกรมกลางระหว่างคนออกแบบกับคนเขียนโค้ด สำหรับตัวแปรของหน้า 29 Chart ทั้งหมด 33 ตัว อยู่ในคอลเลกชัน component ทุกตัว ใช้ร่วมกันระหว่าง bar-chart กับ pie-chart",
+          "sub": "พจนานุกรมกลางระหว่างคนออกแบบกับคนเขียนโค้ด สำหรับตัวแปรของหน้า 31 Chart ทั้งหมด 33 ตัว อยู่ในคอลเลกชัน component ทุกตัว ใช้ร่วมกันระหว่าง bar-chart กับ pie-chart",
           "section": true
         },
         {
@@ -790,7 +790,7 @@
       "id": "11839:1160",
       "name": "Chart Component Previews",
       "title": "Chart Component Previews",
-      "subtitle": "component จริงของหน้า 29 Chart ตัวใช้งาน bar-chart และชิ้นส่วนฐานที่ขึ้นต้นด้วยขีดล่างอีก 3 ชิ้น",
+      "subtitle": "component จริงของหน้า 31 Chart ตัวใช้งาน bar-chart และชิ้นส่วนฐานที่ขึ้นต้นด้วยขีดล่างอีก 3 ชิ้น",
       "blocks": [
         {
           "type": "h",

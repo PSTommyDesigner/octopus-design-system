@@ -1,7 +1,7 @@
 # BarChart in DSDS 0.23 format https://designsystemdocspec.org
 # Facts come from components/BarChart/ (BarChart.tsx, BarChart.module.css, README.md, BarChart.stories.tsx),
 # docs/research/chart-component.md section 9, tokens/scale/chart.mjs
-# and the Figma page 29 Chart (bar-chart 11797:2, _bar-chart-bar 11796:5, read 2026-10-28, bar and line combo with
+# and the Figma page 31 Chart (bar-chart 11797:2, _bar-chart-bar 11796:5, read 2026-10-28, bar and line combo with
 # the hover state added the same day)
 # Levels go in this order: must, should, may, should-not, must-not
 # The first value of every enum trait is its default
@@ -12,7 +12,7 @@ name: BarChart
 description: >-
   A vertical grouped bar chart with a y axis on the left and an optional y axis on the right, one group of bars per
   category and one bar per bar series, with an optional line series drawn over the bars. Hovering or focusing a category
-  shows a band and a tooltip with the full numbers, and a button swaps the chart for a data table. It matches the Figma component bar-chart on page 29 Chart, first used on the
+  shows a band and a tooltip with the full numbers, and a button swaps the chart for a data table. It matches the Figma component bar-chart on page 31 Chart, first used on the
   One CMS dashboard. It exists so every dashboard draws bars, grid lines, axis labels and the legend with the same
   tokens and gives screen readers the same summary and data table.
 
@@ -248,7 +248,7 @@ refs:
     role: Research on chart components with the decisions in section 9
   - href: https://www.figma.com/design/QgmoT5Uuvv3elB96F4nsTq/Nation-Design-System?node-id=11793-2
     rel: design
-    role: Figma page 29 Chart
+    role: Figma page 31 Chart
 
 traits:
   - traitType: variant
@@ -269,5 +269,5 @@ traits:
 
 $extensions:
   com.nationgroup:
-    figmaPage: "29 Chart"
+    figmaPage: "31 Chart"
     figmaSets: [bar-chart]

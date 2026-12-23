@@ -2,7 +2,7 @@ import type React from 'react'
 import { Dropdown, type DropdownSize } from '../../components/Dropdown'
 import type { SampleRenderer } from '../../foundations/shared/AtomDoc'
 
-// ตารางแปลงชุดในไฟล์ออกแบบ (หน้า 27 Dropdowns) เป็น Dropdown จริงในโค้ด ค่าที่รับมาคือค่าของชิ้นงานใน Figma
+// ตารางแปลงชุดในไฟล์ออกแบบ (หน้า 29 Dropdowns) เป็น Dropdown จริงในโค้ด ค่าที่รับมาคือค่าของชิ้นงานใน Figma
 // ⚠️ แปลงเฉพาะชุด dropdown (ตัวช่อง) ส่วน dropdown-menu, _dropdown-option และ _dropdown-group-header
 //    เป็นแผงและแถวที่อยู่ข้างใน Dropdown โค้ดไม่มี component แยกให้วางเดี่ยว ๆ หน้าเอกสารจึงขึ้นข้อความแทน
 // ⚠️ state=hover focused open error-hover error-focused วาดเป็นภาพนิ่งไม่ได้ เพราะช่องใช้ :hover :focus-visible ของเบราว์เซอร์

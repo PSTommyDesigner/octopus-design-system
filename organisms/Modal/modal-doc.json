@@ -1,11 +1,11 @@
 {
-  "_comment": "สร้างโดย scripts/extract-figma-atom-doc.mjs จากหน้า 30 Modal ในไฟล์ออกแบบ ห้ามแก้มือ แก้ที่ Figma แล้วรัน npm run figma:atom-doc -- modal",
-  "page": "30 Modal",
+  "_comment": "สร้างโดย scripts/extract-figma-atom-doc.mjs จากหน้า 32 Modal ในไฟล์ออกแบบ ห้ามแก้มือ แก้ที่ Figma แล้วรัน npm run figma:atom-doc -- modal",
+  "page": "32 Modal",
   "documents": [
     {
       "id": "11826:253",
-      "name": "30 Modal Documentation",
-      "title": "30 Modal",
+      "name": "32 Modal Documentation",
+      "title": "32 Modal",
       "subtitle": "กล่องโต้ตอบกลางจอ ให้ผู้ใช้ดูหรือตัดสินใจเรื่องเดียวให้จบก่อนกลับไปทำงานต่อ",
       "blocks": [
         {
@@ -417,7 +417,7 @@
         },
         {
           "type": "p",
-          "text": "หน้า 30 มีตัวแปรของตัวเอง 11 ตัว ทุกตัวอยู่ใน collection ชื่อ component ซึ่งเป็นชั้นเดียวที่อนุญาตให้ผูกใช้งานจริง ความกว้าง ระยะขอบ และมุมโค้งมาจากสูตรในไฟล์ tokens scale modal สีฉากหลังชี้ไปที่ color/alpha/constant/black-50 ซึ่งเท่ากันทั้งโหมดสว่างและโหมดมืด",
+          "text": "หน้า 32 มีตัวแปรของตัวเอง 11 ตัว ทุกตัวอยู่ใน collection ชื่อ component ซึ่งเป็นชั้นเดียวที่อนุญาตให้ผูกใช้งานจริง ความกว้าง ระยะขอบ และมุมโค้งมาจากสูตรในไฟล์ tokens scale modal สีฉากหลังชี้ไปที่ color/alpha/constant/black-50 ซึ่งเท่ากันทั้งโหมดสว่างและโหมดมืด",
           "color": "--otpds-color-text-general-supporting-text",
           "stack": "11827:256",
           "stackGap": "--otpds-size-space-s1-lg"

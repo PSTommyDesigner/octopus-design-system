@@ -1,26 +1,26 @@
 ---
-title: "29 Chart Octopus Design System"
+title: "31 Chart Octopus Design System"
 description: "กราฟของระบบ 2 ชุด กราฟแท่งจัดกลุ่มที่วางเส้นทับได้ (bar-chart) และกราฟวงกลมแบบโดนัทที่บอกสัดส่วน (pie-chart)"
 target_audience: ["UI/UX Designer", "Frontend Developer", "Design System Maintainer"]
 version: "1.0.0"
 last_updated: "2026-11-13"
 status: "active"
 sources_of_truth:
-  figma_page: "29 Chart (node 11793:2 ไฟล์ QgmoT5)"
+  figma_page: "31 Chart (node 11793:2 ไฟล์ QgmoT5)"
   scale_spec: "tokens/scale/chart.mjs"
   code: "components/BarChart, components/PieChart"
 ---
 
-# 29 Chart Octopus Design System
+# 31 Chart Octopus Design System
 
 ## 1. ข้อมูลควบคุม (Metadata)
 
 | ฟิลด์ | รายละเอียด |
 |---|---|
-| **Title** | 29 Chart (กราฟ) |
+| **Title** | 31 Chart (กราฟ) |
 | **Description** | กราฟ 2 ชุด `bar-chart` กราฟแท่งแนวตั้งแบบจัดกลุ่มที่วางชุดข้อมูลแบบเส้นทับได้ แกน y สองฝั่ง และ `pie-chart` กราฟวงกลมแบบโดนัท 5 ขนาด มียอดรวมกลางวง |
 | **Target Audience** | Designer เลือกกราฟให้ตรงคำถามของข้อมูล, Developer ส่งข้อมูลและสรุปให้กราฟ, Maintainer ดูแลสีหมวด สูตรขนาดวง และการเข้าถึง |
-| **Source of Truth** | **Figma หน้า 29 Chart** สำหรับหน้าตา, `tokens/scale/chart.mjs` สำหรับตัวเลข, `components/BarChart` กับ `components/PieChart` สำหรับโค้ด |
+| **Source of Truth** | **Figma หน้า 31 Chart** สำหรับหน้าตา, `tokens/scale/chart.mjs` สำหรับตัวเลข, `components/BarChart` กับ `components/PieChart` สำหรับโค้ด |
 | **Version / Updated** | 1.0.0 (2026-11-13) ทั้งสองชุดสถานะ beta |
 
 ## 2. วัตถุประสงค์ (Objective & Business Logic)
@@ -34,7 +34,7 @@ sources_of_truth:
 ### สำหรับ Designer
 
 1. เลือกกราฟจากคำถามของข้อมูล เทียบค่าตามเวลาหรือหลายชุดใช้ `bar-chart` บอกสัดส่วนของทั้งหมดใช้ `pie-chart`
-2. หยิบ instance จากเอกสาร Chart Component Previews หน้า 29 **ห้ามวาดกราฟเอง** ตามกฎใช้ของ DS
+2. หยิบ instance จากเอกสาร Chart Component Previews หน้า 31 **ห้ามวาดกราฟเอง** ตามกฎใช้ของ DS
 3. `bar-chart` ยืดเต็มกรอบแม่ ความสูงพื้นที่กราฟเป็นค่าผังของหน้า ค่าเริ่มต้น 340 ส่วน `pie-chart` เลือกขนาด xs ถึง xl ตามที่ว่าง ค่าตั้งต้น md
 4. ดูสถานะชี้ด้วย property `show-tooltip` ซึ่งเป็นภาพตัวอย่างในไฟล์ออกแบบเท่านั้น ไม่มี prop ในโค้ด
 5. วางกราฟวงกลมบนพื้นหลักเท่านั้น เพราะช่องคั่นระหว่างชิ้นกับรูกลางวงเป็นสีพื้นหลัก

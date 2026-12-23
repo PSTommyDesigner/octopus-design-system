@@ -1,6 +1,6 @@
 /* ⚠️ ไฟล์นี้สร้างอัตโนมัติ ห้ามแก้ตรง ๆ
  *   โครง (วิธีวาด)  แก้ที่ components/Dropdown/Dropdown.base.css
- *   ค่า (ระยะ สี ฯลฯ) แก้ที่ไฟล์ออกแบบ Figma หน้า 27 Dropdowns แล้วรัน  npm run figma:layers -- dropdown  และ  npm run css:generate -- dropdown
+ *   ค่า (ระยะ สี ฯลฯ) แก้ที่ไฟล์ออกแบบ Figma หน้า 29 Dropdowns แล้วรัน  npm run figma:layers -- dropdown  และ  npm run css:generate -- dropdown
  *   spec: tokens/figma-layers/dropdown.json (ดึง 2026-11-11)
  */
 

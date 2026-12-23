@@ -1,11 +1,11 @@
 {
-  "_comment": "สร้างโดย scripts/extract-figma-atom-doc.mjs จากหน้า 27 Dropdowns ในไฟล์ออกแบบ ห้ามแก้มือ แก้ที่ Figma แล้วรัน npm run figma:atom-doc -- dropdowns",
-  "page": "27 Dropdowns",
+  "_comment": "สร้างโดย scripts/extract-figma-atom-doc.mjs จากหน้า 29 Dropdowns ในไฟล์ออกแบบ ห้ามแก้มือ แก้ที่ Figma แล้วรัน npm run figma:atom-doc -- dropdowns",
+  "page": "29 Dropdowns",
   "documents": [
     {
       "id": "11326:834",
-      "name": "27 Dropdowns Documentation",
-      "title": "27 Dropdowns",
+      "name": "29 Dropdowns Documentation",
+      "title": "29 Dropdowns",
       "subtitle": "ช่องเลือกจากรายการ 51 แบบ สำหรับฟอร์มและเมนู",
       "blocks": [
         {

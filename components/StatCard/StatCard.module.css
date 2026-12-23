@@ -4,10 +4,10 @@
  * ไฟล์นี้เขียนมือ ไม่ได้สร้างจาก scripts/generate-component-css.mjs
  *   ตัวสร้างต้องมี spec ชั้นจากไฟล์ออกแบบที่ tokens/figma-layers/<id>.json ซึ่งดึงผ่าน REST API
  *   เครื่องที่ใช้ทำงานออกไป api.figma.com ไม่ได้ จึงยังดึงไม่ได้ (เหมือน BarChart และ Progress)
- *   ถ้าวันหน้าดึง spec ของหน้า 31 Stat Card ได้ ให้แยกเป็น StatCard.base.css
+ *   ถ้าวันหน้าดึง spec ของหน้า 33 Stat Card ได้ ให้แยกเป็น StatCard.base.css
  *   แล้วให้ตัวสร้างเขียนไฟล์นี้แทน
  *
- * ที่มาของค่า ไฟล์ออกแบบหน้า 31 Stat Card ชุด stat-card (node 12112:50)
+ * ที่มาของค่า ไฟล์ออกแบบหน้า 33 Stat Card ชุด stat-card (node 12112:50)
  *   มุมโค้ง    --otpds-stat-card-radius-*   4px ทั้งสี่มุม เท่ากับ card/radius
  *   จุดสี      --otpds-stat-card-dot-size   8px เท่ากับ chart/point-size
  *   ระยะขอบใน  --otpds-size-space-s2-sm     16px

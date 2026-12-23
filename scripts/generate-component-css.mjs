@@ -894,7 +894,7 @@ const AVATAR = {
 }
 
 // ═══════════════════════════════════════════════════════════════════════════════
-// Dropdown: หน้า 27 ช่อง (9 สถานะเหมือนช่องกรอก) แผง option (6 สถานะ) และหัวกลุ่ม คลาสขนาดอยู่ที่ root
+// Dropdown: หน้า 29 ช่อง (9 สถานะเหมือนช่องกรอก) แผง option (6 สถานะ) และหัวกลุ่ม คลาสขนาดอยู่ที่ root
 //   สถานะของช่องเป็น data attribute ของ root + :hover/:focus-visible ของปุ่ม · option ใช้ aria-selected / data-active / aria-disabled
 //   ชั้นข้อความในช่องเป็น placeholder ตอนพัก (ชื่อ token มีคำว่า placeholder) และข้อความที่เลือกตอน hover/focused เหมือน TextField
 // ═══════════════════════════════════════════════════════════════════════════════
@@ -1143,7 +1143,7 @@ const TAG_FIELD = {
 }
 
 // ═══════════════════════════════════════════════════════════════════════════════
-// Modal: หน้า 30 ชุด modal แกน size (sm md lg) กับ header (true false) โครงอ่านทั้งสองค่าของ header
+// Modal: หน้า 32 ชุด modal แกน size (sm md lg) กับ header (true false) โครงอ่านทั้งสองค่าของ header
 //   header=false คือโหมด bare ไม่มีหัว ปุ่มปิดวงกลมลอยมุมบนขวา (คลาส .bare)
 //   ปุ่มปิดเป็น instance ของ IconButton และปุ่มใน footer เป็น instance ของ Button ค่าข้างในเป็นของ component นั้น
 //   body กับ footer เป็นชั้น SLOT ใน Figma ข้อความ placeholder ใน body ให้แค่สีตัวอักษรตั้งต้นของเนื้อหา

@@ -6,7 +6,7 @@ import { ToastStack, type ToastStackItem } from '../Toast'
 import { Preview } from '../../.storybook/docs-blocks'
 
 // หน้า Docs จัดกลุ่ม story ตาม parameters.docs.section ดูกติกาที่ .storybook/CustomDocsPage.tsx
-// ไฟล์ออกแบบหน้า 30 มีชุด modal แกน size (sm md lg) กับ header (true false)
+// ไฟล์ออกแบบหน้า 32 มีชุด modal แกน size (sm md lg) กับ header (true false)
 // ทุก story มีปุ่มเปิด กล่องเปิดด้วย showModal() จึงไม่แสดงค้างในหน้า Docs
 
 type DemoProps = Omit<ModalProps, 'open' | 'onClose'> & { trigger?: string }
@@ -44,7 +44,7 @@ const Paragraphs = ({ count }: { count: number }): ReactNode =>
   ))
 
 const meta: Meta<typeof Demo> = {
-  title: 'Organisms (Component)/30 Modal/Modal Component',
+  title: 'Organisms (Component)/32 Modal/Modal Component',
   component: Demo,
   tags: ['autodocs'],
   args: {

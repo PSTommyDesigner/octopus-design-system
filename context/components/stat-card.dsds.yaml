@@ -1,7 +1,7 @@
 # StatCard in DSDS 0.23 format https://designsystemdocspec.org
 # Facts come from components/StatCard/ (StatCard.tsx, StatCard.module.css, README.md, StatCard.stories.tsx),
 # docs/research/stat-card-component.md, candidates/stat-card/candidate.yaml
-# and the Figma page 31 Stat Card (stat-card 12112:50, built 2026-12-18)
+# and the Figma page 33 Stat Card (stat-card 12112:50, built 2026-12-18)
 # Levels go in this order: must, should, may, should-not, must-not
 # The first value of every enum trait is its default
 
@@ -11,7 +11,7 @@ name: StatCard
 description: >-
   A box that states one summary number on an overview page, with a label above it, an optional unit after it and an
   optional colored dot that ties the box to one data series in a chart on the same page. It matches the Figma component
-  stat-card on page 31 Stat Card, requested by both the ATS and the One CMS dashboards. It exists so every dashboard
+  stat-card on page 33 Stat Card, requested by both the ATS and the One CMS dashboards. It exists so every dashboard
   marks up a label and its number as a description list instead of nested divs, and takes the dot color from the same
   chart series tokens the chart itself uses.
 
@@ -177,7 +177,7 @@ refs:
     role: Research behind every decision, including why it is a description list
   - href: https://www.figma.com/design/QgmoT5Uuvv3elB96F4nsTq/Nation-Design-System?node-id=12111-942
     rel: design
-    role: Figma page 31 Stat Card
+    role: Figma page 33 Stat Card
 
 traits:
   - traitType: variant
@@ -214,5 +214,5 @@ traits:
 
 $extensions:
   com.nationgroup:
-    figmaPage: "31 Stat Card"
+    figmaPage: "33 Stat Card"
     figmaSets: [stat-card]

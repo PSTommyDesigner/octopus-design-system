@@ -4,7 +4,7 @@
  * ไฟล์นี้เขียนมือ ไม่ได้สร้างจาก scripts/generate-component-css.mjs เหมือน BarChart
  *   ตัวสร้างต้องมี spec ชั้นจากไฟล์ออกแบบที่ tokens/figma-layers/<id>.json ซึ่งกราฟยังไม่มี
  *
- * ที่มาของค่า ไฟล์ออกแบบหน้า 29 Chart (pie-chart 12008:1686, _pie-chart-legend-item 12007:1482)
+ * ที่มาของค่า ไฟล์ออกแบบหน้า 31 Chart (pie-chart 12008:1686, _pie-chart-legend-item 12007:1482)
  *   ขนาดวง       --otpds-chart-pie-diameter-<size> กับ --otpds-chart-pie-thickness-<size>
  *   ช่องคั่นชิ้น   --otpds-chart-slice-gap (2) สี --otpds-color-background-general-primary
  *   สีชิ้น        --otpds-chart-color-category-1 ถึง 8 กับ --otpds-chart-color-category-other

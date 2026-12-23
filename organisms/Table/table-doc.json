@@ -1,11 +1,11 @@
 {
-  "_comment": "สร้างโดย scripts/extract-figma-atom-doc.mjs จากหน้า 28 Table ในไฟล์ออกแบบ ห้ามแก้มือ แก้ที่ Figma แล้วรัน npm run figma:atom-doc -- table",
-  "page": "28 Table",
+  "_comment": "สร้างโดย scripts/extract-figma-atom-doc.mjs จากหน้า 30 Table ในไฟล์ออกแบบ ห้ามแก้มือ แก้ที่ Figma แล้วรัน npm run figma:atom-doc -- table",
+  "page": "30 Table",
   "documents": [
     {
       "id": "9415:5878",
-      "name": "28 Table Documentation",
-      "title": "28 Table",
+      "name": "30 Table Documentation",
+      "title": "30 Table",
       "subtitle": "",
       "blocks": [
         {
@@ -317,7 +317,7 @@
         },
         {
           "type": "p",
-          "text": "Lists (เลขเดิม 27 ยุบไปแล้ว) 25 Card Table cell components (ในหน้า 28 Table)"
+          "text": "Lists (เลขเดิม 27 ยุบไปแล้ว) 25 Card Table cell components (ในหน้า 30 Table)"
         }
       ]
     },
@@ -428,7 +428,7 @@
         {
           "type": "h",
           "text": "Data table",
-          "sub": "ตารางข้อมูลสำเร็จรูป instance ประกอบจาก cell/row component (ดูสเปกที่ 28 Table Documentation)",
+          "sub": "ตารางข้อมูลสำเร็จรูป instance ประกอบจาก cell/row component (ดูสเปกที่ 30 Table Documentation)",
           "section": true
         },
         {

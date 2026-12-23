@@ -638,7 +638,7 @@
       }
     },
     "Dropdown": {
-      "figmaPage": "27 Dropdowns",
+      "figmaPage": "29 Dropdowns",
       "figmaSets": [
         "dropdown",
         "dropdown-menu"
@@ -1025,11 +1025,11 @@
       "notes": "ชุด _pagination-number-button กับ _pagination-ellipsis เป็นชิ้นส่วนข้างใน ฝั่งโค้ดไม่ได้เปิดเป็น component แยก"
     },
     "Table": {
-      "figmaPage": "28 Table",
+      "figmaPage": "30 Table",
       "figmaSets": [],
       "axes": {},
       "properties": [],
-      "notes": "หน้า 28 ไม่มีชุดระดับตาราง มีแต่ช่องตาราง 18 ชนิดที่เป็น component เดี่ยว (เพิ่ม currency-table-cell กับ index-table-cell 2026-10-28) กับช่องของเอกสารสีอีก 5 ตัว ฝั่งโค้ดสร้างช่องจาก prop columns ชนิดช่องอยู่ที่ TableCellVariant ไม่ใช่แกน variant number currency index ต่างกันแค่การจัดชิด"
+      "notes": "หน้า 30 ไม่มีชุดระดับตาราง มีแต่ช่องตาราง 18 ชนิดที่เป็น component เดี่ยว (เพิ่ม currency-table-cell กับ index-table-cell 2026-10-28) กับช่องของเอกสารสีอีก 5 ตัว ฝั่งโค้ดสร้างช่องจาก prop columns ชนิดช่องอยู่ที่ TableCellVariant ไม่ใช่แกน variant number currency index ต่างกันแค่การจัดชิด"
     },
     "Icon": {
       "figmaPage": "02 Icon",
@@ -1174,7 +1174,7 @@
       "notes": "ไฟล์ออกแบบมีช่อง tag-1 ถึง tag-5 ฝั่งโค้ดรับเป็น tags รายการเดียว ไม่จำกัดจำนวน (จำกัดด้วย maxTags) สร้างโค้ด 2026-10-27 ตามที่หัวหน้าตัดสิน"
     },
     "BarChart": {
-      "figmaPage": "29 Chart",
+      "figmaPage": "31 Chart",
       "figmaSets": [
         "bar-chart"
       ],
@@ -1196,7 +1196,7 @@
       "notes": "bar-chart เป็น component เดี่ยว ไม่ใช่ชุด variant (node 11797:2) ชิ้นส่วนแท่ง _bar-chart-bar (11796:5) ขึ้นต้นด้วย _ จึงไม่เก็บ ชุดข้อมูล ป้ายแกน และ summary เป็นข้อมูลฝั่งโค้ด ไม่มีคู่ใน Figma"
     },
     "PieChart": {
-      "figmaPage": "29 Chart",
+      "figmaPage": "31 Chart",
       "figmaSets": [
         "pie-chart"
       ],
@@ -1242,7 +1242,7 @@
       "notes": "ชุด pie-chart (node 12008:1686) แกน size 5 ขนาด ชิ้นส่วนแถวคำอธิบายสี _pie-chart-legend-item (12007:1482) ขึ้นต้นด้วย _ จึงไม่เก็บ ข้อมูล หมวด และ summary เป็นข้อมูลฝั่งโค้ด ไม่มีคู่ใน Figma เพิ่ม 2026-11-13"
     },
     "Modal": {
-      "figmaPage": "30 Modal",
+      "figmaPage": "32 Modal",
       "figmaSets": [
         "modal"
       ],
@@ -1328,7 +1328,7 @@
       "notes": "mockup-media เป็นชุดเดียว (11982:151) สร้าง 2026-11-11 เพิ่มแกน ratio 2026-11-12 แทนกรอบสัดส่วน 8 ตัวเดิมของหน้า 10 ข้อความแสดงเฉพาะ lg กับ xl ตามขนาด ไม่มีคุณสมบัติให้เปิดปิด"
     },
     "StatCard": {
-      "figmaPage": "31 Stat Card",
+      "figmaPage": "33 Stat Card",
       "figmaSets": [
         "stat-card"
       ],

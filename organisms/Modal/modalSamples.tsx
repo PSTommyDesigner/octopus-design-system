@@ -5,7 +5,7 @@ import type { IconName } from '../../components/Icon'
 import { Modal, type ModalSize } from '../../components/Modal'
 import type { SampleRenderer } from '../../foundations/shared/AtomDoc'
 
-// ตารางแปลงชุด modal ในไฟล์ออกแบบ (หน้า 30 Modal) เป็น Modal จริงในโค้ด ค่าที่รับมาคือค่าของชิ้นงานใน Figma
+// ตารางแปลงชุด modal ในไฟล์ออกแบบ (หน้า 32 Modal) เป็น Modal จริงในโค้ด ค่าที่รับมาคือค่าของชิ้นงานใน Figma
 // ⚠️ ใช้ prop still ให้กล่องวาดค้างในกรอบตัวอย่าง ไม่เปิดด้วย showModal() ทับทั้งจอ (ผู้ใช้อนุมัติ 2026-11-10)
 // ⚠️ body กับ footer เป็นช่องใส่เนื้อหา (slot) สคริปต์เก็บเนื้อหาไม่ได้ จึงใส่ตามที่วางไว้ในไฟล์ออกแบบ
 //    มีหัว: ข้อความ "พื้นที่เนื้อหา ..." ไม่มีหัว: กรอบภาพ 16:9 พื้น quaternary มุมโค้งของการ์ด

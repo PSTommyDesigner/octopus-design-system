@@ -1,6 +1,6 @@
 # Dropdown
 
-ช่องที่กดแล้วเปิดแผงรายการให้เลือกค่าเดียว ตรงกับ component set ใน Figma หน้า **27 Dropdowns** ครอบคลุมชุด `dropdown` (ช่อง) `dropdown-menu` (แผง) และชุดฐาน `_dropdown-option` กับ `_dropdown-group-header`
+ช่องที่กดแล้วเปิดแผงรายการให้เลือกค่าเดียว ตรงกับ component set ใน Figma หน้า **29 Dropdowns** ครอบคลุมชุด `dropdown` (ช่อง) `dropdown-menu` (แผง) และชุดฐาน `_dropdown-option` กับ `_dropdown-group-header`
 
 ใช้ token จาก `tokens/scale/dropdown.mjs` ซึ่งยืมความสูง ระยะขอบ ช่องไฟ ขนาดไอคอน และมุมโค้งจากช่องกรอกหน้า 13 Input ทั้งก้อน
 

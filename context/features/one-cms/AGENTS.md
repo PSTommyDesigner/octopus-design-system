@@ -101,7 +101,7 @@
 - Dashboard: Banner warning md (beta, empty category), Button neutral secondary semi-rounded md (kept news), Button neutral secondary and error primary (confirm Modal sm), Button pill sm (header menu, brand primary for the current page, neutral tertiary for the rest), Avatar md, TextField md, Tag pill lg neutral (category filter), semi-rounded sm neutral and pill sm neutral (rank card and news detail Modal), Dropdown md, Table, Tabs segmented sm, Pagination md, BarChart, Modal md and lg (beta), MockupMedia image sm and xl (beta), IconButton neutral tertiary xs, AvatarLabel lg, Tabs underline md, Card list
 - Built inside the story from tokens because the system doesn't have them: the rank card `card / pin` (image area, rank box, border and hover, with the system `Tag` inside) and the number card (border, dot and number)
 - NEEDS CLARIFICATION: should the rank card and the number card become Octopus components
-- Chart: the Octopus `BarChart` from page 29 Chart (decided 2026-10-28 to be a system component, not a one-off). The dots on the number cards use the chart's tokens (`chart-color-series-1` for news created, `chart-color-line` with `chart-color-point-fill` for views) so they match the chart. The design file still binds `color-foreground-brand-primary` and `color-utility-u-blue-200`
+- Chart: the Octopus `BarChart` from page 31 Chart (decided 2026-10-28 to be a system component, not a one-off). The dots on the number cards use the chart's tokens (`chart-color-series-1` for news created, `chart-color-line` with `chart-color-point-fill` for views) so they match the chart. The design file still binds `color-foreground-brand-primary` and `color-utility-u-blue-200`
 
 ## Content
 - Thai copy, with Buddhist Era years in dates

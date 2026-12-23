@@ -3,7 +3,7 @@ import { BarChart, type BarChartSeries } from '../../components/BarChart'
 import { PieChart, type PieChartSize } from '../../components/PieChart'
 import type { SampleRenderer } from '../../foundations/shared/AtomDoc'
 
-// ตารางแปลงชุดในไฟล์ออกแบบ (หน้า 29 Chart) เป็น BarChart จริงในโค้ด ค่าที่รับมาคือค่าของชิ้นงานใน Figma
+// ตารางแปลงชุดในไฟล์ออกแบบ (หน้า 31 Chart) เป็น BarChart จริงในโค้ด ค่าที่รับมาคือค่าของชิ้นงานใน Figma
 // ⚠️ แปลงเฉพาะ bar-chart กับ pie-chart ส่วน _bar-chart-bar, _bar-chart-legend-item, _bar-chart-point และ _pie-chart-legend-item เป็นชิ้นส่วนข้างในกราฟ
 //    โค้ดไม่มี component แยกให้วางเดี่ยว ๆ หน้าเอกสารจึงขึ้นข้อความแทน
 // ⚠️ ปิดปุ่ม "ดูเป็นตาราง" เพราะชิ้นงานในไฟล์ออกแบบไม่มีปุ่มนี้ ความสูงจึงตรงแบบ (ปุ่มเป็นการตัดสินใจฝั่งโค้ดเพื่อการเข้าถึง)

@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite'
 import { PieChart, type PieChartDatum } from './PieChart'
 
 // หน้า Docs จัดกลุ่ม story ตาม parameters.docs.section ดูกติกาที่ .storybook/CustomDocsPage.tsx
-// ไฟล์ออกแบบหน้า 29 Chart มีชุด pie-chart (12008:1686) แกน size xs ถึง xl
+// ไฟล์ออกแบบหน้า 31 Chart มีชุด pie-chart (12008:1686) แกน size xs ถึง xl
 // กับชิ้นส่วนแถวคำอธิบายสี _pie-chart-legend-item (12007:1482)
 // property ของ pie-chart คือ show-tooltip show-legend total total-label
 // show-tooltip เป็นภาพตัวอย่างสถานะ hover ในไฟล์ออกแบบ ฝั่งโค้ดชี้หรือโฟกัสชิ้นแล้วโผล่เอง ไม่มี prop
@@ -40,7 +40,7 @@ const VIEWS: PieChartDatum[] = [
 const SUMMARY = 'สัดส่วนข่าวตามหมวด 1,240 ข่าว เศรษฐกิจมากที่สุด 30% รองลงมาการเมือง 22%'
 
 const meta: Meta<typeof PieChart> = {
-  title: 'Organisms (Component)/29 Chart/PieChart Component',
+  title: 'Organisms (Component)/31 Chart/PieChart Component',
   component: PieChart,
   tags: ['autodocs'],
   args: {

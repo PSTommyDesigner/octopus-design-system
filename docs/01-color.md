@@ -86,7 +86,7 @@ sources_of_truth:
 | `tokens/tokens.json/*.json` | source ของ token แยกต่อ collection (W3C DTCG Style Dictionary) |
 | CSS variables (`--otpds-color-*`) | output ที่ใช้ในโค้ด |
 | Figma หน้า `01 Color` | source ฝั่งดีไซน์ (Figma Variables) |
-| Figma หน้า `28 Table` | cell ตาราง (ชุดที่ลงท้ายด้วย `-color-cell` และ `-table-cell`) ตารางในหน้า 01 ใช้ instance ดึงจากที่นี่ |
+| Figma หน้า `30 Table` | cell ตาราง (ชุดที่ลงท้ายด้วย `-color-cell` และ `-table-cell`) ตารางในหน้า 01 ใช้ instance ดึงจากที่นี่ |
 
 ## 5. ข้อควรระวังและปัญหาที่พบบ่อย (Constraints)
 

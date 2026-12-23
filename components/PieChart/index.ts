@@ -1,5 +1,5 @@
 /**
- * PieChart กราฟวงกลมแบบโดนัท มียอดรวมกลางวง Octopus Design System หน้า 29 Chart
+ * PieChart กราฟวงกลมแบบโดนัท มียอดรวมกลางวง Octopus Design System หน้า 31 Chart
  */
 export {
   PieChart,

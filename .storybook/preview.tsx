@@ -89,7 +89,7 @@ const preview: Preview = {
             '19 Toasts & Banners', '20 Tooltips', '21 Tags', '22 Badge', '23 Progress Bars', '24 Pagination', '25 Card', '26 Dividers',
           ],
           'Organisms (Component)',
-          ['27 Dropdowns', '28 Table', '29 Chart', '30 Modal', '31 Stat Card'],
+          ['29 Dropdowns', '30 Table', '31 Chart', '32 Modal', '33 Stat Card'],
           'Template (Composition)',
           'Page (Prototype)',
           // ท้ายสุดเสมอ: ของที่ยังไม่ใช่ component ของระบบ ไม่ให้ปนกับของที่ออกแล้ว

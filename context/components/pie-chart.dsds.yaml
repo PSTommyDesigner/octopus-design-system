@@ -1,7 +1,7 @@
 # PieChart in DSDS 0.23 format https://designsystemdocspec.org
 # Facts come from components/PieChart/ (PieChart.tsx, PieChart.module.css, README.md, PieChart.stories.tsx),
 # docs/research/pie-chart.md section 10.1, tokens/scale/chart.mjs
-# and the Figma page 29 Chart (pie-chart 12008:1686, _pie-chart-legend-item 12007:1482, read 2026-11-13)
+# and the Figma page 31 Chart (pie-chart 12008:1686, _pie-chart-legend-item 12007:1482, read 2026-11-13)
 # Levels go in this order: must, should, may, should-not, must-not
 # The first value of every enum trait is its default
 
@@ -12,7 +12,7 @@ description: >-
   A donut chart with the total in the middle and a legend below, one slice per category, starting at 12 o'clock and
   going clockwise. It names up to maxSlices categories and folds the rest into one gray slice at the end. Hovering or
   focusing a slice keeps its color full, dims the other slices and shows a tooltip with the full number and share, and a
-  button swaps the chart for a data table. It matches the Figma component pie-chart on page 29 Chart, first used on the
+  button swaps the chart for a data table. It matches the Figma component pie-chart on page 31 Chart, first used on the
   One CMS dashboard. It exists so every dashboard draws shares of a whole with the same colors, gaps and legend, and
   gives screen readers the same summary and data table.
 
@@ -242,7 +242,7 @@ refs:
     role: Research on the pie chart with the decisions in section 10.1
   - href: https://www.figma.com/design/QgmoT5Uuvv3elB96F4nsTq/Nation-Design-System?node-id=12008-1686
     rel: design
-    role: Figma pie-chart on page 29 Chart
+    role: Figma pie-chart on page 31 Chart
 
 traits:
   - traitType: variant
@@ -283,5 +283,5 @@ traits:
 
 $extensions:
   com.nationgroup:
-    figmaPage: "29 Chart"
+    figmaPage: "31 Chart"
     figmaSets: [pie-chart]

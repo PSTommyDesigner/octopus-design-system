@@ -277,7 +277,7 @@
     ]
   },
   "dropdown": {
-    "page": "27 Dropdowns",
+    "page": "29 Dropdowns",
     "depth": 5,
     "reference": "Dropdown Component Previews",
     "families": [
@@ -340,7 +340,7 @@
     ]
   },
   "modal": {
-    "page": "30 Modal",
+    "page": "32 Modal",
     "depth": 3,
     "reference": "Modal Component Previews",
     "families": [
