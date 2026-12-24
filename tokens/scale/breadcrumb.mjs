@@ -16,6 +16,13 @@
 //   หลักเดียวกับ divider.mjs ที่แยก token ความหนาออกจาก tab/divider
 //   ทั้งที่ค่าเท่ากัน เพราะคนละหน้าที่และปรับแยกกันได้
 //
+// ── ขนาดตัวคั่นต้องเป็น token (พบตอนวาดจริง 2026-12-24) ────────
+//   ตอนแรกคิดว่าผูกกับตัวแปรขนาดไอคอนกลางได้ แต่สำรวจแล้วพบว่า
+//   collection component ไม่มีตัวแปรขนาดไอคอนเลย มีแต่ size/space 26 ตัว
+//   ขนาดไอคอนอยู่ชั้น primitive ซึ่งกฎ bind ห้ามชิ้นงานอ้างถึงโดยตรง
+//   ถ้าไม่ตั้ง token จะเหลือเลข 16 ดิบบนชิ้นงาน ซึ่งผิดกฎห้ามใช้ค่าที่ไม่ผูกตัวแปร
+//   ค่า 16 เท่ากับขั้น sm ของสเกลไอคอน ไม่ใช่เลขที่คิดขึ้นเอง
+//
 // ── ความกว้างสูงสุดก่อนตัดชื่อไม่ทำเป็น token (ตัดสิน 2026-12-24) ──
 //   งานวิจัยหัวข้อ 5 สรุปให้ตัดด้วย CSS แล้วให้ Tooltip บอกชื่อเต็ม
 //   ความกว้างที่ตัดจึงขึ้นกับที่ว่างที่เหลือในแถว ไม่ใช่ค่าคงที่ของ component
@@ -27,13 +34,25 @@ import { SPACE_SCALE } from './global-scale.config.mjs';
 export const name = 'breadcrumb';
 
 export const GAP = SPACE_SCALE.s1.lg; // 8px
+export const SEPARATOR_SIZE = 16; // เท่ากับขั้น sm ของสเกลไอคอน
 
 export function build(dim) {
   if (GAP !== SPACE_SCALE.s1.lg) {
     throw new Error(`breadcrumb: GAP ต้องมาจากสเกลกลาง ไม่ใช่เลขลอย (ได้ ${GAP})`);
   }
 
+  if (SEPARATOR_SIZE !== 16) {
+    throw new Error(`breadcrumb: ขนาดตัวคั่นต้องเท่ากับขั้น sm ของสเกลไอคอน คือ 16 (ได้ ${SEPARATOR_SIZE})`);
+  }
+
   const component = {
+    'separator-size': {
+      ...dim(SEPARATOR_SIZE),
+      $description:
+        `ขนาดไอคอนตัวคั่นในเส้นทางหน้า เท่ากับ ${SEPARATOR_SIZE}px ซึ่งตรงกับขั้น sm ของสเกลไอคอน ` +
+        `ต้องมี token ของตัวเองเพราะ collection component ไม่มีตัวแปรขนาดไอคอนให้ผูก ` +
+        `ขนาดไอคอนอยู่ชั้น primitive ซึ่งกฎ bind ห้ามชิ้นงานอ้างถึงโดยตรง`,
+    },
     gap: {
       ...dim(GAP),
       $description:

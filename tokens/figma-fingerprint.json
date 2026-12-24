@@ -282,7 +282,8 @@
     "component::stat-card/dot-size": "1:h8e452",
     "component::breadcrumb/gap": "1:9yergn",
     "component::stepper/connector-thickness": "1:1nfkubr",
-    "component::stepper/gap": "2:1vcheay"
+    "component::stepper/gap": "2:1vcheay",
+    "component::breadcrumb/separator-size": "1:1y4gm3o"
   },
   "groupsValue": {
     "primitive::color/base": "60:9jlreo",
@@ -556,8 +557,9 @@
     "component::stat-card/dot-size": "1:ep8qc3",
     "component::breadcrumb/gap": "1:197gdr6",
     "component::stepper/connector-thickness": "1:d3vdm0",
-    "component::stepper/gap": "2:14k7xml"
+    "component::stepper/gap": "2:14k7xml",
+    "component::breadcrumb/separator-size": "1:96s7su"
   },
   "$noteValue": "ลายนิ้วมือของ \"ค่า\" รายกลุ่ม เฉพาะ collection ที่มี mode เดียว คือ component กับ primitive ใช้ปิดช่องที่ด่านเทียบชื่ออย่างเดียวจับไม่ได้ เช่น ชื่อครบแต่ค่าผิด (เพิ่ม 2026-10-15)",
-  "$lastPartialRefresh": "รีเฟรชเฉพาะกลุ่ม 2026-12-24 เพิ่ม component::breadcrumb/gap component::stepper/connector-thickness และ component::stepper/gap ตอนสร้างตัวแปรของสอง component ใหม่ คำนวณลายนิ้วมือจากตัวแปรจริงใน Figma ด้วยสูตรเดียวกับสคริปต์ตรวจ แล้วได้ groups ตรงกับฝั่งโค้ดทั้งสามกลุ่ม ก่อนหน้านี้ 2026-12-18 รีเฟรช component::chart/color component::stat-card/radius และ component::stat-card/dot-size"
+  "$lastPartialRefresh": "รีเฟรชเฉพาะกลุ่ม 2026-12-24 เพิ่ม component::breadcrumb/gap component::breadcrumb/separator-size component::stepper/connector-thickness และ component::stepper/gap ตอนสร้างตัวแปรของสอง component ใหม่ คำนวณลายนิ้วมือจากตัวแปรจริงใน Figma ด้วยสูตรเดียวกับสคริปต์ตรวจ แล้วได้ groups ตรงกับฝั่งโค้ดทั้งสามกลุ่ม ก่อนหน้านี้ 2026-12-18 รีเฟรช component::chart/color component::stat-card/radius และ component::stat-card/dot-size"
 }
