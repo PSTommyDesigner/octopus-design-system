@@ -28,5 +28,7 @@ import * as divider from './divider.mjs';
 import * as chart from './chart.mjs';
 import * as modal from './modal.mjs';
 import * as mockupMedia from './mockup-media.mjs';
+import * as breadcrumb from './breadcrumb.mjs';
+import * as stepper from './stepper.mjs';
 
-export const COMPONENTS = [avatar, button, input, badge, card, tag, linkButton, infoCard, docTable, table, toggle, checkbox, radio, slider, tabs, toast, banner, tooltip, progress, pagination, dropdown, divider, chart, modal, mockupMedia];
+export const COMPONENTS = [avatar, button, input, badge, card, tag, linkButton, infoCard, docTable, table, toggle, checkbox, radio, slider, tabs, toast, banner, tooltip, progress, pagination, dropdown, divider, chart, modal, mockupMedia, breadcrumb, stepper];

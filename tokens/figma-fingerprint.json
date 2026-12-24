@@ -279,7 +279,10 @@
     "component::chart/slice-gap": "1:d7sifh",
     "component::chart/pie": "10:1f2vdq6",
     "component::stat-card/radius": "4:1uqyswf",
-    "component::stat-card/dot-size": "1:h8e452"
+    "component::stat-card/dot-size": "1:h8e452",
+    "component::breadcrumb/gap": "1:9yergn",
+    "component::stepper/connector-thickness": "1:1nfkubr",
+    "component::stepper/gap": "2:1vcheay"
   },
   "groupsValue": {
     "primitive::color/base": "60:9jlreo",
@@ -550,8 +553,11 @@
     "component::chart/slice-gap": "1:18gqeaq",
     "component::chart/pie": "10:1xl3me1",
     "component::stat-card/radius": "4:qw0hpr",
-    "component::stat-card/dot-size": "1:ep8qc3"
+    "component::stat-card/dot-size": "1:ep8qc3",
+    "component::breadcrumb/gap": "1:197gdr6",
+    "component::stepper/connector-thickness": "1:d3vdm0",
+    "component::stepper/gap": "2:14k7xml"
   },
   "$noteValue": "ลายนิ้วมือของ \"ค่า\" รายกลุ่ม เฉพาะ collection ที่มี mode เดียว คือ component กับ primitive ใช้ปิดช่องที่ด่านเทียบชื่ออย่างเดียวจับไม่ได้ เช่น ชื่อครบแต่ค่าผิด (เพิ่ม 2026-10-15)",
-  "$lastPartialRefresh": "2026-12-17 รีเฟรช component::chart/color หลังเพิ่ม series-3 ถึง series-6 · 2026-12-18 เพิ่ม component::stat-card/radius และ component::stat-card/dot-size หลังสร้างตัวแปรของ stat-card ทั้งสองรอบอ่านยืนยันจาก Figma จริงว่าชื่อ ค่า และ scope ตรงกับฝั่งโค้ด กลุ่มอื่นยังเป็นของ capturedAt เดิม"
+  "$lastPartialRefresh": "รีเฟรชเฉพาะกลุ่ม 2026-12-24 เพิ่ม component::breadcrumb/gap component::stepper/connector-thickness และ component::stepper/gap ตอนสร้างตัวแปรของสอง component ใหม่ คำนวณลายนิ้วมือจากตัวแปรจริงใน Figma ด้วยสูตรเดียวกับสคริปต์ตรวจ แล้วได้ groups ตรงกับฝั่งโค้ดทั้งสามกลุ่ม ก่อนหน้านี้ 2026-12-18 รีเฟรช component::chart/color component::stat-card/radius และ component::stat-card/dot-size"
 }
