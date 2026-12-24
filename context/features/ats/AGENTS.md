@@ -91,7 +91,7 @@
 - Opens from a division row on page 1. Breadcrumb: ภาพรวม › <division>
 - Order: the division name with "ฝ่ายใน <company code> <company name>" under it, month, this month's result, two boxes, the result of the last 6 months, the division's apps
 - This month's result MUST show "<n> / 2 แอป" with a `ProgressBar` and the same status `Badge` as the division row on page 1
-- The two boxes "แอปที่อยู่ขั้น 16 ถึง 19" and "แอปทั้งหมดของฝ่าย" only show numbers and can't be pressed
+- REVOKED 2026-12-24: the rule that the two boxes only show numbers and can't be pressed. Every box on page 2 MUST be pressable as a whole and open a `Modal` listing the projects it counts (set by the user 2026-12-24): ขึ้น production ครั้งแรก <month> lists the division's projects first in production that month, โปรเจกต์ที่รอขึ้น production lists those on staging, โปรเจกต์ทั้งหมดของฝ่าย lists all of them. A name in the modal opens page 4 and closes the modal; the footer button ปิด closes it; an empty group shows an empty state. The first box stays full width with the two number boxes on the row under it
 - The last 6 months MUST be counted backwards from the apps' first production month. The chart is the `BarChart` with the apps as bars and the target of 2 as a line
 - NEEDS CLARIFICATION: the wireframe marks a month that reached the target with a darker bar. `BarChart` can't color one bar, so the target line stands in
 - The app list MUST put apps first in production this month first, then apps not in production yet from the Phase closest to production, then apps from earlier months, newest first. Each row shows the current step or the production date, and opens page 4
@@ -132,12 +132,12 @@
 - This is the user's decision and departs from the Toast rule "must not use Toast for the error summary of a form on submit": the field errors still carry the message at the fields, and the error toast stays until closed
 - TextField has no success state (Toast rule and TextField rule), so nothing turns green on success
 
-### Stat tiles use StatCard (user set 2026-12-18)
-- The division-page number tiles use the StatCard component (beta)
-- REVOKED 2026-12-24 for page 1: the four overview tiles used StatCard with a separate LinkButton below each card, because StatCard can be clickable as a whole only as a link (`href`) and has no `onClick` (a `dl` can't sit inside a `button`, component README and stat-card.dsds.yaml). Side by side with the production box the two styles didn't match, so the user set every page-1 number box (the four tiles and ไม่มี Repo) to the production box's style: tile border, an inner button with label body/sm and value "<n> <unit>" title/xl, the note body/xs inside the box, the whole box opening its `Modal` and changing colour on hover and press
-- The red-number rule for negative-meaning tiles (set 2026-11-30) is revoked: values use StatCard's standard color
-- No `series` prop on these cards: they do not represent a data series of the chart on the same page
-- The production hero box with per-project target slots stays an app-specific box, not a StatCard
+### Number boxes are pressable (user set 2026-12-24, replaces "Stat tiles use StatCard" of 2026-12-18)
+- Every number box in ATS (page 1 and page 2) MUST be pressable as a whole and open a `Modal` with the data it counts. No box only shows a number, and no box needs a separate "ดูรายชื่อ" button under it
+- They don't use StatCard: StatCard can be pressed as a whole only as a link (`href`) and has no `onClick`, because a `dl` can't sit inside a `button` (component README and stat-card.dsds.yaml), so it can't open a `Modal`. The 2026-12-18 StatCard boxes with a separate LinkButton below were replaced the same day the user saw them next to the production box
+- Every box uses the production box's style: tile border, an inner button with the label body/sm and the value "<n> <unit>" title/xl (page 2's first box keeps display/sm with its `ProgressBar`), the note body/xs inside the box when it has one, the whole box changing colour on hover and press
+- Values use the standard heading colour; the red-number rule for negative-meaning boxes (set 2026-11-30) stays revoked
+- The production box with per-project target slots is still the only box with slots for the target; โปรเจกต์ไม่มี Repo has its own plain number buttons (see its section)
 
 ### Desktop layout width (user set 2026-11-30)
 - On desktop every page caps its content width at token `--otpds-grid-breakpoint-desktop` and centers it; no page is full-bleed and no page uses a narrower cap than the others
