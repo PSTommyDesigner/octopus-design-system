@@ -156,6 +156,13 @@ export const AllTypes: Story = {
           <Labeled label="link"><Tag shape="link">#เศรษฐกิจ</Tag></Labeled>
         </Preview>
       </Labeled>
+      <Labeled label="ไอคอนขวา กดได้กับกดไม่ได้">
+        <Preview>
+          <Labeled label="rightIcon บอกสถานะ กดไม่ได้"><Tag shape="pill" family="brand" hierarchy="primary" rightIcon={<Icon name="check" size="100%" />}>Phase 1</Tag></Labeled>
+          <Labeled label="closable เป็นปุ่มปิด กดได้"><Tag shape="pill" family="brand" hierarchy="primary" closable onClose={() => {}}>Phase 1</Tag></Labeled>
+          <Labeled label="ส่งทั้งคู่ ปุ่มปิดชนะ"><Tag shape="pill" family="brand" hierarchy="primary" rightIcon={<Icon name="check" size="100%" />} closable onClose={() => {}}>Phase 1</Tag></Labeled>
+        </Preview>
+      </Labeled>
       <Labeled label="ไอคอนล้วน 3 ชนิด (ไม่มีทรงแคปซูล)">
         <Preview>
           <Labeled label="มุมมน"><Tag shape="semi-rounded" iconOnly icon={<Icon name="star" size="100%" />} label="รายการโปรด">{undefined}</Tag></Labeled>

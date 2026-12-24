@@ -28,6 +28,7 @@
 | `imageSrc` | string | ไม่มี | ใช้กับ `leading="left-image"` |
 | `checked` | boolean | ไม่มี | ใช้กับ `leading="left-checkbox"` |
 | `leftIcon` | ReactNode | | ไอคอนด้านซ้าย ตรงกับ `left-icon` กับ `left-icon-swap` ส่งไอคอนเข้ามาเท่ากับเปิด ไม่ส่งเท่ากับปิด |
+| `rightIcon` | ReactNode | | ไอคอนด้านขวาที่กดไม่ได้ ตรงกับ `right-icon` กับ `right-icon-swap` ใช้บอกสถานะ ไม่ใช่การกระทำ |
 | `closable` | boolean | `false` | แสดงปุ่มปิด ค่าตั้งต้นปิดตรงกับไฟล์ออกแบบ ตรงกับ `right-icon` |
 | `closeIcon` | ReactNode | กากบาท | ไอคอนของปุ่มปิด ตรงกับ `right-icon-swap` |
 | `iconOnly` | boolean | `false` | โหมดไอคอนล้วน ตรงกับชุด `icon-tag` `circular-icon-tag` `link-icon-tag` |

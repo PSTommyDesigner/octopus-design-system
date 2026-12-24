@@ -1103,14 +1103,15 @@
           "tag-title": "children",
           "left-icon": "leftIcon",
           "left-icon-swap": "leftIcon",
-          "right-icon": "closable",
-          "right-icon-swap": "closeIcon",
+          "right-icon": "rightIcon",
+          "right-icon-swap": "rightIcon",
           "swap-icon": "icon"
         }
       },
       "accepted": {
         "state": "สถานะ default กับ hover มาจาก pseudo-class ของ CSS ส่วน disabled เป็น prop disabled อยู่แล้ว ไม่ต้องมีแกนให้เลือกเอง"
-      }
+      },
+      "notes": "tag เป็นชุดใหญ่ ช่องไอคอนขวาในไฟล์ออกแบบเป็นช่องเดียว แต่ฝั่งโค้ดมีสองทาง rightIcon เมื่อเป็นไอคอนบอกสถานะที่กดไม่ได้ ซึ่งเป็นกรณีทั่วไปจึงจับคู่ไว้ที่ตารางด้านบน และ closable กับ closeIcon เมื่อช่องนั้นเป็นปุ่มปิดที่กดได้ ซึ่งเป็นกรณีเฉพาะ ถ้าส่งทั้งคู่ปุ่มปิดชนะ เพราะเป็นการกระทำที่ผู้ใช้ต้องกดได้ ส่วนไอคอนสถานะแค่บอกข้อมูล rightIcon เพิ่มเมื่อ 2026-12-24 ตอนทำ Stepper ซึ่งต้องการไอคอนสถานะที่ไม่ใช่ปุ่ม ก่อนหน้านั้นช่องนี้จับคู่กับ closable อย่างเดียว ทำให้ไอคอนสถานะต้องกลายเป็นปุ่มปลอม"
     },
     "TagField": {
       "figmaPage": "13 Input",

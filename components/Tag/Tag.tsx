@@ -94,6 +94,11 @@ export interface TagProps extends Omit<React.HTMLAttributes<HTMLSpanElement>, 'c
    * แสดงปุ่มปิด ค่าตั้งต้นปิด ตรงกับคุณสมบัติ `right-icon` ในไฟล์ออกแบบ
    * (เปลี่ยนชื่อจาก `icon` เป็น `right-icon` เมื่อ 2026-10-15 ตอนเพิ่มไอคอนซ้าย)
    */
+  /** ไอคอนด้านขวาที่กดไม่ได้ ตรงกับ `right-icon` กับ `right-icon-swap` ในไฟล์ออกแบบ
+   *  ใช้บอกสถานะ ไม่ใช่การกระทำ เช่นไอคอนสถานะของแต่ละ Phase ใน Stepper
+   *  ⚠️ ไฟล์ออกแบบมีช่องขวาช่องเดียว ถ้าส่งทั้ง `closable` และ `rightIcon` ปุ่มปิดจะชนะ
+   *     เพราะปุ่มปิดเป็นการกระทำที่ผู้ใช้ต้องกดได้ ส่วนไอคอนสถานะแค่บอกข้อมูล */
+  rightIcon?: React.ReactNode;
   closable?: boolean;
   /** ไอคอนของปุ่มปิด ตรงกับ `right-icon-swap` ค่าตั้งต้นเป็นกากบาท ส่งเองต้องใส่ `size="100%"` เหมือน `leftIcon` */
   closeIcon?: React.ReactNode;
@@ -157,6 +162,7 @@ export function Tag({
   imageSrc,
   checked,
   leftIcon,
+  rightIcon,
   closable = false,
   closeIcon,
   iconOnly = false,
@@ -239,6 +245,9 @@ export function Tag({
         <span className={styles.content}>
           {showLeftIcon ? <span className={styles.icon} aria-hidden="true">{leftIcon}</span> : null}
           <span className={styles.title}>{children}</span>
+          {rightIcon && !(closable && !disabled) ? (
+            <span className={styles.icon} aria-hidden="true">{rightIcon}</span>
+          ) : null}
           {closable && !disabled ? (
             <button
               type="button"
