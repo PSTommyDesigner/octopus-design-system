@@ -64,7 +64,7 @@ source: "figma.root.children ผ่าน use_figma (get_metadata คืน page
 | 25 | Card | `7130:26` | 43 |
 | 26 | Dividers | `7130:30` | 3 |
 | 27 | Breadcrumb | `12136:3` | 2 |
-| 28 | Stepper | `12136:4` | 0 |
+| 28 | Stepper | `12136:4` | 2 |
 
 ### Organisms (Component)
 
