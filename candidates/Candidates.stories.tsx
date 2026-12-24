@@ -297,6 +297,17 @@ const Page = () => {
         </p>
       </header>
 
+      {sections.length === 0 ? (
+        <p style={{
+          margin: 0, color: 'var(--otpds-color-text-general-text)',
+          fontFamily: 'var(--otpds-typography-font-family-body-md)',
+          fontSize: 'var(--otpds-typography-font-size-body-md)',
+        }}>
+          ตอนนี้ไม่มีข้อเสนอค้างตัดสิน ทุกตัวที่เคยเสนอมาถูกรับเข้าระบบหรือไม่รับไปแล้ว
+          ถ้าโปรเจกต์ย่อยต้องการของที่ระบบยังไม่มี ให้เสนอเข้ามาตามกติกาใน docs/rules/component-candidate.md
+        </p>
+      ) : null}
+
       {sections.map((s) => (
         <section key={s.id} style={{
           display: 'flex', flexDirection: 'column', gap: 'var(--otpds-size-space-s2-md)',

@@ -458,6 +458,8 @@ Use these only inside that component's own code. Never on a screen and never on 
 | `--otpds-modal-*` | 11 |
 | `--otpds-mockup-media-*` | 5 |
 | `--otpds-stat-card-*` | 5 |
+| `--otpds-breadcrumb-*` | 2 |
+| `--otpds-stepper-*` | 3 |
 
 ## Primitives (never use)
 

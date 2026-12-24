@@ -1,0 +1,203 @@
+# Stepper in DSDS 0.23 format https://designsystemdocspec.org
+# Facts come from components/Stepper/ (Stepper.tsx, Stepper.module.css, README.md, Stepper.stories.tsx),
+# docs/research/stepper-component.md, candidates/stepper/candidate.yaml
+# and the Figma page 28 Stepper (_stepper-phase and stepper, built 2026-12-24)
+# Levels go in this order: must, should, may, should-not, must-not
+# The first value of every enum trait is its default
+
+kind: component
+id: stepper
+name: Stepper
+description: >-
+  A row that states how far a piece of work has got, as a small number of phases with a status each and the sub step
+  it is on written out underneath. It matches the Figma components _stepper-phase and stepper on page 28 Stepper,
+  requested by ATS, whose app release path has 20 steps in 4 phases. It exists so a long path can be read at a glance
+  on a narrow screen, which 20 steps in a row cannot.
+
+metadata:
+  owner: Octopus Design System team
+  updated: {date: 2026-12-24}
+  tags: [data-display]
+  status: {status: beta}
+  aliases: [_stepper-phase, stepper, เส้นทางขั้นตอน]
+
+sections:
+  - kind: guidelines
+    for: all
+    framing: when-to-use
+    items:
+      - level: should
+        statement: >-
+          Use to state where a piece of work stands, where the reader watches the work rather than doing it, such as
+          an app release path or a request moving between teams.
+        checkedBy: manual
+      - level: should
+        statement: >-
+          Use where the path has more steps than fit in a row. Group them into phases and name the step in the
+          description, rather than drawing every step.
+        checkedBy: manual
+      - level: must-not
+        statement: >-
+          Use as the progress indicator of a form the reader fills in across several screens. That is a wizard, which
+          this is not, and its steps are reachable.
+        checkedBy: manual
+      - level: must-not
+        statement: >-
+          Use to show where a page sits in the hierarchy of a site. Use a breadcrumb.
+        alternatives:
+          - to: breadcrumb
+        checkedBy: manual
+
+  - kind: guidelines
+    for: all
+    items:
+      - level: must
+        statement: >-
+          Pass exactly one phase with status current, or none at all when nothing has started. Two or more break
+          aria-current, which may mark one step only.
+        checkedBy: manual
+      - level: must
+        statement: >-
+          Pass the phases in the order they happen. The row states an order, so a reordered array states the wrong
+          thing.
+        checkedBy: manual
+      - level: should
+        statement: >-
+          Name the sub step the work is on in description, with its number where the path numbers its steps, so the
+          reader can tell 8 of 20 from 16 of 20.
+        checkedBy: manual
+      - level: should
+        statement: >-
+          Pass label where the page holds more than one of these, so each has a different name.
+        checkedBy: manual
+      - level: may
+        statement: >-
+          Leave date out on a phase that has not got a date yet. The line is dropped rather than left empty.
+        checkedBy: manual
+      - level: should-not
+        statement: >-
+          Pass more than about six phases. The columns get too narrow to read, which is the problem this component
+          exists to solve.
+        checkedBy: manual
+      - level: must-not
+        statement: >-
+          Wrap it in a link or a button, or put one inside a phase. The whole row states a status and is not
+          reachable, so anything clickable inside it misleads the reader.
+        checkedBy: manual
+
+  - kind: guidelines
+    for: all
+    items:
+      - level: must
+        statement: >-
+          Each status icon carries a name for assistive technology that states the status, not the picture. The icon
+          for a phase not yet reached is a cross, and its name is still "not reached", never "failed".
+        evidence:
+          - href: https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html
+            role: WCAG 2.2 SC 1.1.1 (A)
+        checkedBy: manual
+      - level: must
+        statement: >-
+          The phases are an ordered list inside a named section, so assistive technology states how many phases there
+          are and what the whole row is.
+        evidence:
+          - href: https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html
+            role: WCAG 2.2 SC 1.3.1 (A)
+        checkedBy: manual
+      - level: must
+        statement: >-
+          The connector between two phases is hidden from assistive technology. It is a picture of the order the list
+          already states.
+        checkedBy: manual
+      - level: must-not
+        statement: >-
+          Rely on the colour of the pill alone to state a status. Every status also carries its own icon and its own
+          name.
+        evidence:
+          - href: https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html
+            role: WCAG 2.2 SC 1.4.1 (A)
+        checkedBy: manual
+
+  - kind: guidelines
+    for: agent
+    items:
+      - level: must
+        statement: >-
+          Read docs/research/stepper-component.md before changing the shape. The phase summary was chosen there
+          against the usual step row, with the numbers for why 20 steps do not fit a 360 wide screen.
+        checkedBy: manual
+      - level: must
+        statement: >-
+          Where a phase that is blocked has to be shown one day, give it an icon that is not the cross. The cross is
+          taken, it means not reached. The system already has warning and block.
+        checkedBy: manual
+      - level: must-not
+        statement: >-
+          Give the connector its own colour per phase. It takes the colour of the phase to its right, so the row reads
+          as where the work is heading.
+        checkedBy: manual
+
+  - kind: definitions
+    for: all
+    items:
+      - term: phase
+        definition: One group of steps, stated as a pill with a status, a name and the sub step the work is on.
+      - term: connector
+        definition: The line from one phase to the next. It takes the colour of the phase on its right.
+      - term: sub step
+        definition: One step inside a phase. It is written in the description rather than drawn, because there are
+          more of them than fit in a row.
+
+refs:
+  - href: ../../components/Stepper/Stepper.tsx
+    rel: source
+    role: Import Stepper from components/Stepper
+  - href: ../../components/Stepper/README.md
+    rel: relates-to
+    role: Usage and props in Thai
+  - href: ../../components/Stepper/Stepper.stories.tsx
+    rel: demo
+    role: Storybook stories (npm run storybook)
+  - href: ../../docs/research/stepper-component.md
+    rel: relates-to
+    role: Research behind the phase summary shape and the icon decision
+  - href: ../../tokens/scale/stepper.mjs
+    rel: relates-to
+    role: Where the three stepper tokens come from
+  - href: https://www.figma.com/design/QgmoT5Uuvv3elB96F4nsTq/Nation-Design-System?node-id=12136-4
+    rel: design
+    role: Figma page 28 Stepper
+
+traits:
+  - traitType: variant
+    kind: enum
+    id: status
+    description: >-
+      Where one phase stands. It picks the pill colour and the status icon.
+    values:
+      - id: complete
+        description: Finished. Brand pill, check icon.
+      - id: current
+        description: Being worked on now. Amber pill with a ring around it, clock icon. At most one phase has this.
+      - id: upcoming
+        description: Not reached yet. White pill with a border, cross icon, named "not reached".
+  - traitType: variant
+    kind: enum
+    id: connector
+    description: >-
+      The status of the phase to the right, which is the colour the connector takes. The component reads it from the
+      next phase, it is not passed in.
+    values:
+      - id: none
+        description: The last phase, which has no connector.
+      - id: complete
+        description: The next phase is finished, so the line is the brand colour.
+      - id: current
+        description: The next phase is being worked on, so the line is amber.
+      - id: upcoming
+        description: The next phase is not reached, so the line is grey.
+
+$extensions:
+  com.nationgroup:
+    figmaPage: "28 Stepper"
+    figmaSets: [_stepper-phase, stepper]

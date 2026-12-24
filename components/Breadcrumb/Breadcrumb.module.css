@@ -1,0 +1,103 @@
+/*
+ * Breadcrumb (Octopus Design System)
+ *
+ * ไฟล์นี้เขียนมือ ไม่ได้สร้างจาก scripts/generate-component-css.mjs
+ *   ตัวสร้างต้องมี spec ชั้นจากไฟล์ออกแบบที่ tokens/figma-layers/<id>.json ซึ่งดึงผ่าน REST API
+ *   เครื่องที่ใช้ทำงานออกไป api.figma.com ไม่ได้ จึงยังดึงไม่ได้ (เหมือน StatCard BarChart และ Progress)
+ *   ถ้าวันหน้าดึง spec ของหน้า 27 Breadcrumb ได้ ให้แยกเป็น Breadcrumb.base.css
+ *   แล้วให้ตัวสร้างเขียนไฟล์นี้แทน
+ *
+ * ที่มาของค่า ไฟล์ออกแบบหน้า 27 Breadcrumb ชุด _breadcrumb-item กับ breadcrumb
+ *   ช่องไฟ      --otpds-breadcrumb-gap             8px ทั้งรอบตัวคั่นและระหว่างชั้น
+ *   ตัวคั่น     --otpds-breadcrumb-separator-size  16px สี text/general/text
+ *   ชั้นปัจจุบัน typography label/md สี text/general/heading
+ *   ชั้นที่กดได้ มาจาก LinkButton ตระกูล brand ขนาด md ไม่มีค่าของตัวเอง
+ */
+
+.nav {
+  display: block;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: var(--otpds-breadcrumb-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-width: 0;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: var(--otpds-breadcrumb-gap);
+  min-width: 0;
+}
+
+/* ชั้นสุดท้ายยืดได้น้อยที่สุด จึงเป็นตัวแรกที่ถูกบีบเมื่อที่ไม่พอ
+   ตั้งใจให้ชั้นกลางคงรูปไว้ก่อน เพราะชื่อหน้ากลางมักสั้นกว่าและอ่านรวมกันเป็นเส้นทาง */
+.item:last-child {
+  min-width: 0;
+  flex: 0 1 auto;
+}
+
+.separator {
+  display: inline-flex;
+  flex: none;
+  width: var(--otpds-breadcrumb-separator-size);
+  height: var(--otpds-breadcrumb-separator-size);
+  color: var(--otpds-color-text-general-text);
+}
+
+/* ตัดชื่อยาวด้วย CSS ข้อความเต็มยังอยู่ใน DOM โปรแกรมอ่านหน้าจอจึงได้ชื่อเต็ม
+   ห้ามตัดสตริงในโค้ดแทน เพราะชื่อเต็มจะหายไปจริง */
+.link,
+.current {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.current {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--otpds-breadcrumb-gap);
+  color: var(--otpds-color-text-general-heading);
+  font-family: var(--otpds-typography-font-family-label-md);
+  font-size: var(--otpds-typography-font-size-label-md);
+  font-weight: var(--otpds-typography-font-weight-label-md);
+  line-height: var(--otpds-typography-line-height-label-md);
+  letter-spacing: var(--otpds-typography-letter-space-label-md);
+}
+
+.currentIcon {
+  display: inline-flex;
+  flex: none;
+  width: var(--otpds-breadcrumb-separator-size);
+  height: var(--otpds-breadcrumb-separator-size);
+}
+
+.ellipsis {
+  display: inline-flex;
+  flex: none;
+  color: var(--otpds-color-text-general-text);
+  font-family: var(--otpds-typography-font-family-label-md);
+  font-size: var(--otpds-typography-font-size-label-md);
+  line-height: var(--otpds-typography-line-height-label-md);
+}
+
+/* ซ่อนจากสายตาแต่ยังอ่านออกเสียงได้ ใช้บอกว่ามีชั้นที่ถูกซ่อนไว้ */
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}

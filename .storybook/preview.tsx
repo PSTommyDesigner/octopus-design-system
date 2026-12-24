@@ -86,7 +86,7 @@ const preview: Preview = {
           'Molecules (Element)',
           [
             '10 Frame', '11 Avatar', '12 Buttons', '13 Input', '14 Toggles', '15 Checkbox', '16 Radio', '17 Sliders', '18 Tabs',
-            '19 Toasts & Banners', '20 Tooltips', '21 Tags', '22 Badge', '23 Progress Bars', '24 Pagination', '25 Card', '26 Dividers',
+            '19 Toasts & Banners', '20 Tooltips', '21 Tags', '22 Badge', '23 Progress Bars', '24 Pagination', '25 Card', '26 Dividers', '27 Breadcrumb', '28 Stepper',
           ],
           'Organisms (Component)',
           ['29 Dropdowns', '30 Table', '31 Chart', '32 Modal', '33 Stat Card'],

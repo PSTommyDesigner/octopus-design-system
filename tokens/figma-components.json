@@ -1359,6 +1359,67 @@
         "properties": {}
       },
       "notes": "stat-card เป็นชุดเดียว (12112:50) ไม่มี component property ในไฟล์ออกแบบ ข้อความทั้งสามจุดเป็นข้อความในชั้นโดยตรง ฝั่งโค้ดรับเป็น prop label value unit"
+    },
+    "Breadcrumb": {
+      "figmaPage": "27 Breadcrumb",
+      "figmaSets": [
+        "_breadcrumb-item",
+        "breadcrumb"
+      ],
+      "axes": {
+        "type": [
+          "link",
+          "current"
+        ],
+        "separator": [
+          "false",
+          "true"
+        ]
+      },
+      "properties": [],
+      "map": {
+        "axes": {},
+        "properties": {}
+      },
+      "accepted": {
+        "type": "ไฟล์ออกแบบแยกชั้นที่กดได้กับชั้นปัจจุบันเป็นแกน ฝั่งโค้ดตัดสินเองจากตำแหน่งในรายการ ตัวสุดท้ายของ items คือหน้าปัจจุบันเสมอและไม่ใช่ลิงก์ ไม่ควรให้คนที่เรียกใช้ตั้งเอง เพราะจะทำให้มี aria-current มากกว่าหนึ่งหรือไม่มีเลย",
+        "separator": "ไฟล์ออกแบบแยกเป็นแกนเพราะชั้นแรกไม่มีตัวคั่น ฝั่งโค้ดตัดสินเองจากตำแหน่ง ชั้นแรกไม่มี ชั้นที่เหลือมี ไม่มี prop ให้ตั้ง"
+      },
+      "notes": "ไฟล์ออกแบบมีสองชุด _breadcrumb-item เป็นชิ้นส่วนฐาน 4 แบบ และ breadcrumb เป็นแถวสำเร็จสามชั้น ฝั่งโค้ดเป็น component เดียวที่รับ items แล้วสร้างชั้นเอง ชั้นที่กดได้เป็น LinkButton ตระกูล brand ขนาด md ตัวคั่นเป็น Icon arrow-right จึงไม่มี component property ของตัวเอง"
+    },
+    "Stepper": {
+      "figmaPage": "28 Stepper",
+      "figmaSets": [
+        "_stepper-phase",
+        "stepper"
+      ],
+      "axes": {
+        "status": [
+          "complete",
+          "current",
+          "upcoming"
+        ],
+        "connector": [
+          "none",
+          "complete",
+          "current",
+          "upcoming"
+        ]
+      },
+      "properties": [],
+      "map": {
+        "axes": {
+          "status": {
+            "prop": "phases",
+            "note": "ฝั่งโค้ดอยู่ในแต่ละรายการของ phases เป็นช่อง status ไม่ใช่ prop ของทั้งแถบ"
+          }
+        },
+        "properties": {}
+      },
+      "accepted": {
+        "connector": "แกนนี้บอกสถานะของ Phase ถัดไป เพราะเส้นเชื่อมรับสีของ Phase ทางขวาของมัน ฝั่งโค้ดอ่านจาก phases ตัวถัดไปเอง ไม่มี prop ให้ตั้ง และ Phase สุดท้ายไม่มีเส้น"
+      },
+      "notes": "ไฟล์ออกแบบมีสองชุด _stepper-phase เป็นชิ้นส่วนฐาน 12 แบบ และ stepper เป็นแถวสำเร็จสี่ Phase ป้าย Phase เป็น instance ของ pill-tag ขนาด md ตระกูล brand yellow และ neutral secondary ตามสถานะ ไอคอนสถานะเป็น check schedule close ของระบบ ผ่าน prop rightIcon ของ Tag ซึ่งเพิ่มพร้อม component นี้"
     }
   }
 }

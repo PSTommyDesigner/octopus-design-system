@@ -139,6 +139,9 @@ refs:
   - href: ./components/bar-chart.dsds.yaml
     rel: file
     role: BarChart
+  - href: ./components/breadcrumb.dsds.yaml
+    rel: file
+    role: Breadcrumb
   - href: ./components/button.dsds.yaml
     rel: file
     role: Button
@@ -196,6 +199,9 @@ refs:
   - href: ./components/stat-card.dsds.yaml
     rel: file
     role: StatCard
+  - href: ./components/stepper.dsds.yaml
+    rel: file
+    role: Stepper
   - href: ./components/table.dsds.yaml
     rel: file
     role: Table

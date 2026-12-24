@@ -47,7 +47,13 @@ const expired = []
 const today = new Date().toISOString().slice(0, 10)
 
 const folders = fs.readdirSync(DIR, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name)
-if (folders.length === 0) errors.push('ไม่พบโฟลเดอร์ candidate ใน candidates/')
+// ทะเบียนว่างไม่ใช่ความผิดพลาด แปลว่าไม่มีข้อเสนอค้างตัดสิน ซึ่งเป็นสถานะที่ดี
+// ของเดิมถือว่าเป็น error ซึ่งทำให้ด่านแดงตอนที่ทุกอย่างถูกต้องที่สุด
+// เจอตอน 2026-12-24 ที่สร้าง breadcrumb กับ stepper เสร็จแล้วลบสองโฟลเดอร์สุดท้ายทิ้ง
+if (folders.length === 0) {
+  console.log('\n✓ ทะเบียน candidate ว่าง ไม่มีข้อเสนอค้างตัดสิน\n')
+  process.exit(0)
+}
 
 for (const folder of folders) {
   const file = path.join(DIR, folder, 'candidate.yaml')

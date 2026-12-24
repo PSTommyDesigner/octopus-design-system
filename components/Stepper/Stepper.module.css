@@ -1,0 +1,100 @@
+/*
+ * Stepper (Octopus Design System)
+ *
+ * ไฟล์นี้เขียนมือ ไม่ได้สร้างจาก scripts/generate-component-css.mjs
+ *   เหตุผลเดียวกับ Breadcrumb StatCard BarChart และ Progress
+ *   เครื่องที่ใช้ทำงานออกไป api.figma.com ไม่ได้ จึงดึง spec ชั้นมาไม่ได้
+ *   ถ้าวันหน้าดึง spec ของหน้า 28 Stepper ได้ ให้แยกเป็น Stepper.base.css
+ *
+ * ที่มาของค่า ไฟล์ออกแบบหน้า 28 Stepper ชุด _stepper-phase กับ stepper
+ *   เส้นเชื่อม  --otpds-stepper-connector-thickness  2px
+ *   ป้ายลงข้อความ --otpds-stepper-gap-pill-to-text   12px
+ *   ระหว่างบรรทัด --otpds-stepper-gap-text-row        4px
+ *   ป้าย Phase  มาจาก Tag ทรงแคปซูลขนาด md ไม่มีค่าของตัวเอง
+ *
+ * สีเส้นเชื่อม รับสีของ Phase ทางขวาของมัน จึงเลือกจาก data-next ไม่ใช่สถานะของตัวเอง
+ *   ค่าที่ใช้ตรงกับสีพื้นของป้ายในแต่ละสถานะ และสีเทาตรงกับเส้นขอบของป้ายที่ยังไม่ถึง
+ *   ⚠️ ห้ามใช้ border/general/tertiary กับเส้นนี้ ลองแล้วมองไม่เห็นบนพื้นหลังหน้า
+ *      เพราะเป็น #f2f4f7 ซึ่งแทบเท่าพื้นหลัง #eef5ff ของไฟล์ออกแบบ
+ */
+
+.root {
+  display: block;
+}
+
+.list {
+  display: flex;
+  align-items: flex-start;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* ทุก Phase กว้างเท่ากันและกระจายเต็มที่ว่าง ไม่ใช่ห่างกันเป็นค่าคงที่
+   บนจอแคบให้ตกบรรทัดได้ เพราะสี่ช่องยังอ่านรู้เรื่องเมื่อเป็นสองแถว */
+.phase {
+  display: flex;
+  flex-direction: column;
+  gap: var(--otpds-stepper-gap-pill-to-text);
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.pillRow {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+/* วงแหวนรอบป้ายของ Phase ที่กำลังทำ ดึงสายตาไปที่ตำแหน่งปัจจุบัน */
+.currentPill {
+  outline: var(--otpds-stepper-connector-thickness) solid var(--otpds-color-utility-u-yellow-500);
+  outline-offset: 0;
+}
+
+.connector {
+  flex: 1 1 auto;
+  height: var(--otpds-stepper-connector-thickness);
+  min-width: var(--otpds-size-space-s2-sm);
+  background: var(--otpds-color-utility-u-gray-300);
+}
+
+.connector[data-next='complete'] { background: var(--otpds-color-background-brand-solid); }
+.connector[data-next='current']  { background: var(--otpds-color-utility-u-yellow-600); }
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--otpds-stepper-gap-text-row);
+  min-width: 0;
+}
+
+.title {
+  color: var(--otpds-color-text-general-heading);
+  font-family: var(--otpds-typography-font-family-label-md);
+  font-size: var(--otpds-typography-font-size-label-md);
+  font-weight: var(--otpds-typography-font-weight-label-md);
+  line-height: var(--otpds-typography-line-height-label-md);
+  letter-spacing: var(--otpds-typography-letter-space-label-md);
+}
+
+.description,
+.date {
+  color: var(--otpds-color-text-general-text);
+  font-family: var(--otpds-typography-font-family-body-sm);
+  font-size: var(--otpds-typography-font-size-body-sm);
+  line-height: var(--otpds-typography-line-height-body-sm);
+  letter-spacing: var(--otpds-typography-letter-space-body-sm);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
