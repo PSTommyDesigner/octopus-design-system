@@ -143,7 +143,7 @@
 ### Number boxes are pressable (user set 2026-12-24, replaces "Stat tiles use StatCard" of 2026-12-18)
 - Every number box in ATS (page 1 and page 2) MUST be pressable as a whole and open a `Modal` with the data it counts. No box only shows a number, and no box needs a separate "ดูรายชื่อ" button under it
 - They don't use StatCard: StatCard can be pressed as a whole only as a link (`href`) and has no `onClick`, because a `dl` can't sit inside a `button` (component README and stat-card.dsds.yaml), so it can't open a `Modal`. The 2026-12-18 StatCard boxes with a separate LinkButton below were replaced the same day the user saw them next to the production box
-- Every box uses the production box's style: tile border, an inner button with the label body/sm and the value "<n> <unit>" title/xl (page 2's first box keeps display/sm, with page 1's number buttons in place of a `ProgressBar` from 2026-12-24), the note body/xs inside the box when it has one, the whole box changing colour on hover and press
+- Every box uses the production box's style: tile border, an inner button with the label body/sm and the value "<n> <unit>" title/xl on every page, page 2's first box included (it kept display/sm from its `ProgressBar` days by mistake until the user caught the mismatch 2026-12-25; it has page 1's number buttons in place of a `ProgressBar` from 2026-12-24), the note body/xs inside the box when it has one, the whole box changing colour on hover and press
 - Values use the standard heading colour; the red-number rule for negative-meaning boxes (set 2026-11-30) stays revoked
 - The production box with per-project target slots is still the only box with slots for the target; โปรเจกต์ไม่มี Repo has its own plain number buttons (see its section)
 
