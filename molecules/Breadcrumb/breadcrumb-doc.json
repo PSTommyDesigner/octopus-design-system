@@ -1,0 +1,475 @@
+{
+  "_comment": "สร้างโดย scripts/extract-figma-atom-doc.mjs จากหน้า 27 Breadcrumb ในไฟล์ออกแบบ ห้ามแก้มือ แก้ที่ Figma แล้วรัน npm run figma:atom-doc -- breadcrumb",
+  "page": "27 Breadcrumb",
+  "documents": [
+    {
+      "id": "12153:549",
+      "name": "27 Breadcrumb Documentation",
+      "title": "27 Breadcrumb Documentation",
+      "subtitle": "เส้นทางหน้าแบบ breadcrumb บอกว่าผู้ใช้อยู่หน้าไหนและกลับขึ้นไปชั้นบนได้ทางไหน",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "ภาพรวม",
+          "sub": "breadcrumb คือเส้นทางหน้าที่บอกว่าผู้ใช้อยู่ตรงไหนของโครงสร้างเว็บ และกลับขึ้นไปชั้นบนได้ทางไหน ชั้นสุดท้ายคือหน้าปัจจุบันเสมอและกดไม่ได้ ชั้นก่อนหน้าทุกชั้นกดได้",
+          "section": true
+        },
+        {
+          "type": "components",
+          "vertical": false,
+          "items": [
+            {
+              "type": "component",
+              "set": "breadcrumb",
+              "props": {},
+              "label": "",
+              "width": 257,
+              "height": 26
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "ชนิดของชั้น",
+          "sub": "ชั้นมีสองชนิด ชั้นที่กดได้ใช้ link-button สีแบรนด์ ส่วนชั้นปัจจุบันเป็นข้อความธรรมดาสีเข้มและกดไม่ได้ ความต่างนี้บอกผู้ใช้ว่าอันไหนพาไปที่อื่นได้",
+          "section": true
+        },
+        {
+          "type": "p",
+          "text": "ชั้นที่กดได้",
+          "color": "--otpds-button-color-link-brand-text-default",
+          "textStyle": "label-lg"
+        },
+        {
+          "type": "p",
+          "text": "หน้าปัจจุบัน",
+          "color": "--otpds-color-text-general-heading",
+          "textStyle": "label-lg"
+        },
+        {
+          "type": "h",
+          "text": "ลูกศรคั่น",
+          "sub": "ลูกศรคั่นเป็นคุณสมบัติของชั้น ไม่ใช่ชิ้นแยก ชั้นแรกไม่มีลูกศร ชั้นที่สองเป็นต้นไปมีลูกศรนำหน้า ลูกศรเป็นไอคอนของระบบและซ่อนจากโปรแกรมอ่านหน้าจอ",
+          "section": true
+        },
+        {
+          "type": "p",
+          "text": "ชั้นแรก ไม่มีลูกศร",
+          "color": "--otpds-button-color-link-brand-text-default",
+          "textStyle": "label-lg"
+        },
+        {
+          "type": "p",
+          "text": "ชั้นถัดไป มีลูกศร",
+          "color": "--otpds-button-color-link-brand-text-default",
+          "textStyle": "label-lg"
+        },
+        {
+          "type": "h",
+          "text": "จำนวนชั้น",
+          "sub": "สองชั้นคือสั้นที่สุดที่ยังมีประโยชน์ ถ้าเหลือชั้นเดียวก็ไม่ต้องใส่ breadcrumb เลย เกินสี่ชั้นให้ตัดชั้นกลางทิ้งด้วย maxItems โดยเก็บชั้นแรกกับชั้นปัจจุบันไว้เสมอ",
+          "section": true
+        },
+        {
+          "type": "p",
+          "text": "ภาพรวม",
+          "color": "--otpds-button-color-link-brand-text-default",
+          "textStyle": "label-lg"
+        },
+        {
+          "type": "p",
+          "text": "ตั้งค่า",
+          "color": "--otpds-color-text-general-heading",
+          "textStyle": "label-lg"
+        },
+        {
+          "type": "p",
+          "text": "ภาพรวม",
+          "color": "--otpds-button-color-link-brand-text-default",
+          "textStyle": "label-lg"
+        },
+        {
+          "type": "p",
+          "text": "จัดการ role",
+          "color": "--otpds-button-color-link-brand-text-default",
+          "textStyle": "label-lg"
+        },
+        {
+          "type": "p",
+          "text": "เพิ่มผู้ใช้",
+          "color": "--otpds-color-text-general-heading",
+          "textStyle": "label-lg"
+        },
+        {
+          "type": "h",
+          "text": "ชื่อยาว",
+          "sub": "ชื่อที่ยาวเกินกรอบตัดด้วย CSS เฉพาะชั้นปัจจุบัน ข้อความเต็มยังอยู่ใน DOM โปรแกรมอ่านหน้าจอจึงได้ชื่อเต็ม ห้ามตัดสตริงในโค้ดเพราะชื่อเต็มจะหายไปจริง และห้ามบีบหลายชั้นพร้อมกัน",
+          "section": true
+        },
+        {
+          "type": "p",
+          "text": "ภาพรวม",
+          "color": "--otpds-button-color-link-brand-text-default",
+          "textStyle": "label-lg"
+        },
+        {
+          "type": "p",
+          "text": "จัดการ role",
+          "color": "--otpds-button-color-link-brand-text-default",
+          "textStyle": "label-lg"
+        },
+        {
+          "type": "p",
+          "text": "รายละเอียดรายการที่ต้องตรวจสอบเพิ่มเติมก่อนส่งอนุมัติ",
+          "color": "--otpds-color-text-general-heading",
+          "textStyle": "label-lg"
+        },
+        {
+          "type": "h",
+          "text": "ควรและไม่ควร",
+          "sub": "breadcrumb ช่วยเมื่อโครงสร้างลึกจริงเท่านั้น บนเว็บที่ตื้นสองชั้นมันเพิ่มของให้อ่านโดยไม่ช่วยอะไร",
+          "section": true
+        },
+        {
+          "type": "card",
+          "kind": "do",
+          "title": "Do",
+          "body": "ใช้เมื่อโครงสร้างลึกสามชั้นขึ้นไป และผู้ใช้เข้าหน้าลึกจากลิงก์ภายนอกได้\nเขียนชื่อชั้นให้ตรงกับชื่อหน้าจริง เพื่อให้กดแล้วได้สิ่งที่คาด\nตัดชั้นกลางทิ้งเมื่อเกินสี่ชั้น โดยเก็บชั้นแรกกับชั้นปัจจุบันไว้"
+        },
+        {
+          "type": "card",
+          "kind": "dont",
+          "title": "Don’t",
+          "body": "ใส่ breadcrumb บนเว็บที่ลึกแค่สองชั้น เพราะไม่ได้ช่วยอะไร\nใช้แทนปุ่มย้อนกลับของเบราว์เซอร์ เพราะคนละความหมาย\nทำให้ชั้นปัจจุบันกดได้ เพราะกดแล้ววนกลับมาหน้าเดิม\nตัดชื่อด้วยการตัดสตริงในโค้ด เพราะชื่อเต็มจะหายจาก DOM"
+        },
+        {
+          "type": "h",
+          "text": "การเข้าถึง",
+          "sub": "ห่อด้วย nav ที่มี aria-label และใช้ ol กับ li ข้างใน เพราะลำดับของชั้นมีความหมาย ชั้นปัจจุบันใส่ aria-current ว่า page ลูกศรคั่นใส่ aria-hidden ไว้ เพราะเป็นของตกแต่งที่ไม่ต้องอ่านออกเสียง",
+          "section": true
+        },
+        {
+          "type": "h",
+          "text": "ตัวแปร",
+          "sub": "หน้านี้มีตัวแปรของตัวเองสองตัวคือระยะห่างระหว่างชั้นกับขนาดของลูกศร สีและตัวอักษรยืมจาก link-button ทั้งหมด รายละเอียดอยู่ในใบ Breadcrumb Token",
+          "section": true
+        },
+        {
+          "type": "h",
+          "text": "ของที่เกี่ยวข้อง",
+          "sub": "link-button หน้า 12 Buttons คือชั้นที่กดได้ ไอคอนลูกศรมาจากหน้า 02 Icon ส่วน stepper หน้า 28 ใช้บอกความคืบหน้าของงาน ไม่ใช่ตำแหน่งในโครงสร้างหน้า จึงคนละเรื่องกัน",
+          "section": true
+        }
+      ]
+    },
+    {
+      "id": "12153:617",
+      "name": "Breadcrumb Token",
+      "title": "Breadcrumb Token",
+      "subtitle": "ตารางจับคู่ชื่อตัวแปรใน Figma กับชื่อในโค้ด พร้อมค่าจริงและที่ที่ใช้",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "เอกสารนี้คืออะไร",
+          "sub": "พจนานุกรมกลางระหว่างคนออกแบบกับคนเขียนโค้ด สำหรับตัวแปรของหน้า 27 ซึ่งมีสองตัวคือระยะห่างระหว่างชั้นกับขนาดของลูกศรคั่น",
+          "section": true
+        },
+        {
+          "type": "p",
+          "text": "ค่ามาจากไฟล์ tokens/scale/breadcrumb.mjs ระยะห่างหยิบมาจากสเกลระยะห่างกลาง ส่วนขนาดลูกศรเป็นค่าคงที่ เพราะคอลเลกชัน component ยังไม่มีตัวแปรขนาดไอคอน",
+          "color": "--otpds-color-text-general-supporting-text",
+          "stack": "12161:376",
+          "stackGap": "--otpds-size-space-s1-lg"
+        },
+        {
+          "type": "p",
+          "text": "สีและตัวอักษรไม่อยู่ในตารางนี้ เพราะชั้นที่กดได้ยืมมาจาก link-button ทั้งหมด ส่วนชั้นปัจจุบันใช้ตัวแปรกลางของหน้า 01 Color และ 03 Typography",
+          "color": "--otpds-color-text-general-supporting-text",
+          "stack": "12161:376",
+          "stackGap": "--otpds-size-space-s1-lg"
+        },
+        {
+          "type": "h",
+          "text": "วิธีอ่านตาราง",
+          "section": true
+        },
+        {
+          "type": "card",
+          "kind": "how-to-read",
+          "title": "ฝั่งออกแบบ",
+          "body": "ชื่อตัวแปรที่เห็นในแผง Figma ผูกกับชิ้นงานทั้งสี่แบบแล้ว ห้ามพิมพ์ตัวเลขลงไปตรง ๆ"
+        },
+        {
+          "type": "card",
+          "kind": "how-to-read",
+          "title": "ฝั่งพัฒนา",
+          "body": "ชื่อตัวแปร CSS ที่เอาไปเขียนโค้ดได้ตรง ๆ สร้างจาก tokens/scale/breadcrumb.mjs ด้วยคำสั่ง npm run tokens:build"
+        },
+        {
+          "type": "h",
+          "text": "ตารางจับคู่ชื่อ",
+          "section": true
+        },
+        {
+          "type": "table",
+          "head": [
+            "ชื่อใน Figma",
+            "ชื่อในโค้ด",
+            "ค่า",
+            "ใช้ตรงไหน"
+          ],
+          "rows": [
+            [
+              "breadcrumb/gap",
+              "--otpds-breadcrumb-gap",
+              "8px",
+              "ระยะห่างระหว่างชั้นกับลูกศรคั่น ใช้เป็นช่องไฟของทั้งแถว"
+            ],
+            [
+              "breadcrumb/separator-size",
+              "--otpds-breadcrumb-separator-size",
+              "16px",
+              "กว้างและสูงของไอคอนลูกศรคั่น ใช้ค่าเดียวกันทั้งสองด้าน"
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "การแก้ไขและทำให้ตรงกัน",
+          "sub": "แก้ที่สูตรใน tokens/scale/breadcrumb.mjs แล้วสั่ง npm run tokens:build ฝั่ง Figma แก้ที่ตัวแปรในคอลเลกชัน component แล้วสั่ง npm run tokens:verify ความกว้างสูงสุดของชั้นไม่ได้ทำเป็นตัวแปรโดยตั้งใจ เพราะการตัดชื่อยาวขึ้นกับกรอบที่ breadcrumb ไปวางอยู่ ไม่ใช่ค่าคงที่ของตัว component เอง",
+          "section": true
+        }
+      ]
+    },
+    {
+      "id": "12153:655",
+      "name": "Breadcrumb Usage",
+      "title": "Breadcrumb Usage",
+      "subtitle": "ใช้เมื่อไหร่ เลือกกี่ชั้น และข้อห้าม",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "ใช้เมื่อไหร่",
+          "section": true
+        },
+        {
+          "type": "table",
+          "head": [
+            "สถานการณ์",
+            "ใช้ไหม",
+            "เหตุผล"
+          ],
+          "rows": [
+            [
+              "โครงสร้างลึกสามชั้นขึ้นไป",
+              "ใช้",
+              "ผู้ใช้ต้องรู้ว่าตัวเองอยู่ตรงไหน และกลับขึ้นชั้นบนได้โดยไม่ต้องเดา"
+            ],
+            [
+              "หน้าที่เปิดจากลิงก์ภายนอกได้โดยตรง",
+              "ใช้",
+              "คนที่เข้ามากลางทางไม่เห็นเส้นทางที่ผ่านมา breadcrumb เติมบริบทให้"
+            ],
+            [
+              "หน้ารายละเอียดที่เปิดต่อจากหน้ารายการ",
+              "ใช้",
+              "พากลับไปหน้ารายการได้ด้วยการกดครั้งเดียว"
+            ],
+            [
+              "เว็บที่ลึกแค่สองชั้น",
+              "ไม่ใช้",
+              "เมนูหลักบอกตำแหน่งได้อยู่แล้ว breadcrumb จะกลายเป็นของเกิน"
+            ],
+            [
+              "ขั้นตอนที่ทำต่อกันเป็นลำดับ",
+              "ไม่ใช้",
+              "นั่นคือ stepper หน้า 28 ซึ่งบอกความคืบหน้า ไม่ใช่ตำแหน่งในโครงสร้าง"
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "เลือกกี่ชั้น",
+          "section": true
+        },
+        {
+          "type": "table",
+          "head": [
+            "จำนวนชั้น",
+            "ใช้เมื่อไหร่",
+            "หมายเหตุ"
+          ],
+          "rows": [
+            [
+              "สองชั้น",
+              "สั้นที่สุดที่ยังมีประโยชน์",
+              "ถ้าเหลือชั้นเดียวก็ไม่ต้องใส่ breadcrumb เลย"
+            ],
+            [
+              "สามถึงสี่ชั้น",
+              "ช่วงที่ใช้บ่อยที่สุด",
+              "แสดงได้ครบทุกชั้นโดยไม่ต้องตัด"
+            ],
+            [
+              "เกินสี่ชั้น",
+              "ตัดชั้นกลางทิ้งด้วย maxItems",
+              "เก็บชั้นแรกกับชั้นปัจจุบันไว้เสมอ ชั้นที่ตัดแทนด้วยจุดสามจุด"
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "ข้อห้าม",
+          "section": true
+        },
+        {
+          "type": "table",
+          "head": [
+            "ข้อห้าม",
+            "เหตุผล"
+          ],
+          "rows": [
+            [
+              "ห้ามทำให้ชั้นปัจจุบันกดได้",
+              "กดแล้ววนกลับมาหน้าเดิม ผู้ใช้ไม่ได้อะไรเพิ่มและสับสนว่าทำไมไม่ขยับ"
+            ],
+            [
+              "ห้ามใช้แทนปุ่มย้อนกลับของเบราว์เซอร์",
+              "breadcrumb บอกโครงสร้างของเว็บ ปุ่มย้อนกลับบอกประวัติการเข้าชม คนละเรื่องกัน"
+            ],
+            [
+              "ห้ามตัดชื่อด้วยการตัดสตริงในโค้ด",
+              "ชื่อเต็มจะหายจาก DOM โปรแกรมอ่านหน้าจอจะได้ชื่อที่ไม่ครบ ให้ตัดด้วย CSS แทน"
+            ],
+            [
+              "ห้ามบีบทุกชั้นพร้อมกันเมื่อที่ไม่พอ",
+              "ชื่อสั้นจะโดนตัดไปด้วยทั้งที่ไม่จำเป็น ให้ตัดชั้นกลางทิ้งทั้งชั้นแทน"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12153:663",
+      "name": "Breadcrumb Component Previews",
+      "title": "Breadcrumb Component Previews",
+      "subtitle": "ชิ้นส่วนฐานและแถวสำเร็จของหน้านี้",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "_breadcrumb-item",
+          "sub": "ชิ้นส่วนฐาน หนึ่งชั้นของเส้นทาง มีสองคุณสมบัติคือชนิดของชั้นและมีลูกศรนำหน้าหรือไม่",
+          "section": true
+        },
+        {
+          "type": "p",
+          "text": "ชั้นที่กดได้",
+          "color": "--otpds-button-color-link-brand-text-default",
+          "textStyle": "label-lg"
+        },
+        {
+          "type": "p",
+          "text": "ชั้นที่กดได้",
+          "color": "--otpds-button-color-link-brand-text-default",
+          "textStyle": "label-lg"
+        },
+        {
+          "type": "p",
+          "text": "หน้าปัจจุบัน",
+          "color": "--otpds-color-text-general-heading",
+          "textStyle": "label-lg"
+        },
+        {
+          "type": "p",
+          "text": "หน้าปัจจุบัน",
+          "color": "--otpds-color-text-general-heading",
+          "textStyle": "label-lg"
+        },
+        {
+          "type": "h",
+          "text": "breadcrumb",
+          "sub": "แถวสำเร็จที่ประกอบจาก _breadcrumb-item หลายชั้น ใช้ตัวนี้ในงานจริง",
+          "section": true
+        },
+        {
+          "type": "p",
+          "text": "ภาพรวม",
+          "color": "--otpds-button-color-link-brand-text-default",
+          "textStyle": "label-lg"
+        },
+        {
+          "type": "p",
+          "text": "จัดการ role",
+          "color": "--otpds-button-color-link-brand-text-default",
+          "textStyle": "label-lg"
+        },
+        {
+          "type": "p",
+          "text": "เพิ่มผู้ใช้",
+          "color": "--otpds-color-text-general-heading",
+          "textStyle": "label-lg"
+        }
+      ]
+    },
+    {
+      "id": "12153:680",
+      "name": "Breadcrumb Space",
+      "title": "Breadcrumb Space",
+      "subtitle": "ระยะที่ใช้จริงและของที่ยังไม่เป็นตัวแปร",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "ค่าที่ใช้จริง",
+          "section": true
+        },
+        {
+          "type": "table",
+          "head": [
+            "ค่า",
+            "ตัวเลข",
+            "ที่มา"
+          ],
+          "rows": [
+            [
+              "ระยะห่างระหว่างชั้น",
+              "8 ผูกกับ breadcrumb/gap",
+              "หยิบจากสเกลระยะห่างกลาง ระดับ s1 ขนาด lg ไม่ได้ตั้งค่าใหม่"
+            ],
+            [
+              "ขนาดลูกศรคั่น",
+              "16 ผูกกับ breadcrumb/separator-size",
+              "เป็นตัวแปรของหน้านี้เอง เพราะคอลเลกชัน component ยังไม่มีตัวแปรขนาดไอคอน"
+            ],
+            [
+              "ตัวอักษรและสีของชั้นที่กดได้",
+              "ยืมจาก link-button ขนาด md",
+              "ตัวแปรกลางของระบบ ไม่ใช่ตัวแปรของหน้านี้"
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "ของที่ยังไม่เป็นตัวแปร",
+          "section": true
+        },
+        {
+          "type": "table",
+          "head": [
+            "ข้อ",
+            "รายละเอียด"
+          ],
+          "rows": [
+            [
+              "ความกว้างสูงสุดของชั้น",
+              "ไม่ทำเป็นตัวแปรโดยตั้งใจ เพราะการตัดชื่อขึ้นกับกรอบที่ breadcrumb ไปวางอยู่ ไม่ใช่ค่าคงที่ของตัว component"
+            ],
+            [
+              "ระยะห่างแนวตั้งรอบแถว",
+              "เป็นของ layout ที่หน้าปลายทางกำหนด breadcrumb ไม่ควรกำหนดระยะรอบตัวเอง"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

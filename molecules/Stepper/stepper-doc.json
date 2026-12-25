@@ -1,0 +1,680 @@
+{
+  "_comment": "สร้างโดย scripts/extract-figma-atom-doc.mjs จากหน้า 28 Stepper ในไฟล์ออกแบบ ห้ามแก้มือ แก้ที่ Figma แล้วรัน npm run figma:atom-doc -- stepper",
+  "page": "28 Stepper",
+  "documents": [
+    {
+      "id": "12155:402",
+      "name": "28 Stepper Documentation",
+      "title": "28 Stepper Documentation",
+      "subtitle": "เส้นทางขั้นตอนแบบสรุป บอกว่างานเดินมาถึง Phase ไหนแล้ว",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "ภาพรวม",
+          "sub": "stepper บอกว่างานเดินมาถึงขั้นไหนแล้ว แต่ละขั้นเรียกว่า Phase มีป้ายชื่อ หัวข้อ คำอธิบาย และวันที่เมื่อขั้นนั้นเสร็จแล้ว เป็นของสำหรับอ่านอย่างเดียว กดไม่ได้",
+          "section": true
+        },
+        {
+          "type": "components",
+          "vertical": false,
+          "items": [
+            {
+              "type": "component",
+              "set": "stepper",
+              "props": {},
+              "label": "",
+              "width": 1120,
+              "height": 118
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "ชิ้นส่วนของหนึ่ง Phase",
+          "sub": "หนึ่ง Phase มีป้ายชื่อพร้อมไอคอนบอกสถานะ เส้นที่ลากไป Phase ถัดไป หัวข้อ คำอธิบาย และวันที่ซึ่งมีเฉพาะขั้นที่เสร็จแล้ว",
+          "section": true
+        },
+        {
+          "type": "components",
+          "vertical": false,
+          "items": [
+            {
+              "type": "component",
+              "set": "_stepper-phase",
+              "props": {
+                "status": "complete",
+                "connector": "none"
+              },
+              "label": "",
+              "width": 280,
+              "height": 118
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "สถานะของ Phase",
+          "sub": "สามสถานะคือเสร็จแล้วใช้สีแบรนด์กับเครื่องหมายถูก กำลังทำใช้สีเหลืองกับไอคอนนาฬิกา และยังไม่ถึงใช้ป้ายขอบเทากับกากบาท กากบาทที่นี่แปลว่ายังไม่ถึง ไม่ได้แปลว่าไม่ผ่าน",
+          "section": true
+        },
+        {
+          "type": "components",
+          "vertical": false,
+          "items": [
+            {
+              "type": "component",
+              "set": "_stepper-phase",
+              "props": {
+                "status": "complete",
+                "connector": "none"
+              },
+              "label": "",
+              "width": 280,
+              "height": 118
+            },
+            {
+              "type": "component",
+              "set": "_stepper-phase",
+              "props": {
+                "status": "current",
+                "connector": "none"
+              },
+              "label": "",
+              "width": 280,
+              "height": 90
+            },
+            {
+              "type": "component",
+              "set": "_stepper-phase",
+              "props": {
+                "status": "upcoming",
+                "connector": "none"
+              },
+              "label": "",
+              "width": 280,
+              "height": 90
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "เส้นเชื่อมระหว่าง Phase",
+          "sub": "เส้นเชื่อมรับสีจาก Phase ทางขวาของมัน ไม่ใช่ทางซ้าย เพราะเส้นกำลังพาสายตาไปหาขั้นถัดไป Phase สุดท้ายไม่มีเส้น",
+          "section": true
+        },
+        {
+          "type": "components",
+          "vertical": false,
+          "items": [
+            {
+              "type": "component",
+              "set": "_stepper-phase",
+              "props": {
+                "status": "complete",
+                "connector": "complete"
+              },
+              "label": "",
+              "width": 280,
+              "height": 118
+            },
+            {
+              "type": "component",
+              "set": "_stepper-phase",
+              "props": {
+                "status": "current",
+                "connector": "current"
+              },
+              "label": "",
+              "width": 280,
+              "height": 90
+            },
+            {
+              "type": "component",
+              "set": "_stepper-phase",
+              "props": {
+                "status": "upcoming",
+                "connector": "upcoming"
+              },
+              "label": "",
+              "width": 280,
+              "height": 90
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "จำนวน Phase",
+          "sub": "ไม่ตายตัวว่าต้องสี่ ใช้กี่ขั้นก็ได้ตามงานจริง มีได้ครั้งละหนึ่งขั้นที่เป็นกำลังทำเท่านั้น ถ้าใส่มากกว่าหนึ่ง โค้ดจะเตือนตอนพัฒนา",
+          "section": true
+        },
+        {
+          "type": "components",
+          "vertical": false,
+          "items": [
+            {
+              "type": "component",
+              "set": "_stepper-phase",
+              "props": {
+                "status": "complete",
+                "connector": "complete"
+              },
+              "label": "",
+              "width": 280,
+              "height": 118
+            },
+            {
+              "type": "component",
+              "set": "_stepper-phase",
+              "props": {
+                "status": "current",
+                "connector": "upcoming"
+              },
+              "label": "",
+              "width": 280,
+              "height": 90
+            },
+            {
+              "type": "component",
+              "set": "_stepper-phase",
+              "props": {
+                "status": "upcoming",
+                "connector": "none"
+              },
+              "label": "",
+              "width": 280,
+              "height": 90
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "ควรและไม่ควร",
+          "sub": "stepper เป็นป้ายบอกสถานะ ไม่ใช่ตัวนำทาง ถ้าผู้ใช้ต้องกดเพื่อไปทำขั้นต่อไป นั่นคือของคนละชนิด",
+          "section": true
+        },
+        {
+          "type": "card",
+          "kind": "do",
+          "title": "Do",
+          "body": "ใช้เมื่อขั้นตอนมีลำดับชัดเจนและผู้ใช้อยากรู้ว่าตอนนี้ถึงไหน\nใส่วันที่เฉพาะขั้นที่เสร็จแล้ว เพื่อให้รู้ว่าเกิดขึ้นเมื่อไหร่\nเขียนคำอธิบายของขั้นที่กำลังทำให้บอกว่ากำลังรออะไรอยู่"
+        },
+        {
+          "type": "card",
+          "kind": "dont",
+          "title": "Don’t",
+          "body": "ทำให้กดได้ เพราะ stepper เป็นป้ายบอกสถานะ ไม่ใช่ตัวนำทาง\nตั้งหลายขั้นเป็นกำลังทำพร้อมกัน เพราะผู้อ่านจะไม่รู้ว่าจริง ๆ อยู่ตรงไหน\nใช้แทน progress-bar เมื่อความคืบหน้าเป็นเปอร์เซ็นต์ ไม่ได้แบ่งเป็นขั้น\nใช้กากบาทสื่อว่าขั้นนั้นไม่ผ่าน เพราะในระบบนี้กากบาทแปลว่ายังไม่ถึง"
+        },
+        {
+          "type": "h",
+          "text": "การเข้าถึง",
+          "sub": "ห่อด้วย section ที่มีหัวข้อซ่อนไว้ ไม่ใช้ nav เพราะกดไม่ได้จึงไม่ใช่การนำทาง ข้างในใช้ ol กับ li เพราะลำดับมีความหมาย ขั้นที่กำลังทำใส่ aria-current ว่า step และไอคอนทุกตัวมีชื่อสำหรับโปรแกรมอ่านหน้าจอ",
+          "section": true
+        },
+        {
+          "type": "h",
+          "text": "ตัวแปร",
+          "sub": "หน้านี้มีตัวแปรของตัวเองสามตัวคือความหนาเส้นเชื่อม ระยะจากป้ายถึงข้อความ และระยะระหว่างบรรทัดข้อความ สีและตัวอักษรยืมจากระบบ รายละเอียดอยู่ในใบ Stepper Token",
+          "section": true
+        },
+        {
+          "type": "h",
+          "text": "ของที่เกี่ยวข้อง",
+          "sub": "ป้ายชื่อ Phase ใช้ pill-tag หน้า 21 Tags ไอคอนมาจากหน้า 02 Icon ส่วน breadcrumb หน้า 27 บอกตำแหน่งในโครงสร้างหน้า ไม่ใช่ความคืบหน้าของงาน และ progress-bar หน้า 23 บอกเป็นเปอร์เซ็นต์ ไม่ได้แบ่งเป็นขั้น",
+          "section": true
+        }
+      ]
+    },
+    {
+      "id": "12155:478",
+      "name": "Stepper Token",
+      "title": "Stepper Token",
+      "subtitle": "ตารางจับคู่ชื่อตัวแปรใน Figma กับชื่อในโค้ด พร้อมค่าจริงและที่ที่ใช้",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "เอกสารนี้คืออะไร",
+          "sub": "พจนานุกรมกลางระหว่างคนออกแบบกับคนเขียนโค้ด สำหรับตัวแปรของหน้า 28 ซึ่งมีสามตัว คือความหนาเส้นเชื่อม ระยะจากป้ายถึงข้อความ และระยะระหว่างบรรทัดข้อความ",
+          "section": true
+        },
+        {
+          "type": "p",
+          "text": "ค่ามาจากไฟล์ tokens/scale/stepper.mjs ระยะทั้งสองหยิบมาจากสเกลระยะห่างกลาง ส่วนความหนาเส้นเป็นค่าคงที่ เพราะเส้นเชื่อมไม่มีหลายขนาด",
+          "color": "--otpds-color-text-general-supporting-text",
+          "stack": "12165:760",
+          "stackGap": "--otpds-size-space-s1-lg"
+        },
+        {
+          "type": "p",
+          "text": "สีของป้ายและของเส้นไม่อยู่ในตารางนี้ เพราะใช้ตัวแปรกลางของหน้า 01 Color ส่วนตัวป้ายเองคือ pill-tag ของหน้า 21 Tags",
+          "color": "--otpds-color-text-general-supporting-text",
+          "stack": "12165:760",
+          "stackGap": "--otpds-size-space-s1-lg"
+        },
+        {
+          "type": "h",
+          "text": "วิธีอ่านตาราง",
+          "section": true
+        },
+        {
+          "type": "card",
+          "kind": "how-to-read",
+          "title": "ฝั่งออกแบบ",
+          "body": "ชื่อตัวแปรที่เห็นในแผง Figma ผูกกับชิ้นงานทั้ง 12 แบบแล้ว ห้ามพิมพ์ตัวเลขลงไปตรง ๆ"
+        },
+        {
+          "type": "card",
+          "kind": "how-to-read",
+          "title": "ฝั่งพัฒนา",
+          "body": "ชื่อตัวแปร CSS ที่เอาไปเขียนโค้ดได้ตรง ๆ สร้างจาก tokens/scale/stepper.mjs ด้วยคำสั่ง npm run tokens:build"
+        },
+        {
+          "type": "h",
+          "text": "ตารางจับคู่ชื่อ",
+          "section": true
+        },
+        {
+          "type": "table",
+          "head": [
+            "ชื่อใน Figma",
+            "ชื่อในโค้ด",
+            "ค่า",
+            "ใช้ตรงไหน"
+          ],
+          "rows": [
+            [
+              "stepper/connector-thickness",
+              "--otpds-stepper-connector-thickness",
+              "2px",
+              "ความหนาของเส้นที่ลากจาก Phase หนึ่งไป Phase ถัดไป"
+            ],
+            [
+              "stepper/gap/pill-to-text",
+              "--otpds-stepper-gap-pill-to-text",
+              "12px",
+              "ระยะจากแถวป้ายชื่อลงมาถึงบล็อกข้อความข้างล่าง"
+            ],
+            [
+              "stepper/gap/text-row",
+              "--otpds-stepper-gap-text-row",
+              "4px",
+              "ระยะระหว่างบรรทัดหัวข้อ คำอธิบาย และวันที่"
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "การแก้ไขและทำให้ตรงกัน",
+          "sub": "แก้ที่สูตรใน tokens/scale/stepper.mjs แล้วสั่ง npm run tokens:build ฝั่ง Figma แก้ที่ตัวแปรในคอลเลกชัน component แล้วสั่ง npm run tokens:verify ระยะระหว่าง Phase ในแนวนอนไม่ได้ทำเป็นตัวแปร เพราะแต่ละ Phase ยืดเต็มพื้นที่เท่า ๆ กัน ระยะจึงขึ้นกับความกว้างของกรอบ ไม่ใช่ค่าคงที่",
+          "section": true
+        }
+      ]
+    },
+    {
+      "id": "12155:524",
+      "name": "Stepper Usage",
+      "title": "Stepper Usage",
+      "subtitle": "ใช้เมื่อไหร่ ต่างจาก Progress Bar อย่างไร และข้อห้าม",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "ใช้เมื่อไหร่",
+          "section": true
+        },
+        {
+          "type": "table",
+          "head": [
+            "สถานการณ์",
+            "ใช้ไหม",
+            "เหตุผล"
+          ],
+          "rows": [
+            [
+              "งานที่เดินเป็นขั้นและผู้ใช้อยากรู้ว่าถึงไหน",
+              "ใช้",
+              "เห็นทั้งเส้นทางและจุดที่อยู่ตอนนี้ในภาพเดียว"
+            ],
+            [
+              "หน้ารายละเอียดของคำขอที่รออนุมัติหลายชั้น",
+              "ใช้",
+              "บอกได้ว่าตอนนี้ค้างอยู่ที่ใครและเหลืออีกกี่ขั้น"
+            ],
+            [
+              "ขั้นตอนที่ผู้ใช้ต้องกดทำทีละหน้า",
+              "ไม่ใช้",
+              "นั่นคือตัวนำทางแบบ wizard ซึ่งกดได้ ส่วน stepper กดไม่ได้"
+            ],
+            [
+              "ความคืบหน้าที่เป็นเปอร์เซ็นต์",
+              "ไม่ใช้",
+              "ใช้ progress-bar หน้า 23 เพราะไม่ได้แบ่งเป็นขั้น"
+            ],
+            [
+              "ตำแหน่งของหน้าในโครงสร้างเว็บ",
+              "ไม่ใช้",
+              "นั่นคือ breadcrumb หน้า 27 คนละความหมายกัน"
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "เลือกแบบไหน",
+          "section": true
+        },
+        {
+          "type": "table",
+          "head": [
+            "สถานะ",
+            "ใช้เมื่อไหร่",
+            "หน้าตา"
+          ],
+          "rows": [
+            [
+              "เสร็จแล้ว",
+              "ขั้นที่ทำจบไปแล้ว",
+              "ป้ายทึบสีแบรนด์ มีเครื่องหมายถูก และใส่วันที่ที่เสร็จ"
+            ],
+            [
+              "กำลังทำ",
+              "ขั้นที่ทำอยู่ตอนนี้ มีได้ครั้งละหนึ่งขั้น",
+              "ป้ายทึบสีเหลือง มีไอคอนนาฬิกา ไม่ใส่วันที่"
+            ],
+            [
+              "ยังไม่ถึง",
+              "ขั้นที่ยังมาไม่ถึง",
+              "ป้ายขอบเทาพื้นขาว มีกากบาท ซึ่งแปลว่ายังไม่ถึง ไม่ได้แปลว่าไม่ผ่าน"
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "ข้อห้าม",
+          "section": true
+        },
+        {
+          "type": "table",
+          "head": [
+            "ข้อห้าม",
+            "เหตุผล"
+          ],
+          "rows": [
+            [
+              "ห้ามทำให้ Phase กดได้",
+              "stepper เป็นป้ายบอกสถานะ ถ้าต้องกดเพื่อไปทำขั้นต่อไป ให้ใช้ของชนิดอื่น"
+            ],
+            [
+              "ห้ามตั้งหลายขั้นเป็นกำลังทำพร้อมกัน",
+              "ผู้อ่านจะไม่รู้ว่างานอยู่ตรงไหนจริง ๆ โค้ดจะเตือนตอนพัฒนาเมื่อเจอกรณีนี้"
+            ],
+            [
+              "ห้ามใช้กากบาทสื่อว่าขั้นนั้นไม่ผ่าน",
+              "ในระบบนี้กากบาทแปลว่ายังไม่ถึง ถ้าใช้สื่อความล้มเหลวจะอ่านผิดทันที"
+            ],
+            [
+              "ห้ามใส่วันที่ในขั้นที่ยังไม่เสร็จ",
+              "วันที่แปลว่าเกิดขึ้นแล้ว ใส่ในขั้นที่ยังไม่เสร็จจะทำให้เข้าใจผิดว่าจบไปแล้ว"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12155:540",
+      "name": "Stepper Component Previews",
+      "title": "Stepper Component Previews",
+      "subtitle": "ชิ้นส่วนฐานและแถวสำเร็จของหน้านี้",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "_stepper-phase",
+          "sub": "ชิ้นส่วนฐาน หนึ่ง Phase มีสองคุณสมบัติคือสถานะของ Phase นี้ และสถานะของเส้นที่ลากไป Phase ถัดไป",
+          "section": true
+        },
+        {
+          "type": "variantSet",
+          "set": "_stepper-phase",
+          "caption": "",
+          "width": 1280,
+          "height": 442,
+          "items": [
+            {
+              "props": {
+                "status": "complete",
+                "connector": "none"
+              },
+              "x": 32,
+              "y": 32,
+              "width": 280,
+              "height": 118
+            },
+            {
+              "props": {
+                "status": "complete",
+                "connector": "complete"
+              },
+              "x": 344,
+              "y": 32,
+              "width": 280,
+              "height": 118
+            },
+            {
+              "props": {
+                "status": "complete",
+                "connector": "current"
+              },
+              "x": 656,
+              "y": 32,
+              "width": 280,
+              "height": 118
+            },
+            {
+              "props": {
+                "status": "complete",
+                "connector": "upcoming"
+              },
+              "x": 968,
+              "y": 32,
+              "width": 280,
+              "height": 118
+            },
+            {
+              "props": {
+                "status": "current",
+                "connector": "none"
+              },
+              "x": 32,
+              "y": 190,
+              "width": 280,
+              "height": 90
+            },
+            {
+              "props": {
+                "status": "current",
+                "connector": "complete"
+              },
+              "x": 344,
+              "y": 190,
+              "width": 280,
+              "height": 90
+            },
+            {
+              "props": {
+                "status": "current",
+                "connector": "current"
+              },
+              "x": 656,
+              "y": 190,
+              "width": 280,
+              "height": 90
+            },
+            {
+              "props": {
+                "status": "current",
+                "connector": "upcoming"
+              },
+              "x": 968,
+              "y": 190,
+              "width": 280,
+              "height": 90
+            },
+            {
+              "props": {
+                "status": "upcoming",
+                "connector": "none"
+              },
+              "x": 32,
+              "y": 320,
+              "width": 280,
+              "height": 90
+            },
+            {
+              "props": {
+                "status": "upcoming",
+                "connector": "complete"
+              },
+              "x": 344,
+              "y": 320,
+              "width": 280,
+              "height": 90
+            },
+            {
+              "props": {
+                "status": "upcoming",
+                "connector": "current"
+              },
+              "x": 656,
+              "y": 320,
+              "width": 280,
+              "height": 90
+            },
+            {
+              "props": {
+                "status": "upcoming",
+                "connector": "upcoming"
+              },
+              "x": 968,
+              "y": 320,
+              "width": 280,
+              "height": 90
+            }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "stepper",
+          "sub": "แถวสำเร็จที่ประกอบจาก _stepper-phase หลาย Phase ใช้ตัวนี้ในงานจริง",
+          "section": true
+        },
+        {
+          "type": "components",
+          "vertical": false,
+          "items": [
+            {
+              "type": "component",
+              "set": "_stepper-phase",
+              "props": {
+                "status": "complete",
+                "connector": "current"
+              },
+              "label": "",
+              "width": 280,
+              "height": 118
+            },
+            {
+              "type": "component",
+              "set": "_stepper-phase",
+              "props": {
+                "status": "current",
+                "connector": "upcoming"
+              },
+              "label": "",
+              "width": 280,
+              "height": 90
+            },
+            {
+              "type": "component",
+              "set": "_stepper-phase",
+              "props": {
+                "status": "upcoming",
+                "connector": "upcoming"
+              },
+              "label": "",
+              "width": 280,
+              "height": 90
+            },
+            {
+              "type": "component",
+              "set": "_stepper-phase",
+              "props": {
+                "status": "upcoming",
+                "connector": "none"
+              },
+              "label": "",
+              "width": 280,
+              "height": 90
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12155:565",
+      "name": "Stepper Space",
+      "title": "Stepper Space",
+      "subtitle": "ระยะที่ใช้จริงและของที่ยังไม่เป็นตัวแปร",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "ค่าที่ใช้จริง",
+          "section": true
+        },
+        {
+          "type": "table",
+          "head": [
+            "ค่า",
+            "ตัวเลข",
+            "ที่มา"
+          ],
+          "rows": [
+            [
+              "ความหนาเส้นเชื่อม",
+              "2 ผูกกับ stepper/connector-thickness",
+              "ตัวแปรของหน้านี้เอง หนากว่าเส้นคั่นทั่วไปเพราะต้องเห็นสีของมันชัด"
+            ],
+            [
+              "ระยะจากป้ายถึงข้อความ",
+              "12 ผูกกับ stepper/gap/pill-to-text",
+              "หยิบจากสเกลระยะห่างกลาง ระดับ s2 ขนาด xs"
+            ],
+            [
+              "ระยะระหว่างบรรทัดข้อความ",
+              "4 ผูกกับ stepper/gap/text-row",
+              "หยิบจากสเกลระยะห่างกลาง ระดับ s1 ขนาด sm"
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "ของที่ยังไม่เป็นตัวแปร",
+          "section": true
+        },
+        {
+          "type": "table",
+          "head": [
+            "ข้อ",
+            "รายละเอียด"
+          ],
+          "rows": [
+            [
+              "ระยะระหว่าง Phase ในแนวนอน",
+              "ไม่ทำเป็นตัวแปรโดยตั้งใจ เพราะแต่ละ Phase ยืดเต็มพื้นที่เท่า ๆ กัน ระยะจึงขึ้นกับความกว้างของกรอบ"
+            ],
+            [
+              "ความยาวของเส้นเชื่อม",
+              "เป็นค่าของ layout เส้นยืดเต็มที่ว่างระหว่างป้ายสองอัน ไม่ใช่ค่าคงที่"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

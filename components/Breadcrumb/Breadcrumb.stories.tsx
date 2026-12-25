@@ -57,6 +57,8 @@ export const Collapsed: Story = {
 
 export const LongLabel: Story = {
   name: 'ชื่อยาว ตัดด้วย CSS ชื่อเต็มยังอยู่',
+  // ตัดเฉพาะชั้นปัจจุบันซึ่งเป็นชั้นที่ยาว ชั้นที่กดได้ยังเต็มทุกชั้น
+  // ถ้าชั้นที่กดได้ยาวจนล้นกรอบ ให้แก้ด้วย maxItems ไม่ใช่บีบทุกชั้น ดู story หกชั้น
   render: (args) => (
     <div style={{ maxWidth: 420 }}>
       <Breadcrumb {...args} />
@@ -65,8 +67,8 @@ export const LongLabel: Story = {
   args: {
     items: [
       { label: 'ภาพรวม', href: '/' },
-      { label: 'รายงานสรุปผลการดำเนินงานประจำไตรมาสที่สาม', href: '/report' },
-      { label: 'รายละเอียดรายการที่ต้องตรวจสอบเพิ่มเติม' },
+      { label: 'จัดการ role', href: '/roles' },
+      { label: 'รายละเอียดรายการที่ต้องตรวจสอบเพิ่มเติมก่อนส่งอนุมัติ' },
     ],
   },
 };

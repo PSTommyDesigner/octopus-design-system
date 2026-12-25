@@ -79,6 +79,11 @@ const PAGES = {
   // ปุ่มไอคอน 2 ชุดคือตัวอย่างปุ่มปิดในหัวข้อของที่เกี่ยวข้อง
   modal: { page: '32 Modal', folder: 'Modal', root: 'organisms', skip: [], components: ['modal', 'semi-rounded-icon-button', 'circular-icon-button'] },
   dividers: { page: '26 Dividers', folder: 'Dividers', root: 'molecules', skip: [], components: ['horizontal-divider', 'vertical-divider'] },
+  // อ่านเฉพาะชุดที่ประกอบเสร็จแล้ว ไม่อ่าน _breadcrumb-item เพราะโค้ดไม่มี component ของชั้นเดี่ยว
+  // Breadcrumb ในโค้ดถือว่าชั้นสุดท้ายคือหน้าปัจจุบันเสมอ จึงวาดชั้นที่กดได้เดี่ยว ๆ ให้ตรงกับ Figma ไม่ได้
+  breadcrumb: { page: '27 Breadcrumb', folder: 'Breadcrumb', root: 'molecules', skip: [], components: ['breadcrumb'] },
+  // _stepper-phase วาดได้จริงด้วย Stepper ที่มี Phase เดียว ส่วนแกน connector คือสถานะของ Phase ถัดไป จึงวาดเป็นสอง Phase
+  stepper: { page: '28 Stepper', folder: 'Stepper', root: 'molecules', skip: [], components: ['_stepper-phase', 'stepper'] },
   pagination: { page: '24 Pagination', folder: 'Pagination', root: 'molecules', skip: [], components: ['pagination', '_pagination-number-button', '_pagination-ellipsis'] },
   progress: { page: '23 Progress Bars', folder: 'ProgressBars', root: 'molecules', skip: [], components: ['progress-bar', 'circular-progress-bar', 'semi-circular-progress-bar'] },
   // ชุดป้าย 5 ชุดใช้ชื่อเดียวกันทุกตระกูลสี เหมือนหน้า 21 Tags

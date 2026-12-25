@@ -57,6 +57,10 @@ const theme = create({
 
 addons.setConfig({
   theme,
+  // แผงอยู่ด้านขวาเป็นค่าเริ่มต้น (ผู้ใช้สั่ง 2026-12-24)
+  // แทนคำสั่งเดิม 2026-11-02 ที่ให้แผงอยู่ด้านล่างแล้วสูงจนชิดตัวอย่าง
+  // โค้ด fitPanel ข้างล่างยังอยู่ เผื่อสลับกลับไปด้านล่างเอง และมันข้ามการทำงานเองเมื่อแผงอยู่ด้านขวา
+  panelPosition: 'right',
   layoutCustomisations: {
     showPanel: (state, defaultValue) => {
       const entry = state.index?.[state.storyId]
