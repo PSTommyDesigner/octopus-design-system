@@ -28,6 +28,7 @@ If you don't follow a SHOULD or SHOULD NOT rule, say why in your task summary.
 - IF no component, icon or style fits the task THEN MUST NOT draw or build your own. Propose it first
 - IF a spec doesn't state a business rule, or says `NEEDS CLARIFICATION`, THEN MUST ask instead of guessing
 - MUST ask before creating a repo, changing its visibility or force pushing. See `docs/rules/git-github.md`
+- Space between two always-visible items in one auto layout or flex container MUST come from the container's gap, never from padding on a child or a margin. Padding stays correct as a box's own inset, and when it keeps a child balanced while a sibling icon is toggled. See `docs/rules/layout-gap.md`
 
 ## Rules to follow every time
 - MUST NOT use raw values: no hex or rgb colors, no typed shadows, no typed px for spacing, radius or size. Bind a variable or use a token
