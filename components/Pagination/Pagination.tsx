@@ -43,11 +43,31 @@ import {
   DEFAULT_NEXT_LABEL,
   DEFAULT_PREVIOUS_LABEL,
   DEFAULT_SIBLING_COUNT,
+  DEFAULT_NARROW_SIBLING_COUNT,
   joinClassNames,
   readPagination,
   warn,
   type PaginationSize,
 } from './types';
+
+/** ต้องตรงกับ @media ใน Pagination.base.css ที่ซ่อนข้อความของลูกศร */
+const NARROW_QUERY = '(max-width: 767.98px)';
+
+function subscribeNarrow(onChange: () => void): () => void {
+  if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return () => {};
+  const query = window.matchMedia(NARROW_QUERY);
+  query.addEventListener('change', onChange);
+  return () => query.removeEventListener('change', onChange);
+}
+
+function readNarrow(): boolean {
+  return typeof window !== 'undefined' && typeof window.matchMedia === 'function' && window.matchMedia(NARROW_QUERY).matches;
+}
+
+/** จอแคบกว่า 768 หรือไม่ ฝั่ง server ถือว่าจอกว้าง */
+function useNarrowScreen(): boolean {
+  return React.useSyncExternalStore(subscribeNarrow, readNarrow, () => false);
+}
 
 const SIZE_CLASS: Record<PaginationSize, string> = {
   xs: styles.xs,
@@ -78,6 +98,12 @@ export interface PaginationBaseProps {
 
   /** จำนวนหน้าข้างหน้าปัจจุบันต่อข้าง ค่าเริ่มต้น 1 ซึ่งทำให้ได้เจ็ดปุ่ม */
   siblingCount?: number;
+
+  /**
+   * จำนวนหน้าข้างเคียงบนจอแคบกว่า 768 ค่าเริ่มต้น 0 ซึ่งทำให้ได้ห้าปุ่ม
+   * ปุ่มเลขบนจอแคบเป็นสี่เหลี่ยมจัตุรัสเท่าจอกว้าง เจ็ดปุ่มรวมลูกศรจึงเกินจอ 375 ใช้ค่าที่น้อยกว่าระหว่างค่านี้กับ `siblingCount`
+   */
+  narrowSiblingCount?: number;
 
   /** จำนวนหน้าที่ตรึงไว้ที่หัวและท้ายแถว ค่าเริ่มต้น 1 ต่ำกว่า 1 ไม่ได้ */
   boundaryCount?: number;
@@ -157,6 +183,7 @@ export function Pagination({
   label,
   size = 'md',
   siblingCount = DEFAULT_SIBLING_COUNT,
+  narrowSiblingCount = DEFAULT_NARROW_SIBLING_COUNT,
   boundaryCount = DEFAULT_BOUNDARY_COUNT,
   previousLabel = DEFAULT_PREVIOUS_LABEL,
   nextLabel = DEFAULT_NEXT_LABEL,
@@ -164,7 +191,9 @@ export function Pagination({
   href,
   onPageChange,
 }: PaginationProps) {
-  const reading = readPagination({ currentPage, totalPages, siblingCount, boundaryCount });
+  const narrow = useNarrowScreen();
+  const siblings = narrow ? Math.min(siblingCount, narrowSiblingCount) : siblingCount;
+  const reading = readPagination({ currentPage, totalPages, siblingCount: siblings, boundaryCount });
 
   if (!href && !onPageChange) {
     warn('ต้องส่ง href หรือ onPageChange อย่างน้อยหนึ่งอย่าง ไม่งั้นแถบแบ่งหน้าจะกดไม่ได้');

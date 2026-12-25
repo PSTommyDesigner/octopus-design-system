@@ -23,6 +23,9 @@ export type PaginationItem =
 /** จำนวนหน้าข้างหน้าปัจจุบันต่อข้าง ค่าเริ่มต้นของระบบ */
 export const DEFAULT_SIBLING_COUNT = 1;
 
+/** จำนวนหน้าข้างเคียงบนจอแคบกว่า 768 ค่าเริ่มต้นของระบบ ได้ห้าปุ่มที่ยังเป็นสี่เหลี่ยมจัตุรัสโดยไม่ล้นจอ 320 */
+export const DEFAULT_NARROW_SIBLING_COUNT = 0;
+
 /** จำนวนหน้าที่ตรึงไว้ที่หัวและท้ายแถว ค่าเริ่มต้นของระบบ */
 export const DEFAULT_BOUNDARY_COUNT = 1;
 

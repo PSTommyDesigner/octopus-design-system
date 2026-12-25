@@ -100,6 +100,7 @@ import { Pagination, focusResultsHeading, pageStatusText } from '@/components/Pa
 | `onPageChange` | ไม่มี | ตัวรับเมื่อเปลี่ยนหน้า ไม่ส่ง `href` คือได้ `<button>` |
 | `size` | `md` | `xs` ถึง `xl` |
 | `siblingCount` | `1` | จำนวนหน้าข้างหน้าปัจจุบันต่อข้าง |
+| `narrowSiblingCount` | `0` | จำนวนหน้าข้างเคียงบนจอแคบกว่า 768 ใช้ค่าที่น้อยกว่าระหว่างค่านี้กับ `siblingCount` |
 | `boundaryCount` | `1` | จำนวนหน้าที่ตรึงไว้ที่หัวและท้ายแถว ต่ำกว่า 1 ไม่ได้ |
 | `previousLabel` | `Previous` | ชื่อปุ่มก่อนหน้า |
 | `nextLabel` | `Next` | ชื่อปุ่มถัดไป |
@@ -184,6 +185,8 @@ import { Pagination, focusResultsHeading, pageStatusText } from '@/components/Pa
 ## สูตรเลือกเลขหน้า
 
 ค่าเริ่มต้น `siblingCount 1` กับ `boundaryCount 1` ให้ **เจ็ดปุ่ม** คือหน้าแรก จุดไข่ปลา สามหน้ารอบหน้าปัจจุบัน จุดไข่ปลา และหน้าสุดท้าย ตรงกับ MUI, Mantine และ Untitled UI
+
+บนจอแคบกว่า 768 ปุ่มเลขยังเป็นสี่เหลี่ยมจัตุรัสเท่าจอกว้าง และลูกศรที่เหลือแต่ไอคอนก็เป็นสี่เหลี่ยมจัตุรัส จำนวนปุ่มจึงลดเหลือห้าตาม `narrowSiblingCount` แทนการบีบปุ่มให้แคบ (2026-12-25 ขนาด sm ที่จอ 320 รวม 268 จากที่มี 273)
 
 จำนวนปุ่มคงที่ที่ `boundaryCount × 2 + siblingCount × 2 + 3` เสมอ ไม่กระตุกเวลาผู้ใช้เดินหน้าไปทีละหน้า ถ้าจำนวนหน้าทั้งหมดไม่เกินจำนวนนั้นก็แสดงทุกหน้าไปเลย
 
